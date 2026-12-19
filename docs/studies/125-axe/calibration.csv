@@ -1,0 +1,5 @@
+rule,neighbours,eligible,called,correct,actual_002,called_002,correct_002
+exact,two,30,8,6,3,4,3
+exact,two_plus,43,8,6,3,4,3
+outer,two,33,6,3,0,1,0
+outer,two_plus,159,14,7,0,5,0

@@ -1,0 +1,5 @@
+pool,keys,md,pair,md_pair,matched_chance_all_md
+all,1462,922,7,7,0.0340184
+fair_or_better,1088,718,6,6,0.075125
+has_peak,32,24,7,7,0.625
+has_upright,30,24,7,7,0.125

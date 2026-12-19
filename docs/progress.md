@@ -18,6 +18,8 @@ The diagrams simplify the shapes. Numbers identify catalogue signs. Brown marks 
 
 ## Where the evidence got stronger
 
+**Do the peaks on the goblets identify a place?** [Study 125](studies/125-axe/) tests the closest seal comparison. All seven seals with closed peaks and the upright striped triangle come from Mohenjo-daro. Among seals with peaks, matching the same shapes and line lengths gives a 62.5% chance of drawing all seven from that city. The Chanhu-daro axe has a plausible match to the short seals. The reported length is uncertain. A second recurring group on tablet M-471 and five seals supports comparing peaks with and without stems.
+
 **What can we restore at a break?** [Study 124](studies/124-band/) checks the drawing of H-1800. All 20 distinct complete lines outside Harappa that continue beyond the rim and fork have a stemmed square next. A damaged seal differs. A corrected pair of possible references, H-733 and H-734, also suggests a fish and a tree. H-702 is the strongest warning about the picture. It has space beside the same two signs and shows an animal. Two other parallels came from the same stratum as the goblets in Trench V, outside the goblet group. The prediction for H-1984 is still open.
 
 **Can we predict the picture on another face?** In [Study 123](studies/123-tree/) four of 204 Harappa relief-tablet designs include the three peaks. All four have a plant label. Fourteen of the 18 designs with a plant label lack peaks. The two strongest examples with peaks share an adjacent sign too. A tree on a base is a prediction for H-1984 if another face survives. On the H-2021 prism, the line without peaks shares its entire three-sign ending with a triangular token from Room 3 on Mound E.

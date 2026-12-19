@@ -75,6 +75,7 @@ The [baseline guide](docs/baseline.md) starts with one public transcription, 4,6
 | [122 · The view from Harappa](docs/studies/122-landscape/) | Compare the goblet stamps with trees, river channels, mountain slopes and a pipal leaf on a Kalibangan seal. |
 | [123 · Three peaks and a tree](docs/studies/123-tree/) | Why a tree on another face is easier to predict than a place name, and what the two inscriptions on a prism have in common. |
 | [124 · A square at the break](docs/studies/124-band/) | Test a restoration on H-1800, check the published comparisons and map two older tablets near the stamped goblets. |
+| [125 · The axe and the peaks](docs/studies/125-axe/) | Check a proposed mountain name against seven seals, a copper axe and the places where they were found. |
 
 ## Repository guide
 
@@ -83,6 +84,8 @@ The [baseline guide](docs/baseline.md) starts with one public transcription, 4,6
 - [docs/figures/](docs/figures/) contains schematic drawings. [docs/](docs/) also holds illustrated PDFs and two interactive viewers. The large source archives, historical working files and private copies of scans stay outside the repository.
 
 ## Current work on tablets, seals and pottery
+
+**[Study 125](docs/studies/125-axe/) tests a proposed mountain name.** All seven seals with three peaks beside an upright striped triangle came from Mohenjo-daro. That concentration is common when we compare similar seals that already have peaks. A possible match on a copper axe at Chanhu-daro raises a different question. The excavator thought he saw two more signs than the catalogue line records. [Five comparisons](docs/figures/axe-five.svg) suggest a way to test the next mark.
 
 **[Study 124](docs/studies/124-band/) predicts a stemmed square on a broken tablet.** On H-1800, about 7 mm of surface survives beyond three strokes on the other side. Two older tablets use that much space for a tree and another for an animal. [The excavation grid](docs/figures/band-trench.svg) places two of the comparison tablets in the same trench and stratum as the stamped goblets, in separate squares. [See the view down the trench beside the goblet marks](docs/studies/124-band/#the-photographs-from-the-goblet-trench).
 
@@ -176,6 +179,7 @@ Can the signs labelled 176 and 178 be distinguished on the original surfaces? [T
 
 ## Downloads
 
+- [The axe and the peaks · Four-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/axe.pdf) · [Object comparisons · CSV](docs/studies/125-axe/objects.csv)
 - [A square at the break · Five-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/band.pdf) · [Tablet measurements · CSV](docs/studies/124-band/spacing.csv)
 - [Three peaks and a tree · Four-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/tree.pdf) · [Linked objects · CSV](docs/studies/123-tree/links.csv)
 - [The view from Harappa · Four-page photo comparison](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/landscape.pdf) · [Original photos and sources](docs/studies/122-landscape/sources.csv)

@@ -510,6 +510,26 @@ The [length check](studies/124-band/length.csv) uses 444 px per 30 mm. If the ba
 
 See Vats I [p. 8](https://archive.org/details/in.gov.ignca.18220/page/n34/mode/1up) and [p. 9](https://archive.org/details/in.gov.ignca.18220/page/n35/mode/1up) and the [plan](https://archive.org/details/in.gov.ignca.9842/page/n32/mode/1up). With north up, numbers 1 to 5 run south. The next five are one column east. [Grid](studies/124-band/grid.csv) uses the northwestern corner of I 12 as origin. Each cell is 20 feet by 20 feet. For the absolute difference in cell indices (dx, dy) from 8892, take the Euclidean norm times 6.096 m. Subtract one from both components, flooring at zero, for the minimum possible separation. Add one to both for the maximum. These are geometric limits on two positions within squares, including two points in 8892 itself. Depth below the local surface is a separate observation.
 
+## Reproduce Study 125
+
+Run `python3 tools/axe.py data` with the [two pinned inputs](#reproduce-the-eleven-tables-for-studies-95-and-96). This checks ten calculated tables byte for byte. Add `--write` to regenerate them. See [order of decisions](studies/125-axe/plan.md), [manual observations](studies/125-axe/sources.csv) and [tests](../tools/test_axe.py). The tests check the rules implemented in the program. The printed sign comparisons and object identifications require separate visual review.
+
+### Peak forms
+
+[Objects](studies/125-axe/objects.csv) includes every key with 460 or 463 immediately followed by 495 or 503 even in damaged fields, the five-sign parallels with 740 first and 503 third, and five selected courtyard records. The two exports disagree about some fields. Dates and positions on the object are not inferred by concatenating fields. [Inventory](studies/125-axe/inventory.csv) counts fields containing each peak code separately in each input. [Variants](studies/125-axe/variants.csv) compares each field with 463 to the single entry for its key. Try substituting 460 everywhere in the field, then check for selection of a different field on the same object. [Contexts](studies/125-axe/contexts.csv) restricts to Study 95 complete lines, omits both fields of key 5272 and counts distinct unmodified lines by immediate left and right neighbour. Edges have no neighbour beyond them.
+
+### Geographic comparison
+
+[Site counts](studies/125-axe/sites.csv) use known-site seals with exactly one field passing Study 95’s complete-line filter. Keep the full type code and count once per key. Use the broader peak code 460 for both forms. [Peers](studies/125-axe/peers.csv) lists all adjacent pairs represented on as many keys as 460 503. Repeats inside a line contribute one hit. The first comparison uses the full seal pool. The others restrict candidates and hits alike to Fair, Good or Fine grades, presence of either peak code, or presence of 503.
+
+For each [seal type and length](studies/125-axe/strata.csv) with k hits among n seals of which m are from Mohenjo-daro, compute C(m,k) / C(n,k). Multiply across groups before rounding. This is the probability of drawing only specimens from that city uniformly without replacement within each group, holding the number of hits fixed. The eligible pool totals include groups without hits. This calculation assumes exchangeability. Shared workshops, copying, local preservation and excavation history could all affect the result. No correction for the choice of pair or site is implicit.
+
+### Prediction on the axe
+
+[Extensions](studies/125-axe/extensions.csv) uses distinct complete five-sign lines across media without the axe. Require 740 and 503 separated by one sign, at one end in either order. Check 463 alone, 460 alone, either and unrestricted. Count 002 immediately beyond the three signs towards the interior. The comparison rows use position four. This assumes that Mackay’s five characters would each correspond to one catalogue sign.
+
+[Trials](studies/125-axe/trials.csv) withhold each distinct five-sign line from that same pool once. Keep only trials with at least two other designs matching positions one to three (exact) or one and three (outer). Predict the fourth sign only if all matches agree. A dash means abstention. [Calibration](studies/125-axe/calibration.csv) shows exactly two neighbours and two or more, including the former. The actual 002 column in this summary counts fourth-position 002 only where the rule predicts something. Shared prefixes create dependence between trials. These rates cannot be read as confidence in a particular restoration.
+
 ## Adding a study
 
 Give each study its own numbered directory. Record what was already known at the time of the prediction. Include the objects and source pages, the count of independent designs, alternative readings, the control, failed predictions and what would change the conclusion. Link corrections to the earlier study so readers can follow the change.

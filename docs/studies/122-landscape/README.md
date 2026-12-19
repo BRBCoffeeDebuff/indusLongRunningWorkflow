@@ -10,6 +10,8 @@
 
 [Photographs of the goblet trench itself](../124-band/#the-photographs-from-the-goblet-trench) show both directions along the excavation. The box above goblet 23 has a shaft passing through it. Study 124 compares the signs found beside that box with those found beside a similar box carrying only an upper stem.
 
+[Study 125](../125-axe/) tests the proposed mountain name against seal find sites. The geographic evidence adds little once the comparison is restricted to seals that already carry peaks.
+
 ## What was in the background?
 
 ![Mound F at Harappa with a low belt of trees in the distance](photos/mf.jpg)
