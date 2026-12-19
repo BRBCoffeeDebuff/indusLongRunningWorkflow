@@ -60,6 +60,7 @@ The [baseline guide](docs/baseline.md) starts with one public transcription, 4,6
 | [107 · What fits in a Harappan jar?](docs/studies/107-vessels/) | Three large vessels suggest a local scale. A small pot rules out using either proposed large measure for all such marks. |
 | [108 · Two pairs of seals](docs/studies/108-five/) | Two pairs share locally rare signs at closely matched findspots in Mohenjo-daro. The same test found no matches in 11 pairs elsewhere in the city. |
 | [109 · Six cells or eight?](docs/studies/109-grids/) | H-1951 differs from seal H-49 in the number of grid cells as well as the oval. The oval failed to predict the reverse scene on two other designs. |
+| [110 · The two grids and the room at Harappa](docs/studies/110-panels/) | Paired grids agree on 14 of 15 seals. A copper tablet breaks the pattern. Two fish prisms and a disc from one room share a two-stroke field. |
 
 ## Repository guide
 
@@ -68,6 +69,8 @@ The [baseline guide](docs/baseline.md) starts with one public transcription, 4,6
 - [docs/figures/](docs/figures/) contains schematic drawings. [docs/](docs/) also holds illustrated PDFs and two interactive viewers. The large source archives, historical working files and private copies of scans stay outside the repository.
 
 ## Current work on tablets, seals and pottery
+
+[Study 110](docs/studies/110-panels/) links three faience pieces to one room at Harappa. They all show two strokes beside an open sign. Only two show a fish. The other readable pieces on the excavator’s list of scattered finds for the same trench and stratum show three strokes. The objects also differ in shape, and the room finds came from different depths. We can now test whether the same field follows an object type or a find group across other excavations.
 
 [Study 109](docs/studies/109-grids/) compares Harappa tablets with closely related seal inscriptions. The H-1951 tablet has eight cells in each grid where seal H-49 has six. Both versions have the same catalogue code. A second comparison separates two signs from a picture on H-199 and corrects its findspot using the excavation register.
 
@@ -111,6 +114,7 @@ Can the signs labelled 176 and 178 be distinguished on the original surfaces? [T
 
 ## Downloads
 
+- [The two grids and the room at Harappa · Three-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/panels.pdf) · [Excavation register · CSV](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/studies/110-panels/rooms.csv)
 - [Six cells or eight? · Three-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/grids.pdf) · [Objects and findspots · CSV](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/studies/109-grids/objects.csv)
 - [Two pairs of seals · Three-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/five.pdf) · [Seal pairs by findspot · CSV](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/studies/108-five/pairs.csv)
 - [What fits in a Harappan jar? · Three-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/vessels.pdf) · [Paired tablet counts · CSV](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/studies/107-vessels/paired.csv)

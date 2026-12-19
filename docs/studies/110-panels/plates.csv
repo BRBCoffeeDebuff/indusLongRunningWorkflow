@@ -1,0 +1,20 @@
+object,page,pdf_page,view,x0,x1,x2,x3,y1,y2,left_columns,left_rows,right_columns,right_rows,confidence,note
+H-2,i158,194,a,76,469,610,640,883,989,3,4,3,4,clear,Curvature at the base. Check against the large negative.
+H-49,i181,217,a,486,504,615,790,1367,1440,2,3,2,3,clear,Study 109.
+H-66,i184,220,a,89,99,189,378,1423,1510,3,4,3,4,tentative,Four rows. Vertical cuts clearer in A than in a.
+H-72,i185,221,a,87,111,227,365,1462,1546,3,4,3,4,clear,Study 109.
+H-270,c255,290,a,,,,,,,,,,,partial,One panel partly lost near corner. Other appears three by four. Also Vats LXXXV 14.
+M-45,i22,58,a,667,675,788,1064,759,858,2,3,2,3,clear,Two columns. Row dividers do not line up exactly.
+M-81,i34,70,a bis,876,1095,1181,1231,520,604,2,5,2,5,clear,Use alternate impression and check A.
+M-161,i48,84,a,899,922,1008,1219,1395,1474,2,5,2,5,clear,Five rows. Top of right panel slopes.
+M-252,i62,98,a,948,1033,1101,1227,502,575,2,5,2,4,tentative,Possible shallow fifth row on left. Compare A reversed. Recheck with four and five on both.
+M-321,i80,116,a,401,411,496,617,1483,1557,2,4,2,4,clear,See Diwiyana 2011.
+M-371,i93,129,a,60,74,175,526,421,517,2,4,2,4,clear,Four rows by two columns. Adjacent figure with staff.
+M-382,i95,131,a,65,81,202,339,403,487,3,4,3,4,clear,Study 109.
+M-383,i95,131,a,397,405,591,788,396,504,3,3,3,3,clear,Deep dividers and three rows. Different figure code 145.
+M-400,i97,133,A,57,260,369,394,551,613,2,3,2,3,clear,Width missing. Count clearest on A. Exclude from space calculations.
+M-401,i97,133,a,471,480,589,736,741,827,2,3,2,3,clear,Study 109.
+M-627,c9,44,A,,,,,,,,,,,partial,Broken corner. Seven rows likely on clearer panel. No total.
+M-981,c95,130,a,973,988,1068,1203,1163,1208,3,3,3,3,tentative,Width missing. Additional poor grade case outside three named predictions.
+M-1080,c110,145,a,717,762,901,1121,230,331,2,4,2,4,clear,Study 109. Catalogue text condition poor.
+M-1315,c168,203,a,94,107,209,328,1618,1676,3,3,3,3,tentative,Compare A. Three rows on each. Right panel oblique and white line wide.

@@ -1,0 +1,61 @@
+scope,n,within_shape,predictor,more,fewer,same_cells,tied_or_overlapping_space
+all,15,0,width,41,45,16,3
+all,15,0,slot,51,36,16,2
+all,15,0,split,55,32,16,2
+all,15,0,area,46,43,16,0
+all,15,0,area interval,20,22,16,47
+all,15,1,width,22,25,7,1
+all,15,1,slot,26,20,7,2
+all,15,1,split,30,17,7,1
+all,15,1,area,28,20,7,0
+all,15,1,area interval,10,11,7,27
+without starting four,11,0,width,22,24,8,1
+without starting four,11,0,slot,23,24,8,0
+without starting four,11,0,split,26,21,8,0
+without starting four,11,0,area,24,23,8,0
+without starting four,11,0,area interval,10,14,8,23
+without starting four,11,1,width,13,14,4,0
+without starting four,11,1,slot,13,14,4,0
+without starting four,11,1,split,16,11,4,0
+without starting four,11,1,area,16,11,4,0
+without starting four,11,1,area interval,5,8,4,14
+clear and graded,11,0,width,23,23,8,1
+clear and graded,11,0,slot,29,18,8,0
+clear and graded,11,0,split,34,13,8,0
+clear and graded,11,0,area,25,22,8,0
+clear and graded,11,0,area interval,13,10,8,24
+clear and graded,11,1,width,13,11,3,0
+clear and graded,11,1,slot,15,9,3,0
+clear and graded,11,1,split,19,5,3,0
+clear and graded,11,1,area,15,9,3,0
+clear and graded,11,1,area interval,6,4,3,14
+square,10,0,width,18,20,6,1
+square,10,0,slot,20,17,6,2
+square,10,0,split,24,14,6,1
+square,10,0,area,23,16,6,0
+square,10,0,area interval,7,9,6,23
+rectangular,5,0,width,4,5,1,0
+rectangular,5,0,slot,6,3,1,0
+rectangular,5,0,split,6,3,1,0
+rectangular,5,0,area,5,4,1,0
+rectangular,5,0,area interval,3,2,1,4
+M-252 both eight,15,0,width,41,44,17,3
+M-252 both eight,15,0,slot,53,33,17,2
+M-252 both eight,15,0,split,57,29,17,2
+M-252 both eight,15,0,area,48,40,17,0
+M-252 both eight,15,0,area interval,21,20,17,47
+M-252 both eight,15,1,width,21,24,9,1
+M-252 both eight,15,1,slot,26,18,9,2
+M-252 both eight,15,1,split,30,15,9,1
+M-252 both eight,15,1,area,28,18,9,0
+M-252 both eight,15,1,area interval,10,10,9,26
+M-252 both ten,15,0,width,40,46,16,3
+M-252 both ten,15,0,slot,49,38,16,2
+M-252 both ten,15,0,split,53,34,16,2
+M-252 both ten,15,0,area,44,45,16,0
+M-252 both ten,15,0,area interval,20,23,16,46
+M-252 both ten,15,1,width,20,25,9,1
+M-252 both ten,15,1,slot,24,20,9,2
+M-252 both ten,15,1,split,28,17,9,1
+M-252 both ten,15,1,area,26,20,9,0
+M-252 both ten,15,1,area interval,10,11,9,25

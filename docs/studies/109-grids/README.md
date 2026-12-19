@@ -93,3 +93,5 @@ The sequence `700 745` puts this sign in a tempting position. In 321 of 333 comp
 [Partners of 700](partners.csv) · [Counts on other faces](opposite.csv) · [Exact replacements](exchanges.csv)
 
 **Working reading of H-1951.** On the inscribed face we can now specify two eight-cell panels, a crossed sign, three short strokes and an oval above a one-horned animal and standard. The other face shows the standing figure. A recurring designation with a variable detail remains plausible. There is no established unit, personal name, word for the figure or sound value. The most discriminating next test is another impression with the same panel dimensions and stroke height but a change in the oval, paired with a securely recorded reverse.
+
+[Study 110](../110-panels/) checks the twelve-cell prediction on three longer seals and compares a pair of copper tablets. The staff figure can follow six or eight cells per panel. The neighboring panel is a better clue on seals.

@@ -1,0 +1,10 @@
+# Study 110 · Predictions and scope
+
+Study 109 found six cells in each panel before 550 003 on two seals and twelve before 142 on two seals. The marked exceptions in that report include a worn possible fragment, M-1335, with six next to 142. A published blog post gives M-321 as two by four. Some other records were inspected for other purposes earlier, including M-400 and Lothal sealings. This is an exploratory comparison.
+
+## Predictions before inspecting the plates for this study
+
+1. **Formula.** If the two grids and the person with a staff form a fixed graphic unit, expect two three-column, four-row panels on complete longer seals starting 617 142. Test M-371, M-400 and M-1315 separately from H-72 and M-382. Exclude the incomplete M-1335. Record unclear counts without forcing a result.
+2. **Available space.** On the first two volumes' complete square and rectangular seals with 617 and known width, more panel space should allow more cells. Compare estimated area per panel, total seal width and space per catalogue code against cell count. Record uncertainty, vary inclusion, compare like shapes and show how the four starting seals affect the result. Width per code allocates the grids one slot, then two. Specific measurement choices will depend on plate quality.
+3. **Quantity.** H-229 has three strokes opposite 400 740 892 617. H-849 and H-850 have two. If the cells record that same quantity at a fixed rate, the three-stroke tablet should have 1.5 times as many cells as either two-stroke tablet. Equality favors a fixed design. One grid, a different sign or an unreadable panel would undermine the comparison itself. Use two-sided photographs and the original excavator's plate where available. Do not assume each catalogue record is a different mould. Check the different third code on H-211 separately.
+4. **Independent context.** Look for quantities external to the inscription, including archaeological ties to goods or closures. Treat ambiguous associations, depictions and catalogue omissions explicitly. A stroke prediction by itself would be an internal check.
