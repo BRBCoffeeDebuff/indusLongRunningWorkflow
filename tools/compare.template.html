@@ -40,23 +40,24 @@ footer{margin-top:1.7rem;border-top:1px solid var(--line);padding-top:1rem}
 </head>
 <body>
 <main>
-<header><span>INDUS &nbsp; / &nbsp; STUDY 96</span><span>378 DESIGNS</span></header>
+<header><span>INDUS &nbsp; / &nbsp; STUDIES 96–97</span><span>378 DESIGNS</span></header>
 <h1>Can the halves change partners?</h1>
 <p>Each row is a beginning and each column an ending. A filled cell joins them into one recorded four-sign inscription. Choose a design to compare its neighbours.</p>
 <nav aria-label="Examples">
 <button data-id="740 690 060 550">Five tablets</button>
 <button data-id="390 003 060 550">Shared ending</button>
+<button data-id="520 220 368 817">Four photographed seals</button>
 <button data-id="390 004 002 817">Seven complete squares</button>
 </nav>
 <div id="choose"><label for="pick">Browse all designs</label><select id="pick"></select></div>
 <section id="detail" aria-live="polite"><h2><code id="current"></code></h2><p id="count"></p><p id="context"></p></section>
 <h2>Combinations in the catalogue</h2>
-<p class="note">The selected design is at top left. Each ochre cell completes a square with that design and its two neighbours. A dash means the combination is absent from this sample. Select a filled cell to centre the comparison on it.</p>
+<p class="note">The selected design is at top left. Each ochre cell completes a square with that design and its two neighbours. A star ★ marks a set that only works with a cut in the middle. A dash marks a combination absent from this sample. Select a filled cell to centre the comparison on it.</p>
 <div id="plot" role="region" tabindex="0" aria-label="Designs with shared beginnings or endings"></div>
 <h2>Records for the selected design</h2>
 <ul id="records"></ul>
 <p class="note">Object links open the published plates where available. Names, classifications and condition come from the digital catalogue. More than one record may describe one physical object.</p>
-<footer>Only distinct complete four-sign fields are included. Each code identifies a sign in catalogue order. The proposed division after two signs is an assumption for this comparison. Of the 378 designs, 32 participate in at least one of 24 squares. An exchange can reflect a naming convention, formula or writing practice. It cannot establish a translation. Data from the <a href="https://github.com/yajnadevam/lipi/blob/fc8813a52e183d19c441631dc26c33a4dccbea39/src/assets/data/inscriptions.csv">pinned transcription</a> and <a href="https://github.com/tejesh-raut/indus-valley-script/blob/8dc5837469bc6694c05f9b310eee90b08399df9e/data/texts.js">second export</a>. The comparison works offline. Source links require internet access.</footer>
+<footer>Only distinct complete four-sign fields are included. Each code identifies a sign in catalogue order. The proposed division after two signs is an assumption for this comparison. Of the 378 designs, 32 participate in at least one of 24 squares. Five squares require a middle division. Every square depends on at least one design represented by a single catalogue key. An exchange can reflect a naming convention, formula or writing practice. It cannot establish a translation. Data from the <a href="https://github.com/yajnadevam/lipi/blob/fc8813a52e183d19c441631dc26c33a4dccbea39/src/assets/data/inscriptions.csv">pinned transcription</a> and <a href="https://github.com/tejesh-raut/indus-valley-script/blob/8dc5837469bc6694c05f9b310eee90b08399df9e/data/texts.js">second export</a>. The comparison works offline. Source links require internet access.</footer>
 </main>
 <script>
 "use strict";
@@ -82,6 +83,7 @@ function show(d){
  let note="";
  if(d==="740 690 060 550")note="The five Mohenjo-daro objects share one long design. Its halves recur separately, but their other partners never occur together here.";
  else if(["390 003","390 016"].includes(a)&&["060 550","002 861"].includes(b))note="The four-way comparison involving H-1893 and Dholavira is provisional. The readings on those objects still need checking against photographs.";
+ else if(d==="520 220 368 817")note="See H-54, M-1687, M-1148 and M-1697. All four impressions preserve the contrast. Both inner positions vary, so only a middle cut produces this set.";
  else if(squares)note="Each square shows that two pairs can exchange partners in this sample. It does not tell us what the groups meant.";
  byId("context").textContent=note;
  const table=document.createElement("table"),top=table.createTHead().insertRow();
@@ -92,9 +94,12 @@ function show(d){
   for (const y of cols){
    const t=x+" "+y,cell=row.insertCell();
    if(!edges[t]){cell.setAttribute("aria-label","Absent");continue}
-   const keys=edges[t][0],label=objects[keys[0]][0]+(keys.length>1?" +"+(keys.length-1):"");
-   const el=node(t===d?"span":"button",label);
+   const keys=edges[t][0],display=keys.includes("2228")?"2228":keys[0],label=objects[display][0]+(keys.length>1?" +"+(keys.length-1):"");
+   const unique=x.slice(4)!==a.slice(4)&&y.slice(0,3)!==b.slice(0,3);
+   const el=node(t===d?"span":"button",label+(unique?" ★":""));
+   if(unique)el.dataset.unique="yes";
    el.title=keys.map(k=>objects[k][0]).join(", ");
+   if(unique)el.title+=". Only the middle division produces this square.";
    el.setAttribute("aria-label",format(t)+", "+el.title);
    if(t===d)el.className="active";
    else{

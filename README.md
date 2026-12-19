@@ -6,12 +6,19 @@ Five objects from Mohenjo-daro carry the same four signs on one face. The other 
 
 ## Downloads
 
+- [Four seals and a proposed division · One-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/four-seals.pdf)
 - [Illustrated field notes · PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/field-notes-95-96.pdf)
 - [Progress review · PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/progress.pdf)
 - [Interactive viewer · ZIP](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/indus-comparison.zip) — Extract the ZIP and open `compare.html` in a browser. Select **Shared ending** to see a four-way comparison.
 - [All documentation, figures, tables and code · ZIP](https://github.com/BRBCoffeeDebuff/indusLongRunningWorkflow/archive/refs/heads/main.zip) — Start with `README.md`. The viewer is in `docs/compare.html` and works offline.
 
-## The object comparison
+## The object comparisons
+
+[Study 97](docs/studies/097-exchanges/) identifies four seals on which two beginnings each combine with two endings. Among 24 such sets in the full sample, just five distinguish the middle division from both alternatives. To check this example, select **Four photographed seals** in the viewer.
+
+![Four combinations illustrated on M-1697, H-54, M-1148 and M-1687](docs/figures/exchanges.svg)
+
+The five tablets from Mohenjo-daro give a different kind of evidence. Their four signs recur together on one face, while the other face varies.
 
 ![The short faces of M-2040 and M-2041 differ. The long face repeats with a proposed division after the second sign.](docs/figures/tablets.svg)
 
@@ -30,12 +37,13 @@ Some Harappa tablets repeat the same inscription while the number of marks on an
 | [Study 94 · Do two signs form a unit?](docs/studies/094-sign-pair/) | How often the same pair recurs after matching site, object class, position and line length |
 | [Study 95 · What changes on the other face?](docs/studies/095-boundaries/) | Which differences in stroke count and order survive a return to the plates |
 | [Study 96 · Where do the four signs divide?](docs/studies/096-two-parts/) | A comparison of three divisions, a disputed cylinder and a graph of 378 designs |
-| [Methods and sources](docs/methods.md) | Sign conventions, archaeological context, source versions and how to reproduce 15 tables |
+| [Study 97 · Four photographed seals](docs/studies/097-exchanges/) | Which four-way comparisons can distinguish one cut from another |
+| [Methods and sources](docs/methods.md) | Sign conventions, archaeological context, source versions and how to reproduce 19 tables |
 
 The diagrams are schematic drawings of sign forms in catalogue order. Three-digit numbers identify shapes. A group can recur without being a single word.
 
 ## Next question
 
-Can we verify H-1893 and the Dholavira readings from photographs? They complete [a set of four combinations](docs/studies/096-two-parts/#can-the-two-halves-change-partners) in which two recurring beginnings each occur with two different endings. A single wrong sign could break the pattern.
+Can we verify H-1893 and the Dholavira readings from photographs? They complete [a set of four combinations](docs/studies/096-two-parts/#can-the-two-halves-change-partners) in which two recurring beginnings each occur with two different endings. The [omission test](docs/studies/097-exchanges/exclusions.csv) shows that losing either design would remove this four-way match. The original division on the five tablets still has other support.
 
-The repository includes a review of studies 7–93 and individual records for studies 93–96. The historical working archive, raw downloads and cumulative database remain separate.
+The repository includes a review of studies 7–93 and individual records for studies 93–97. The historical working archive, raw downloads and cumulative database remain separate.

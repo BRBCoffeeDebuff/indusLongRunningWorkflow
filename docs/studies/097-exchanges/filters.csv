@@ -1,0 +1,41 @@
+sample,designs,cut1,cut2,cut3,only1,only2,only3
+class BNGL,2,0,0,0,0,0,0
+class IMPL,1,0,0,0,0,0,0
+class MISC,3,0,0,0,0,0,0
+class POT,7,0,0,0,0,0,0
+class ROD,3,0,0,0,0,0,0
+class SEAL,224,1,21,20,0,2,1
+class TAB,142,0,0,1,0,0,1
+class TAG,7,0,0,0,0,0,0
+fair+,276,1,7,7,1,2,2
+fair+ seals,160,0,6,6,0,1,1
+fair+ square steatite seals,112,0,6,5,0,1,0
+fair+ square steatite seals Allahdino,1,0,0,0,0,0,0
+fair+ square steatite seals Banawali,1,0,0,0,0,0,0
+fair+ square steatite seals Chanhu-daro,3,0,0,0,0,0,0
+fair+ square steatite seals Dholavira,3,0,0,0,0,0,0
+fair+ square steatite seals Harappa,18,0,0,0,0,0,0
+fair+ square steatite seals Kalibangan,2,0,0,0,0,0,0
+fair+ square steatite seals Lothal,2,0,0,0,0,0,0
+fair+ square steatite seals Mohenjo-daro,82,0,0,0,0,0,0
+fair+ square steatite seals Nausharo,4,0,0,0,0,0,0
+full,378,2,24,25,1,5,6
+site Allahdino,1,0,0,0,0,0,0
+site Banawali,2,0,0,0,0,0,0
+site Chanhu-daro,5,0,0,0,0,0,0
+site Desalpur,1,0,0,0,0,0,0
+site Dholavira,15,0,0,0,0,0,0
+site Gola Dhoro (Bagasra),1,0,0,0,0,0,0
+site Harappa,154,0,0,1,0,0,1
+site Kalibangan,9,0,0,0,0,0,0
+site Karzakan,2,0,0,0,0,0,0
+site Khirsara,1,0,0,0,0,0,0
+site Lothal,11,0,0,0,0,0,0
+site Luristan,1,0,0,0,0,0,0
+site Mohenjo-daro,177,1,12,12,0,0,0
+site Nausharo,6,0,0,0,0,0,0
+site Rupar,1,0,0,0,0,0,0
+site Tarkhanewala-dera,1,0,0,0,0,0,0
+site Unknown,3,0,0,0,0,0,0
+two keys,66,0,0,0,0,0,0
+two sites,10,0,0,0,0,0,0

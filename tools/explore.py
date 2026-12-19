@@ -18,6 +18,9 @@ def build(folder):
 
     edges = rows(DEST[1] / "exchanges.csv")
     links = {r["subject"]: r["url"] for d in DEST for r in rows(d / "sources.csv")}
+    for r in rows(DEST[1].parent / "097-exchanges" / "sources.csv"):
+        if r["subject"] in {"M-1687", "M-1697", "M-1148", "H-54"}:
+            links[r["subject"]] = r["url"]
     records = {}
     designs = {}
     for e in edges:

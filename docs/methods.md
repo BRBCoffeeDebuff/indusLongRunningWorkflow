@@ -82,6 +82,15 @@ python3 tools/explore.py data
 
 The optional [archive script](../tools/append_graph.py) requires the separate study 93 database. Run `python3 tools/append_graph.py data phase93.sqlite.gz phase96.sqlite.gz` with Python 3.11 or later and SQLite serialization support. It adds study results, observation links, and the 378 designs to a new copy. Transcription records have their own nodes. Links to older catalogue records require matching keys, site and label. Both readings of Harappa 11794 point to a shared excavation identifier. The archive is separate from the public-facing documentation.
 
+## Reproduce the four tables for study 97
+
+Run `python3 tools/robustness.py data` with the same inputs as study 96. Add `--write` to regenerate the tables. The [script](../tools/robustness.py) enumerates combinations under all three possible cuts.
+
+- [Sets](studies/097-exchanges/sets.csv) lists the same four designs in a fixed order. The first beginning combines with ending X and then Y, followed by the second beginning with X and then Y. Each cell lists all catalogue keys. The compatible cuts are those that generate exactly the same set of four distinct lines from two beginnings and two endings. For the middle cut to be unique, signs at positions two and three must both vary.
+- [Filters](studies/097-exchanges/filters.csv) counts designs after restricting the witnesses in each sample. A design qualifies if at least one record meets every restriction. The only2 column counts squares compatible with the middle cut alone. Two keys need not imply two physical objects.
+- [Exclusions](studies/097-exchanges/exclusions.csv) retains the five tablets as one design for the square counts and excludes them for the parallel counts, as in study 96. Cylinder records stay excluded.
+- [Outlines](studies/097-exchanges/outlines.csv) merges 861 into 817 in the last position, deduplicates the lines and tests the three cuts again. This approximates one editorial decision.
+
 ## Adding a study
 
 Give each study its own numbered directory. Record what was already known at the time of the prediction. Include the objects and source pages, the count of independent designs, alternative readings, the control, failed predictions and what would change the conclusion. Link corrections to the earlier study so readers can follow the change.
