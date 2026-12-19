@@ -1,14 +1,25 @@
-# Query the Indus graph in PostgreSQL
+# The live Indus graph in Neon
 
 [Graph guide](README.md) · [Schema](postgres.sql) · [Import and verification script](../tools/postgres_graph.py)
 
-The PostgreSQL copy uses the `kg` schema. It holds the same six tables as the [published SQLite snapshot](indus.sqlite.gz). The offline viewer continues to use its own copy. A new GitHub release does not update an existing database automatically.
+**Neon is the source of truth.** The research team uses the Indus Writing project, production branch, database `indus_kg` and schema `kg`. GitHub hosts reports, code and dated public exports. The [SQLite snapshot](indus.sqlite.gz) and viewer can lag behind new work.
+
+## Record a change
+
+1. Confirm the database and production branch in the Neon console. Read the live nodes and both directions of their links before making a change. If access is unavailable, keep the evidence as an unpublished proposal.
+2. Add reviewed evidence to Neon in a transaction. Include the source, date and method. Give new records stable IDs and unused positive `source_row` values. When allocating row numbers manually, serialize writers with a table lock before reading the maximum. Recheck the target rows inside the transaction. Preserve older readings and record a correction as a separate, sourced assertion.
+3. Check the changed paths and citations, then export from the committed state. If other work intervenes, reconcile against Neon. Never replay an old archive over production.
+
+```sql
+SELECT current_database(), current_setting('neon.branch_id', true) AS branch_id;
+```
+
 
 [Egyptian and Tamil query examples](scripts/#query-the-links-in-postgresql) trace a match through two scripts.
 
 ## Explore a record
 
-In the Neon SQL Editor, select the branch and database containing the graph. Run the following query to check the active database, snapshot date and row counts. Each row of `kg.manifest` identifies a source table at import time.
+In the Neon SQL Editor, select the branch and database containing the graph. Run the following query to check the active database, snapshot date and row counts. Each row of `kg.manifest` identifies a source table at import time. Treat these rows as historical provenance. Direct research edits can change live counts. The exporter calculates fresh hashes from the graph itself.
 
 ```sql
 SELECT current_database(), table_name, row_count, loaded_at, sqlite_sha256
@@ -45,28 +56,57 @@ ORDER BY script, rank;
 - `kg.catalog`, `kg.occurrence`, `kg.anchors` and `kg.source` preserve the historical supporting data. Catalogue IDs and their references use text because the original includes one blank identifier. Sign codes retain leading zeroes.
 - `source_row` in each imported table is the SQLite row ID for this snapshot. A CSV citation inside the JSON properties has its own row number. The JSON column preserves the original formatting for verification.
 
-## Reproduce in a new database
+## Export from Neon
 
-Use Python 3.11+ with SQLite serialization support and a UTF-8 PostgreSQL database. For Neon, configure `psql` with the direct connection for the intended database using a local service profile or the standard PostgreSQL environment variables. Keep passwords out of this repository. Confirm the database before importing. The script creates a fresh `kg` schema and stops if it already exists.
+Use Python 3.11+ with SQLite serialization support. Configure `psql` for the direct production connection using a local PostgreSQL service profile or environment variables. Set `INDUS_NEON_BRANCH_ID` to the production branch ID verified in Neon. Keep credentials outside the repository. The [export tool](../tools/neon_export.py) writes only to a new directory.
+
+Run this from the repository root in Bash with the intended reports checked out.
 
 ```sh
-psql -X -c 'SELECT current_database(), current_user'
-python3 tools/knowledge_graph.py
-python3 tools/postgres_graph.py | psql -X -v ON_ERROR_STOP=1
+set -o pipefail
+export PGCLIENTENCODING=UTF8
+python3 tools/neon_export.py --sql |
+  psql -X -qAt -v ON_ERROR_STOP=1 |
+  python3 tools/neon_export.py --out ../indus-release
 ```
 
-The import runs in a transaction. Before commit it compares record counts and SHA-256 digests with the checked SQLite file. For a fresh comparison against the local release, run the read-only check below. All six rows should show `matches = t`.
+The SQL takes one repeatable-read, read-only snapshot. It sends the full count and SHA-256 of each public table and any rows beyond the last local row ID. The local SQLite archive saves transfer time. Every cached and incoming record is checked against the live digest before files are written. Missing rows, edits within the cached range, partial transfers or a wrong branch stop the release.
+
+For a complete export from scratch, use `--full` on **both** Python commands. This also lets you investigate a changed historical record without overwriting any file. Review differences and access rights before publication. The private attachment registry and files are outside these six tables.
+
+For clients using the Neon connector, run the statements from `queries(db)` in [the exporter](../tools/neon_export.py) in one SQL transaction starting with `SET TRANSACTION ISOLATION LEVEL REPEATABLE READ READ ONLY`. Preserve each returned `payload` line in order. Reject truncated results. Feed the stream to the same `--out` command. Use the direct connection for large exports.
+
+Review the staged inventories, graph changes and citations. Keep the previous commit accessible. Only after review, copy the five staged files into `graph/` and run the following checks. Re-export if the live comparison reports any difference. The comparison returns six rows, each with `matches = t`.
 
 ```sh
+python3 tools/knowledge_graph.py
+python3 -m unittest discover -s tools
 python3 tools/postgres_graph.py --verify | psql -X -v ON_ERROR_STOP=1
 ```
 
-For the digest, convert each field to text, preserve nulls, serialize each row as a compact UTF-8 JSON array beginning with the SQLite row ID, then append a newline. Hash the concatenated rows in row ID order. The archive checksum in `kg.manifest` can also be compared with [SHA256SUMS](SHA256SUMS).
+The digest covers each field as text with nulls preserved. Each row is a compact UTF-8 JSON array starting with the SQLite row ID followed by the column values, then a newline. Rows are hashed in source order.
 
-## Append a new release
+## Link photographs and papers
 
-For a strictly additive release, use the exact previous compressed snapshot in a separate location. The importer checks every existing row against the prefix of the new file, locks the graph for writes, verifies the database against the old file and archives the earlier manifest in `kg.manifest_history`. It then appends the extra rows and checks all six tables before committing. The transaction stops if a historical row changes or moves. A revised or reordered release needs a fresh database.
+Keep a public citation and any permissible description on the graph node. Use the private `uploads` bucket on the same Neon branch for material we have permission to store. The [attachment registry](attachments.sql) holds private links to existing node IDs. It can link one file to multiple records.
+
+1. Compute the file's SHA-256 and byte length. Use the object key `evidence/sha256/<lowercase-hex-digest>`. Check for a matching object before upload. Preserve earlier versions under their own hashes.
+2. Verify the stored content, then record the node ID, hash, media type, byte count, citation and rights note in `kg.attachments`. The database derives the object key. If linking fails, reconcile the uploaded object before retrying.
+3. For authorized readers, generate a short-lived signed URL when needed. Keep the URL and credentials out of node properties, papers, GitHub and logs. Where copying is restricted, retain the source citation alone.
+
+```sql
+SELECT bucket, object_key, media_type, byte_count, citation, rights_note
+FROM kg.attachments WHERE node_id = 'artifact_record:1273';
+```
+
+## Recovery
+
+A public export covers six tables. It omits private attachment metadata, object bytes and database administration history. Keep protected database backups and object copies for recovery of that material. Check current Neon retention before relying on point-in-time recovery. Rehearse restoration on an isolated branch or database and compare with the live graph before deciding how to reconcile any differences.
+
+For a clean recovery database with a different name, the following command restores the public release in a transaction. The importer checks all six digests before commit. Its default mode is read-only verification. Write modes refuse the canonical database name.
 
 ```sh
-python3 tools/postgres_graph.py --append-from ../previous.sqlite.gz | psql -X -v ON_ERROR_STOP=1
+python3 tools/postgres_graph.py --restore | psql -X -v ON_ERROR_STOP=1
 ```
+
+The legacy `--append-from` option supports testing an additive upgrade in an isolated recovery database only. A local refresh or SQL restore must never be used to update the production graph.

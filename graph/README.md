@@ -4,6 +4,8 @@
 
 **Extract the ZIP and open `Indus graph.html` in a browser.** Search and exploration work offline. Links to reports, tables and external sources need internet access. The file `viewer.html` in this folder is the build template.
 
+**The live graph is maintained in Neon.** This GitHub snapshot and viewer are dated exports. See [how to check a release against Neon](postgres.md).
+
 The snapshot contains **51,715 nodes and 167,097 links**. It preserves the historical research graph through Study 96 and adds an index of all 52 reports from Studies 93–144, 559 CSV tables and 1,854 source entries. Browse [node counts](nodes-by-kind.csv) and [link counts](edges-by-kind.csv) directly on GitHub.
 
 ## Try five paths
@@ -30,7 +32,7 @@ flowchart LR
 ## Reading the evidence
 
 - **Historical records.** All 45,444 nodes and 130,812 links in the Study 96 snapshot retain their original identifiers and properties. These include candidates, rejected hypotheses, earlier catalogue readings and comparisons with other systems. Check the [research history](../docs/history.md) and [later findings](../docs/progress.md) for revisions. A catalogue entry and a transcription of that entry can refer to the same find. Counting nodes will overstate the number of objects.
-- **Repository links.** New node IDs begin with `kg:`. New links carry `"origin":"repository"`. Each report links to its CSV files. Each `sources.csv` row has its own reference node, so repeated citations and unavailable sources remain visible. These are table and citation links. Individual conclusions still need to be checked in the reports.
+- **Repository links.** IDs added by the original repository builder begin with `kg:`. Its links carry `"origin":"repository"`. Each report links to its CSV files. Each `sources.csv` row has its own reference node, so repeated citations and unavailable sources remain visible. These are table and citation links. Individual conclusions still need to be checked in the reports.
 - **Record matching.** A `mentions_record` link requires a numeric `key` and an exact label from the first available column among `cisi`, `object`, `label` and `tablet`. The site must match when given. The link lists one-based data rows, excluding the header. This connects 2,877 distinct transcription records. An unmatched row stays in its table. The two transcriptions use some different site names, so a missing cross-reference can reflect spelling.
 - **Sign occurrences.** The 12,925 `transcribed_sign` links retain field ID, condition, line and position within the line. Numbering starts at one in transcription order. Codes 000 and 999 retain their places in the field but do not create sign links. Keep repeated links when reconstructing a sequence. A recorded order can still be disputed.
 - **Egyptian and Tamil references.** [1,204 reference characters](scripts/) connect the historical Egyptian catalogue to Unicode and distinguish Old Tamil characters, later letters and accounting symbols. [Unicode License v3](scripts/UNICODE-LICENSE.txt) covers the Unicode data.
@@ -75,12 +77,10 @@ ORDER BY script, rank;
 
 The public database omits the duplicate `catalog.raw_json` copy of the upstream catalogue. The original [texts.js](https://github.com/tejesh-raut/indus-valley-script/blob/8dc5837469bc6694c05f9b310eee90b08399df9e/data/texts.js) and [face-indexed transcription](https://github.com/yajnadevam/lipi/blob/fc8813a52e183d19c441631dc26c33a4dccbea39/src/assets/data/inscriptions.csv) are pinned to specific revisions. The [baseline](../docs/baseline.md) explains the different samples. Original scans and early notebooks remain separate.
 
-To refresh the graph after adding or changing studies, obtain the two pinned inputs using [the methods guide](../docs/methods.md). Keep the existing `graph/indus.sqlite.gz` as the historical base. The [builder](../tools/knowledge_graph.py) copies the historical rows into a fresh database and regenerates the repository links, inventories, viewer and [checksums](SHA256SUMS). It does not reconstruct the earlier research from the two transcriptions.
+Enter new evidence in Neon first. Follow the [release procedure](postgres.md#export-from-neon) to stage a consistent read-only export. The [offline checker](../tools/knowledge_graph.py) verifies SQLite integrity, endpoint references, study coverage, table hashes, inventories, viewer contents and both archive checksums. The tests compare the historical nodes and links with digests from the original Study 96 snapshot.
+
+To model proposed study links from the two pinned [transcriptions](../docs/methods.md), run the following command with a new output directory. The proposal can omit research recorded directly in Neon. Compare individual records with the live database before accepting any additions.
 
 ```sh
-python3 tools/knowledge_graph.py --refresh data
-python3 tools/knowledge_graph.py
-python3 -m unittest discover -s tools -p test_knowledge_graph.py
+python3 tools/knowledge_graph.py --refresh data --proposal ../indus-proposal
 ```
-
-Verification checks SQLite integrity, link endpoints, study coverage, table hashes, inventories, viewer contents and both archive checksums. The tests also compare the historical nodes and links with row digests from the original Study 96 snapshot.

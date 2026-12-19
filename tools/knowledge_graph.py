@@ -1,4 +1,4 @@
-"""Publish or check the Indus evidence graph. All operations run offline."""
+"""Check an offline export, or model proposed study links outside the release directory."""
 import argparse
 import csv
 import gzip
@@ -20,7 +20,8 @@ VIEWER = GRAPH / 'explore.zip'
 ARCHIVE_HASH = '3d2f5697a73a2b85e4bd1c9f8d89318519a1f59300bfc1c59e11c716e029fd36'
 BASE = {'nodes': 45444, 'edges': 130812}
 CATALOG = 'id,alias,carrier,reason,legacy,ordered,template'
-OLD = "json_extract(properties,'$.origin') IS NOT 'repository'"
+OLD = f"rowid BETWEEN 1 AND {BASE['edges']}"
+ORIGINAL_NODES = f"rowid BETWEEN 1 AND {BASE['nodes']}"
 
 
 def encoded(value):
@@ -34,8 +35,7 @@ def load(path=SNAPSHOT):
     return db
 
 
-def historical(source):
-    """Copy only the projection we publish. Never include discarded SQLite pages."""
+def empty_graph():
     db = sqlite3.connect(':memory:')
     db.executescript('''
         CREATE TABLE nodes(id TEXT PRIMARY KEY,kind TEXT,properties TEXT);
@@ -47,8 +47,14 @@ def historical(source):
         CREATE TABLE anchors(record,alias,face,source,status,observation);
         CREATE TABLE source(sha256,revision,python);
     ''')
+    return db
+
+
+def historical(source):
+    """Use the original research rows only when modelling a proposal."""
+    db = empty_graph()
     for name, columns, condition in (
-        ('nodes', '*', "id NOT GLOB 'kg:*'"), ('edges', '*', OLD),
+        ('nodes', '*', ORIGINAL_NODES), ('edges', '*', OLD),
         ('catalog', CATALOG, '1'), ('occurrence', '*', '1'),
         ('anchors', '*', '1'), ('source', '*', '1')
     ):
@@ -216,7 +222,7 @@ def audit(db):
         WHERE a.id IS NULL OR b.id IS NULL LIMIT 1''').fetchone()
     if missing:
         raise ValueError(f'Unresolved endpoint in {missing}')
-    for table, condition in [('nodes', "id NOT GLOB 'kg:*'"), ('edges', OLD)]:
+    for table, condition in [('nodes', ORIGINAL_NODES), ('edges', OLD)]:
         count, valid, old = db.execute(
             f'SELECT count(*),sum(json_valid(properties)),sum({condition}) FROM {table}').fetchone()
         if valid != count or old != BASE[table]:
@@ -233,7 +239,7 @@ def audit(db):
         if ('sha256' in meta and hashlib.sha256(path.read_bytes()).hexdigest() != meta['sha256']):
             raise ValueError(f'Outdated graph entry for {path}')
     if expected:
-        raise ValueError(f'Missing study files in graph, including {min(expected)}. Run --refresh.')
+        raise ValueError(f'Missing study files in graph, including {min(expected)}. Check the live graph and release revision.')
 
 
 def inventory(db):
@@ -257,23 +263,31 @@ def viewer_html(db):
     return html.replace('<!--GRAPH-->', data).encode()
 
 
-def write_or_check(db, write):
+def write_or_check(db, destination=None):
     audit(db)
+    write = destination is not None
+    if write:
+        destination.mkdir(parents=True, exist_ok=False)
+    else:
+        destination = GRAPH
+    snapshot = destination / SNAPSHOT.name
+    viewer = destination / VIEWER.name
     for path, content in inventory(db):
+        path = destination / path.name
         if write:
             path.write_bytes(content)
         if path.read_bytes() != content:
             raise ValueError(f'Inventory mismatch in {path}')
     if write:
-        SNAPSHOT.write_bytes(gzip.compress(db.serialize(), compresslevel=6, mtime=0))
-        with zipfile.ZipFile(VIEWER, 'w') as z:
+        snapshot.write_bytes(gzip.compress(db.serialize(), compresslevel=6, mtime=0))
+        with zipfile.ZipFile(viewer, 'w') as z:
             z.writestr(zipfile.ZipInfo('Indus graph.html'), viewer_html(db), zipfile.ZIP_DEFLATED)
     else:
-        with zipfile.ZipFile(VIEWER) as z:
+        with zipfile.ZipFile(viewer) as z:
             if z.read('Indus graph.html') != viewer_html(db):
                 raise ValueError('Viewer does not match graph or template')
-    checks = ''.join(f'{hashlib.sha256(p.read_bytes()).hexdigest()}  {p.name}\n' for p in (SNAPSHOT, VIEWER))
-    manifest = GRAPH / 'SHA256SUMS'
+    checks = ''.join(f'{hashlib.sha256(p.read_bytes()).hexdigest()}  {p.name}\n' for p in (snapshot, viewer))
+    manifest = destination / 'SHA256SUMS'
     if write:
         manifest.write_text(checks)
     elif manifest.read_text() != checks:
@@ -282,10 +296,13 @@ def write_or_check(db, write):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--refresh', type=Path, metavar='DATA', help='rebuild published links using pinned inputs')
+    parser.add_argument('--refresh', type=Path, metavar='DATA', help='model proposed links from pinned inputs, requires --proposal DIR')
+    parser.add_argument('--proposal', type=Path, metavar='DIR', help='new, unpublished proposal directory')
     parser.add_argument('--archive', type=Path, help='start a refresh from the original Study 96 archive')
     parser.add_argument('--export', type=Path, metavar='DIR', help='write SQLite, nodes.csv and edges.csv')
     args = parser.parse_args()
+    if bool(args.refresh) != bool(args.proposal):
+        parser.error('Use --refresh DATA with --proposal NEW_DIR only. Publish from Neon via neon_export.py.')
     if args.archive and (not args.refresh or hashlib.sha256(args.archive.read_bytes()).hexdigest() != ARCHIVE_HASH):
         parser.error('--archive requires --refresh and the exact Study 96 snapshot')
     db = load(args.archive or SNAPSHOT)
@@ -294,7 +311,7 @@ def main():
         db.close()
         db = base
         extend(db, args.refresh)
-    write_or_check(db, bool(args.refresh))
+    write_or_check(db, args.proposal)
     if args.export:
         args.export.mkdir(parents=True, exist_ok=False)
         (args.export / 'indus.sqlite').write_bytes(db.serialize())

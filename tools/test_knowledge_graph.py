@@ -3,7 +3,7 @@ import hashlib
 import json
 import unittest
 
-from knowledge_graph import OLD, checked_key, encoded, load
+from knowledge_graph import OLD, ORIGINAL_NODES, checked_key, encoded, load
 
 
 class GraphTests(unittest.TestCase):
@@ -15,7 +15,7 @@ class GraphTests(unittest.TestCase):
     def test_historical_records_preserved(self):
         # Row digests of the original Study 96 tables, before adding any repository links.
         for table, condition, digest in [
-            ('nodes', "id NOT GLOB 'kg:*'", '823ba4bb290c424aff2180b731a8162b1b23c1b78ee8c2d99c6f13e56aeccd18'),
+            ('nodes', ORIGINAL_NODES, '823ba4bb290c424aff2180b731a8162b1b23c1b78ee8c2d99c6f13e56aeccd18'),
             ('edges', OLD, '707847c097f098588cac75ea50cc0a5872520b6ea35c57d197ae34b1f753c179')
         ]:
             actual = hashlib.sha256()

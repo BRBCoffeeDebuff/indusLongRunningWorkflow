@@ -1,4 +1,4 @@
-"""Emit a transaction for a fresh or strictly additive PostgreSQL release, or check an existing one."""
+"""Compare a public release to PostgreSQL. Restore only to an isolated recovery database."""
 import argparse
 import hashlib
 import sys
@@ -69,19 +69,27 @@ def snapshot_hash():
     return actual
 
 
+def row_sql(table):
+    attrs = ','.join(f'{c}::text' for c in ['source_row', *TABLES[table].split()])
+    return f'array_to_json(ARRAY[{attrs}])::text'
+
+
+def digest_sql(table):
+    return (f"encode(sha256(convert_to(coalesce(string_agg({row_sql(table)} || chr(10), "
+            "'' ORDER BY source_row), ''), 'UTF8')), 'hex')")
+
+
 def checks(db):
     """Compare every field in source row order, including SQL nulls and repeated edges."""
-    for table, columns in TABLES.items():
+    for table in TABLES:
         sha = hashlib.sha256()
         count = 0
         for row in rows(db, table):
             sha.update(row.encode() + b'\n')
             count += 1
-        attrs = ','.join(f'{c}::text' for c in ['source_row', *columns.split()])
         # array_to_json uses compact UTF-8 JSON just like encoded() on strings.
         yield f"""SELECT '{table}' AS table_name, count(*) AS row_count, {count} AS expected_count,
-            encode(sha256(convert_to(string_agg(array_to_json(ARRAY[{attrs}])::text
-                || chr(10), '' ORDER BY source_row), 'UTF8')), 'hex') AS rows_sha256,
+            {digest_sql(table)} AS rows_sha256,
             '{sha.hexdigest()}' AS expected_hash FROM kg.{table}"""
 
 
@@ -142,16 +150,24 @@ $check$"""
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     mode = parser.add_mutually_exclusive_group()
+    mode.add_argument('--restore', action='store_true', help='bootstrap an empty recovery database')
     mode.add_argument('--append-from', type=Path, help='previous .sqlite.gz for a strictly additive release')
     mode.add_argument('--verify', action='store_true', help='emit read-only row digest comparison')
     args = parser.parse_args()
     sys.stdout.reconfigure(encoding='utf-8')
     digest = snapshot_hash()
     with closing(load()) as db:
-        if args.verify:
+        if not (args.restore or args.append_from):
             print(verify(db) + ';')
             return
         print('BEGIN;')
+        print("""DO $guard$
+BEGIN
+    IF current_database()='indus_kg' THEN
+        RAISE EXCEPTION 'The canonical name indus_kg is reserved. Use a separate recovery database.';
+    END IF;
+END
+$guard$;""")
         if args.append_from:
             for statement in append(db, digest, args.append_from):
                 print(statement + ';')

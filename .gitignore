@@ -2,3 +2,9 @@
 /data/
 __pycache__/
 *.pyc
+
+# Local database and storage credentials
+.env
+.env.*
+.pgpass
+.pg_service.conf

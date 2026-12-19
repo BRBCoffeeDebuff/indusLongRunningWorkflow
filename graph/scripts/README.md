@@ -72,4 +72,4 @@ python3 tools/script_references.py data/script-inputs --fetch
 python3 -m unittest discover -s tools -p test_script_references.py
 ```
 
-For a reviewed rebuild, pass `--write` to the first command, then [refresh the graph](../README.md#provenance-and-updates). The graph builder reads the two small CSVs directly.
+For a reviewed rebuild, pass `--write` to the first command, then review changes against Neon. The [proposal builder](../README.md#provenance-and-updates) reads the two CSVs. Apply accepted changes in Neon before generating a new public export.
