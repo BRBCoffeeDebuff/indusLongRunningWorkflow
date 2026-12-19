@@ -1,0 +1,17 @@
+key,site,cisi,type,shape,tag,grade,exact_pair,fields
+392,Harappa,H-1858,TAB:B,rectangular,None,Good,1,+033-700+ / +400-137+
+598,Harappa,H-1859,TAB:B,rectangular,None,Good,1,+033-700+ / +400-137+
+642,Harappa,H-2105,TAB:I,rectangular,None,Poor,0,+137+ / +700-034+
+644,Harappa,H-1956,TAB:B,rectangular,Mult,Fair,1,+400-137+
+648,Harappa,H-2106,TAB:I,rectangular,None,Poor,0,]034+ / ]137+
+830,Harappa,H-2104,TAB:I,rectangular,None,Fair,1,+740-797-688+ / +400-137+
+1018,Harappa,H-2102,TAB:I,rectangular,None,Good,0,+700-034+ / +137-413+
+1246,Harappa,H-215,TAB:B,rectangular,None,Good,1,+700-034+ / +400-137+
+1607,Harappa,H-702,TAB:B,rectangular,Mult,Poor,0,+137-002-820+ / +700-033+
+1611,Harappa,H-706,TAB:B,rectangular,Gavi,Poor,0,+700-033-137-002-820+
+1853,Harappa,H-976,TAB:I,prism,Fish,Good,1,+400-137+ / +700-033+
+2876,Mohenjo-daro,M-380,SEAL:R,cuboid-convex,None,Good,0,+137-003-001-740-920-322+
+3213,Mohenjo-daro,M-799,SEAL:S,square,Bull1:W,Poor,0,]000-137+
+3587,Mohenjo-daro,M-1281,SEAL:R,cuboid-convex,None,Fair,0,]000-137-060-165-763+
+5393,Mohenjo-daro,M-930,SEAL:S,square,Bull1:W,Poor,0,+137[
+5396,Harappa,-,TAB:B,rectangular,Mult,Poor,1,+400-137+

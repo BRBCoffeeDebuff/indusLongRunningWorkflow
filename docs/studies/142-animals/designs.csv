@@ -1,0 +1,17 @@
+sample,picture,medium,canonical,strokes,bodies,equal,ids
+clear,fish,TAB:B,400 740 892 617,2,1,0,H-849 H-850
+clear,fish,TAB:I,137 400,3,1,0,H-976
+clear,fish,TAB:I,240 642 690 740,4,1,0,H-350
+clear,horned quadruped,TAB:B,240 100 740 400,2,1,0,H-251
+clear,horned quadruped,TAB:B,740 904 240 002 817,2,1,0,H-697
+fair_intact,fish,TAB:B,400 740 892 617,2,1,0,H-849
+fair_intact,fish,TAB:I,137 400,3,1,0,H-976
+fair_intact,fish,TAB:I,240 642 690 740,4,1,0,H-350
+fair_intact,horned quadruped,TAB:B,240 100 740 400,2,1,0,H-251
+fair_intact,horned quadruped,TAB:B,740 904 240 002 817,2,1,0,H-697
+include_tentative,crocodilian,TAB:B,400 740 100 031 705,3,1,0,H-846
+include_tentative,fish,TAB:B,400 740 892 617,2,1,0,H-849 H-850
+include_tentative,fish,TAB:I,137 400,3,1,0,H-976
+include_tentative,fish,TAB:I,240 642 690 740,4,1,0,H-350
+include_tentative,horned quadruped,TAB:B,240 100 740 400,2,1,0,H-251
+include_tentative,horned quadruped,TAB:B,740 904 240 002 817,2,1,0,H-697

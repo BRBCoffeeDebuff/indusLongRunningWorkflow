@@ -725,6 +725,22 @@ Pass `--write` to regenerate the selected tables. XML SHA-256 is `3f487e8c6e3abf
 * [Subsets](studies/141-measures/subsets.csv) enumerates every nonempty combination within each repeated field number only. Positions refer to find list order in that group. There are 63 choices under 120 and three under 771. The [unrestricted pairs](studies/141-measures/pairs.csv) check how easily arithmetic fits arise, using the XML rows for Vats at 11.40–15.00 g and 25.05–29.50 g. A row cannot pair with itself. A sensitivity run drops the 26.8 g entry. The XML has field 526 at 26.8. The scan on p. 363 appears to read 525 at 23.8. The Study 140 printed table and this compilation are separate inputs.
 * [Spectrum](studies/141-measures/spectrum.csv) counts masses within 1, 2, 3 or 5 percent of each multiple using decimal arithmetic and inclusive endpoints. The selected 601 combine Vats, HARP, Mackay’s Mohenjo-daro Appendix I, Chanhu-daro Table I and Rao’s Lothal table. Exclude the pooled Table X, both 1931 Marshall lists and Hall’s additional Chanhu-daro table to reduce overlap. The full file and each source appear separately. These are counts of entries. Comparisons by design and published mass are descriptive. [Scales](studies/141-measures/scales.csv) tries the first eight calculated values from Hemmy’s 1931 Table I, as rounded there. Each prediction multiplies the selected value by the number of marks. This differs slightly from taking rounded values of other classes directly.
 
+## Reproduce Study 142
+
+The [script](../tools/animals.py) uses the pinned data and manual [photograph readings](studies/142-animals/observations.csv). Compare them with the [source pages](studies/142-animals/sources.csv) before assigning a new body count. The code checks joins and derives four tables. It cannot check the decisions made from photographs. The [plan](studies/142-animals/plan.md) records when each test was chosen.
+
+```sh
+python3 tools/animals.py data
+python3 -m unittest discover -s tools
+```
+
+Pass `--write` to rebuild the four tables. Use Python 3.10 or newer. A separate [workbook](https://static-content.springer.com/esm/art%3A10.1007%2Fs43539-022-00052-2/MediaObjects/43539_2022_52_MOESM1_ESM.xlsx) used for a cross-check has SHA-256 `856b3eff78ed982feb0c85837bc78a2212656d65a681330db0259c3a685f6d84`. Inspect the first sheet at rows 1050, 1923, 1925–28, 2324 and 2332. Its labels supply no body counts to the script.
+
+* [Survey](studies/142-animals/survey.csv) starts with the same 289 keys as Study 141. Restrict to Fish, Bull2, Gaur, Gavi, Bult and tags beginning with Goat followed by a colon. For each key join the observation by key and CISI identifier. Retain unknowns and the duplicate view of H-354 separately. Photograph page IDs refer to the source ledger. Only clear or tentative animals receive counts.
+* [Designs](studies/142-animals/designs.csv) groups by visible motif, technique, stroke count and the lexicographically smaller of the other line and its reversal. This reduces repeated impressions. It cannot identify a particular mould. The stricter run keeps complete Fair, Good or Fine tablets with clear animals. The expanded run adds H-846.
+* [Pairs](studies/142-animals/pairs.csv) matches animal tags except Bult to the literal catalogue value `None` on the entire companion field in the same order. Group by code, shape, technique and count within each text. Report all pairs of options. Difference is the count on the tagged design less the count on its comparison. This is a descriptive check of catalogue associations.
+* [Concordance](studies/142-animals/people.csv) scans all inscription rows, including incomplete texts, for token 137. Flag a whole field written exactly `+400-137+`. The unit is a catalogue key. Compare key 5396 with the earlier export’s reference and note in texts.js. No duplicate resolution is assumed.
+
 ## Adding a study
 
 Give each study its own numbered directory. Record what was already known at the time of the prediction. Include the objects and source pages, the count of independent designs, alternative readings, the control, failed predictions and what would change the conclusion. Link corrections to the earlier study so readers can follow the change.

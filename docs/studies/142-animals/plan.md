@@ -1,0 +1,17 @@
+# Choices and timing
+
+The question follows [Study 141](../141-measures/). This was an exploratory rereading. Earlier work covered H-350, H-849, H-850, H-229, H-702 and several of the inscription pairs. Stroke counts were available at selection. No photographs were withheld from the reader who classified the pictures.
+
+## Before the systematic plate review
+
+The following is the working note saved before the review.
+
+Study 142. Known selected goat labels 4 and 6 are not counts. H-1768, H-1771–73 all on the list. Seek the pictures. To test a literal interpretation without depending on these four, take all Harappa pieces passing Study 140’s two-field filter, with animal imagery in the symbol column. Select animal categories before viewing the plates: Bult, Bull2, Goat:*, Gavi, Fish, Gaur (leave narrative/mixed as outside the primary sample). Review available CISI I and II Harappa plates (H-1 to H-1347). Count whole animals, not component parts. Review images before assuming the digital reading is correct. Compare stroke number with animal count, and with the hypothesis that one fixed stroke value accompanies each species. Keep separate copies of a design together. Check if any same text-only face pairs with different motifs and strokes. No conclusions about absent animals without a visible face. Record one, more than one, absent, unclear, wrong link. Distinguish size and shape of surface, different pictorial media, incised and moulded, catalogue grade and labels. The stroke values and many of the pieces have already been seen. This is an exploratory inspection. A small number of marks with one animal would challenge literal depiction of the objects counted but cannot rule out animal products / quantities. If images of animals are not accessible report it.
+
+## Decisions made during or after inspection
+
+* Score visible bodies on the pictorial panel. A sign inside a text line is outside the count. If an object has alternate photographs, use them together. Keep uncertain cases separate. The species test uses the broad motif “fish”, because neither species nor stock can be resolved. This can reject one fixed count per motif. A species-specific claim would require finer identification.
+* Searches for H-1100 and H-1344 to H-1347 did not yield usable photographs here. The same holds for the later goat records. The 28 unreviewed entries remain open, including the unnumbered candidate. An uninspected entry is never a zero.
+* Ten reviewed Bult rows concern circles. The survey keeps them visible. Exclude that code from the secondary matched comparison. A match requires identical catalogue order on the entire other field. The hypothesis that an animal offsets one stroke arose from two of these pairs. It is retrospective, and the wider check uses labels. No significance test was planned.
+* The concordance for 137, the check of 3534, H-351, the mixed imagery and the published goat labels are follow-ups. H-977 is a fragment outside the initial complete-field filter. The comparison of Vats and CISI deals with designs first. It does not establish a modern museum object’s history independently.
+* The strongest defensible claim is that the visible bodies and strokes differ on these photographs. A new find bearing a single indicated species with an attached, independently countable lot would address actual commodities. Multiple lots with different masses, numbers and species would let the alternatives make different predictions.

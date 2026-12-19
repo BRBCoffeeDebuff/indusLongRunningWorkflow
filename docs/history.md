@@ -14,7 +14,7 @@ This index preserves the original chronology. The first six phases developed the
 12. Does the companion inscription predict the stroke count?
 13. A fish image and a fish-bearing deposit
 14. Fish forms on tablets and miniature sealings
-15. Does a pictured fish predict fish-shaped writing?
+15. Does a pictured fish predict fish-shaped writing? [Later check on H-350 and the duplicated field number](studies/142-animals/#two-plates-one-reused-number)
 16. Do stroke groups measure tablet size?
 17. The six-stroke jar needs a fresh capacity check
 18. Correction to phase 17 — jar height and capacity

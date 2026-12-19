@@ -92,6 +92,7 @@ The [baseline guide](docs/baseline.md) starts with one public transcription, 4,6
 | [139 · Two tablets beside a street](docs/studies/139-street/) | Compare the excavation drawings with two damaged inscriptions. Do a bent sign and a pair of ovals identify the animal? |
 | [140 · Two strokes and a 27.34 g weight](docs/studies/140-weights/) | Trace a tablet and a possible weight to the same grid cell. Check the mass, conflicting layers and whether the tablet outline predicts the count. |
 | [141 · A tree beside the cup](docs/studies/141-measures/) | Compare two impressions of one mould. Check the two-, three- and four-stroke predictions against Harappa findspots and weights from four sites. |
+| [142 · One fish, three counts](docs/studies/142-animals/) | Inspect the animals on Harappa tablets, match inscriptions across shapes and separate two prisms assigned the same field number. |
 
 ## Repository guide
 
@@ -100,6 +101,8 @@ The [baseline guide](docs/baseline.md) starts with one public transcription, 4,6
 - [docs/figures/](docs/figures/) contains schematic drawings. [docs/](docs/) also holds illustrated PDFs and two interactive viewers. The large source archives, historical working files and private copies of scans stay outside the repository.
 
 ## Current work on tablets, seals and pottery
+
+**[Study 142](docs/studies/142-animals/) shows one fish with two, three and four strokes on three Harappa prism designs.** The strokes cannot count the animals drawn. H-976 and H-215 have the same comb-like sign and human figure, with different counts. Neither “three fish” nor “fisherman” is established. [Compare the three faces of each prism](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/animals.pdf).
 
 **[Study 141](docs/studies/141-measures/) finds a tree-like image beside the cup and two strokes on H-230 and H-815.** Vats attributes both to one mould. A separate test weakens the idea that the strokes identify individual standard weights. Three strokes occur on 70 of 170 tablet designs, yet none of 601 selected weights falls within 1% of the predicted 41.1 g. A total weighed with several stones remains possible. [See the illustrated comparison](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/measures.pdf).
 
@@ -227,6 +230,7 @@ Can the signs labelled 176 and 178 be distinguished on the original surfaces? [T
 
 ## Downloads
 
+- [One fish, three counts · Four-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/animals.pdf) · [Illustration checks · CSV](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/studies/142-animals/observations.csv)
 - [A tree beside the cup · Four-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/measures.pdf) · [Weight series · CSV](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/studies/141-measures/spectrum.csv)
 - [Two strokes and a 27.34 g weight · Four-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/weights.pdf) · [Local comparisons · CSV](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/studies/140-weights/comparisons.csv)
 - [Two tablets beside a street · Four-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/street.pdf) · [Object records · CSV](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/studies/139-street/inventory.csv)
