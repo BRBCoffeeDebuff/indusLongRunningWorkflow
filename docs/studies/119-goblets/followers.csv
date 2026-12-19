@@ -1,0 +1,161 @@
+grade,group,predictors,follower,designs
+Fair+,before box,460 463,060,1
+Fair+,before box,460 463,140,1
+Fair+,before box,460 463,240,1
+Fair+,before box,460 463,350,3
+Fair+,before box,460 463,353,1
+Fair+,before box,460 463,495,2
+Fair+,before box,460 463,503,6
+Fair+,before box,460 463,510,3
+Fair+,before box,460 463,513,1
+Fair+,before box,460 463,590,0
+Fair+,before box,460 463,722,0
+Fair+,cups,697 698 700,503,0
+Fair+,cups,697 698 700,510,0
+Fair+,cups,697 698 700,521,1
+Fair+,cups,697 698 700,590,0
+Fair+,cups,697 698 700,722,0
+Fair+,threes,003 033,001,5
+Fair+,threes,003 033,002,9
+Fair+,threes,003 033,003,2
+Fair+,threes,003 033,031,1
+Fair+,threes,003 033,033,4
+Fair+,threes,003 033,060,6
+Fair+,threes,003 033,233,1
+Fair+,threes,003 033,240,2
+Fair+,threes,003 033,263,1
+Fair+,threes,003 033,272,2
+Fair+,threes,003 033,368,1
+Fair+,threes,003 033,388,1
+Fair+,threes,003 033,426,1
+Fair+,threes,003 033,480,1
+Fair+,threes,003 033,491,1
+Fair+,threes,003 033,503,0
+Fair+,threes,003 033,510,0
+Fair+,threes,003 033,545,1
+Fair+,threes,003 033,590,2
+Fair+,threes,003 033,615,1
+Fair+,threes,003 033,645,1
+Fair+,threes,003 033,700,1
+Fair+,threes,003 033,705,33
+Fair+,threes,003 033,706,18
+Fair+,threes,003 033,722,0
+Fair+,threes,003 033,741,5
+Fair+,threes,003 033,742,1
+Fair+,threes,003 033,803,1
+Fair+,threes,003 033,817,1
+Fair+,threes,003 033,832,1
+Fair+,threes,003 033,853,2
+Fair+,threes,003 033,877,1
+Fair+,threes,003 033,900,3
+Fair+,upper stem,590,002,6
+Fair+,upper stem,590,031,1
+Fair+,upper stem,590,032,6
+Fair+,upper stem,590,033,1
+Fair+,upper stem,590,060,1
+Fair+,upper stem,590,125,2
+Fair+,upper stem,590,165,1
+Fair+,upper stem,590,220,5
+Fair+,upper stem,590,231,1
+Fair+,upper stem,590,233,2
+Fair+,upper stem,590,235,3
+Fair+,upper stem,590,390,1
+Fair+,upper stem,590,407,3
+Fair+,upper stem,590,455,1
+Fair+,upper stem,590,495,1
+Fair+,upper stem,590,503,0
+Fair+,upper stem,590,510,0
+Fair+,upper stem,590,520,1
+Fair+,upper stem,590,575,1
+Fair+,upper stem,590,590,0
+Fair+,upper stem,590,705,1
+Fair+,upper stem,590,706,1
+Fair+,upper stem,590,722,0
+Fair+,upper stem,590,741,5
+Fair+,upper stem,590,794,1
+Fair+,upper stem,590,806,1
+Fair+,upper stem,590,894,1
+Fair+,upper stem,590,900,1
+any,before box,460 463,032,1
+any,before box,460 463,060,1
+any,before box,460 463,140,1
+any,before box,460 463,240,1
+any,before box,460 463,350,4
+any,before box,460 463,353,2
+any,before box,460 463,495,2
+any,before box,460 463,503,7
+any,before box,460 463,510,7
+any,before box,460 463,513,1
+any,before box,460 463,590,0
+any,before box,460 463,722,0
+any,before box,460 463,741,1
+any,cups,697 698 700,503,0
+any,cups,697 698 700,510,0
+any,cups,697 698 700,521,1
+any,cups,697 698 700,590,0
+any,cups,697 698 700,722,0
+any,cups,697 698 700,850,1
+any,threes,003 033,001,6
+any,threes,003 033,002,11
+any,threes,003 033,003,2
+any,threes,003 033,031,1
+any,threes,003 033,033,4
+any,threes,003 033,060,7
+any,threes,003 033,233,1
+any,threes,003 033,240,2
+any,threes,003 033,263,1
+any,threes,003 033,272,2
+any,threes,003 033,368,1
+any,threes,003 033,388,1
+any,threes,003 033,426,1
+any,threes,003 033,480,1
+any,threes,003 033,491,1
+any,threes,003 033,495,1
+any,threes,003 033,503,0
+any,threes,003 033,510,0
+any,threes,003 033,545,1
+any,threes,003 033,590,2
+any,threes,003 033,615,1
+any,threes,003 033,645,1
+any,threes,003 033,700,2
+any,threes,003 033,705,38
+any,threes,003 033,706,18
+any,threes,003 033,722,0
+any,threes,003 033,741,5
+any,threes,003 033,742,1
+any,threes,003 033,803,1
+any,threes,003 033,817,1
+any,threes,003 033,832,1
+any,threes,003 033,853,2
+any,threes,003 033,877,1
+any,threes,003 033,900,3
+any,upper stem,590,002,6
+any,upper stem,590,017,1
+any,upper stem,590,031,2
+any,upper stem,590,032,7
+any,upper stem,590,033,1
+any,upper stem,590,060,1
+any,upper stem,590,125,2
+any,upper stem,590,165,1
+any,upper stem,590,220,5
+any,upper stem,590,231,1
+any,upper stem,590,233,3
+any,upper stem,590,235,4
+any,upper stem,590,390,2
+any,upper stem,590,407,3
+any,upper stem,590,455,1
+any,upper stem,590,495,1
+any,upper stem,590,503,0
+any,upper stem,590,510,0
+any,upper stem,590,520,1
+any,upper stem,590,575,2
+any,upper stem,590,590,0
+any,upper stem,590,705,2
+any,upper stem,590,706,1
+any,upper stem,590,722,0
+any,upper stem,590,741,5
+any,upper stem,590,794,1
+any,upper stem,590,806,1
+any,upper stem,590,894,1
+any,upper stem,590,900,2
+any,upper stem,590,904,1

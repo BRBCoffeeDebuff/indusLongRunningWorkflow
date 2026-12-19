@@ -1,0 +1,65 @@
+grade,peaks,designs,box,position_to_box,wedge,position_to_wedge,eligible_signs,box_pairs,wedge_pairs,matches,codes_and_support
+Fair+,merged,919,510,after,503,after,409,1,14,1,235 1+1
+Fair+,merged,919,510,after,503,before,321,1,21,0,
+Fair+,merged,919,510,after,722,after,409,1,0,0,
+Fair+,merged,919,510,after,722,before,321,1,0,0,
+Fair+,merged,919,510,before,503,after,321,3,14,0,
+Fair+,merged,919,510,before,503,before,353,3,21,1,460 3+5
+Fair+,merged,919,510,before,722,after,321,3,0,0,
+Fair+,merged,919,510,before,722,before,353,3,0,0,
+Fair+,merged,919,590,after,503,after,409,48,14,3,002 6+5 | 031 1+1 | 235 3+1
+Fair+,merged,919,590,after,503,before,321,48,21,2,390 1+1 | 455 1+1
+Fair+,merged,919,590,after,722,after,409,48,0,0,
+Fair+,merged,919,590,after,722,before,321,48,0,0,
+Fair+,merged,919,590,before,503,after,321,55,14,2,002 1+5 | 740 2+1
+Fair+,merged,919,590,before,503,before,353,55,21,3,070 1+1 | 390 26+1 | 740 2+1
+Fair+,merged,919,590,before,722,after,321,55,0,0,
+Fair+,merged,919,590,before,722,before,353,55,0,0,
+Fair+,separate,920,510,after,503,after,410,1,14,1,235 1+1
+Fair+,separate,920,510,after,503,before,322,1,22,0,
+Fair+,separate,920,510,after,722,after,410,1,0,0,
+Fair+,separate,920,510,after,722,before,322,1,0,0,
+Fair+,separate,920,510,before,503,after,322,3,14,0,
+Fair+,separate,920,510,before,503,before,354,3,22,2,460 2+5 | 463 1+1
+Fair+,separate,920,510,before,722,after,322,3,0,0,
+Fair+,separate,920,510,before,722,before,354,3,0,0,
+Fair+,separate,920,590,after,503,after,410,48,14,3,002 6+5 | 031 1+1 | 235 3+1
+Fair+,separate,920,590,after,503,before,322,48,22,2,390 1+1 | 455 1+1
+Fair+,separate,920,590,after,722,after,410,48,0,0,
+Fair+,separate,920,590,after,722,before,322,48,0,0,
+Fair+,separate,920,590,before,503,after,322,55,14,2,002 1+5 | 740 2+1
+Fair+,separate,920,590,before,503,before,354,55,22,3,070 1+1 | 390 26+1 | 740 2+1
+Fair+,separate,920,590,before,722,after,322,55,0,0,
+Fair+,separate,920,590,before,722,before,354,55,0,0,
+any,merged,1185,510,after,503,after,446,3,14,1,235 1+1
+any,merged,1185,510,after,503,before,349,3,23,0,
+any,merged,1185,510,after,722,after,446,3,0,0,
+any,merged,1185,510,after,722,before,349,3,0,0,
+any,merged,1185,510,before,503,after,349,7,14,0,
+any,merged,1185,510,before,503,before,381,7,23,1,460 7+6
+any,merged,1185,510,before,722,after,349,7,0,0,
+any,merged,1185,510,before,722,before,381,7,0,0,
+any,merged,1185,590,after,503,after,446,58,14,3,002 6+5 | 031 2+1 | 235 4+1
+any,merged,1185,590,after,503,before,349,58,23,3,017 1+5 | 390 2+1 | 455 1+1
+any,merged,1185,590,after,722,after,446,58,0,0,
+any,merged,1185,590,after,722,before,349,58,0,0,
+any,merged,1185,590,before,503,after,349,66,14,3,002 1+5 | 368 1+1 | 740 5+1
+any,merged,1185,590,before,503,before,381,66,23,3,070 1+1 | 390 30+1 | 740 5+1
+any,merged,1185,590,before,722,after,349,66,0,0,
+any,merged,1185,590,before,722,before,381,66,0,0,
+any,separate,1186,510,after,503,after,447,3,14,1,235 1+1
+any,separate,1186,510,after,503,before,350,3,24,0,
+any,separate,1186,510,after,722,after,447,3,0,0,
+any,separate,1186,510,after,722,before,350,3,0,0,
+any,separate,1186,510,before,503,after,350,7,14,0,
+any,separate,1186,510,before,503,before,382,7,24,2,460 6+6 | 463 1+1
+any,separate,1186,510,before,722,after,350,7,0,0,
+any,separate,1186,510,before,722,before,382,7,0,0,
+any,separate,1186,590,after,503,after,447,58,14,3,002 6+5 | 031 2+1 | 235 4+1
+any,separate,1186,590,after,503,before,350,58,24,3,017 1+5 | 390 2+1 | 455 1+1
+any,separate,1186,590,after,722,after,447,58,0,0,
+any,separate,1186,590,after,722,before,350,58,0,0,
+any,separate,1186,590,before,503,after,350,66,14,3,002 1+5 | 368 1+1 | 740 5+1
+any,separate,1186,590,before,503,before,382,66,24,3,070 1+1 | 390 30+1 | 740 5+1
+any,separate,1186,590,before,722,after,350,66,0,0,
+any,separate,1186,590,before,722,before,382,66,0,0,

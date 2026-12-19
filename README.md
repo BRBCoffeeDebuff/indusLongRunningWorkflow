@@ -69,6 +69,7 @@ The [baseline guide](docs/baseline.md) starts with one public transcription, 4,6
 | [116 · Where does the tablet line end on a seal?](docs/studies/116-strokes/) | A complete five-sign line on copper tablet M-605 recurs on seal H-134 before two high strokes and a diamond. |
 | [117 · What was on the broken copper tablet?](docs/studies/117-companions/) | The first three signs on M-594 predict 255. A comparison at Harappa tests what they predict on the other face. |
 | [118 · What changes when a comb appears?](docs/studies/118-comb/) | A likely chevron on H-802, an unresolved break on H-893 and a test of three proposed signs for a tenant’s share. |
+| [119 · Three marks, three measures?](docs/studies/119-goblets/) | Two stamped goblets, a test on 1,186 seal inscriptions and a proposed reading of three rounded signs on tablets. |
 
 ## Repository guide
 
@@ -77,6 +78,10 @@ The [baseline guide](docs/baseline.md) starts with one public transcription, 4,6
 - [docs/figures/](docs/figures/) contains schematic drawings. [docs/](docs/) also holds illustrated PDFs and two interactive viewers. The large source archives, historical working files and private copies of scans stay outside the repository.
 
 ## Current work on tablets, seals and pottery
+
+[Study 119](docs/studies/119-goblets/) separates the angles stamped on pottery from the rounded shapes on four tablets. Both have the same digital code. On seals outside Harappa, the box on one goblet follows a row of peaks in all seven cases. The striped triangle on the other goblet is the most frequent alternative after those peaks. A [reconstruction of H-690](docs/studies/119-goblets/capacity.csv) gives about 710 mL at the rim. The proposed reading “three measures” still needs a second measurement and an independent unit.
+
+![Vats drew open angles. Two transcriptions group them differently, with rounded cups or joined peaks.](docs/figures/goblets-angles.svg)
 
 [Study 118](docs/studies/118-comb/) finds support for the striped chevron that Mahadevan printed on H-802 in 1977. The reading connects the tablet to seal H-441 and two related tablets. On M-391, two agreeing parallels would supply the wrong sign. [The test on other seals](docs/studies/118-comb/calibration.csv) shows when that method works and how rarely it can be used.
 
@@ -152,6 +157,7 @@ Can the signs labelled 176 and 178 be distinguished on the original surfaces? [T
 
 ## Downloads
 
+- [Three marks, three measures? · Four-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/goblets.pdf) · [Capacity estimates · CSV](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/studies/119-goblets/capacity.csv)
 - [The comb on Harappa tablets · Four-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/comb.pdf) · [Masked sign tests · CSV](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/studies/118-comb/masked.csv)
 - [The broken copper tablet · Four-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/companions.pdf) · [Object readings · CSV](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/studies/117-companions/witnesses.csv)
 - [Where the tablet line ends · Five-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/strokes.pdf) · [Seal and tablet matches · CSV](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/studies/116-strokes/bridges.csv)
