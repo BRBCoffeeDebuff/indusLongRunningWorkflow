@@ -4,7 +4,7 @@ import re
 import sqlite3
 import unittest
 
-from postgres_graph import TABLES, batch, batches, encoded, load, rows, schema, snapshot_hash, verify
+from postgres_graph import SNAPSHOT, TABLES, append, batch, batches, encoded, load, rows, schema, snapshot_hash, verify
 
 
 class PostgresGraphTests(unittest.TestCase):
@@ -25,6 +25,13 @@ class PostgresGraphTests(unittest.TestCase):
         self.assertEqual(len(statements), 2)
         for i, sql in enumerate(statements, 1):
             self.assertEqual(json.loads(sql.split('$kg$')[1]), [[str(i), 'a', 'b', 'sign', '{}']])
+
+    def test_append_refuses_changed_prefix(self):
+        db = load()
+        self.addCleanup(db.close)
+        db.execute("UPDATE nodes SET kind='test_change' WHERE rowid=1")
+        with self.assertRaisesRegex(ValueError, 'Non-append change in nodes'):
+            next(append(db, snapshot_hash(), SNAPSHOT))
 
     def test_export_surface(self):
         self.assertRegex(snapshot_hash(), r'^[0-9a-f]{64}$')

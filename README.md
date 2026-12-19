@@ -98,7 +98,7 @@ The [baseline guide](docs/baseline.md) starts with one public transcription, 4,6
 
 ## Repository guide
 
-- [graph/](graph/) connects catalogue entries, signs, observations and tests to the research record. [Download the offline viewer](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/graph/explore.zip), extract it and open `Indus graph.html`. Try **Landscape** to trace the goblet photographs or **Stroke groups** to find the seals from Chanhu-daro.
+- [graph/](graph/) connects catalogue entries, signs, observations and tests to the research record. [Download the offline viewer](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/graph/explore.zip), extract it and open `Indus graph.html`. Open the [Egyptian and Tamil comparison](graph/scripts/) to inspect the signs and controls. Try **Landscape** to trace the goblet photographs or **Stroke groups** to find the seals from Chanhu-daro.
 - [docs/studies/](docs/studies/) contains the individual reports, plans, sources, proposed readings and results in CSV files. Start with the README inside each study.
 - [docs/methods.md](docs/methods.md) explains the identifiers, source versions, filters and reproduction commands. [tools/](tools/) contains the Python scripts. Most calculation checks use the standard library. Image comparisons need the additional packages listed in the methods.
 - [docs/figures/](docs/figures/) contains schematic drawings. [docs/](docs/) also holds illustrated PDFs and two interactive viewers. The large source archives, historical working files and private copies of scans stay outside the repository.

@@ -71,6 +71,62 @@ def checked_key(row, fields):
         return int(key)
 
 
+def extend_scripts(node, edge, ids):
+    """Link the published reference tables without rewriting the historical sign nodes."""
+    folder = GRAPH / 'scripts'
+    with (folder / 'glyphs.csv').open(encoding='utf-8', newline='') as f:
+        refs = {r['unicode']: r for r in csv.DictReader(f)}
+    with (folder / 'scores.csv').open(encoding='utf-8', newline='') as f:
+        scores = list(csv.DictReader(f))
+    total = {view: sum(r['reciprocal_both'] == '1' and r['orientation'] == view for r in scores)
+             for view in ('upright', 'reflected')}
+    groups = {}
+    descriptions = {
+        'Egyptian': 'Egyptian hieroglyphs · U+13000–U+1342F',
+        'Tamil': 'Tamil · letters, signs and numerals',
+        'Tamil Supplement': 'Tamil Supplement · fractions, units and symbols',
+        'Tamil-Brahmi': 'Tamil-Brahmi · nine Old Tamil extensions',
+    }
+    ucd = 'https://www.unicode.org/Public/17.0.0/ucd/'
+    licence = node('kg:source:unicode17', 'reference_source', title='Unicode 17.0.0',
+                   source=ucd, path='graph/scripts/UNICODE-LICENSE.txt',
+                   license=(folder / 'UNICODE-LICENSE.txt').read_text(encoding='utf-8'))
+    for script, title in descriptions.items():
+        groups[script] = node('kg:script:' + script.replace(' ', '_'), 'script_inventory',
+                              title=title, source=ucd + 'UnicodeData.txt',
+                              path='graph/scripts/README.md')
+        edge(groups[script], 'reference_source', licence)
+    edge('phase54:comparator:TB', 'discusses_script', groups['Tamil-Brahmi'])
+    edge(groups['Tamil'], 'supplement', groups['Tamil Supplement'])
+    for i, (code, ref) in enumerate(refs.items(), 1):
+        script = ref['script']
+        props = {k: v for k, v in ref.items() if v and k != 'tamil_counterpart'}
+        props['source'] = ucd + ('Unikemet.txt' if script == 'Egyptian' else 'UnicodeData.txt')
+        uid = node('kg:glyph:' + code, 'reference_character', **props)
+        edge(groups[script], 'contains_glyph', uid, path='graph/scripts/glyphs.csv', row=i)
+        if script == 'Egyptian':
+            legacy = 'Egyptian:' + ref['kEH_UniK']
+            if legacy in ids:
+                edge(legacy, 'unicode_entry', uid, catalogue_id=ref['kEH_UniK'])
+            elif legacy != 'Egyptian:Z016H':
+                raise ValueError('Unresolved historical sign ' + legacy)
+        if ref['tamil_counterpart']:
+            edge(uid, 'tamil_counterpart', 'kg:glyph:' + ref['tamil_counterpart'],
+                 basis='Corresponding letter or mark function in the two scripts',
+                 path='graph/scripts/README.md')
+    icit = ('https://github.com/tejesh-raut/indus-valley-script/blob/'
+            '8dc5837469bc6694c05f9b310eee90b08399df9e/icit/full/S')
+    for i, row in enumerate(scores, 1):
+        if row['orientation'] == 'upright' and row['reciprocal_both'] == '1':
+            if row['first'] != row['second']:
+                raise ValueError('Unstable comparison')
+            edge('Indus:' + row['indus'], 'tamil_shape_candidate', 'kg:glyph:' + row['first'],
+                 cosine_first=float(row['cosine_first']), cosine_second=float(row['cosine_second']),
+                 indus_image=icit + row['indus'] + '.jpg',
+                 upright_pairs=total['upright'], reflected_pairs=total['reflected'],
+                 path='graph/scripts/scores.csv', row=i, not_semantic_equivalence=True)
+
+
 def extend(db, data):
     fields, catalogue, _ = read(data)
     ids = {r[0] for r in db.execute('SELECT id FROM nodes')}
@@ -148,6 +204,7 @@ def extend(db, data):
                          cosine=float(row['cosine']), table=table, row=i, not_semantic_equivalence=True)
             for key, positions in matches.items():
                 edge(table, 'mentions_record', record(key), rows=positions)
+    extend_scripts(node, edge, ids)
     db.commit()
 
 

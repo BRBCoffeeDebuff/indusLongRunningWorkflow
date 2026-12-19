@@ -73,6 +73,7 @@ details[open]{border-bottom:1px solid var(--line)}
 <div class="search"><input id="query" aria-label="Search all nodes" autocomplete="off" placeholder="Search H-248, sign 798, study 144…"><div id="results" hidden></div></div>
 <button id="jump">Search</button>
 <button data-id="artifact_record:1273">Disc H-248</button><button data-id="Indus:798">Sign 798</button>
+<button data-id="Egyptian:W021">Egyptian W021</button><button data-id="Indus:311">Tamil match</button>
 <button data-id="kg:study:122">Landscape</button><button data-id="kg:study:144">Stroke groups</button>
 </div>
 <div class="columns">
@@ -110,6 +111,7 @@ const {nodes,edges}=JSON.parse($('data').textContent);
 $('data').remove();
 $('stats').textContent=count(nodes.length)+' nodes  ·  '+count(edges.length)+' links';
 function title([id,kind,p]){
+ if(kind==='reference_character')return p.glyph+' · '+p.name;
  if(kind==='sign')return p.script+' '+p.catalog_id;
  if(kind==='catalog_record')return (p.cisi||'').replace(/^[<>]/,'').trim()||id;
  if(kind==='comparison_glyph')return p.reference+' · '+p.name;
@@ -138,7 +140,7 @@ function properties(dl,p){
   if(v===''||v==null)continue;
   const dd=el('dd'), value=typeof v==='object'?JSON.stringify(v,null,2):String(v);
   if(/^https?:\/\/[^\s]+$/i.test(value))dd.append(safeLink(value));
-  else if(key==='path'&&value.startsWith('docs/'))dd.append(safeLink(repository+value,value));
+  else if(key==='path'&&/^(docs|graph)\//.test(value))dd.append(safeLink(repository+value,value));
   else if(key==='table'&&byId.has(value)){
    const link=el('button',value);link.onclick=()=>visit(value);dd.append(link)
   }else dd.textContent=value;
@@ -152,11 +154,17 @@ function visit(id,remember=true){
  active=id;const {kind,name,p}=byId.get(id);
  $('query').value='';$('results').hidden=true;$('filter').value='';
  $('back').disabled=!trail.length;$('name').textContent=name;$('type').textContent=words(kind);
- $('nodeid').textContent=id;properties($('fields'),p);$('fields').scrollTop=0;
+ const entry=adj.get(id).find(x=>x[1]==='unicode_entry'&&x[3]==='→');
+ $('nodeid').textContent=id;properties($('fields'),entry?{...p,...byId.get(entry[0]).p}:p);$('fields').scrollTop=0;
  const counts=new Map();for(const [,k] of adj.get(id))counts.set(k,(counts.get(k)||0)+1);
  $('kind').replaceChildren(new Option('All connections ('+count(adj.get(id).length)+')',''));
  for(const [k,n] of [...counts].sort())$('kind').add(new Option(words(k)+' ('+count(n)+')',k));
- $('context').hidden=!counts.has('shape_comparison');
+ const visual=['shape_comparison','visual_candidate','tamil_shape_candidate'];
+ $('context').hidden=!visual.some(k=>counts.has(k));
+ const candidate=adj.get(id).find(x=>x[1]==='tamil_shape_candidate')?.[2];
+ $('context').textContent=candidate
+  ? 'Visual candidate only. The test found '+candidate.upright_pairs+' pairs upright and '+candidate.reflected_pairs+' after reflection. No Indus reading follows.'
+  : 'Shape comparisons show visual similarity only. The readings belong to the other scripts.';
  update();
  if($('controls').getBoundingClientRect().top<0)$('controls').scrollIntoView()
 }
@@ -164,9 +172,9 @@ function update(){
  const filter=$('filter').value.toLowerCase().trim(), rel=$('kind').value;
  links=adj.get(active).filter(([id,k,p])=>(!rel||rel===k)&&(!filter||
    (id+' '+byId.get(id).name+' '+byId.get(id).kind+' '+words(k)+' '+k+' '+JSON.stringify(p)).toLowerCase().includes(filter)));
- const priorities=['shape_comparison','catalogue_cross_reference','documents','site','carrier','mentions_record','observed_sign','transcribed_sign','publishes'];
- const rank=k=>priorities.includes(k)?priorities.indexOf(k):100;
- links.sort((a,b)=>rank(a[1])-rank(b[1]));page=0;draw()
+ const priorities=['tamil_shape_candidate','unicode_entry','tamil_counterpart','shape_comparison','catalogue_cross_reference','documents','site','carrier','mentions_record','observed_sign','transcribed_sign','publishes'];
+ const rank=(k,id)=>k==='visual_candidate'&&id.startsWith('Egyptian:')?3.5:priorities.includes(k)?priorities.indexOf(k):100;
+ links.sort((a,b)=>rank(a[1],a[0])-rank(b[1],b[0]));page=0;draw()
 }
 function draw(){
  const map=$('map'), start=page*6, slice=links.slice(start,start+6);

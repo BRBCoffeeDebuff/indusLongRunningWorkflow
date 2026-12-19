@@ -11,6 +11,7 @@ published_reference,1854
 image_index,1712
 sequence_equivalence,1647
 transliterated_number,1487
+reference_character,1204
 heldout_score,594
 readable_example,575
 published_table,559
@@ -245,6 +246,7 @@ known_script_example,4
 pictographic_graphical_edit,4
 register_context,4
 restoration_hypothesis,4
+script_inventory,4
 sequence,4
 shape_sequence,4
 slot_comparison,4
@@ -341,6 +343,7 @@ publication_object,1
 published_comparison,1
 readable_comparison,1
 reassessment,1
+reference_source,1
 regional_comparison,1
 reported_find_group,1
 reported_mould,1

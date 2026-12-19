@@ -4,6 +4,8 @@
 
 The PostgreSQL copy uses the `kg` schema. It holds the same six tables as the [published SQLite snapshot](indus.sqlite.gz). The offline viewer continues to use its own copy. A new GitHub release does not update an existing database automatically.
 
+[Egyptian and Tamil query examples](scripts/#query-the-links-in-postgresql) trace a match through two scripts.
+
 ## Explore a record
 
 In the Neon SQL Editor, select the branch and database containing the graph. Run the following query to check the active database, snapshot date and row counts. Each row of `kg.manifest` identifies a source table at import time.
@@ -60,3 +62,11 @@ python3 tools/postgres_graph.py --verify | psql -X -v ON_ERROR_STOP=1
 ```
 
 For the digest, convert each field to text, preserve nulls, serialize each row as a compact UTF-8 JSON array beginning with the SQLite row ID, then append a newline. Hash the concatenated rows in row ID order. The archive checksum in `kg.manifest` can also be compared with [SHA256SUMS](SHA256SUMS).
+
+## Append a new release
+
+For a strictly additive release, use the exact previous compressed snapshot in a separate location. The importer checks every existing row against the prefix of the new file, locks the graph for writes, verifies the database against the old file and archives the earlier manifest in `kg.manifest_history`. It then appends the extra rows and checks all six tables before committing. The transaction stops if a historical row changes or moves. A revised or reordered release needs a fresh database.
+
+```sh
+python3 tools/postgres_graph.py --append-from ../previous.sqlite.gz | psql -X -v ON_ERROR_STOP=1
+```

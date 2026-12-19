@@ -24,9 +24,11 @@ lists_reference,1854
 publication_evidence,1835
 indexed_picture,1712
 has_code,1264
+contains_glyph,1204
 spatial_comparison,1149
 observed_number_pair,1116
 area_test,1115
+unicode_entry,1071
 includes_evidence,872
 readable_comparison,827
 attested_on,676
@@ -252,6 +254,7 @@ paired_in_typology,19
 printed_stroke_group,19
 reported_context,19
 represented_by,19
+tamil_shape_candidate,19
 catalog_series,18
 object_test,18
 same_text_except_outline,18
@@ -330,6 +333,7 @@ includes_group,9
 listed_by_excavator,9
 motivates_question_only,9
 shared_display_sequence,9
+tamil_counterpart,9
 tested_prediction,9
 allows_ending,8
 annotated_on,8
@@ -434,6 +438,7 @@ measured,4
 model_of,4
 plate_review,4
 possible_parallel,4
+reference_source,4
 reported_imprint_parallel,4
 reported_trace,4
 same_grid_and_stratum,4
@@ -594,6 +599,7 @@ different_reverse_counts,1
 different_strata,1
 different_vessel,1
 differs_at_oval,1
+discusses_script,1
 disputed_inventory,1
 disputed_substitution,1
 doubtful_reading,1
@@ -702,6 +708,7 @@ similar_figure_count,1
 source_disagreement,1
 stamp_on_closure,1
 structural_analogy,1
+supplement,1
 supplement_from_plate,1
 supported_on_left,1
 test_by_analogy,1

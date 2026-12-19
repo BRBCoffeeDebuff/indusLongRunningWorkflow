@@ -4,14 +4,16 @@
 
 **Extract the ZIP and open `Indus graph.html` in a browser.** Search and exploration work offline. Links to reports, tables and external sources need internet access. The file `viewer.html` in this folder is the build template.
 
-The snapshot contains **50,506 nodes and 164,788 links**. It preserves the historical research graph through Study 96 and adds an index of all 52 reports from Studies 93–144, 559 CSV tables and 1,854 source entries. Browse [node counts](nodes-by-kind.csv) and [link counts](edges-by-kind.csv) directly on GitHub.
+The snapshot contains **51,715 nodes and 167,097 links**. It preserves the historical research graph through Study 96 and adds an index of all 52 reports from Studies 93–144, 559 CSV tables and 1,854 source entries. Browse [node counts](nodes-by-kind.csv) and [link counts](edges-by-kind.csv) directly on GitHub.
 
-## Try three paths
+## Try five paths
 
 Choose a starting point or search by label, sign number, study number or node ID. Select a connected card to move to it. The arrows show the direction of the stored link. Use the dropdown to choose a relationship and expand the corresponding line below the diagram to inspect its evidence. **Back** restores the previous filters.
 
 | Start | Follow | What to check |
 |---|---|---|
+| **Egyptian W021** | Follow **unicode entry** for the documented Egyptian function. Follow **visual candidate** back to Indus 798. | [Check what the wine jars mean in Egyptian](scripts/) and compare the other two Egyptian candidates. |
+| **Tamil match** | Follow Indus 311 to Old Tamil RRA, then follow **tamil counterpart** to ற. | [Inspect the 19 visual candidates and reflection control](scripts/). |
 | **Disc H-248** | Select the H-248 transcription record under **catalogue cross reference**. Look at the two fields, then follow **transcribed sign** to 798. | The disc has seven signs on one face and two codes on the other. Compare the [order test](../docs/studies/093-discs/) with the four **shape comparison** links on 798. The readings *ka* and *še* (barley) belong to the comparison scripts. [Study 100](../docs/studies/100-comparison/) tests what those resemblances predict. |
 | **Landscape** | Filter connections for `sources`, select the table and follow **lists reference**. | Open the photograph URL and read the observation. [Study 122](../docs/studies/122-landscape/) compares trees, rivers and relief with the goblet markings. A modern view alone cannot establish the ancient setting. |
 | **Stroke groups** | Filter for `editions`, select the table, then choose **mentions record** and C-54. | The [first data row](../docs/studies/144-gaps/editions.csv) records a seal from Chanhu-daro. Two occurrences of 031 occupy positions 3 and 5. Expand each link to see the difference. |
@@ -31,7 +33,8 @@ flowchart LR
 - **Repository links.** New node IDs begin with `kg:`. New links carry `"origin":"repository"`. Each report links to its CSV files. Each `sources.csv` row has its own reference node, so repeated citations and unavailable sources remain visible. These are table and citation links. Individual conclusions still need to be checked in the reports.
 - **Record matching.** A `mentions_record` link requires a numeric `key` and an exact label from the first available column among `cisi`, `object`, `label` and `tablet`. The site must match when given. The link lists one-based data rows, excluding the header. This connects 2,877 distinct transcription records. An unmatched row stays in its table. The two transcriptions use some different site names, so a missing cross-reference can reflect spelling.
 - **Sign occurrences.** The 12,925 `transcribed_sign` links retain field ID, condition, line and position within the line. Numbering starts at one in transcription order. Codes 000 and 999 retain their places in the field but do not create sign links. Keep repeated links when reconstructing a sequence. A recorded order can still be disputed.
-- **Visual comparisons.** Each of 637 Indus signs has two Linear B or Aegean matches and two Sumerian matches. Each link carries rank, cosine similarity and a [Study 100 table row](../docs/studies/100-comparison/matches.csv). Similarity supplies no independent evidence for an Indus reading.
+- **Egyptian and Tamil references.** [1,204 reference characters](scripts/) connect the historical Egyptian catalogue to Unicode and distinguish Old Tamil characters, later letters and accounting symbols. [Unicode License v3](scripts/UNICODE-LICENSE.txt) covers the Unicode data.
+- **Study 100 comparisons.** Each of 637 Indus signs has two Linear B or Aegean matches and two Sumerian matches. Each link carries rank, cosine similarity and a [Study 100 table row](../docs/studies/100-comparison/matches.csv). Similarity supplies no independent evidence for an Indus reading.
 
 ## Query or export the graph
 

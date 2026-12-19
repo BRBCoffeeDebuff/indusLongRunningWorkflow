@@ -1,0 +1,8 @@
+file,url,sha256
+NotoSansBrahmi-Regular.ttf,https://raw.githubusercontent.com/google/fonts/8b0a1d0f5983c89bc2b93f1b5fb55f9e252744b5/ofl/notosansbrahmi/NotoSansBrahmi-Regular.ttf,3e3b877c30f3fa51328fd4fb96bf2f66bdb922c36c446ed0bb94bde0f90729d3
+NotoSansTamilSupplement-Regular.ttf,https://raw.githubusercontent.com/google/fonts/e72dd3b1f27abcd665e0efb466785005de08b1fb/ofl/notosanstamilsupplement/NotoSansTamilSupplement-Regular.ttf,0fadc30c3c3fd7846e607a3c0eaadcafc7c76579943bc8e7e2856c22d533b680
+"NotoSansTamil[wdth,wght].ttf",https://raw.githubusercontent.com/google/fonts/e72dd3b1f27abcd665e0efb466785005de08b1fb/ofl/notosanstamil/NotoSansTamil%5Bwdth%2Cwght%5D.ttf,76451d5f60e5eb961bae18b014f0640679b75dab4ec12803446f4b7509b4481e
+"NotoSerifTamil[wdth,wght].ttf",https://raw.githubusercontent.com/google/fonts/e72dd3b1f27abcd665e0efb466785005de08b1fb/ofl/notoseriftamil/NotoSerifTamil%5Bwdth%2Cwght%5D.ttf,e850fd0b66f4b0427c24146bc2e51b35d6f982ff5b4557d1dbb4b4843ace1c3f
+UnicodeData.txt,https://www.unicode.org/Public/17.0.0/ucd/UnicodeData.txt,2e1efc1dcb59c575eedf5ccae60f95229f706ee6d031835247d843c11d96470c
+Unikemet.txt,https://www.unicode.org/Public/17.0.0/ucd/Unikemet.txt,a7b46c19e24355257030b73be046c71b172595ec4a106867d3f988e3a4007208
+indus.zip,https://codeload.github.com/tejesh-raut/indus-valley-script/zip/8dc5837469bc6694c05f9b310eee90b08399df9e,de396c3900790f3ff053641614bdf7c4418339f7c04a11517365000435ddf1b3

@@ -1,8 +1,10 @@
-"""Emit a transaction for a fresh PostgreSQL schema, or read-only verification SQL."""
+"""Emit a transaction for a fresh or strictly additive PostgreSQL release, or check an existing one."""
 import argparse
 import hashlib
 import sys
 from contextlib import closing
+from itertools import islice
+from pathlib import Path
 
 from knowledge_graph import GRAPH, SNAPSHOT, encoded, load
 
@@ -46,9 +48,9 @@ def batch(table, data):
             f"FROM json_array_elements({tag}{payload}{tag}::json) AS payload(r)")
 
 
-def batches(db, table, limit=400_000):
+def batches(db, table, limit=400_000, skip=0):
     data, size = [], 0
-    for row in rows(db, table):
+    for row in islice(rows(db, table), skip, None):
         length = len(row.encode()) + 1
         if data and size + length > limit:
             yield batch(table, data)
@@ -102,9 +104,46 @@ $verify$"""
            f"SELECT table_name,'{digest}',row_count,rows_sha256 FROM ({verify(db)}) AS v")
 
 
+def append(db, digest, previous):
+    """Require an unchanged prefix in every table and a matching live source."""
+    with closing(load(previous)) as old:
+        previous_hash = hashlib.sha256(previous.read_bytes()).hexdigest()
+        counts = {}
+        for table in TABLES:
+            query = f'SELECT rowid,* FROM {table} ORDER BY rowid'
+            current = db.execute(query)
+            count = 0
+            for row in old.execute(query):
+                if next(current, None) != row:
+                    raise ValueError(f'Non-append change in {table} at source row {row[0]}')
+                count += 1
+            counts[table] = count
+        yield 'LOCK TABLE kg.manifest, ' + ', '.join('kg.' + t for t in TABLES) + ' IN SHARE ROW EXCLUSIVE MODE'
+        yield f"""DO $check$
+BEGIN
+    IF (SELECT count(*) FROM kg.manifest WHERE sqlite_sha256='{previous_hash}') <> {len(TABLES)}
+       OR EXISTS (SELECT FROM ({verify(old)}) AS v WHERE matches IS NOT TRUE) THEN
+        RAISE EXCEPTION 'Existing database differs from previous release';
+    END IF;
+END
+$check$"""
+    yield """CREATE TABLE IF NOT EXISTS kg.manifest_history
+        (LIKE kg.manifest INCLUDING DEFAULTS, PRIMARY KEY (sqlite_sha256, table_name))"""
+    yield 'INSERT INTO kg.manifest_history SELECT * FROM kg.manifest'
+    for table in TABLES:
+        yield from batches(db, table, skip=counts[table])
+    check, record = finish(db, digest)
+    yield check
+    yield record + """ WHERE true ON CONFLICT (table_name) DO UPDATE SET
+        sqlite_sha256 = EXCLUDED.sqlite_sha256, row_count = EXCLUDED.row_count,
+        rows_sha256 = EXCLUDED.rows_sha256, loaded_at = EXCLUDED.loaded_at"""
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--verify', action='store_true', help='emit read-only row digest comparison')
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument('--append-from', type=Path, help='previous .sqlite.gz for a strictly additive release')
+    mode.add_argument('--verify', action='store_true', help='emit read-only row digest comparison')
     args = parser.parse_args()
     sys.stdout.reconfigure(encoding='utf-8')
     digest = snapshot_hash()
@@ -113,6 +152,11 @@ def main():
             print(verify(db) + ';')
             return
         print('BEGIN;')
+        if args.append_from:
+            for statement in append(db, digest, args.append_from):
+                print(statement + ';')
+            print('COMMIT;')
+            return
         for statement in schema():
             print(statement + ';')
         for table in TABLES:
