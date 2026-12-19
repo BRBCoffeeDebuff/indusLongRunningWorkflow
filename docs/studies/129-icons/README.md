@@ -39,6 +39,8 @@ The digital record for J250 allows loss at the beginning of both fields. **My ca
 
 **How unusual is the room connection?** J329 and J250 share `368 817`. J256 has no fully legible two-sign ending. In [17,238 pairs](overlap.csv) of incised steatite tablets with one versus two distinct legible endings, 774 share something, six share this particular ending. These are record pairs, with repeated designs, reused objects and no room matching. I chose the ending after seeing the room list. This is no probability of common ownership.
 
+[Study 130](../130-pots/#identify-the-photograph-first) checks a published caption that assigns “four pots of fish” to H-902. The image belongs to H-912. [A separate comparison](../130-pots/#return-to-the-fish-shaped-tablet-in-area-j) tests both disputed signs on J329 without using its closest relatives.
+
 ## Two readings of the fish-shaped tablet
 
 ![The first edition agrees on seven positions. The digital readings agree on five and differ or lack a reading at two.](../../figures/icons-variants.svg)

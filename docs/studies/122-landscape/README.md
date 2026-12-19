@@ -16,6 +16,8 @@
 
 [Study 128](../128-fish/) follows a possible leaf on a different goblet from Mound E. The sloping impression is especially useful for checking sign order against tablets.
 
+[Study 130](../130-pots/#where-the-four-tablets-were-found) adds two photographs from the northern end of Trench IV, including an annotated findspot. The stamped goblets came from Trench V, southeast of the four fish-and-vessel tablets.
+
 ## What was in the background?
 
 ![Mound F at Harappa with a low belt of trees in the distance](photos/mf.jpg)

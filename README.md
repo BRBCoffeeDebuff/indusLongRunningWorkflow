@@ -80,6 +80,7 @@ The [baseline guide](docs/baseline.md) starts with one public transcription, 4,6
 | [127 · Four strokes beside a tree](docs/studies/127-leaf/) | Test “four pots” against seal inscriptions, two faces of a Harappa tablet and an ivory rod. Can a leaf-shaped sign predict a tree? |
 | [128 · Six marks on a goblet](docs/studies/128-fish/) | Compare a stamp on Mound E with fish signs on tablets. When can we predict the number of strokes on the other face? |
 | [129 · Three tablets from one room](docs/studies/129-icons/) | Two surviving endings on J250 point to H-300. Does a shared line name a fish when we control for inscription length? |
+| [130 · Four pots of fish?](docs/studies/130-pots/) | A caption points to the wrong tablet. Check the photographs, the four incised pieces, and their distance from the stamped goblets. |
 
 ## Repository guide
 
@@ -88,6 +89,8 @@ The [baseline guide](docs/baseline.md) starts with one public transcription, 4,6
 - [docs/figures/](docs/figures/) contains schematic drawings. [docs/](docs/) also holds illustrated PDFs and two interactive viewers. The large source archives, historical working files and private copies of scans stay outside the repository.
 
 ## Current work on tablets, seals and pottery
+
+**[Study 130](docs/studies/130-pots/) traces a proposed reading of “four pots of fish” to H-912.** [Two excavation photographs](docs/studies/130-pots/#where-the-four-tablets-were-found) show the area northwest of the stamped goblets. The fish and vessel change places. The count stays at the edge. One excavation group accounts for nearly all the repetitions.
 
 **[Study 129](docs/studies/129-icons/) connects three tablets to one excavated room.** A [fish picture and a fish-shaped tablet](docs/figures/icons-room.svg) were found at depths an inch apart. A rectangular fragment shares signs with the fish-shaped object, but [a rectangle from another mound](docs/figures/icons-match.svg) matches both faces. Matching inscription lengths weakens the proposed reading “fish.”
 
@@ -191,6 +194,7 @@ Can the signs labelled 176 and 178 be distinguished on the original surfaces? [T
 
 ## Downloads
 
+- [Four pots of fish? · Four-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/pots.pdf) · [Excavation register · CSV](docs/studies/130-pots/finds.csv)
 - [Three tablets from one room · Four-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/icons.pdf) · [Twelve catalogue comparisons · CSV](docs/studies/129-icons/links.csv)
 - [Six marks on a goblet · Four-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/fish.pdf) · [Tablet fields · CSV](docs/studies/128-fish/fish.csv)
 - [Four strokes beside a tree · Four-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/leaf.pdf) · [Object register · CSV](docs/studies/127-leaf/objects.csv)
