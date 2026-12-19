@@ -65,6 +65,8 @@ Requiring identical shape leaves H-2207 against H-2204 and H-2208, and H-1879 ag
 
 **Working inference.** Spacing may vary while a four-mark group retains its identity. The alternative is that scribes distinguished the gap or that a transcriber split similar strokes inconsistently. A claim of addition across faces would require separate evidence. The arrow group itself has three and three, while the open-sign group has four. The clearest next check is a scaled view of H-1879 and H-1880. Predict a wider central gap on the former and four cuts on each. A second, non-four total in an independent family would extend the test beyond this one value.
 
+[Study 144](../144-gaps/) measures 17 copies of a different design. None matches the twofold gap on H-2207. It also checks whether the separation can change over the height of the cuts on another group of tablets.
+
 ## A single digit links the prism to a goblet
 
 ![H94-2179 shares three recorded signs with H95-2426, none with the written field of goblet H95-2526.](../../figures/four-digit.svg)

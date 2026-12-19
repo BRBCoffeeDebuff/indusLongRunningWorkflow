@@ -52,6 +52,8 @@ The other groups tie when group 2 is left out. Each guess then receives half cre
 * I could not place the two lower faces of [item 22, H-2234](https://www.harappa.com/sites/default/files/pdf/Kenoyer2000_The%20Tiny%20Steatite%20Seals%20of%20Harappa.pdf#page=15), confidently. Its three catalogue rows are present. Putting the vessel in either row makes the shape score **16/16**. The row score becomes **6/16 or 10/16**. See the [individual trials](choices.csv).
 * Across the full series there are 21 usable layouts. The shape rule gets **20/21** and the row rule scores **7/21**. The one exception for shape is H-2238, item 18. It has **no four** in the transcription. I cannot resolve the strokes from the drawing. Keeping the excavators’ shared template gives 21/21 for shape. Omitting the disputed count gives 20/20. Neither choice resolves the original surface.
 
+[Study 144](../144-gaps/#three-or-four-on-h-2238) revisits the disputed item 18. Four upright forms are visible in part of the drawing, but the number of printed lines is unreliable. The three-stroke transcription preserves a new comparison involving H-2187 from the same excavation unit.
+
 ## Are the three marks really reversed?
 
 ![Turning the H-2227 diamond through 180 degrees restores the arrangement on H-2222. On H-358 and H-359 the upright vessel has strokes to its left.](../../figures/prisms-local.svg)

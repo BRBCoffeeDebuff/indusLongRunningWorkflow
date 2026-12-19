@@ -1,0 +1,5 @@
+placement,gaps,relative_span,comparison,n,min,median,max,at_or_below
+four axes,18 18 16,0.325,four,17,0.2571,0.3137,0.4029,12
+four axes,18 18 16,0.325,three,8,0.1881,0.21735,0.3115,8
+three spaces,18 17,0.2188,four,17,0.2571,0.3137,0.4029,0
+three spaces,18 17,0.2188,three,8,0.1881,0.21735,0.3115,5
