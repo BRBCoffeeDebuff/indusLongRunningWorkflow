@@ -1,0 +1,82 @@
+# How much can we read?
+
+**We can now defend some divisions within inscriptions, recognize recurring labels and test missing signs.** We still have no securely translated Indus word or independently established sound value. The strongest example of the difference is a pair of small faience discs from Harappa.
+
+![Seven signs around a disc, with the proposed break before 400 and two versus three upright marks on the other faces](figures/discs.svg)
+
+The [excavation drawing of H-1922](https://www.harappa.com/sites/default/files/pdf/Kenoyer1997_Excavations%20at%20Harappa%201994-1995%20New%20Perspective.pdf#page=22) and [photographs of H-248](https://ignca.gov.in/Asi_data/76884.pdf#page=253) show a shared seven-sign inscription and different marks on the reverse. [Meadow and Kenoyer had already compared them](https://www.harappa.com/sites/default/files/pdf/Kenoyer1997_Excavations%20at%20Harappa%201994-1995%20New%20Perspective.pdf#page=31).
+
+**Our contribution was to test where to open the circle.** Two separate [rectangular fragments](https://archive.org/details/TheIndusScript.TextConcordanceAndTablesIravathanMahadevan/Corpus%20of%20Indus%20Seals%20and%20Inscriptions.%20Collections%20in%20Pakistan/page/n357/mode/1up) preserve overlapping groups. Only one of 14 starts and directions keeps both groups continuous in catalogue order.
+
+![H-763 · lost end (400 740 920 320 233) · H-762 · lost beginning (320 233 240 798)](figures/halves.svg)
+
+I set the four objects aside. Only that same order has all six internal pairs in the remaining 2,156 distinct complete lines. Tablets alone leave three tied choices. The editors may also have relied on parallels. This is a check on an existing order, with no guarantee of spoken direction.
+
+**Working description**　One repeated inscription, accompanied by two versus three marks. A quantity or numbered grade is plausible. The marks leave the thing being counted unidentified.
+
+The diagrams simplify the shapes. Numbers identify catalogue signs. Brown marks the break, contrasting strokes and overlapping signs.
+
+## Where the evidence got stronger
+
+The original research already recognized recurring openings, endings and sign families. Subsequent work asked what we could predict with information hidden and whether a physical object supported the proposed division.
+
+**1　A distinction inside a sign family**
+
+![Plain (220) · Capped (235) · M-52 · detail (220 415 235)](figures/fish.svg)
+
+Hide the plain and capped forms wherever both occur once. A model trained on other inscriptions placed them correctly in **14 of 17 distinct texts**. Always putting the cap later got 11 right. In a stricter sample with closely related examples grouped together, the comparison fell to four versus three correct out of five.
+
+[The seal M-52](https://ignca.gov.in/Asi_data/76884.pdf#page=60) shows both forms on one object. We have a reason to preserve the distinction when transcribing. Fish, weight and star remain competing interpretations. A drawing alone cannot decide among them.
+
+**2　A group with a physical boundary**
+
+![H-598 · narrow edge (822) · C-30 · seal (822 140 015) · M-1853 · seal (032 820 140 005)](figures/wh.svg)
+
+The bracketed wheel fills [a narrow edge of H-598](https://archive.org/details/TheIndusScript.TextConcordanceAndTablesIravathanMahadevan/Corpus%20of%20Indus%20Seals%20and%20Inscriptions.%20Collections%20in%20Pakistan/page/n331/mode/1up) at Harappa. On [C-30 at Chanhu-daro](https://ignca.gov.in/Asi_data/76884.pdf#page=370), a similar group sits beside a crossed figure and five marks. The edge gives a physical reason to divide C-30 after the wheel. A word boundary is a stronger claim.
+
+**3　A measured limit on restoring damaged lines**
+
+When the last displayed sign was hidden, 81 of 918 eligible designs had a comparison for the preceding four signs. Only 64 yielded a unanimous guess, sometimes from a single parallel. **28 of 64 were correct**, versus 11 for the best constant guess on those cases. This is enough to generate a shortlist. [H-768](https://archive.org/details/TheIndusScript.TextConcordanceAndTablesIravathanMahadevan/Corpus%20of%20Indus%20Seals%20and%20Inscriptions.%20Collections%20in%20Pakistan/page/n358/mode/1up) illustrates why a separate image check matters.
+
+## What the marks might have done
+
+**The best working model for a subset of Harappa tablets is a reusable designation with a separately selected value.** In 289 two-field records, 46 different companion inscriptions recurred. For 25, the stroke count varied. Matching manufacturing method, outline, cross section and material left 21 repeated groups. Six still varied.
+
+| Evidence from the site | What it changes |
+|---|---|
+| Harappa, Mound F | [H-307](https://ignca.gov.in/Asi_data/76884.pdf#page=261) and [H-928](https://archive.org/details/TheIndusScript.TextConcordanceAndTablesIravathanMahadevan/Corpus%20of%20Indus%20Seals%20and%20Inscriptions.%20Collections%20in%20Pakistan/page/n374/mode/1up) have the same recorded dimensions, grid square and two companion signs, but four versus three strokes. They lay 6 ft 10 in apart vertically. One came from [drain packing](https://archive.org/details/in.gov.ignca.18220/page/n132/mode/1up). |
+| Harappa, Mound E | A repeated design occurs in [production debris](https://www.harappa.com/sites/default/files/pdf/Kenoyer2005_Excavations%20at%20Harappa%202000-2001%20New%20insights%20on.pdf#page=12) and a [house](https://www.harappa.com/sites/default/files/pdf/Harappa1986-90_13_Dales-Kenoyer-5_seasons.pdf#page=70). A findspot can reflect manufacture, use or disposal. |
+| Lothal, Gujarat | [L-146](https://ignca.gov.in/Asi_data/76884.pdf#page=309) preserves marks on a clay closure. The same formula appears on [M-122](https://ignca.gov.in/Asi_data/76884.pdf#page=77) in Sindh. The [excavator reports two cords](https://ignca.gov.in/Asi_data/73044.pdf#page=73), despite three strokes. |
+
+![L-146 · clay sealing (520 033 705) · M-122 · stone seal (520 033 705)](figures/port.svg)
+
+There is evidence for sealing and standardized production. These cases give no secure attribution to a named ruler, estate, wealthy household or specific cargo.
+
+**A readable comparison.** The same written Sumerian seal legend accompanies [11 sheep](https://cdli.earth/artifacts/100239) and [17 sheep](https://cdli.earth/artifacts/100240). In a separate selected sample, multiplying workers by grain allocations recovered 58 of 63 totals. On [22 Harappa prisms](https://www.harappa.com/sites/default/files/pdf/Kenoyer2000_The%20Tiny%20Steatite%20Seals%20of%20Harappa.pdf#page=15), the proposed labour count is always three. We cannot test a rate against a second amount of work. The [porter-ration proposal](https://www.harappa.com/sites/default/files/pdf/The-Indus-Script.pdf#page=9) remains open.
+
+**Language remains open.** Both [early Tamil pottery](https://dravidapozhil.pmu.edu/tamil/pdf/cultural-diffusion-and-tamil-merchants.pdf#page=7) and Sumerian seals show how names can occur in short formulas. The Tamil examples are much later. Resemblance in format supplies no sound correspondence.
+
+**A catalogue clarification.** [H-659](https://archive.org/details/TheIndusScript.TextConcordanceAndTablesIravathanMahadevan/Corpus%20of%20Indus%20Seals%20and%20Inscriptions.%20Collections%20in%20Pakistan/page/n343/mode/1up) is a rectangular seal shown with its impression. The comparison in study 93 uses the impression view. It supplies a sign parallel, with no evidence of an ancient package closure.
+
+## A shorter unit worth testing
+
+The last report highlighted three signs on a seal from Mohenjo-daro. All three recur within the Harappa discs. **The last two in catalogue order also recur together.**
+
+![M-935 · complete line (740 920 320) · M-914 · complete line (520 920 320 220 415)](figures/link.svg)
+
+Compare [M-935](https://archive.org/details/TheIndusScript.TextConcordanceAndTablesIravathanMahadevan/Corpus%20of%20Indus%20Seals%20and%20Inscriptions.%20Collections%20in%20Pakistan/page/n124/mode/1up) with [M-914](https://archive.org/details/TheIndusScript.TextConcordanceAndTablesIravathanMahadevan/Corpus%20of%20Indus%20Seals%20and%20Inscriptions.%20Collections%20in%20Pakistan/page/n122/mode/1up). The pair survives while the first sign changes and two more appear. This makes the pair a candidate for reuse inside different formulas.
+
+| Comparison set | 320 | 920 320 | 740 920 320 |
+|---|---:|---:|---:|
+| All 2,157 designs | 11 | 8 | 5 |
+| Seals only | 10 | 7 | 4 |
+| Outside Harappa | 7 | 4 | 2 |
+| Without the discs, M-935 or M-1601 | 9 | 6 | 3 |
+
+Each column counts distinct lines containing the displayed sequence. Rows overlap. M-1601 is a pottery fragment of uncertain extent. The sample is small and the candidate was selected after inspection. The pair could form a sign combination, overlap two words or belong to a longer expression. The count supplies no translation.
+
+**Where the research frontier lies.** [Rao and colleagues](https://pmc.ncbi.nlm.nih.gov/articles/PMC2721819/) already documented constraints on sign order. [Sproat](https://doi.org/10.1353/lan.2014.0031) questions how far such patterns identify language. Our tests add specific object comparisons and error rates. We have no basis for claiming priority over the entire literature or choosing a language family.
+
+**What would move us further?** Predict the contents of a sealed container from its inscription before inspecting residue evidence, then repeat across different stamps and sites. If the sign group follows an issuer across changing contents, an identity or office becomes more plausible. If it travels with one substance across issuers, a commodity reading gains support.
+
+This review covers studies 7–93. See [study 94](studies/094-sign-pair/) for the follow-up controls. [Methods and evidence](methods.md) explains the counts and how to check them.

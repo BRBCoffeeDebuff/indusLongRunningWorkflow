@@ -1,0 +1,4 @@
+# Keep local source copies and generated caches outside the research notes.
+/data/
+__pycache__/
+*.pyc

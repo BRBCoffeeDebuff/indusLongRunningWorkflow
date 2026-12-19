@@ -1,0 +1,7 @@
+unit,subset,n,exact,sum_rates,comparable,comparable_exact,different_record_expected
+records,all,63,58,0,63,58,3.7092
+records,one,48,46,0,48,46,1.0426
+records,multiple,15,12,0,15,12,2.6667
+distinct_inputs,all,52,47,0,51,46,0.4474
+distinct_inputs,one,39,37,0,39,37,0.4474
+distinct_inputs,multiple,13,10,0,12,9,0.0

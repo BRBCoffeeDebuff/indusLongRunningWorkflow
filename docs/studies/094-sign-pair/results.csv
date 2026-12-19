@@ -1,0 +1,13 @@
+subset,tested,match,total,comparable,observed,expected
+all,920,position,11,11,8,0.067
+all,740,position,8,8,5,3.750
+all,920,site_class,12,12,9,0.062
+all,740,site_class,9,5,3,1.000
+all,920,site_class_length,12,12,9,0.102
+all,740,site_class_length,9,3,2,0.500
+restricted,920,position,9,9,6,0.060
+restricted,740,position,6,6,3,3.000
+restricted,920,site_class,9,9,6,0.053
+restricted,740,site_class,6,3,1,0.667
+restricted,920,site_class_length,9,9,6,0.088
+restricted,740,site_class_length,6,2,1,0.000

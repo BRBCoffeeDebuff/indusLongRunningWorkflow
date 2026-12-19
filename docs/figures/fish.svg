@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 760 158" width="760" height="158">
+<title>Plain (220) · Capped (235) · M-52 · detail (220 415 235)</title>
+<rect width="100%" height="100%" rx="10" fill="#f8f5ec"/>
+<g font-family="sans-serif" text-anchor="middle" fill="#164e4d">
+<text x="126.66666666666667" y="31" font-size="17" font-weight="600">Plain</text>
+<svg x="15.0" y="47" width="223.33333333333334" height="91" role="img" aria-label="220" viewBox="-2 0 51 66" xmlns="http://www.w3.org/2000/svg"><g transform="translate(0 1)"><path d="M15 44L28 28Q35 14 23 4Q11 14 18 28L31 44 M17 25L12 32 M29 25L34 32" fill="none" stroke="#164e4d" stroke-width="2.45" stroke-linejoin="round" stroke-linecap="round"/><text x="23" y="62" font-size="12" text-anchor="middle" font-family="monospace" fill="#164e4d">220</text></g></svg>
+<text x="380.0" y="31" font-size="17" font-weight="600">Capped</text>
+<svg x="268.33333333333337" y="47" width="223.33333333333334" height="91" role="img" aria-label="235" viewBox="-2 0 51 66" xmlns="http://www.w3.org/2000/svg"><g transform="translate(0 1)"><path d="M15 44L28 30Q34 20 23 13Q12 20 18 30L31 44 M17 26L12 32 M29 26L34 32 M13 10L23 3L33 10" fill="none" stroke="#985022" stroke-width="2.45" stroke-linejoin="round" stroke-linecap="round"/><text x="23" y="62" font-size="12" text-anchor="middle" font-family="monospace" fill="#985022">235</text></g></svg>
+<text x="633.3333333333334" y="31" font-size="17" font-weight="600">M-52 · detail</text>
+<svg x="521.6666666666667" y="47" width="223.33333333333334" height="91" role="img" aria-label="220 415 235" viewBox="-2 0 153 66" xmlns="http://www.w3.org/2000/svg"><g transform="translate(0 1)"><path d="M15 44L28 28Q35 14 23 4Q11 14 18 28L31 44 M17 25L12 32 M29 25L34 32" fill="none" stroke="#164e4d" stroke-width="2.45" stroke-linejoin="round" stroke-linecap="round"/><text x="23" y="62" font-size="12" text-anchor="middle" font-family="monospace" fill="#164e4d">220</text></g><g transform="translate(51 1)"><path d="M7 5V17H39V5 M15 5V17 M23 5V44 M31 5V17" fill="none" stroke="#164e4d" stroke-width="2.45" stroke-linejoin="round" stroke-linecap="round"/><text x="23" y="62" font-size="12" text-anchor="middle" font-family="monospace" fill="#164e4d">415</text></g><g transform="translate(102 1)"><path d="M15 44L28 30Q34 20 23 13Q12 20 18 30L31 44 M17 26L12 32 M29 26L34 32 M13 10L23 3L33 10" fill="none" stroke="#985022" stroke-width="2.45" stroke-linejoin="round" stroke-linecap="round"/><text x="23" y="62" font-size="12" text-anchor="middle" font-family="monospace" fill="#985022">235</text></g></svg>
+
+</g>
+</svg>

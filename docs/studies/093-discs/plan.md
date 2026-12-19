@@ -1,0 +1,7 @@
+# What would a changing count mean?
+
+Exploratory follow-up. The four versus three pair and the published sixteen-tablet group are known. Prior work already showed differences by shape and excavation area. These tests cannot identify a language.
+
+1. Does the contrast on H-1894 and H-1929 recur when both the exact other line and the object form are held fixed? Check competing explanations based on prism shape, length, site, material, damage, date and manufacturing technique. Compare tabulated cross sections to adjacent counts separately. A categorical physical rule should survive the controls. Separate strokes from sign identity and do not assume a particular unit.
+2. Treat the published 16 prisms as one design. If the load bearer represents a count of porters, test a constant return per person, a separate commodity or value, and a recurring label against additional objects. Compare yoke signs separately and together. Track substitutions, count agreement and independent changes. Use the photographs and earlier tablets when possible. Moulded and incised objects have different production histories.
+3. Seek a positive control using readable Sumerian accounts with numerical headcounts and distributions of grain. Verify any proposed ratio on distinct records. Use text and archaeological contexts independently. Additional explorations after inspecting the results must remain labeled as such.

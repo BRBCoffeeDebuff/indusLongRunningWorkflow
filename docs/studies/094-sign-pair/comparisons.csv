@@ -1,0 +1,107 @@
+subset,tested,match,site,class,line,position,hit,control_hits,controls
+all,920,position,,,520 920 320 220 415,3,1,6,1693
+all,920,position,,,740 920 320,3,1,6,1693
+all,920,position,,,740 920 320 233 001 821,3,1,6,1693
+all,920,position,,,740 920 320 233 806 002 405 321,3,1,6,1693
+all,920,position,,,740 920 320 235,3,1,6,1693
+all,920,position,,,090 740 100 320 001 300 632,4,0,4,1293
+all,920,position,,,400 740 920 320 233 240 798,4,1,4,1293
+all,920,position,,,740 388 900 320 806,4,0,4,1293
+all,920,position,,,400 740 575 017 920 320 798 002 861,6,1,1,534
+all,920,position,,,740 773 233 803 002 320 705 125,6,0,1,534
+all,920,position,,,406 371 220 415 803 742 920 320,8,1,5,138
+all,740,position,,,520 920 320 220 415,3,0,3,6
+all,740,position,,,740 920 320,3,1,3,6
+all,740,position,,,740 920 320 233 001 821,3,1,3,6
+all,740,position,,,740 920 320 233 806 002 405 321,3,1,3,6
+all,740,position,,,740 920 320 235,3,1,3,6
+all,740,position,,,400 740 920 320 233 240 798,4,1,1,4
+all,740,position,,,400 740 575 017 920 320 798 002 861,6,0,1,1
+all,740,position,,,406 371 220 415 803 742 920 320,8,0,0,5
+all,920,site_class,Harappa,SEAL,740 920 320 233 806 002 405 321,3,1,0,210
+all,920,site_class,Harappa,SEAL,740 920 320 235,3,1,0,210
+all,920,site_class,Harappa,SEAL,400 740 575 017 920 320 798 002 861,6,1,0,84
+all,920,site_class,Harappa,TAB,400 740 920 320 233 240 798,4,1,1,198
+all,920,site_class,Mohenjo-daro,POT,740 920 320,3,1,0,12
+all,920,site_class,Mohenjo-daro,SEAL,520 920 320 220 415,3,1,3,779
+all,920,site_class,Mohenjo-daro,SEAL,740 920 320,3,1,3,779
+all,920,site_class,Mohenjo-daro,SEAL,740 920 320 233 001 821,3,1,3,779
+all,920,site_class,Mohenjo-daro,SEAL,090 740 100 320 001 300 632,4,0,2,637
+all,920,site_class,Mohenjo-daro,SEAL,740 388 900 320 806,4,0,2,637
+all,920,site_class,Mohenjo-daro,SEAL,740 773 233 803 002 320 705 125,6,0,1,304
+all,920,site_class,Mohenjo-daro,SEAL,406 371 220 415 803 742 920 320,8,1,3,83
+all,740,site_class,Harappa,SEAL,740 920 320 233 806 002 405 321,3,1,0,0
+all,740,site_class,Harappa,SEAL,740 920 320 235,3,1,0,0
+all,740,site_class,Harappa,SEAL,400 740 575 017 920 320 798 002 861,6,0,0,0
+all,740,site_class,Harappa,TAB,400 740 920 320 233 240 798,4,1,0,1
+all,740,site_class,Mohenjo-daro,POT,740 920 320,3,1,0,0
+all,740,site_class,Mohenjo-daro,SEAL,520 920 320 220 415,3,0,1,3
+all,740,site_class,Mohenjo-daro,SEAL,740 920 320,3,1,1,3
+all,740,site_class,Mohenjo-daro,SEAL,740 920 320 233 001 821,3,1,1,3
+all,740,site_class,Mohenjo-daro,SEAL,406 371 220 415 803 742 920 320,8,0,0,3
+all,920,site_class_length,Harappa,SEAL,740 920 320 235,3,1,0,39
+all,920,site_class_length,Harappa,SEAL,740 920 320 233 806 002 405 321,3,1,0,7
+all,920,site_class_length,Harappa,SEAL,400 740 575 017 920 320 798 002 861,6,1,0,9
+all,920,site_class_length,Harappa,TAB,400 740 920 320 233 240 798,4,1,0,6
+all,920,site_class_length,Mohenjo-daro,POT,740 920 320,3,1,0,8
+all,920,site_class_length,Mohenjo-daro,SEAL,740 920 320,3,1,2,142
+all,920,site_class_length,Mohenjo-daro,SEAL,520 920 320 220 415,3,1,0,191
+all,920,site_class_length,Mohenjo-daro,SEAL,740 388 900 320 806,4,0,1,191
+all,920,site_class_length,Mohenjo-daro,SEAL,740 920 320 233 001 821,3,1,1,133
+all,920,site_class_length,Mohenjo-daro,SEAL,090 740 100 320 001 300 632,4,0,0,86
+all,920,site_class_length,Mohenjo-daro,SEAL,740 773 233 803 002 320 705 125,6,0,0,40
+all,920,site_class_length,Mohenjo-daro,SEAL,406 371 220 415 803 742 920 320,8,1,3,40
+all,740,site_class_length,Harappa,SEAL,740 920 320 235,3,1,0,0
+all,740,site_class_length,Harappa,SEAL,740 920 320 233 806 002 405 321,3,1,0,0
+all,740,site_class_length,Harappa,SEAL,400 740 575 017 920 320 798 002 861,6,0,0,0
+all,740,site_class_length,Harappa,TAB,400 740 920 320 233 240 798,4,1,0,0
+all,740,site_class_length,Mohenjo-daro,POT,740 920 320,3,1,0,0
+all,740,site_class_length,Mohenjo-daro,SEAL,740 920 320,3,1,1,2
+all,740,site_class_length,Mohenjo-daro,SEAL,520 920 320 220 415,3,0,0,0
+all,740,site_class_length,Mohenjo-daro,SEAL,740 920 320 233 001 821,3,1,0,1
+all,740,site_class_length,Mohenjo-daro,SEAL,406 371 220 415 803 742 920 320,8,0,0,3
+restricted,920,position,,,520 920 320 220 415,3,1,6,1692
+restricted,920,position,,,740 920 320 233 001 821,3,1,6,1692
+restricted,920,position,,,740 920 320 233 806 002 405 321,3,1,6,1692
+restricted,920,position,,,740 920 320 235,3,1,6,1692
+restricted,920,position,,,090 740 100 320 001 300 632,4,0,4,1293
+restricted,920,position,,,740 388 900 320 806,4,0,4,1293
+restricted,920,position,,,400 740 575 017 920 320 798 002 861,6,1,1,533
+restricted,920,position,,,740 773 233 803 002 320 705 125,6,0,1,533
+restricted,920,position,,,406 371 220 415 803 742 920 320,8,1,5,138
+restricted,740,position,,,520 920 320 220 415,3,0,3,6
+restricted,740,position,,,740 920 320 233 001 821,3,1,3,6
+restricted,740,position,,,740 920 320 233 806 002 405 321,3,1,3,6
+restricted,740,position,,,740 920 320 235,3,1,3,6
+restricted,740,position,,,400 740 575 017 920 320 798 002 861,6,0,1,1
+restricted,740,position,,,406 371 220 415 803 742 920 320,8,0,0,5
+restricted,920,site_class,Harappa,SEAL,740 920 320 233 806 002 405 321,3,1,0,210
+restricted,920,site_class,Harappa,SEAL,740 920 320 235,3,1,0,210
+restricted,920,site_class,Harappa,SEAL,400 740 575 017 920 320 798 002 861,6,1,0,84
+restricted,920,site_class,Mohenjo-daro,SEAL,520 920 320 220 415,3,1,3,779
+restricted,920,site_class,Mohenjo-daro,SEAL,740 920 320 233 001 821,3,1,3,779
+restricted,920,site_class,Mohenjo-daro,SEAL,090 740 100 320 001 300 632,4,0,2,637
+restricted,920,site_class,Mohenjo-daro,SEAL,740 388 900 320 806,4,0,2,637
+restricted,920,site_class,Mohenjo-daro,SEAL,740 773 233 803 002 320 705 125,6,0,1,304
+restricted,920,site_class,Mohenjo-daro,SEAL,406 371 220 415 803 742 920 320,8,1,3,83
+restricted,740,site_class,Harappa,SEAL,740 920 320 233 806 002 405 321,3,1,0,0
+restricted,740,site_class,Harappa,SEAL,740 920 320 235,3,1,0,0
+restricted,740,site_class,Harappa,SEAL,400 740 575 017 920 320 798 002 861,6,0,0,0
+restricted,740,site_class,Mohenjo-daro,SEAL,520 920 320 220 415,3,0,1,3
+restricted,740,site_class,Mohenjo-daro,SEAL,740 920 320 233 001 821,3,1,1,3
+restricted,740,site_class,Mohenjo-daro,SEAL,406 371 220 415 803 742 920 320,8,0,0,3
+restricted,920,site_class_length,Harappa,SEAL,740 920 320 235,3,1,0,39
+restricted,920,site_class_length,Harappa,SEAL,740 920 320 233 806 002 405 321,3,1,0,7
+restricted,920,site_class_length,Harappa,SEAL,400 740 575 017 920 320 798 002 861,6,1,0,9
+restricted,920,site_class_length,Mohenjo-daro,SEAL,520 920 320 220 415,3,1,0,191
+restricted,920,site_class_length,Mohenjo-daro,SEAL,740 388 900 320 806,4,0,1,191
+restricted,920,site_class_length,Mohenjo-daro,SEAL,740 920 320 233 001 821,3,1,1,133
+restricted,920,site_class_length,Mohenjo-daro,SEAL,090 740 100 320 001 300 632,4,0,0,86
+restricted,920,site_class_length,Mohenjo-daro,SEAL,740 773 233 803 002 320 705 125,6,0,0,40
+restricted,920,site_class_length,Mohenjo-daro,SEAL,406 371 220 415 803 742 920 320,8,1,3,40
+restricted,740,site_class_length,Harappa,SEAL,740 920 320 235,3,1,0,0
+restricted,740,site_class_length,Harappa,SEAL,740 920 320 233 806 002 405 321,3,1,0,0
+restricted,740,site_class_length,Harappa,SEAL,400 740 575 017 920 320 798 002 861,6,0,0,0
+restricted,740,site_class_length,Mohenjo-daro,SEAL,520 920 320 220 415,3,0,0,0
+restricted,740,site_class_length,Mohenjo-daro,SEAL,740 920 320 233 001 821,3,1,0,1
+restricted,740,site_class_length,Mohenjo-daro,SEAL,406 371 220 415 803 742 920 320,8,0,0,3
