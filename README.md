@@ -2,7 +2,13 @@
 
 What can a short inscription tell us before we know the language? This project compares tablets, seals and impressions with excavation records and readable examples from other writing systems.
 
-**Current finding.** Some Harappa tablets repeat the same inscription while the number of marks on another face changes. A label with a variable quantity or grade is plausible. The evidence has yet to establish what the marks count or how a speaker would pronounce the signs.
+Five objects from Mohenjo-daro carry the same four signs on one face. The other face varies. Of three ways to divide the four signs, only a split into two pairs has support on both sides in other inscriptions.
+
+[Read the illustrated field notes](docs/field-notes-95-96.pdf) · [Explore 378 four-sign designs](docs/compare.html) (download and open locally)
+
+![The short faces of M-2040 and M-2041 differ. The long face repeats with a proposed division after the second sign.](docs/figures/tablets.svg)
+
+Some Harappa tablets repeat the same inscription while the number of marks on another face changes. A label with a variable quantity or grade is plausible. The evidence has yet to establish what the marks count or how a speaker would pronounce the signs.
 
 ![The same seven signs appear on two Harappa discs. H-1922 has two upright marks on the other face and H-248 has three.](docs/figures/discs.svg)
 
@@ -15,12 +21,14 @@ What can a short inscription tell us before we know the language? This project c
 | [Progress review](docs/progress.md) · [Four-page PDF](docs/progress.pdf) | What the earlier studies added, what failed, and where the evidence runs out |
 | [Study 93 · Seven signs around a disc](docs/studies/093-discs/) | How two broken rectangular tablets help locate the start of a circular inscription |
 | [Study 94 · Do two signs form a unit?](docs/studies/094-sign-pair/) | How often the same pair recurs after matching site, object class, position and line length |
-| [Methods and sources](docs/methods.md) | Sign conventions, archaeological context, source versions and how to reproduce four tables |
+| [Study 95 · What changes on the other face?](docs/studies/095-boundaries/) | Which differences in stroke count and order survive a return to the plates |
+| [Study 96 · Where do the four signs divide?](docs/studies/096-two-parts/) | A comparison of three divisions, a disputed cylinder and a graph of 378 designs |
+| [Methods and sources](docs/methods.md) | Sign conventions, archaeological context, source versions and how to reproduce 15 tables |
 
-The diagrams are simplified tracings of sign forms in catalogue order. Three-digit numbers identify shapes. A group can recur without being a single word.
+The diagrams are schematic drawings of sign forms in catalogue order. Three-digit numbers identify shapes. A group can recur without being a single word.
 
 ## Next question
 
-Does the pair in [study 94](docs/studies/094-sign-pair/) occupy a complete surface on an independently documented object? A separate seal edge would strengthen the proposed division. An intact example that splits the two signs across a clear boundary would challenge it.
+Can we verify H-1893 and the Dholavira readings from photographs? They complete [a set of four combinations](docs/studies/096-two-parts/#can-the-two-halves-change-partners) in which two recurring beginnings each occur with two different endings. A single wrong sign could break the pattern.
 
-This repository starts with a review of studies 7–93 and the two most recent study records. The full historical working archive, corpus downloads and cumulative database remain separate.
+The repository includes a review of studies 7–93 and individual records for studies 93–96. The historical working archive, raw downloads and cumulative database remain separate.

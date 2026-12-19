@@ -31,7 +31,7 @@ When the matching rules are strict, four of the six pairs have no suitable compa
 
 The pair could be a recurring sign combination inside a longer expression, or it could span two words. Position alone cannot settle that. The target was selected after seeing examples. The same comparison lines may serve several targets, and related designs may share a workshop tradition. The restrictions test sensitivity to these choices. They do not turn the earlier observations into a blind test.
 
-The next check is physical. Look for a complete face containing only the pair, inspect the sign variants under magnification and record any unambiguous break between them. Keep 323 separate from 320 until the object evidence supports merging them.
+[Study 95](../095-boundaries/) found no complete field with the pair alone and no recorded split between its two signs. The plates show related forms with different stroke counts. The follow-up keeps the catalogue distinctions and also tests a combined count.
 
 ## Evidence
 

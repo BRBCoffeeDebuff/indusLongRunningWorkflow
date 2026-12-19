@@ -1,0 +1,51 @@
+"""Produce an offline browser for study 96 from the checked four-sign graph."""
+import argparse
+import csv
+import json
+from pathlib import Path
+
+from boundaries import DEST, read
+
+
+def build(folder):
+    fields, cat, _ = read(folder)
+
+    def rows(path):
+        with path.open(encoding="utf-8") as f:
+            return list(csv.DictReader(f))
+
+    edges = rows(DEST[1] / "exchanges.csv")
+    links = {r["subject"]: r["url"] for d in DEST for r in rows(d / "sources.csv")}
+    records = {}
+    designs = {}
+    for e in edges:
+        ids = e["keys"].split()
+        designs[e["left"] + " " + e["right"]] = [ids, int(e["squares"])]
+        for key in ids:
+            row = fields[int(key)][0]
+            title = row["cisi"].strip()
+            if not title or title == "-":
+                title = "Key " + key
+                if key in ("136", "4260"):
+                    title = cat[int(key)]["id_no"]
+            url = links.get(title, "")
+            if not url.startswith("https://"):
+                url = ""
+            records[key] = [title, row["site"], row["type"], row["condition"], url]
+    data = json.dumps([designs, records], ensure_ascii=False, separators=(",", ":"))
+    layout = Path(__file__).with_name("compare.template.html").read_text(encoding="utf-8")
+    return layout.replace("/*GRAPH*/", data.replace("<", r"\u003c"))
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("data", type=Path)
+    parser.add_argument("--write", action="store_true")
+    args = parser.parse_args()
+    path = DEST[1].parents[1] / "compare.html"
+    result = build(args.data)
+    if args.write:
+        path.write_text(result, encoding="utf-8")
+    elif path.read_text(encoding="utf-8") != result:
+        raise ValueError(f"Mismatch in {path}")
+    print("Wrote" if args.write else "Verified", path.name)

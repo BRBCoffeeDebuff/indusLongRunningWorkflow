@@ -20,7 +20,7 @@ Start with the plate and check any alternate view. Match its catalogue label to 
 
 The evidence graph keeps an object, a source observation and a proposed reading separate. A shared sequence links objects. A findspot records deposition. Neither link proves identical ownership or meaning. The [claims table](studies/093-discs/readings.csv) illustrates the separation. The cumulative SQLite graph lives in the research archive.
 
-## Reproduce the four comparison tables
+## Reproduce the four tables for studies 93 and 94
 
 Use Python 3.10 or later with the standard library. From the repository root, download the [pinned source](https://github.com/yajnadevam/lipi/blob/fc8813a52e183d19c441631dc26c33a4dccbea39/src/assets/data/inscriptions.csv) once. The download stays in the ignored data directory. The script accepts an existing copy at any path.
 
@@ -44,6 +44,43 @@ Use rows marked complete with a plus at each boundary and hyphen-separated three
 For the restricted sample in study 94, remove H-248, H-1922, M-935 and M-1601 before counting designs. For comparisons within a site and object class, collapse identical lines **within each site and class**. A sequence on both a seal and pottery then contributes once to each class. This is why 11 designs with 320 yield 12 positions in the full site-and-class analysis. Classes use the part of the catalogue type before the first separator. Object metadata use the first source row for that key.
 
 The recount covers the four tables above. The [disc evidence guide](studies/093-discs/evidence.md) describes additional archival results, including the separate Sumerian comparison. A numerical replay cannot verify a photograph, a restoration or an excavator’s interpretation of a building.
+
+## Reproduce the eleven tables for studies 95 and 96
+
+Keep the first download above. Add the [second transcription export](https://github.com/tejesh-raut/indus-valley-script/blob/8dc5837469bc6694c05f9b310eee90b08399df9e/data/texts.js) for object identifiers and editorial differences. The two exports share material. Agreement between them cannot count as two independent witnesses.
+
+```sh
+curl --fail --location https://raw.githubusercontent.com/tejesh-raut/indus-valley-script/8dc5837469bc6694c05f9b310eee90b08399df9e/data/texts.js --output data/texts.js
+python3 tools/boundaries.py data
+```
+
+[The script](../tools/boundaries.py) verifies both file hashes. It parses the data in the second file as JSON without executing JavaScript. Use `--write` to regenerate tables. The two sources.csv files are manual records of readings and page references. They are outside the eleven generated tables.
+
+### Study 95
+
+- [Field boundaries](studies/095-boundaries/boundaries.csv) and [companion inscriptions](studies/095-boundaries/companions.csv) use all 5,679 source rows for 4,694 keys. There are 902 keys with multiple rows. Split at each of 124 internal slashes. Preserve unknown codes as tokens and extract three-digit codes even on broken lines. The column raw_forward_keys counts keys with the pair together in catalogue order. The split check asks if the two codes ever occur in different segments on one key, even away from their ends. The isolation check accepts either order. These are transcription boundaries.
+- [Alternative groupings](studies/095-boundaries/mergers.csv) uses only the 2,157 complete designs. Replace every selected variant with one shared token before counting distinct designs. The subset no_sherd removes key 3815. The condition filter keeps Fair, Good and Fine.
+- [Objects](studies/095-boundaries/objects.csv) includes the six variants and the disputed key 4143. The field_export column may combine the excavation number and the publication entry. The field_catalog and id_no columns separate those numbers in the other export. A single_catalog_text can describe just one of several surfaces. Reconstruct the surface comparison from all_fields.
+
+### Study 96
+
+- [Cuts](studies/096-two-parts/cuts.csv), [pairs](studies/096-two-parts/pairs.csv) and [substitution](studies/096-two-parts/alternatives.csv) omit keys 2322, 2382, 2978, 3725, 3726 and both records of Harappa 11794, keys 236 and 1166. Deduplicate after filtering each subset. The outer_four check truncates matching lines to the first or last four signs, keeping shorter lines whole. The shared column counts identical preceding strings for both alternative endings.
+- [Ranking](studies/096-two-parts/ranking.csv) and [exchanges](studies/096-two-parts/exchanges.csv) retain the five series objects as one design and exclude the cylinder. Rank by the lesser of the two counts of longer parallels, excluding the target itself. For the graph, keep the 378 four-sign designs. Each edge joins the left pair to the right pair. A square uses two distinct pairs on each side and all four possible edges. Sum the squares column and divide by four to count unique squares.
+- [Images](studies/096-two-parts/images.csv) groups the first catalogue motif label before any colon. Skip missing, dash and None labels, the series and both cylinder records. Compare distinct combinations of object key, complete design and motif within each site for seals. A seal with two different lines can contribute twice. A pair anywhere in the design counts. Only motif classes seen among the positive records are shown.
+- [Objects](studies/096-two-parts/objects.csv) includes the three adjacent pairs and the alternative 002 550, each in both orders, selected comparisons and the extra examples in the four-cell table. All graph rows include object keys for looking up further parallels in the original data.
+
+### View and verify the graph
+
+Download [compare.html](compare.html) and open it locally with JavaScript enabled. It contains all the data for the comparison. Only links to external sources require a network connection. In a cell, +4 means four further catalogue records carry the displayed design. Select the cell to see the full list.
+
+```sh
+python3 tools/check_graph.py data/inscriptions.csv
+python3 tools/explore.py data
+```
+
+[The independent check](../tools/check_graph.py) recomputes the exchanges by joining the four-sign data four times in SQLite. [The viewer generator](../tools/explore.py) validates the HTML against the graph and the two pinned inputs. Add `--write` to rebuild the viewer.
+
+The optional [archive script](../tools/append_graph.py) requires the separate study 93 database. Run `python3 tools/append_graph.py data phase93.sqlite.gz phase96.sqlite.gz` with Python 3.11 or later and SQLite serialization support. It adds study results, observation links, and the 378 designs to a new copy. Transcription records have their own nodes. Links to older catalogue records require matching keys, site and label. Both readings of Harappa 11794 point to a shared excavation identifier. The archive is separate from the public-facing documentation.
 
 ## Adding a study
 

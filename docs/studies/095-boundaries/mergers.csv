@@ -1,0 +1,13 @@
+group,subset,designs,left_920,left_900,either,isolated
+320,all,11,8,1,9,0
+320,fair_or_better,8,7,1,8,0
+320,no_sherd,11,8,1,9,0
+320_322_323,all,18,11,2,13,0
+320_322_323,fair_or_better,13,10,1,11,0
+320_322_323,no_sherd,18,11,2,13,0
+add_318_324,all,22,14,2,16,0
+add_318_324,fair_or_better,17,13,1,14,0
+add_318_324,no_sherd,22,14,2,16,0
+add_325,all,23,14,2,16,0
+add_325,fair_or_better,18,13,1,14,0
+add_325,no_sherd,23,14,2,16,0

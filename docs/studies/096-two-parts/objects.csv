@@ -1,0 +1,98 @@
+key,label,site,type,condition,symbol,direction,area,field_export,all_fields,field_catalog,M77,single_catalog_text,id_no,reference,material,period,block
+136,-,Dholavira,SEAL:R,Good,None,R/L,--,377,+390-016-002-861+,377,0,+390-016-002-861+,ASI 95,,Steatite,,
+189,H-1399,Harappa,POT:T:g,Poor,None,R/L,F-,10284718,+740-690-630-240[,10284,4805,+740-690-630-240[,718,Vats CII:005,Clay,,
+236,-,Harappa,MISC,Fair,None,R/L,FTrench IV+V,11794561,+060-550+,11794,4561,+060-550+,561,,Steatite,,
+374,H-1893,Harappa,TAB:B,Good,None,R/L,--,H2000-4378Figure 36.01,+000-151-097-001-820+ | +390-003-060-550+,H2000-4378,-1,+000-151-097-001-820+,Figure 36.01,"Harappa Archaeological Research Project, Harappa Excavations 2000 and 2001 Richard H. Meadow, Jonathan Mark Kenoyer and Rita P. Wright December 2001",Faience,3,
+378,H-1776,Harappa,TAB:B,Fair,Elep,R/L,E-,H2000-4387Figure 37.02,+740-390-590-060-550+,H2000-4387,-1,+740-390-590-060-550+,Figure 37.02,"Harappa Archaeological Research Project, Harappa Excavations 2000 and 2001 Richard H. Meadow, Jonathan Mark Kenoyer and Rita P. Wright December 2001",Faience,3,
+451,H-1843,Harappa,TAB:B,Poor,None,R/L,ETrench 54,H2001-5065Figure 43.09,]700-034+ | +740-690-000[,H2001-5065,-1,]700-034+,Figure 43.09,"Harappa Archaeological Research Project, Harappa Excavations 2000 and 2001 Richard H. Meadow, Jonathan Mark Kenoyer and Rita P. Wright December 2001 ",Faience,3,Trench 54
+516,H-1938,Harappa,TAB:B,Good,Bult,R/L,EA,H90-1628Figure 13.44 (f),+033-700+ | +740-690-435-255+,H90-1628,-1,+033-700+,,Harappa Archaeological Research Project,,3,
+570,H-1797,Harappa,TAB:B,Good,Bult,L/R,ETrench 7/8,H94-2254Figure 19.05,+032-700+ | +740-690-435-255-055+,H94-2254,-1,+032-700+,Figure 19.05,"Harappa Archaeological Research Project, Harappa Excavations 1995 Richard H. Meadow, Jonathan Mark Kenoyer and Rita P. Wright November 15, 1995 ",Faience,3,Trench 7/8
+597,H-2039,Harappa,TAB:I,Fair,Fish,R/L,ETTrench 19,H95-2496Figure 21.06,+740-690-436-255+,H95-2496,-1,+740-690-436-255+,Figure 21.06,"Harappa Archaeological Research Project, Harappa Excavations 1995 Richard H. Meadow, Jonathan Mark Kenoyer and Rita P. Wright November 15, 1995",Steatite,3,Trench 19
+631,H-1842,Harappa,TAB:B,Fair,None,R/L,ETrench 10W/11,H95-2416Figure 26.07,+033-700+ | +740-690-435-176-233-803+,H95-2416,-1,+033-700+,Figure 26.07,"Harappa Archaeological Research Project, Harappa Excavations 1995 Richard H. Meadow, Jonathan Mark Kenoyer and Rita P. Wright November 15, 1995",Faience,3,Trench 10W/11
+760,H-2040,Harappa,TAB:I,Fair,Fish,R/L,F-,H96-2790Figure 18.07,+740-803-060-550+,H96-2790,-1,+740-803-060-550+,Figure 18.07,"Harappa Archaeological Research Project, Harappa Excavations 1996 Richard H. Meadow, Jonathan Mark Kenoyer and Rita P. Wright December 17, 1996",Steatite,3,
+788,H-1840,Harappa,TAB:B,Poor,Bird,R/L,ETrench 11,H96-3115Figure 21.03,+090-740-255-705-060-550+ | +317-272-637+,H96-3115,-1,+090-740-255-705-060-550+,Figure 21.03,"Harappa Archaeological Research Project, Harappa Excavations 1996 Richard H. Meadow, Jonathan Mark Kenoyera and Rita P. Wright December 17, 1996",Faience,3,Trench 11
+918,H-2158,Harappa,TAB:I,Poor,None,R/L,ETrench 11,H97-3431Figure 17.02,+060-550-000[ | +740-900-000[,H97-3431,-1,+060-550-000[,Figure 17.02,"Harappa Archaeological Research Project, Harappa Excavations 1997 Richard H. Meadow, Jonathan Mark Kenoyer and Rita P. Wright March 25, 1998",Steatite,3,Trench 11
+926,H-1728,Harappa,POT:T:s,Poor,None,L/R,--,H98-3442Figure 25.13,+740-690[,H98-3442,-1,+740-690+,Figure 25.13,"Harappa Archaeological Research Project, Harappa Excavations 1998 Richard H. Meadow, Jonathan Mark Kenoyer and Rita P. Wright March 30, 1999 ",Clay,3,
+938,H-1937,Harappa,TAB:B,Good,Bult,R/L,--,H98-3504Figure 25.09,+034-700+ | +740-690-435-255+,H98-3504,-1,+034-700+,Figure 25.09,"Harappa Archaeological Research Project, Harappa Excavations 1998 Richard H. Meadow. Jonathan Mark Kenoyer and Rita P. Wright March 30, 1999",Faience,3,
+1058,H-1308,Harappa,TAB:I,Poor,None,L/R,D-,J582445,+740-690-636-240+ | +700-033+,J582,4445,+700-033+,445,,Steatite,,
+1073,H-12,Harappa,SEAL:S,Good,Bull1:W,R/L,FTrench I,116005,+740-690-435-255-803-220-240-235-002-817+,116,4005,+740-690-435-255-803-220-240-235-002-817+,005,,Steatite,,
+1080,H-20,Harappa,SEAL:S,Fine,Bull1:W,R/L,FTrench III,3170019,+740-176-690-435-255-220-032-806-060-550+,3170,4019,+740-176-690-435-255-220-032-806-060-550+,019,,Steatite,,
+1120,H-61,Harappa,SEAL:S,Poor,Bull1:II,R/L,FTrench I,12537118,+740-690-435-255-001-060-201+,12537,4118,+740-690-435-255-001-060-201+,118,,Steatite,,
+1166,H-1017,Harappa,ROD,Poor,Bult,R/L,--,11794,+002-550+,11794,0,+556-060-550+,,,Ivory,,
+1343,H-321,Harappa,TAB:I,Good,None,L/R,D-,J575,+740-690-630-240+ | +032-700+,J575,5402,+032-700+,,ASI 63.11.128,Steatite,,
+1369,H-350,Harappa,TAB:I,Fair,Fish,R/L,F-,3534a576,+740-690-642-240+ | +700-034+,3534a,4576,+700-034+,576,,Steatite,,
+1423,H-421,Harappa,SEAL:S,Poor,Bull1:W,R/L,FTrench IV+V,8921026,+679-740-240-060-550+,8921,4026,+679-740-240-060-550+,026,,Steatite,,
+1471,H-483,Harappa,SEAL:S,Poor,Bull1,R/L,F-,12749,+740-032-840-233-060-550+,12749,0,+740-032-840-233-060-550+,,,Steatite,,
+1530,H-580,Harappa,SEAL:S,Good,Gaur,R/L,--,13275,+740-269-511-060-690+,13275,0,+740-269-511-060-690+,,,,,
+1551,H-611,Harappa,SEAL:S,Poor,None,R/L,FTrench III,2731260,+527-550-002-125-590+,2731,4260,+527-550-002-125-590+,260,,Steatite,,
+1619,H-715,Harappa,TAB:B,Poor,T-A-T,R/L,J-,12993,+526-550-060-820+,12993,5299,+526-550-060-820+,,,,,
+1673,H-782,Harappa,TAB:B,Good,None,-,--,13147,]176+ | +740-690[,13147,5328,]176+,,Pu.63:4394-95,,,
+1674,H-783,Harappa,TAB:B,Poor,None,R/L,FTrench IV+V,11064704,+400-740-690-000+ | +700-033+,11064,4704,+700-033+,704,,Clay,,
+1720,H-834,Harappa,TAB:B,Fair,None,R/L,FTrench I,4078666,+400-740-690-436-255+ | +700-033+,4078,4666,+700-033+,666,,Faience,,
+1842,H-965,Harappa,TAB:I,Poor,None,L/R,FTrench I,3397562,+740-690-636-240+ | +700-032+,3397,4562,+700-032+,562,,Steatite,,
+1843,H-966,Harappa,TAB:I,Fair,None,L/R,--,13823,+740-690-636-240+ | +700-032+,13823,5479,+700-032+,,Pu.61:4076,,,
+1885,K-10,Kalibangan,SEAL:S,Fine,Bull1:I,R/L,KLB-1-,KBL1 2247,+740-690-435-255-002-368-861-590-032-368+,KBL1 2247,8006,+740-690-435-255-002-368-861-590-032-368+,,ASI 68.1.62.  IAR:1961-62:Pl.LXIX.B,Steatite,Early,
+1919,K-56,Kalibangan,MISC,Fair,Bull1:I,L/R,KLB-2-,KLB2 885,+740-165-060-550+,KLB2 885,8004,+740-165-060-550+,,ASI 68.1.6,Terracotta,,
+1922,K-61,Kalibangan,SEAL:R,Fair,None,L/R,KLB-1-,KLB1 182,+740-690+,KLB1 182,8001,+740-690+,,ASI 68.1.5,Terracotta,,
+1938,K-82,Kalibangan,TAG:L,Fair,Bull1,R/L,KLB-1-,KLB1 7295(3),+390-003-002-861+,KLB1 7295(3),8122,+390-003-002-861+,,ASI 68.1.86,,Late,
+2087,L-145,Lothal,TAG,Poor,Bull1,R/L,--,1980/5C,+390-415-002-550+,1980/5C,0,+390-415-002-550+,,,,,
+2196,M-1764,Mohenjo-daro,SEAL:S,Good,Bull1:W,R/L,DKC,DK-C 329136,+679-060-550+,DKC329,1136,+679-060-550+,136,Si.9:461,Steatite,,12
+2214,M-682,Mohenjo-daro,SEAL:S,Poor,None,R/L,DKH,DK H64690,+000-000-000-000-000-000/740-803-060-692-740-690-435-255-060-692+,DK H64,2690,+000-000-000-000-000-000/740-803-060-692-740-690-435-255-060-692+,690,"Mackay, Further Excavations at Mohenjo-daro, 1937-38.",Steatite,Intermediate,
+2228,M-1697,Mohenjo-daro,SEAL:S,Good,Bull1:W,R/L,DKG. (S),DK1092380,+390-003-002-861+,DK10923,2080,+390-003-002-861+,80,,Steatite,Late,8
+2300,M-2023,Mohenjo-daro,TAB:B,Poor,None,R/L,DKG. (S),DK497992.4a-4b,+740-690[,DK4979,2831,+740-690[,92.4a-4b,,Faience,Intermediate,3
+2322,M-2041,Mohenjo-daro,TAB:I,Good,None,R/L,DKG. (S),DK5748220,+323-690+ | +740-690-060-550+,DK5748,2220,+323-690+,220,"Si.18:586, Si.22:447",Steatite,Late,9
+2382,M-2040,Mohenjo-daro,TAB:I,Good,None,R/L,DKG,DK8089508,+690-322+ | +740-690-060-550+,DK8089,2508,+690-322+,508,,Steatite,Intermediate,First Street
+2410,M-1691,Mohenjo-daro,SEAL:S,Good,Bull1:L,R/L,DKG. (S),DK9563685,+740-690-435-255-240-741-906+,DK9563,2685,+740-690-435-255-240-741-906+,685,,Steatite,Early,7
+2465,-,Mohenjo-daro,TAB:C,Poor,None,R/L,HR-,HR 4601a,+740-690-435-255-231+ | +749-479+,HR4601a,0,+740-690-435-255-231+,,,Copper,,
+2490,M-1667,Mohenjo-daro,SEAL:S,Poor,Bull1:W,R/L,--,MUS1549,+740-690-435-255-220-032-002-717-820+,MUS1,1549,+740-690-435-255-220-032-002-717-820+,549,,Steatite,,
+2566,M-38,Mohenjo-daro,SEAL:S,Good,Bull1:J,R/L,DKB,DK-B 2220087,+740-690-435-255-220-032-240-235-002-390-125-632-032+,DKB2220,1087,+740-690-435-255-220-032-240-235-002-390-125-632-032+,087,,Steatite,,2
+2584,M-56,Mohenjo-daro,SEAL:S,Good,Bull1:W,R/L,DKG. (S),DK7925406,+740-877-032-235-060-550-611-840+,DK7925,2406,+740-877-032-235-060-550-611-840+,406,,Steatite,Intermediate,7
+2591,M-63,Mohenjo-daro,SEAL:S,Fair,Bull1:J,R/L,DK-,DK8333,+526-555-060-550+,DK8333,3068,+526-555-060-550+,,Si.21:215,Steatite,,
+2676,M-149,Mohenjo-daro,SEAL:S,Fair,Bull1:J,R/L,DKC,D619233,+740-760-440-060-550+,D619,1233,+740-760-440-060-550+,233,,Steatite,,Trench D
+2684,M-158,Mohenjo-daro,SEAL:S,Good,Bull1:I,R/L,DKG. (S),DK8100198,+390-016-060-550+,DK8100,2198,+390-016-060-550+,198,,Steatite,Late,9
+2701,M-176,Mohenjo-daro,SEAL:S,Poor,Bull1:J,R/L,DKC,DK-C 744193,+740-690+,DKC744,1193,+740-690+,193,,Steatite,,2
+2779,M-256,Mohenjo-daro,SEAL:S,Poor,Zebu,R/L,--,BJ1332,+930/804-220-060-550+,BJ1,1332,+930/804-220-060-550+,332,,Steatite,,
+2826,M-307,Mohenjo-daro,SEAL:S,Fair,T-M-T,R/L,DKG. (N),DK11373122,+740-904-032-060-550+,DK11373,2122,+740-904-032-060-550+,122,,Steatite,Late,West Street
+2861,M-365,Mohenjo-daro,SEAL:R,Good,None,R/L,DKG. (S),DK4604273,+527-550-033-705-220-415-060-550+,DK4604,2273,+527-550-033-705-220-415-060-550+,273,,Steatite,Late,1
+2865,M-369,Mohenjo-daro,SEAL:R,Good,None,R/L,DKG. (S),DK7172537,+740-690-435-255-240-220-415-806-742-060-920+,DK7172,2537,+740-690-435-255-240-220-415-806-742-060-920+,537,,Steatite,Early,Long Lane
+2873,M-377,Mohenjo-daro,SEAL:R,Good,None,R/L,DK-,DK-i 1049,+740-690-435-255-240-235+,DK-i 1049,3120,+740-690-435-255-240-235+,,ASI 63.10.188,,,
+2892,M-396,Mohenjo-daro,SEAL:R,Good,None,R/L,DKA,VS 1082421,+204-630-233-832-904-794-630-235-060-550+,VS1082,1421,+204-630-233-832-904-794-630-235-060-550+,421,,Steatite,,4
+2940,M-455,Mohenjo-daro,TAB:B,Poor,Scene,R/L,DKE,DK-E 1449CXVI:19,+740-690-435-255+,DKE1449,1619,+740-690-435-255+,CXVI:19,,Faience,,Trench E
+2978,M-501,Mohenjo-daro,SEAL:R,Fair,None,R/L,DKE,DK-E 2039412+413,+690-323+ | +740-690-060-550+,DKE2039,1412,+690-323+,412+413,,Steatite,,Street 1
+3000,M-525,Mohenjo-daro,TAB:C,Good,Gaur,R/L,L-,L 982CXVII:13,+423-003-001-900-740-690-435-255+,L982,1713,+423-003-001-900-740-690-435-255+,CXVII:13,,Copper,,4
+3077,M-626,Mohenjo-daro,SEAL:S,Fair,Bull1:J,R/L,DKC,C2691012,+842-374-125/740-803-060-692-740-690-435-255-060-692+,C2691,1012,+842-374-125/740-803-060-692-740-690-435-255-060-692+,012,,Steatite,,5
+3110,M-671,Mohenjo-daro,SEAL:S,Fair,Bull1:W,R/L,VSA,VS 1469021,+740-690-435-255-240-235-745-060-920+,VS1469,1021,+740-690-435-255-240-235-745-060-920+,021,,Steatite,,2
+3137,M-712,Mohenjo-daro,SEAL:S,Poor,Bull1:W,R/L,DKB,DK-B 2147091,+390-003-002-861+,DKB2147,1091,+390-003-002-861+,091,,Steatite,,4
+3188,M-771,Mohenjo-daro,SEAL:S,Poor,Bull1:W,R/L,DKG. (S),DK9475676,+740-690-233-000[,DK9475,2676,+740-690-233-000[,676,,Steatite,Early,7
+3191,M-777,Mohenjo-daro,SEAL:S,Good,Bull1:J,R/L,DKG. (S),DK6002536,+173-520-235-060-550+,DK6002,2536,+173-520-235-060-550+,536,,Steatite,Intermediate,7
+3229,M-816,Mohenjo-daro,SEAL:S,Good,Bull1:S,R/L,DKG. (S),DK7062424,+740-690-435-255-002-817+,DK7062,2424,+740-690-435-255-002-817+,424,,Steatite,Intermediate,10
+3261,M-849,Mohenjo-daro,SEAL:S,Good,Bull1:J,R/L,VSA,VS 2542121,+151-350-002-550-615+,VS2542,1121,+151-350-002-550-615+,121,,Steatite,,2
+3269,M-857,Mohenjo-daro,SEAL:S,Poor,Bull1,R/L,DKG. (N),DK1096391,+740-690-435-255+,DK10963,2091,+740-690-435-255+,91,,Steatite,Late,22
+3282,M-873,Mohenjo-daro,SEAL:S,Poor,Bull1:X,R/L,DKE,DK-E 2053170,+520-033-705-231-060-550+,DKE2053,1170,+520-033-705-231-060-550+,170,,Steatite,,Trench E
+3345,M-950,Mohenjo-daro,SEAL:S,Poor,Bull1,R/L,HR-,HR 1575013,+740-690-435-255+,HR1575,1013,+740-690-435-255+,013,,Steatite,,
+3402,M-1017,Mohenjo-daro,SEAL:S,Poor,Bull,R/L,DKE,DK-E 323300,+740-390-590-000[,DKE323,1300,+740-390-590-000[,300,,Steatite,,Trench E
+3403,M-1018,Mohenjo-daro,SEAL:S,Poor,Bull,R/L,DKG. (S),DK8062483,+740-690-435-000[,DK8062,2483,+740-690-435-000[,483,,Steatite,Intermediate,7
+3443,M-1069,Mohenjo-daro,SEAL,Poor,None,R/L,DK-,DM72390,+740-690-435[,DM72,1390,+740-690-435[,390,,Steatite,,
+3517,M-1156,Mohenjo-daro,SEAL:S,Good,Elep,R/L,HRB,HR 5611370,+740-690-435-255-233+,HR5611,1370,+740-690-435-255-233+,370,,Steatite,,5
+3556,M-1206,Mohenjo-daro,SEAL:S,Good,Gaur,R/L,DKG. (S),DK8186229,+520-220-034+ | +740-690-435-255-002-861+,DK8186,2229,+520-220-034+,229,"Mackay, Further Excavations at Mohenjo-daro, 1937-38, pl. 87.229 and 89.378B+C.",Steatite,Late,9
+3645,M-1340,Mohenjo-daro,SEAL:R,Fair,None,R/L,DKG. (S),DK3743369,+354-001-740-690-435-255-000[,DK3743,2369,+354-001-740-690-435-255-000[,369,,Steatite,Intermediate,3
+3670,M-1371,Mohenjo-daro,POT:T:s,Poor,None,R/L,DK-,DK-i 1169,+527-550-002-370+,DK-i 1169,0,+527-550-002-370+,,,Clay,,
+3677,M-1381,Mohenjo-daro,POT:T:s,Fair,None,R/L,L-,L 515CXV:559,+527-550-002-370+,L515,1559,+527-550-002-370+,CXV:559,,Clay,,
+3725,M-1444,Mohenjo-daro,TAB:I,Good,None,R/L,DKG. (S),DK5663339,+690-323+ | +740-690-060-550+,DK5663,2339,+690-323+,339,,Steatite,Intermediate,Long Lane
+3726,M-1445,Mohenjo-daro,TAB:I,Good,None,R/L,DKG. (S),DK5671505,+690-323+ | +740-690-060-550+,DK5671,2505,+740-690-060-550+,505,,Steatite,Intermediate,1
+3740,M-1474,Mohenjo-daro,TAB:C,Poor,Bull,R/L,DK-,DK4058,+000-740-690-435-255+,DK4058,0,+000-740-690-435-255+,,,Copper,,
+3741,M-1475,Mohenjo-daro,TAB:C,Fair,Buff,R/L,HR-,-,+424-003-001-900-740-690-435-255+,HR4337a,1803,+424-003-001-900-740-690-435-255+,CXVIII:3,,Copper,,
+3742,M-1476,Mohenjo-daro,TAB:C,Poor,Buff,R/L,DK-,DK10311,+422-003-900-740-690-435-255+,DK10311,0,+422-003-900-740-690-435-255+,,,Copper,,
+3743,M-1477,Mohenjo-daro,TAB:C,Poor,Bull,R/L,DK-,DK-i 693,+000-900-740-690-000+,DK-i 693,3329,+000-900-740-690-000+,,,Copper,,
+3745,M-1479,Mohenjo-daro,TAB:C,Poor,-,R/L,--,-,+422-003-900-740-690-435-255+,,0,+422-003-900-740-690-435-255+,,,Copper,,
+3746,M-1480,Mohenjo-daro,TAB:C,Poor,-,R/L,--,-,+422-003-900-740-690-435-255+,,0,+422-003-900-740-690-435-255+,,,Copper,,
+3788,M-1548,Mohenjo-daro,TAB:C,Fair,None,R/L,--,-,+740-690-435-255-231+ | +749-479+,,0,+740-690-435-255-231+,,,Copper,,
+3906,M-1666,Mohenjo-daro,SEAL:S,Fair,Bull1:W,R/L,DKB,DK-B 930,+740-690-435-255-742-615-380+,DKB930,3094,+740-690-435-255-742-615-380+,,Si.26:588,,,
+4010,M-1973,Mohenjo-daro,SEAL:R,Fair,None,R/L,DKB,DK-B 940720,+740-575-017-233-550-002-861+,DKB940,3096,+740-575-017-233-550-002-861+,720,Si.26:587,,,
+4091,H-1356,Harappa,TAB:I,Poor,-,R/L,--,-770,+740-690-000-000+,,0,+740-690-000-000+,770,,,,
+4148,-,Rakhigarhi,SEAL:S,Fair,Bull1,R/L,--,-,+740-690-435-255-002-267-000-033+,,0,+740-690-435-255-002-267-000-033+,,,,,
+4198,-,Dholavira,SEAL:S,Good,Bull1:V,R/L,--,DHR-9094,+390-550-452-060-690+,,0,+390-550-452-060-690+,ASI 9094,Bisht 2015:266,,,
+4260,-,Dholavira,SEAL:R,Fair,None,R/L,Middle Town-,-,+390-016-002-861+,,0,+390-016-002-861+,ASI 10342,Bisht 2015:269,,6,46 x 43
+4287,-,Dholavira,SEAL:S,Fair,-,R/L,Castle-,-,+740-798-706-061-060-550+,,0,+740-798-706-061-060-550+,ASI 26818,Bisht 2015:289,Steatite,6,47 x 79 x 3+4
+4290,-,Rajanpur,TAB:B,Good,Maze,R/L,--,-,+400-740-690-436-255+ | +700-033+,,0,+400-740-690-436-255+,,,,,
+5050,M-594,Mohenjo-daro,TAB:C,Poor,None,R/L,DKC,DK-C 1378,+740-690-435-000[,DKC1378,3307,+740-690-435-000[,,Si.12:509-10,Copper,,14

@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Indus inscriptions · Four signs at a time</title>
+<style>
+:root{--ink:#153d3c;--light:#e6f0e9;--rust:#98451f;--sand:#f7ecdb;--line:#c8d6ce;--muted:#46645f}
+*{box-sizing:border-box}
+body{font:16px/1.5 system-ui,sans-serif;margin:0;background:#faf9f4;color:var(--ink)}
+main{max-width:1040px;margin:auto;padding:1.65rem 4vw 3rem}
+header{color:var(--rust);font-size:.77rem;letter-spacing:.14em;font-weight:680;border-bottom:1px solid currentColor;padding-bottom:1rem;display:flex;justify-content:space-between;gap:.8rem}
+h1,h2{font-family:Georgia,serif;font-weight:400;line-height:1.12}h1{font-size:clamp(2.1rem,5.4vw,3.5rem);margin:.55em 0 .24em;letter-spacing:-.035em}
+p{margin:.4rem 0 .9rem}h2{font-size:1.72rem;margin:1.3rem 0 .6rem}
+button,select{font:inherit;cursor:pointer;color:var(--ink)}button,select,.control{border:1px solid #95afa4;border-radius:5px;background:#fff;padding:.55rem .85rem}
+button:hover,select:hover,button:focus-visible{background:#cee1d7}
+:focus-visible{outline:3px solid #b56228;outline-offset:2px}
+nav{display:flex;flex-wrap:wrap;gap:.5rem;font-size:.91rem;margin:1.4rem 0 .85rem}
+nav button[aria-pressed=true]{background:var(--ink);color:white;border-color:var(--ink)}
+#choose{display:flex;align-items:center;gap:1rem;flex-wrap:wrap}
+select,code,#plot{font-family:ui-monospace,"Liberation Mono",monospace}select{max-width:100%}label{font-weight:600}
+#detail{background:white;padding:1.1rem 1.3rem;border-left:4px solid var(--rust);margin-top:1.4rem}
+#detail h2{margin:0 0 .55rem}#detail p:last-child{margin:0}#detail code{font-size:.95em}
+#plot{overflow:auto;max-height:63vh;border:1px solid var(--line);border-radius:7px;background:white}
+table{border-collapse:separate;border-spacing:0;min-width:100%;text-align:center;font-size:.94rem}
+th,td{min-width:98px;padding:4px;white-space:nowrap;border-right:1px solid #e5eae5;border-bottom:1px solid #e5eae5}
+tr:last-child>*{border-bottom:0}th:last-child,td:last-child{border-right:0}
+th{background:#eff2e9;padding:10px;position:sticky;top:0;z-index:2}tbody th{left:0;z-index:1}
+thead th:first-child{left:0;z-index:3;font-size:.81rem;color:var(--muted);font-family:system-ui,sans-serif}
+td span,td button{display:block;font-size:.95em;width:100%;padding:.52rem .3rem;border:0;border-radius:3px}
+td button{background:var(--light)}td .match{background:var(--sand);color:#7a350f;font-weight:750}
+td .match:hover{background:#fbd49d}.active{background:var(--ink);color:#fff;font-weight:650}
+td:empty:after{content:'–';color:#9eb2aa}
+small,.note,footer{font-size:.87rem;color:var(--muted)}
+a{color:#096056;text-underline-offset:3px}
+#records{padding-left:1.4rem;margin:.8rem 0}li{margin:.4rem 0}
+footer{margin-top:1.7rem;border-top:1px solid var(--line);padding-top:1rem}
+@media(max-width:535px){main{padding:1rem}#choose{gap:.4rem}#detail{padding:.9rem}th,td{min-width:85px;font-size:.82rem}header{font-size:.71rem}}
+</style>
+</head>
+<body>
+<main>
+<header><span>INDUS &nbsp; / &nbsp; STUDY 96</span><span>378 DESIGNS</span></header>
+<h1>Can the halves change partners?</h1>
+<p>Each row is a beginning and each column an ending. A filled cell joins them into one recorded four-sign inscription. Choose a design to compare its neighbours.</p>
+<nav aria-label="Examples">
+<button data-id="740 690 060 550">Five tablets</button>
+<button data-id="390 003 060 550">Shared ending</button>
+<button data-id="390 004 002 817">Seven complete squares</button>
+</nav>
+<div id="choose"><label for="pick">Browse all designs</label><select id="pick"></select></div>
+<section id="detail" aria-live="polite"><h2><code id="current"></code></h2><p id="count"></p><p id="context"></p></section>
+<h2>Combinations in the catalogue</h2>
+<p class="note">The selected design is at top left. Each ochre cell completes a square with that design and its two neighbours. A dash means the combination is absent from this sample. Select a filled cell to centre the comparison on it.</p>
+<div id="plot" role="region" tabindex="0" aria-label="Designs with shared beginnings or endings"></div>
+<h2>Records for the selected design</h2>
+<ul id="records"></ul>
+<p class="note">Object links open the published plates where available. Names, classifications and condition come from the digital catalogue. More than one record may describe one physical object.</p>
+<footer>Only distinct complete four-sign fields are included. Each code identifies a sign in catalogue order. The proposed division after two signs is an assumption for this comparison. Of the 378 designs, 32 participate in at least one of 24 squares. An exchange can reflect a naming convention, formula or writing practice. It cannot establish a translation. Data from the <a href="https://github.com/yajnadevam/lipi/blob/fc8813a52e183d19c441631dc26c33a4dccbea39/src/assets/data/inscriptions.csv">pinned transcription</a> and <a href="https://github.com/tejesh-raut/indus-valley-script/blob/8dc5837469bc6694c05f9b310eee90b08399df9e/data/texts.js">second export</a>. The comparison works offline. Source links require internet access.</footer>
+</main>
+<script>
+"use strict";
+const [edges,objects]=/*GRAPH*/;
+const byId=id=>document.getElementById(id);
+const node=(tag,txt)=>{const e=document.createElement(tag);e.textContent=txt;return e};
+const left=s=>s.slice(0,7),right=s=>s.slice(8),format=s=>left(s)+"  |  "+right(s);
+const designs=Object.keys(edges).sort(),pick=byId("pick");
+for(const d of designs)pick.add(new Option(format(d),d));
+const examples=document.querySelectorAll("nav button");
+const plural=(n,s)=>n+" "+s+(n===1?"":"s");
+function show(d){
+ if(!Object.hasOwn(edges,d))return;
+ const [ids,squares]=edges[d],a=left(d),b=right(d);
+ const rows=[a,...designs.filter(t=>t!==d&&right(t)===b).map(left)];
+ const cols=[b,...designs.filter(t=>t!==d&&left(t)===a).map(right)];
+ const possible=(rows.length-1)*(cols.length-1);
+ pick.value=d;
+ for(const e of examples)e.setAttribute("aria-pressed",String(d===e.dataset.id));
+ byId("current").textContent=format(d);
+ byId("count").textContent=plural(rows.length-1,"other beginning")+" and "+plural(cols.length-1,"other ending")+". "+
+   (possible?squares+" of "+possible+" possible exchanges occur.":"A complete square requires alternatives on both sides.");
+ let note="";
+ if(d==="740 690 060 550")note="The five Mohenjo-daro objects share one long design. Its halves recur separately, but their other partners never occur together here.";
+ else if(["390 003","390 016"].includes(a)&&["060 550","002 861"].includes(b))note="The four-way comparison involving H-1893 and Dholavira is provisional. The readings on those objects still need checking against photographs.";
+ else if(squares)note="Each square shows that two pairs can exchange partners in this sample. It does not tell us what the groups meant.";
+ byId("context").textContent=note;
+ const table=document.createElement("table"),top=table.createTHead().insertRow();
+ for(const title of ["Ending →",...cols]){const h=node("th",title);h.scope="col";top.append(h)}
+ const body=table.createTBody();
+ for (const x of rows){
+  const row=body.insertRow(),h=node("th",x);h.scope="row";row.append(h);
+  for (const y of cols){
+   const t=x+" "+y,cell=row.insertCell();
+   if(!edges[t]){cell.setAttribute("aria-label","Absent");continue}
+   const keys=edges[t][0],label=objects[keys[0]][0]+(keys.length>1?" +"+(keys.length-1):"");
+   const el=node(t===d?"span":"button",label);
+   el.title=keys.map(k=>objects[k][0]).join(", ");
+   el.setAttribute("aria-label",format(t)+", "+el.title);
+   if(t===d)el.className="active";
+   else{
+    if(x!==a&&y!==b)el.className="match";
+    el.onclick=()=>{show(t);byId("plot").focus({preventScroll:true})};
+   }
+   cell.append(el);
+  }
+ }
+ const plot=byId("plot");plot.replaceChildren(table);plot.scrollTo(0,0);
+ const records=byId("records");records.replaceChildren();
+ for(const id of ids){
+  const [name,site,type,condition,url]=objects[id],li=node("li",""),title=node(url?"a":"b",name);
+  if(url){title.href=url;title.target="_blank";title.rel="noopener noreferrer"}
+  li.append(title,"　"+site+" · "+type+" · "+condition+" · key "+id);records.append(li);
+ }
+}
+for(const e of examples)e.onclick=()=>show(e.dataset.id);
+pick.onchange=()=>show(pick.value);
+show("740 690 060 550");
+</script>
+</body>
+</html>
