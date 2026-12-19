@@ -53,6 +53,7 @@ The [baseline guide](docs/baseline.md) starts with one public transcription, 4,6
 | [100 · What does resemblance predict?](docs/studies/100-comparison/) | A single comparison of 637 signs with Linear B and Sumerian references recovered zero and two of eight stroke counts respectively. No translation passed this check. |
 | [101 · One inscription, three different companions](docs/studies/101-cross/) | A four-sign field accompanies two different stroke counts and a cross beside a roofed figure. Two editions of H-304 give different matches. |
 | [102 · What can the overlapping loops predict?](docs/studies/102-bangles/) | Two recurring arrangements suggest how to read an unclear sign on two tablets. A separate size test links field records to 19 marked bangles. |
+| [103 · The rhinoceros and the rods](docs/studies/103-rods/) | A bracketed group accompanies a rhinoceros on five tablets. Its use in longer lines and a disputed sixth example limit the reading. |
 
 ## Repository guide
 
@@ -61,6 +62,10 @@ The [baseline guide](docs/baseline.md) starts with one public transcription, 4,6
 - [docs/figures/](docs/figures/) contains schematic drawings. [docs/](docs/) also holds illustrated PDFs and two interactive viewers. The large source archives, historical working files and private copies of scans stay outside the repository.
 
 ## Current work on the tablets
+
+[Study 103](docs/studies/103-rods/) asks whether the group in brackets means **rhinoceros**. All five tablets with this group as their only recorded inscription carry the animal in the catalogue. Four come from Mohenjo-daro and one from Harappa. The same scene could have been copied. The group also occurs inside longer lines on three tablets with no confirmed rhinoceros. On a broken piece, M-2019, the excavation report identifies the animal but the editors disagree about the signs.
+
+![The group in front of a rhinoceros on M-447 occurs inside a longer line on M-2030.](docs/figures/rhino.svg)
 
 [Study 102](docs/studies/102-bangles/) compares two tablets with the same reverse. Two tall strokes before the loops on H-306 give way to three short strokes after them on H-924. Both arrangements also appear on seals at Lothal. **Two short cuts above one** is the candidate for an unresolved position on H-845 and H-1151. Neither surface has confirmed it.
 
@@ -76,6 +81,7 @@ Can the signs labelled 176 and 178 be distinguished on the original surfaces? [T
 
 ## Downloads
 
+- [The rhinoceros and the rods · Three-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/rods.pdf) · [Compare seven records · CSV](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/studies/103-rods/crosswalk.csv)
 - [Overlapping loops on tablets, seals and bangles · Illustrated PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/bangles.pdf)
 - [Three Harappa tablets and the disputed reading of H-304 · Three-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/cross.pdf)
 - [One shape comparison with Linear B and Sumerian · One-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/comparison.pdf) · [All 637 sign matches · CSV](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/studies/100-comparison/matches.csv)

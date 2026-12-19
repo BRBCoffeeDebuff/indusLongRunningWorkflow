@@ -1,0 +1,34 @@
+target,edges,ovals,require,options,field,keys
+2967,fixed,distinct,rod_face,0,,
+2967,fixed,distinct,other_face,0,,
+2967,fixed,distinct,both,0,,
+2967,fixed,pooled,rod_face,2,090 740 585 803 240,2974
+2967,fixed,pooled,rod_face,2,400 740 585 838 240,2394 3841
+2967,fixed,pooled,other_face,0,,
+2967,fixed,pooled,both,0,,
+2967,trim,distinct,rod_face,0,,
+2967,trim,distinct,other_face,1,455 066 942 090,4020
+2967,trim,distinct,both,0,,
+2967,trim,pooled,rod_face,3,090 740 585 803 240,2974
+2967,trim,pooled,rod_face,3,400 740 585 838 240,2394 3841
+2967,trim,pooled,rod_face,3,740 585 803 240,4020
+2967,trim,pooled,other_face,1,455 066 942 090,4020
+2967,trim,pooled,both,1,740 585 803 240,4020
+2968,fixed,distinct,rod_face,2,090 740 585 803 240,2974
+2968,fixed,distinct,rod_face,2,400 740 585 838 240,2394 3841
+2968,fixed,distinct,other_face,0,,
+2968,fixed,distinct,both,0,,
+2968,fixed,pooled,rod_face,2,090 740 585 803 240,2974
+2968,fixed,pooled,rod_face,2,400 740 585 838 240,2394 3841
+2968,fixed,pooled,other_face,0,,
+2968,fixed,pooled,both,0,,
+2968,trim,distinct,rod_face,3,090 740 585 803 240,2974
+2968,trim,distinct,rod_face,3,400 740 585 838 240,2394 3841
+2968,trim,distinct,rod_face,3,740 585 803 240,4020
+2968,trim,distinct,other_face,1,455 066 942 090,4020
+2968,trim,distinct,both,1,740 585 803 240,4020
+2968,trim,pooled,rod_face,3,090 740 585 803 240,2974
+2968,trim,pooled,rod_face,3,400 740 585 838 240,2394 3841
+2968,trim,pooled,rod_face,3,740 585 803 240,4020
+2968,trim,pooled,other_face,1,455 066 942 090,4020
+2968,trim,pooled,both,1,740 585 803 240,4020

@@ -35,6 +35,8 @@ I chose **013** for the unreadable final position in `400 740 840 000` on H-845 
 
 The direct comparison for H-1151 is Pu.32:534 against a labelled image or inventory record of Ab269. H-845 needs a sharper view of the area after the loops. Two short strokes without a third on a clearly preserved surface, a different sign or an intact blank end would count against the proposed reading. **No target has a confirmed restoration.** [H-844](https://archive.org/details/TheIndusScript.TextConcordanceAndTablesIravathanMahadevan/Corpus%20of%20Indus%20Seals%20and%20Inscriptions.%20Collections%20in%20Pakistan/page/n365/mode/1up) has a tentative two-stroke reading in the export. [Mahadevan 5470](https://archive.org/details/TheIndusScript.TextConcordanceAndTablesIravathanMahadevan/The%20Indus%20Script.%20Text%2C%20Concordance%20and%20Tables%20-Iravathan%20Mahadevan/page/n153/mode/1up) already showed the shorter ending for a different record, H-1313. Neither is a fresh success.
 
+**Literature update from [Study 103](../103-rods/).** [Asko Parpola (2020), text 5 and figure 1](https://helda.helsinki.fi/server/api/core/bitstreams/5994c972-f2c5-4520-954d-8a9b63d27b25/content#page=3), had already linked the rods M-2107 and M-2108 to H-1151 and H-875, allowing for the extra fish-like sign on the rods. He also discusses the shorter group on H-326, H-924 and H-925. The reading proposed here for H-1151 therefore has a published precedent. It remains unverified on the surface. H-845 is a separate test.
+
 ### How strong is the prediction without Harappa?
 
 | Context in catalogue order | Distinct complete designs with a following sign | With 013 next | With Harappa and all its matching designs removed |
