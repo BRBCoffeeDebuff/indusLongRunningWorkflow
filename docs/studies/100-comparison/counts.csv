@@ -1,0 +1,3 @@
+reference,pool,codes,numerical_guesses,hits,permutations,at_least_hits
+Linear B,256,031 032 033 034 035 036 037 039,- 1 - 800 - - - 90000,0,40320,40320
+Sumerian,77,031 032 033 034 035 036 037 039,1 1 4 4 - - - -,2,40320,2880

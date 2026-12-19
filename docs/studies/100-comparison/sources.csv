@@ -1,0 +1,5 @@
+file,url,sha256
+ogsl.asl,https://raw.githubusercontent.com/oracc/osl/9b5f358c29636a3c23c505e19a2f58dd2e9687ef/00lib/osl.asl,b1555336f2595afb04d5da21aa78ce1d1f07421f34105ddc68629635fa852c0a
+NotoSansLinearB-Regular.ttf,https://raw.githubusercontent.com/google/fonts/e72dd3b1f27abcd665e0efb466785005de08b1fb/ofl/notosanslinearb/NotoSansLinearB-Regular.ttf,c69e7a80ad643b7f05fea03bf4102a659489b045533f6ac5539c3600c98fdb06
+NotoSansCuneiform-Regular.ttf,https://raw.githubusercontent.com/google/fonts/ebd5583f75afa542f68e6a0fa682106cf5b89f65/ofl/notosanscuneiform/NotoSansCuneiform-Regular.ttf,b4e0a892514fcb1beb081c8b652fb36689f77105491d1796c2c3f5a59b4524d2
+indus.zip,https://codeload.github.com/tejesh-raut/indus-valley-script/zip/8dc5837469bc6694c05f9b310eee90b08399df9e,de396c3900790f3ff053641614bdf7c4418339f7c04a11517365000435ddf1b3

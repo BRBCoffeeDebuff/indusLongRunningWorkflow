@@ -16,4 +16,4 @@ The original [plan](plan.md), [H-763 prediction](prediction.md) and [subsequent 
 
 The account comparison uses the [CDLI Ur III transliterations](https://github.com/cdli-gh/mtaac_cdli_ur3_corpus/tree/8de9ca283f7bf9308928c4dd707b3a9b720e7491). The calculation converts one gur to 300 sila, one barig to 60 and one ban to 10. The parser selected accounts with explicit integral allocations and an identifiable total. That selection favours simpler records.
 
-The four files listed in the [recount instructions](../../methods.md) can be regenerated here. Other tables are exported results from the named studies. They accompany the report for inspection.
+[Reproduce the eight calculated tables](../../baseline.md) with the transcription for the first six and the CDLI archive for the last two. The interpretations in readings.csv are manual judgments.

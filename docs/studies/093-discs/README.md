@@ -1,4 +1,6 @@
-# Seven signs around a disc
+# Study 93 · Seven signs around a disc
+
+[Start here · Prior work, data and reproduction](../../baseline.md) · [Table guide](evidence.md) · [Project overview](../../../README.md)
 
 **Two round tablets from Harappa carry the same seven signs. Turn them over and a small difference appears.** The published drawing of [H-1922](https://www.harappa.com/sites/default/files/pdf/Kenoyer1997_Excavations%20at%20Harappa%201994-1995%20New%20Perspective.pdf#page=22) shows two tall strokes beside an open sign. The photographs of [H-248](https://ignca.gov.in/Asi_data/76884.pdf#page=253) show three.
 

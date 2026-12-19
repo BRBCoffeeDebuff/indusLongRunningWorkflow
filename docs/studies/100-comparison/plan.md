@@ -1,0 +1,7 @@
+# One visual transfer test
+
+Compare all 637 sign codes from the complete Indus lines. Fix the targets before viewing matches. Use H-1922 and H-248 for the seven-sign disc line and its short fields, H-962 and H-313 for the repeated three-sign line with two or four, H-959 and H-311 for its possible variant, and H-319 for the fish-like group. This is retrospective. These texts, their drawings and their archaeological settings are already known.
+
+Compare with the Linear B syllabary and ideograms plus Aegean numbers, and with standardized cuneiform shapes attached to attested Sumerian readings in the Ur III annotations plus unit numerals. Use ordinary unreflected catalogue orientation, proportional fit, centred ink, a lightly blurred grayscale shape and cosine similarity. No use of sound or gloss to choose the match. Preserve the runner-up. Report unassigned readings instead of inventing meanings. The two source inventories differ in coverage, period and style.
+
+Check the simple prediction that the nearest sign for a tall group with a visible number of strokes has that numerical value. Compare with a random reassignment of the target counts. A match can recover a visible quantity without establishing what it measures. For nonnumerical signs, report what literal transfer would produce for each line in catalogue order. Look for a shared specific interpretation with support from the independent context. Do not fill gaps with more attractive lower-ranked matches. Return to the Indus evidence after this test.

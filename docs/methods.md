@@ -20,7 +20,11 @@ Start with the plate and check any alternate view. Match its catalogue label to 
 
 The evidence graph keeps an object, a source observation and a proposed reading separate. A shared sequence links objects. A findspot records deposition. Neither link proves identical ownership or meaning. The [claims table](studies/093-discs/readings.csv) illustrates the separation. The cumulative SQLite graph lives in the research archive.
 
-## Reproduce the four tables for studies 93 and 94
+## Reproduce Study 93
+
+Use the [baseline and commands](baseline.md) for all six Indus tables and the two Sumerian accounting tables. The disc orders table also appears in the shorter check below.
+
+## Quick check of four tables across studies 93 and 94
 
 Use Python 3.10 or later with the standard library. From the repository root, download the [pinned source](https://github.com/yajnadevam/lipi/blob/fc8813a52e183d19c441631dc26c33a4dccbea39/src/assets/data/inscriptions.csv) once. The download stays in the ignored data directory. The script accepts an existing copy at any path.
 
@@ -43,7 +47,7 @@ Use rows marked complete with a plus at each boundary and hyphen-separated three
 
 For the restricted sample in study 94, remove H-248, H-1922, M-935 and M-1601 before counting designs. For comparisons within a site and object class, collapse identical lines **within each site and class**. A sequence on both a seal and pottery then contributes once to each class. This is why 11 designs with 320 yield 12 positions in the full site-and-class analysis. Classes use the part of the catalogue type before the first separator. Object metadata use the first source row for that key.
 
-The recount covers the four tables above. The [disc evidence guide](studies/093-discs/evidence.md) describes additional archival results, including the separate Sumerian comparison. A numerical replay cannot verify a photograph, a restoration or an excavator’s interpretation of a building.
+The recount covers the four tables above. The [disc evidence guide](studies/093-discs/evidence.md) describes the remaining reproducible tables, including the separate Sumerian comparison. A numerical replay cannot verify a photograph, a restoration or an excavator’s interpretation of a building.
 
 ## Reproduce the eleven tables for studies 95 and 96
 
@@ -125,6 +129,26 @@ python3 tools/plates.py data/plates
 ```
 
 [Plate analysis](../tools/plates.py) uses [manual windows](studies/099-size/windows.csv) with top-left origin and exclusive far edges. Resize luminance to 80 × 48 and subtract Gaussian smooths at 1.25 and 5 pixels. Compare a central ellipse of radius 0.80 of each half-axis, then repeat at 0.65. Sample every other pixel. For each face, test both orientations with shifts of 0 or ±4 pixels horizontally and 0 or ±2 vertically, angles 0 or ±5 degrees and scales 0.95, 1 or 1.05. Average the best Pearson correlations from aligning each view onto the other. The pair score averages the two best face scores. A and B identify the design and stroke faces here. The 13 selected views include repeat photographs and objects chosen for similarity. Use the ranks as descriptive evidence only.
+
+## Reproduce Study 100
+
+Start with [the transcription from the baseline](baseline.md). From the repository root, run these commands with Python 3.12. The first installs the versions used for the comparison in a virtual environment. The second downloads the [four pinned inputs](studies/100-comparison/sources.csv) into the specified folder and verifies three result files against the published Sumerian readings.
+
+```sh
+python3 -m venv data/env
+data/env/bin/python -m pip install numpy==2.3.5 scipy==1.17.0 Pillow==13.0.0
+OPENBLAS_NUM_THREADS=1 data/env/bin/python tools/visual_transfer.py data/inscriptions.csv data/comparison --fetch
+```
+
+The optional fourth check reconstructs the readings. Use the same [CDLI archive as Study 93](baseline.md#optional-independent-comparison-with-accounting-texts) and the Oracc file downloaded above.
+
+```sh
+python3 tools/sumerian.py data/comparison data/cdli.zip
+```
+
+[The source lookup](../tools/sumerian.py) uses main sign entries with one Unicode glyph and uniquely mapped simple lower-case readings, excluding ŋ to avoid an ambiguous conversion. Match an annotated noun, verb or adjective with identical spelling before the gloss. Require at least five instances per retained entry. The table records the first matching text ID in sorted file order. Restricted spellings and glosses favour common simple forms. The lookup retains ambiguous meanings and entries glossed as unknown.
+
+[The comparison](../tools/visual_transfer.py) reads ICIT S-code images and renders the reference characters at 192 pixels. Trim each ink box at intensity 128, fit its longer dimension to 56 pixels, preserve aspect ratio, centre it on 64 × 64 pixels, then smooth with a Gaussian of width σ = 1.6 pixels. Rank cosine similarity in the original orientation with Unicode order breaking ties. Keep the top two per reference and the gap. The frequency column counts sign tokens across complete fields, including repeated designs. FreeType or image library differences can affect the last decimals. Preserve leading zeroes when opening CSV codes in spreadsheets. Both scripts default to verification and accept `--write` to replace their own output tables.
 
 ## Adding a study
 

@@ -1,11 +1,72 @@
 # Reading the Indus inscriptions
 
-What can a short inscription tell us before we know the language? This project compares tablets, seals and impressions with excavation records and readable examples from other writing systems.
+**Can we recover the meaning of signs on actual Indus tablets, seals, impressions and pottery?** This project works toward translations that make a correct, specific prediction about another object. It focuses on the short inscriptions of the Harappan civilization in South Asia, especially the urban period around 2600–1900 BCE. The underlying language, the extent to which the signs record speech and the meanings of individual signs remain open questions.
 
-The catalogue records nearly identical signs on four tablets from one excavation square at Harappa. Two entries show a rare angular figure where the others have a rounded one. The comparison raises a question about the sign list itself. How often do different drawings of one sign get counted as different signs?
+[Research baseline](docs/baseline.md) · [Earlier work](docs/history.md) · [Findings](docs/progress.md) · [Methods and code](docs/methods.md) · [Download the repository](https://github.com/BRBCoffeeDebuff/indusLongRunningWorkflow/archive/refs/heads/main.zip)
+
+## What can we read today?
+
+**We can identify some recurring groups, constrain their order and sometimes predict a damaged sign. No Indus word or sound value has been securely established here.** Consider two small faience discs from Harappa.
+
+![Two Harappa discs share the same seven signs. H-1922 has two upright marks on the other face and H-248 has three.](docs/figures/discs.svg)
+
+[The excavators had already compared the discs](https://www.harappa.com/sites/default/files/pdf/Kenoyer1997_Excavations%20at%20Harappa%201994-1995%20New%20Perspective.pdf#page=31). Our [order test](docs/studies/093-discs/) found that only one of 14 ways around the circle keeps both overlapping fragments continuous in catalogue order. The other faces differ by a stroke. **“Same designation, two” and “same designation, three”** are useful working descriptions. A grade, a quantity and a series number would all fit. We still need evidence of what varies with those marks.
+
+Three-digit numbers in the drawings identify shapes in the digital catalogue. A recurring shape can have several uses. A group of shapes can contain more than one word.
+
+## What might the signs convey?
+
+| Hypothesis | Evidence that would help distinguish it |
+|---|---|
+| Written speech, including names, titles or phonetic spellings | A proposed reading predicts new spellings or grammatical alternations across sites, with independent support for its sound values. |
+| Identity, origin, ownership or authority | A group follows an independently identified issuer or workshop across goods, materials and destinations. |
+| Goods, quantities, units, work or entitlements | Marks predict measured contents, weights, or a recoverable calculation on objects set aside from the analysis. |
+| Ritual or social categories | A group follows a repeated, securely identified practice after matching object type, period and location. |
+| A mixed system, possibly readable across languages | Different parts behave differently. For example, a stable emblem might combine with a changing numerical field and a locally variable name. |
+
+## How the evidence fits together
+
+1. **Start with the find.** Link catalogue entries to photographs, drawings and excavation registers. Track site, date, stratigraphy, building, nearby objects, material and technique. Separate the place of recovery from the place of use. A warehouse, affluent household, royal estate or ruling group needs independent archaeological support. One disc came from fill or surface debris.
+2. **Compare like with like.** Keep each face attached to its object. Search for repeated groups, substitutions, mirror images and the same design on different media. Count copies separately from independent designs. Inspect the [linked design comparisons](docs/studies/096-two-parts/) or [object and source links](docs/studies/099-size/links.csv).
+3. **Make a prediction that could fail.** Hide a sign, hold out a site or remove exact copies. Check whether a simple frequency guess works just as well. Keep wrong predictions and disputed source readings visible.
+4. **Test meaning independently.** Readable administrative records can show what evidence for a unit or ration would look like. A resemblance to a foreign sign is a lead. To adopt a translation we want a specific referent or sound, an independent check, success on new evidence and an advantage over plausible alternatives.
+
+### Research context
+
+[Rao and colleagues](https://pubmed.ncbi.nlm.nih.gov/19666571/) studied how sequences constrain a missing sign. Their [entropy analysis](https://pubmed.ncbi.nlm.nih.gov/19389998/) and [Sproat’s comparison with nonlinguistic systems](https://doi.org/10.1353/lan.2014.0031) illustrate the debate over what those constraints imply about speech. [Mukhopadhyay](https://www.nature.com/articles/s41599-019-0274-1) develops a semantic interpretation from structure and context. Our studies separate tests of order, function and meaning so a success on one question can be evaluated on its own.
+
+## Where to start and why the numbering begins at 93
+
+The numbers follow the original research sequence. Studies 1–92 developed the corpus, competing hypotheses and controls. [The historical index](docs/history.md) and [review](docs/progress.md) summarize that work. **Study 93 is the first full report published here.** It can be reproduced independently of the earlier notebooks and cumulative database.
+
+The [baseline guide](docs/baseline.md) starts with one public transcription, 4,694 catalogue keys, 5,679 recorded fields and 2,157 distinct complete designs. It explains which records were excluded, how to check the four central objects and how to regenerate all eight calculated tables, including two from a separate Sumerian corpus.
+
+| Study | Main result or constraint |
+|---|---|
+| [93 · Seven signs around a disc](docs/studies/093-discs/) | The predicted round fragment was rectangular. Its straight inscription helped locate a break in the circle. |
+| [94 · Do two signs form a unit?](docs/studies/094-sign-pair/) | The pair 920 320 has stronger support than an invariant three-sign group. |
+| [95 · What changes on the other face?](docs/studies/095-boundaries/) | Physical faces help separate repeating groups from changing marks. |
+| [96 · Where do four signs divide?](docs/studies/096-two-parts/) | A graph of 378 designs tests competing divisions using groups that exchange partners. |
+| [97 · Four photographed seals](docs/studies/097-exchanges/) | Only five of 24 sets discriminate the middle division from both alternatives. |
+| [98 · A chipped tablet at Harappa](docs/studies/098-harappa/) | Of 47 correct restorations in a test, 43 had an exact earlier copy. The two-stroke proposal for H-2098 remains unverified. |
+| [99 · Four tablets from one square](docs/studies/099-size/) | A probable duplicate carries two sign codes. A simple relationship between mark count and object size breaks down. [Photo references](docs/studies/099-size/photographs.md) narrow the search for the other views. |
+| [100 · What does resemblance predict?](docs/studies/100-comparison/) | A single comparison of 637 signs with Linear B and Sumerian references recovered zero and two of eight stroke counts respectively. No translation passed this check. |
+
+## Repository guide
+
+- [docs/studies/](docs/studies/) contains the individual reports, plans, sources, proposed readings and results in CSV files. Start with the README inside each study.
+- [docs/methods.md](docs/methods.md) explains the identifiers, source versions, filters and reproduction commands. [tools/](tools/) contains the Python scripts. Most calculation checks use the standard library. Image comparisons need the additional packages listed in the methods.
+- [docs/figures/](docs/figures/) contains schematic drawings. [docs/](docs/) also holds illustrated PDFs and two interactive viewers. The large source archives, historical working files and private copies of scans stay outside the repository.
+
+## Current work on the tablets
+
+![Four tablets in Harappa square M 10/20 with the same count and different recorded outlines on a single figure.](docs/figures/mound-f.svg)
+
+Can the signs labelled 176 and 178 be distinguished on the original surfaces? [Three catalogue entries lead to the same two historical negatives](docs/studies/099-size/photographs.md). A second open question is whether the chipped edge of [H-2098, field H96-2792](docs/studies/098-harappa/) preserves the predicted two strokes. Both checks can change how many independent examples support a proposed reading.
 
 ## Downloads
 
+- [One shape comparison with Linear B and Sumerian · One-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/comparison.pdf) · [All 637 sign matches · CSV](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/studies/100-comparison/matches.csv)
 - [Four tablets from one square · Two-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/mound-f.pdf)
 - [Compare original photographs · ZIP](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/plate-viewer.zip) — Extract the HTML, open it and select **Load archive photographs**. The diagram works offline. The photographs require Internet Archive access. [Offline option](docs/methods.md#compare-the-photographs)
 - [A chipped tablet at Harappa · Two-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/harappa.pdf)
@@ -14,51 +75,3 @@ The catalogue records nearly identical signs on four tablets from one excavation
 - [Progress review · PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/progress.pdf)
 - [Interactive viewer · ZIP](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/indus-comparison.zip) — Extract the ZIP and open `compare.html` in a browser. Select **Shared ending** to see a four-way comparison.
 - [All documentation, figures, tables and code · ZIP](https://github.com/BRBCoffeeDebuff/indusLongRunningWorkflow/archive/refs/heads/main.zip) — Start with `README.md`. The viewer is in `docs/compare.html` and works offline.
-
-## The object comparisons
-
-[Study 99](docs/studies/099-size/) links a probable duplicate to two illustrations of field 2355. Both views of the same find can carry different digital sign codes. The field numbers below identify the four finds listed in the excavation report.
-
-![Harappa tablets from square M 10/20 carry the same three strokes opposite two closely related designs.](docs/figures/mound-f.svg)
-
-[Study 98](docs/studies/098-harappa/) tests how often we can recover a hidden sign from earlier records. Of 47 successful predictions, 43 had an exact earlier copy of the whole line. The brown box marks the proposed restoration on H-2098. A photograph of the damaged edge remains the key check.
-
-![Two intact examples and the two short strokes provisionally restored on H-2098](docs/figures/chip.svg)
-
-[Study 97](docs/studies/097-exchanges/) identifies four seals on which two beginnings each combine with two endings. Among 24 such sets in the full sample, just five distinguish the middle division from both alternatives. To check this example, select **Four photographed seals** in the viewer.
-
-![Four combinations illustrated on M-1697, H-54, M-1148 and M-1687](docs/figures/exchanges.svg)
-
-The five tablets from Mohenjo-daro give a different kind of evidence. Their four signs recur together on one face, while the other face varies.
-
-![The short faces of M-2040 and M-2041 differ. The long face repeats with a proposed division after the second sign.](docs/figures/tablets.svg)
-
-Some Harappa tablets repeat the same inscription while the number of marks on another face changes. A label with a variable quantity or grade is plausible. The evidence has yet to establish what the marks count or how a speaker would pronounce the signs.
-
-![The same seven signs appear on two Harappa discs. H-1922 has two upright marks on the other face and H-248 has three.](docs/figures/discs.svg)
-
-[H-1922 in the excavation report](https://www.harappa.com/sites/default/files/pdf/Kenoyer1997_Excavations%20at%20Harappa%201994-1995%20New%20Perspective.pdf#page=22) · [H-248 in the photographic corpus](https://ignca.gov.in/Asi_data/76884.pdf#page=253)
-
-## Explore the research
-
-| Start here | What you can check |
-|---|---|
-| [Progress review](docs/progress.md) · [Four-page PDF](docs/progress.pdf) | What the earlier studies added, what failed, and where the evidence runs out |
-| [Study 93 · Seven signs around a disc](docs/studies/093-discs/) | How two broken rectangular tablets help locate the start of a circular inscription |
-| [Study 94 · Do two signs form a unit?](docs/studies/094-sign-pair/) | How often the same pair recurs after matching site, object class, position and line length |
-| [Study 95 · What changes on the other face?](docs/studies/095-boundaries/) | Which differences in stroke count and order survive a return to the plates |
-| [Study 96 · Where do the four signs divide?](docs/studies/096-two-parts/) | A comparison of three divisions, a disputed cylinder and a graph of 378 designs |
-| [Study 97 · Four photographed seals](docs/studies/097-exchanges/) | Which four-way comparisons can distinguish one cut from another |
-| [Study 98 · A chipped tablet at Harappa](docs/studies/098-harappa/) | How well surviving signs and marks on another face predict a missing sign |
-| [Study 99 · Four tablets from one square](docs/studies/099-size/) | A possible graphic variant, two illustrations of one find and a test of stroke counts against measured size |
-| [Methods and sources](docs/methods.md) | Sign conventions, archaeological context, source versions and how to reproduce 39 tables |
-
-The diagrams are schematic drawings of sign forms in catalogue order. Three-digit numbers identify shapes. A group can recur without being a single word.
-
-## Open questions
-
-What survives at the edge of H-2098, field H96-2792? The catalogue refers to figure 19.11. An image of that surface would directly test [the proposed two strokes](docs/studies/098-harappa/).
-
-Can we verify H-1893 and the Dholavira readings from photographs? They complete [a set of four combinations](docs/studies/096-two-parts/#can-the-two-halves-change-partners) in which two recurring beginnings each occur with two different endings. The [omission test](docs/studies/097-exchanges/exclusions.csv) shows that losing either design would remove this four-way match. The original division on the five tablets still has other support.
-
-The repository includes a review of studies 7–93 and individual records for studies 93–99. The historical working archive, raw downloads and cumulative database remain separate.

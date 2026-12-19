@@ -1,6 +1,6 @@
 # Study 99 · Four tablets from one excavation square
 
-[Two-page note](../../mound-f.pdf) · [Compare the photographs](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/plate-viewer.zip) · [Object links](links.csv) · [Sources](sources.csv) · [Test plan](plan.md)
+[Two-page note](../../mound-f.pdf) · [Compare the photographs](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/plate-viewer.zip) · [Photograph references](photographs.md) · [Object links](links.csv) · [Sources](sources.csv) · [Test plan](plan.md)
 
 **The rare angular figure, sign 178, may be a local way of drawing the much more common 176.** The only two examples of 178 in the digital transcription occur on tablets from the same square at Harappa. Two nearby tablets with 176 have the same surrounding signs and the same three tall strokes on the opposite face. One find also seems to have been entered twice, once under each sign.
 
@@ -23,6 +23,8 @@ The drawings follow catalogue order. Compare the [rounded form](https://raw.gith
 All five records carry `700 033` on the other face. Mahadevan draws the same sequence for 4405 and 5421–5423. His [field index](https://archive.org/details/TheIndusScript.TextConcordanceAndTablesIravathanMahadevan/The%20Indus%20Script.%20Text%2C%20Concordance%20and%20Tables%20-Iravathan%20Mahadevan/page/n832/mode/1up) connects the latter three entries to the find numbers. I have checked the published photographs of H-959 and H-311. The narrower distinction between the two forms on H-1303 and H-1302 still rests on the transcription. Mahadevan's normalized drawings cannot resolve that detail.
 
 Across the [entire working export](signs.csv), 176 appears in 217 fields and 85 distinct complete designs. Both occurrences of 178 are in `400 740 178`. That distribution cannot separate a graphic variant from a genuinely different sign confined to one formula. Common training, copying or a deliberate distinction within one batch could explain it. The [linked observations](links.csv) therefore retain both codes.
+
+**Photograph follow-up.** Mahadevan's entries 5421–5423 all cite the same [two ASI Punjab negatives](photographs.md). They give us a way to look for the missing views of 2357 and 2366 using 2356 as a reference. The original photographs still need checking.
 
 ## Does 2355 identify one tablet or two?
 
