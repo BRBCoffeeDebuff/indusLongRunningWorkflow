@@ -1,6 +1,6 @@
 # Indus knowledge graph
 
-[Download the offline viewer · ZIP](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/graph/explore.zip) · [Download SQLite · gzip](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/graph/indus.sqlite.gz) · [Project overview](../README.md)
+[Download the offline viewer · ZIP](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/graph/explore.zip) · [Download SQLite · gzip](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/graph/indus.sqlite.gz) · [PostgreSQL and Neon](postgres.md) · [Project overview](../README.md)
 
 **Extract the ZIP and open `Indus graph.html` in a browser.** Search and exploration work offline. Links to reports, tables and external sources need internet access. The file `viewer.html` in this folder is the build template.
 
