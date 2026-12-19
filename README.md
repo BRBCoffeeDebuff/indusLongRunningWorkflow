@@ -4,7 +4,14 @@ What can a short inscription tell us before we know the language? This project c
 
 Five objects from Mohenjo-daro carry the same four signs on one face. The other face varies. Of three ways to divide the four signs, only a split into two pairs has support on both sides in other inscriptions.
 
-[Read the illustrated field notes](docs/field-notes-95-96.pdf) · [Explore 378 four-sign designs](docs/compare.html) (download and open locally)
+## Downloads
+
+- [Illustrated field notes · PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/field-notes-95-96.pdf)
+- [Progress review · PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/progress.pdf)
+- [Interactive viewer · ZIP](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/indus-comparison.zip) — Extract the ZIP and open `compare.html` in a browser. Select **Shared ending** to see a four-way comparison.
+- [All documentation, figures, tables and code · ZIP](https://github.com/BRBCoffeeDebuff/indusLongRunningWorkflow/archive/refs/heads/main.zip) — Start with `README.md`. The viewer is in `docs/compare.html` and works offline.
+
+## The object comparison
 
 ![The short faces of M-2040 and M-2041 differ. The long face repeats with a proposed division after the second sign.](docs/figures/tablets.svg)
 

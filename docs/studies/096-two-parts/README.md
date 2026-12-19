@@ -31,7 +31,7 @@ I also repeated the middle-cut test for every complete four-sign design, removin
 
 ## Can the two halves change partners?
 
-[Download the interactive comparison](../../compare.html) and open it locally in a browser. Choose **Five tablets** for the unsuccessful test and **Shared ending** to see the one complete square for that ending.
+[Download the interactive comparison](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/indus-comparison.zip), extract the ZIP and open `compare.html` in a browser. Choose **Five tablets** for the unsuccessful test and **Shared ending** to see the one complete square for that ending.
 
 I made a [graph of the 378 designs](exchanges.csv). Each row links a two-sign beginning to a two-sign ending. If A and B go together, and each has another partner, do those other partners ever go together too? This requires four designs forming a square.
 
@@ -44,7 +44,7 @@ Their ending does participate in one square elsewhere. Each cell gives an exampl
 | 390 003 | H-1893, field 2 | [M-1697, no. 80](https://archive.org/details/in.ernet.dli.2015.57013/page/n181/mode/1up) and [K-82](https://ignca.gov.in/Asi_data/76884.pdf#page=351) |
 | 390 016 | [M-158](https://ignca.gov.in/Asi_data/76884.pdf#page=84) | Dholavira keys 136 and 4260 |
 
-This gives a second reason to investigate the ending as a unit. It also connects a tablet from Harappa with seals and a tag from other sites. The first field of H-1893 contains an unresolved sign. Its second field is marked complete. I have yet to verify H-1893 and the Dholavira readings against photographs. The second export supplies distinct identifiers, ASI 95 for key 136 and ASI 10342 for 4260. Its excavation field is 377 for the first and empty for the second. It places the second in Middle Town, block 46 × 43, period 6 and cites Bisht (2015), p. 269. For H-1893 it gives H2000-4378 and Meadow, Kenoyer and Wright (2001), fig. 36.01. Those are leads for verification. I count the two Dholavira records as one design. A corrected reading in either of those cells could undo this result. The comparison is exploratory.
+This gives a second reason to investigate the ending as a unit. It also connects a tablet from Harappa with seals and a tag from other sites. The first field of H-1893 contains an unresolved sign. Its second field is marked complete. I have yet to verify H-1893 and the Dholavira readings against photographs. The second export gives ASI 95 for key 136 and ASI 10342 for key 4260. Six different entries, keys 134–139, share the ASI 95 prefix. It cannot serve as a unique identifier. Its excavation field is 377 for the first and empty for the second. It places the second in Middle Town, block 46 × 43, period 6 and cites Bisht (2015), p. 269. For H-1893 it gives H2000-4378 and Meadow, Kenoyer and Wright (2001), fig. 36.01. Those are leads for verification. I count the two Dholavira records as one design. A corrected reading in either of those cells could undo this result. The comparison is exploratory.
 
 ## An apparent standalone example turns out to be one disputed object
 

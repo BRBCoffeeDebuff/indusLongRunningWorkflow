@@ -1,7 +1,9 @@
 """Produce an offline browser for study 96 from the checked four-sign graph."""
 import argparse
 import csv
+import io
 import json
+from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 from pathlib import Path
 
 from boundaries import DEST, read
@@ -26,7 +28,7 @@ def build(folder):
             title = row["cisi"].strip()
             if not title or title == "-":
                 title = "Key " + key
-                if key in ("136", "4260"):
+                if key == "4260":
                     title = cat[int(key)]["id_no"]
             url = links.get(title, "")
             if not url.startswith("https://"):
@@ -44,8 +46,18 @@ if __name__ == "__main__":
     args = parser.parse_args()
     path = DEST[1].parents[1] / "compare.html"
     result = build(args.data)
+    archive = path.with_name("indus-comparison.zip")
     if args.write:
         path.write_text(result, encoding="utf-8")
-    elif path.read_text(encoding="utf-8") != result:
+        info = ZipInfo("compare.html", date_time=(2026, 1, 1, 0, 0, 0))
+        info.external_attr = 0o100644 << 16
+        buf = io.BytesIO()
+        with ZipFile(buf, "w") as z:
+            z.writestr(info, result.encode(), compress_type=ZIP_DEFLATED)
+        archive.write_bytes(buf.getvalue())
+    if path.read_text(encoding="utf-8") != result:
         raise ValueError(f"Mismatch in {path}")
-    print("Wrote" if args.write else "Verified", path.name)
+    with ZipFile(archive) as z:
+        if z.namelist() != ["compare.html"] or z.read("compare.html") != result.encode():
+            raise ValueError(f"Mismatch in {archive}")
+    print("Wrote" if args.write else "Verified", path.name, "and", archive.name)

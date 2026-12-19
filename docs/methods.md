@@ -71,14 +71,14 @@ python3 tools/boundaries.py data
 
 ### View and verify the graph
 
-Download [compare.html](compare.html) and open it locally with JavaScript enabled. It contains all the data for the comparison. Only links to external sources require a network connection. In a cell, +4 means four further catalogue records carry the displayed design. Select the cell to see the full list.
+Download the [viewer ZIP](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/indus-comparison.zip), extract [compare.html](compare.html) and open it locally with JavaScript enabled. It contains all the data for the comparison. Only links to external sources require a network connection. In a cell, +4 means four further catalogue records carry the displayed design. Select the cell to see the full list.
 
 ```sh
 python3 tools/check_graph.py data/inscriptions.csv
 python3 tools/explore.py data
 ```
 
-[The independent check](../tools/check_graph.py) recomputes the exchanges by joining the four-sign data four times in SQLite. [The viewer generator](../tools/explore.py) validates the HTML against the graph and the two pinned inputs. Add `--write` to rebuild the viewer.
+[The independent check](../tools/check_graph.py) recomputes the exchanges by joining the four-sign data four times in SQLite. [The viewer generator](../tools/explore.py) validates the HTML against the graph and the two pinned inputs. Add `--write` to rebuild both the viewer and its standalone ZIP.
 
 The optional [archive script](../tools/append_graph.py) requires the separate study 93 database. Run `python3 tools/append_graph.py data phase93.sqlite.gz phase96.sqlite.gz` with Python 3.11 or later and SQLite serialization support. It adds study results, observation links, and the 378 designs to a new copy. Transcription records have their own nodes. Links to older catalogue records require matching keys, site and label. Both readings of Harappa 11794 point to a shared excavation identifier. The archive is separate from the public-facing documentation.
 
