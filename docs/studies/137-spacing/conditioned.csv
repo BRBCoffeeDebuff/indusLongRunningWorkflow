@@ -1,0 +1,6 @@
+sample,end_pair_n,end_pair_hits,end_stack_n,end_stack_hits,internal_pair_n,internal_pair_hits,internal_stack_n,internal_stack_hits,fraction,frequency
+390-only,4,4,1,0,2,1,3,0,2/25,0.08
+all-media,8,7,1,0,5,1,8,0,10/117,0.08547
+all-seals,6,5,1,0,2,1,5,0,4/49,0.08163
+no-951,5,4,1,0,2,1,5,0,2/21,0.09524
+no-951-390-only,3,3,1,0,2,1,3,0,1/10,0.1

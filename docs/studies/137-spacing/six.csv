@@ -1,0 +1,31 @@
+sample,group,next_position,positions,hits,followers
+all-seals,fork-row-pair,either,8,6,031 817 820 861 861 933 820 817
+all-seals,fork-row-pair,end,6,5,817 820 861 933 820 817
+all-seals,fork-row-pair,internal,2,1,031 861
+all-seals,fork-stack,either,6,0,002 002 060 853 002 001
+all-seals,fork-stack,end,1,0,853
+all-seals,fork-stack,internal,5,0,002 002 060 002 001
+no-951,fork-row-pair,either,7,5,031 820 861 861 933 820 817
+no-951,fork-row-pair,end,5,4,820 861 933 820 817
+no-951,fork-row-pair,internal,2,1,031 861
+no-951,fork-stack,either,6,0,002 002 060 853 002 001
+no-951,fork-stack,end,1,0,853
+no-951,fork-stack,internal,5,0,002 002 060 002 001
+390-only,fork-row-pair,either,6,5,031 817 820 861 861 817
+390-only,fork-row-pair,end,4,4,817 820 861 817
+390-only,fork-row-pair,internal,2,1,031 861
+390-only,fork-stack,either,4,0,002 002 060 853
+390-only,fork-stack,end,1,0,853
+390-only,fork-stack,internal,3,0,002 002 060
+no-951-390-only,fork-row-pair,either,5,4,031 820 861 861 817
+no-951-390-only,fork-row-pair,end,3,3,820 861 817
+no-951-390-only,fork-row-pair,internal,2,1,031 861
+no-951-390-only,fork-stack,either,4,0,002 002 060 853
+no-951-390-only,fork-stack,end,1,0,853
+no-951-390-only,fork-stack,internal,3,0,002 002 060
+all-media,fork-row-pair,either,13,8,031 390 705 817 820 861 861 861 933 365 820 861 817
+all-media,fork-row-pair,end,8,7,817 820 861 861 933 820 861 817
+all-media,fork-row-pair,internal,5,1,031 390 705 861 365
+all-media,fork-stack,either,9,0,002 002 002 013 060 853 002 001 013
+all-media,fork-stack,end,1,0,853
+all-media,fork-stack,internal,8,0,002 002 002 013 060 002 001 013
