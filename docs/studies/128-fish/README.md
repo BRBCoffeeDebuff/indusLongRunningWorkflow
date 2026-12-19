@@ -30,6 +30,8 @@ The [two goblets with angular marks](../122-landscape/) came from group 8892 on 
 
 Another example is [the two-sided tablet H95-2672](https://www.harappa.com/sites/default/files/pdf/Kenoyer1997_Excavations%20at%20Harappa%201994-1995%20New%20Perspective.pdf#page=22), unit 6562-01, Trench 11 surface debris. H-1846 appears at 686 in the long export and at 1713 in the short one. At 686 the short export gives the same vessel and four strokes but accession H95-2596b. Those marks alone cannot join the records. See the [figure lookup](goblets.csv) and [audit of selected keys and all name conflicts](audit.csv).
 
+[Study 129](../129-icons/#an-external-check-that-could-not-be-scored) checks a candidate omitted from the long digital transcription. It also repeats the count test with alternate treatment of standalone fish pictures.
+
 ## Does the whole stamp recur?
 
 [All 49 occurrences](six.csv) of the two rows of three (016), including damaged lines, give **15** with the plain fish immediately before and **one** with it immediately after. The latter is H-1734. Its unusual order makes an independent photograph especially valuable.

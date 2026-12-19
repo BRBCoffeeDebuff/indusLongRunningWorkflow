@@ -79,6 +79,7 @@ The [baseline guide](docs/baseline.md) starts with one public transcription, 4,6
 | [126 · Two goblets and four seals](docs/studies/126-enclosure/) | Compare two designs found together at Harappa with a pair of seals from one enclosure at Mohenjo-daro. Check the well and the tablet in the next court. |
 | [127 · Four strokes beside a tree](docs/studies/127-leaf/) | Test “four pots” against seal inscriptions, two faces of a Harappa tablet and an ivory rod. Can a leaf-shaped sign predict a tree? |
 | [128 · Six marks on a goblet](docs/studies/128-fish/) | Compare a stamp on Mound E with fish signs on tablets. When can we predict the number of strokes on the other face? |
+| [129 · Three tablets from one room](docs/studies/129-icons/) | Two surviving endings on J250 point to H-300. Does a shared line name a fish when we control for inscription length? |
 
 ## Repository guide
 
@@ -87,6 +88,8 @@ The [baseline guide](docs/baseline.md) starts with one public transcription, 4,6
 - [docs/figures/](docs/figures/) contains schematic drawings. [docs/](docs/) also holds illustrated PDFs and two interactive viewers. The large source archives, historical working files and private copies of scans stay outside the repository.
 
 ## Current work on tablets, seals and pottery
+
+**[Study 129](docs/studies/129-icons/) connects three tablets to one excavated room.** A [fish picture and a fish-shaped tablet](docs/figures/icons-room.svg) were found at depths an inch apart. A rectangular fragment shares signs with the fish-shaped object, but [a rectangle from another mound](docs/figures/icons-match.svg) matches both faces. Matching inscription lengths weakens the proposed reading “fish.”
 
 **[Study 128](docs/studies/128-fish/) follows a possible fish sign from a goblet to two-sided tablets.** [Six strokes or two by a fish](docs/figures/fish-pairs.svg) can accompany three marks by a vessel on the other field. Seven records meet the original conditions and all have three. Three distinct designs survive checks for damage and copies. Admitting the reverse order adds a worn tablet with four. This gives us a prediction to test on a new tablet.
 
@@ -188,6 +191,7 @@ Can the signs labelled 176 and 178 be distinguished on the original surfaces? [T
 
 ## Downloads
 
+- [Three tablets from one room · Four-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/icons.pdf) · [Twelve catalogue comparisons · CSV](docs/studies/129-icons/links.csv)
 - [Six marks on a goblet · Four-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/fish.pdf) · [Tablet fields · CSV](docs/studies/128-fish/fish.csv)
 - [Four strokes beside a tree · Four-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/leaf.pdf) · [Object register · CSV](docs/studies/127-leaf/objects.csv)
 - [Two goblets and four seals · Four-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/enclosure.pdf) · [Seal register · CSV](docs/studies/126-enclosure/seals.csv)

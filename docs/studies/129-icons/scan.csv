@@ -1,0 +1,5 @@
+sample,length_matched,designs,max_frequency,shared,hits,allocations
+all_complete,0,311,3,690 368 817 | 700 033,18642499,8149968450
+all_complete,1,311,3,690 368 817 | 700 033,2907,8721
+fair_plus,0,238,2,690 368 817,43512,48084386
+fair_plus,1,238,2,690 368 817,153,306
