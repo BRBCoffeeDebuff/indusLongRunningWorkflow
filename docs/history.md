@@ -46,8 +46,8 @@ This index preserves the original chronology. The first six phases developed the
 38. Is the two-stroke sign a relationship marker?
 39. Could a pot and a seal carry the same identifier?
 40. Which signs share a tablet face?
-41. A possible restoration for Harappa tablet H-1816
-42. Can the missing sign be trusted?
+41. A possible restoration for Harappa tablet H-1816. [Revisited in Study 139](studies/139-street/)
+42. Can the missing sign be trusted? [Revisited in Study 139](studies/139-street/)
 43. Do the short U-and-stroke faces give a total?
 44. A repeated group on H-1906
 45. Where does 740 belong?
@@ -79,8 +79,8 @@ This index preserves the original chronology. The first six phases developed the
 65. Two fixed rows and a changing count
 66. What sits beside the striped triangle? [Correction to the findspot of H-174](studies/105-provenance/)
 67. A missing sign on a Harappa tablet
-68. Can the signs predict the picture?
-69. The archer and the two fish
+68. Can the signs predict the picture? [Revisited in Study 139](studies/139-street/)
+69. The archer and the two fish. [Revisited in Study 139](studies/139-street/)
 70. Where the signs divide
 71. Reading the stamp
 72. The paired ovals

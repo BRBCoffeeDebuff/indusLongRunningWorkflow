@@ -1,5 +1,7 @@
 # Test choices and one outstanding prediction
 
+**Earlier work on H-1959.** Studies 68 and 69 already proposed a crocodilian from the full five signs and checked the size of H-1961. The comparison of different endings here revisits that prediction. [Study 139](../139-street/) confirms the material and context correction for H-172 and [preserves both scoring rules](../139-street/plan.md). The photograph of H-1959 remains unverified.
+
 This is an exploratory audit. The goblet hypothesis failed its first requirement, a reliable link between the illustration and the recovered vessels. [Study 137](../137-spacing/) and its PDF now carry the correction.
 
 1. **Link before reading.** Start with Vats’s trough and look for the excavation number in the early season report, the photo register and Mahadevan’s list. Treat the repeated group of jars as corroboration of the context. Separate object, parent lot, catalogue number, photograph and drawing. Never require a transcription to match in order to join a photograph to a field number.

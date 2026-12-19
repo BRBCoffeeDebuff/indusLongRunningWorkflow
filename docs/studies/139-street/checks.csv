@@ -1,0 +1,383 @@
+sample,mode,withheld,actual,donors,candidates,result
+lines,tail,033 711 335 575 413,711,3,711 740,skip
+lines,context,033 711 335 575 413,711,2,711,hit
+lines,tail,090 740 176 741 347,740,0,,skip
+lines,context,090 740 176 741 347,740,0,,skip
+lines,tail,090 740 255 705 060 550,255,0,,skip
+lines,context,090 740 255 705 060 550,255,0,,skip
+lines,tail,151 390 590 741 330 368,590,0,,skip
+lines,context,151 390 590 741 330 368,590,0,,skip
+lines,tail,154 806 470 002 861,806,0,,skip
+lines,context,154 806 470 002 861,806,0,,skip
+lines,tail,167 705 368 005 741 060 920,005,0,,skip
+lines,context,167 705 368 005 741 060 920,005,0,,skip
+lines,tail,317 740 335 740 176 002 920 491,176,0,,skip
+lines,context,317 740 335 740 176 002 920 491,176,0,,skip
+lines,tail,382 760 382 002 820,760,0,,skip
+lines,context,382 760 382 002 820,760,0,,skip
+lines,tail,390 004 455 371 741 590,455,0,,skip
+lines,context,390 004 455 371 741 590,455,0,,skip
+lines,tail,400 090 740 100 415,090,0,,skip
+lines,context,400 090 740 100 415,090,0,,skip
+lines,tail,400 090 740 400 090,090,0,,skip
+lines,context,400 090 740 400 090,090,0,,skip
+lines,tail,400 202 892 220 920,202,0,,skip
+lines,context,400 202 892 220 920,202,0,,skip
+lines,tail,400 297 352 892 590 740 176,892,0,,skip
+lines,context,400 297 352 892 590 740 176,892,0,,skip
+lines,tail,400 525 550 033 705 220,550,0,,skip
+lines,context,400 525 550 033 705 220,550,0,,skip
+lines,tail,400 525 550 033 705 240,550,0,,skip
+lines,context,400 525 550 033 705 240,550,0,,skip
+lines,tail,400 740 100 031 705,740,0,,skip
+lines,context,400 740 100 031 705,740,0,,skip
+lines,tail,400 740 100 176 175,740,0,,skip
+lines,context,400 740 100 176 175,740,0,,skip
+lines,tail,400 740 176 700 033,740,0,,skip
+lines,context,400 740 176 700 033,740,0,,skip
+lines,tail,400 740 220 415 798,740,0,,skip
+lines,context,400 740 220 415 798,740,0,,skip
+lines,tail,400 740 335 482 175,740,0,,skip
+lines,context,400 740 335 482 175,740,0,,skip
+lines,tail,400 740 388 717 705,740,0,,skip
+lines,context,400 740 388 717 705,740,0,,skip
+lines,tail,400 740 405 590 235 806,405,0,,skip
+lines,context,400 740 405 590 235 806,405,0,,skip
+lines,tail,400 740 690 436 255,740,0,,skip
+lines,context,400 740 690 436 255,740,0,,skip
+lines,tail,400 740 798 365 415 001,798,0,,skip
+lines,context,400 740 798 365 415 001,798,0,,skip
+lines,tail,400 740 920 320 233 240 798,320,0,,skip
+lines,context,400 740 920 320 233 240 798,320,0,,skip
+lines,tail,400 921 690 435 255 055,690,1,690,hit
+lines,context,400 921 690 435 255 055,690,0,,skip
+lines,tail,407 005 741 500 561,005,0,,skip
+lines,context,407 005 741 500 561,005,0,,skip
+lines,tail,408 817 920 002 861,817,0,,skip
+lines,context,408 817 920 002 861,817,0,,skip
+lines,tail,520 033 705 235 832 002 817,235,0,,skip
+lines,context,520 033 705 235 832 002 817,235,0,,skip
+lines,tail,520 220 240 002 820,220,0,,skip
+lines,context,520 220 240 002 820,220,0,,skip
+lines,tail,520 220 415 240 803,220,0,,skip
+lines,context,520 220 415 240 803,220,0,,skip
+lines,tail,520 233 049 002 861,233,0,,skip
+lines,context,520 233 049 002 861,233,0,,skip
+lines,tail,520 240 002 405 501,240,0,,skip
+lines,context,520 240 002 405 501,240,0,,skip
+lines,tail,700 032 690 368 817,032,0,,skip
+lines,context,700 032 690 368 817,032,0,,skip
+lines,tail,700 032 740 335 575 413,740,3,711,miss
+lines,context,700 032 740 335 575 413,740,0,,skip
+lines,tail,700 033 137 002 820,033,0,,skip
+lines,context,700 033 137 002 820,033,0,,skip
+lines,tail,700 033 151 706 031 002 817,706,0,,skip
+lines,context,700 033 151 706 031 002 817,706,0,,skip
+lines,tail,700 033 400 740 388,033,0,,skip
+lines,context,700 033 400 740 388,033,0,,skip
+lines,tail,700 033 711 335 575 413,711,3,711 740,skip
+lines,context,700 033 711 335 575 413,711,2,711,hit
+lines,tail,712 840 400 740 440,840,0,,skip
+lines,context,712 840 400 740 440,840,0,,skip
+lines,tail,740 033 711 335 575 413,711,3,711 740,skip
+lines,context,740 033 711 335 575 413,711,2,711,hit
+lines,tail,740 100 175 630 705,100,0,,skip
+lines,context,740 100 175 630 705,100,0,,skip
+lines,tail,740 100 415 176 792 102,415,0,,skip
+lines,context,740 100 415 176 792 102,415,0,,skip
+lines,tail,740 142 062 002 817,142,0,,skip
+lines,context,740 142 062 002 817,142,0,,skip
+lines,tail,740 176 031 060 201,176,0,,skip
+lines,context,740 176 031 060 201,176,0,,skip
+lines,tail,740 390 590 060 550,390,0,,skip
+lines,context,740 390 590 060 550,390,0,,skip
+lines,tail,740 390 590 235 368 806,590,0,,skip
+lines,context,740 390 590 235 368 806,590,0,,skip
+lines,tail,740 407 590 690 436 255 920 318 220 415 803,318,0,,skip
+lines,context,740 407 590 690 436 255 920 318 220 415 803,318,0,,skip
+lines,tail,740 482 240 002 861,482,0,,skip
+lines,context,740 482 240 002 861,482,0,,skip
+lines,tail,740 603 240 060 692,603,2,636 642,skip
+lines,context,740 603 240 060 692,603,2,636 642,skip
+lines,tail,740 615 495 002 817,615,0,,skip
+lines,context,740 615 495 002 817,615,0,,skip
+lines,tail,740 636 240 060 692,636,2,603 642,skip
+lines,context,740 636 240 060 692,636,2,603 642,skip
+lines,tail,740 642 240 001 692,642,0,,skip
+lines,context,740 642 240 001 692,642,0,,skip
+lines,tail,740 642 240 060 692,642,2,603 636,skip
+lines,context,740 642 240 060 692,642,2,603 636,skip
+lines,tail,740 642 240 204 705 621,240,0,,skip
+lines,context,740 642 240 204 705 621,240,0,,skip
+lines,tail,740 690 435 176 233 803,435,0,,skip
+lines,context,740 690 435 176 233 803,435,0,,skip
+lines,tail,740 690 435 255 055,690,1,690,hit
+lines,context,740 690 435 255 055,690,0,,skip
+lines,tail,740 752 070 255 832,752,1,520,miss
+lines,context,740 752 070 255 832,752,0,,skip
+lines,tail,740 752 175 002 861,752,0,,skip
+lines,context,740 752 175 002 861,752,0,,skip
+lines,tail,740 752 463 495 240 415,463,0,,skip
+lines,context,740 752 463 495 240 415,463,0,,skip
+lines,tail,740 760 061 060 692,760,0,,skip
+lines,context,740 760 061 060 692,760,0,,skip
+lines,tail,740 760 268 233 220,760,0,,skip
+lines,context,740 760 268 233 220,760,0,,skip
+lines,tail,740 798 803 002 390 530 741,002,0,,skip
+lines,context,740 798 803 002 390 530 741,002,0,,skip
+lines,tail,740 803 741 031 032 716,741,0,,skip
+lines,context,740 803 741 031 032 716,741,0,,skip
+lines,tail,740 803 892 031 002 861,892,0,,skip
+lines,context,740 803 892 031 002 861,892,0,,skip
+lines,tail,740 904 240 002 817,904,0,,skip
+lines,context,740 904 240 002 817,904,0,,skip
+lines,tail,851 740 705 924 156,740,0,,skip
+lines,context,851 740 705 924 156,740,0,,skip
+reverse,tail,033 711 335 575 413,711,3,711 740,skip
+reverse,context,033 711 335 575 413,711,2,711,hit
+reverse,tail,090 740 176 741 347,740,0,,skip
+reverse,context,090 740 176 741 347,740,0,,skip
+reverse,tail,090 740 255 705 060 550,255,0,,skip
+reverse,context,090 740 255 705 060 550,255,0,,skip
+reverse,tail,151 390 590 741 330 368,590,0,,skip
+reverse,context,151 390 590 741 330 368,590,0,,skip
+reverse,tail,154 806 470 002 861,806,0,,skip
+reverse,context,154 806 470 002 861,806,0,,skip
+reverse,tail,167 705 368 005 741 060 920,005,0,,skip
+reverse,context,167 705 368 005 741 060 920,005,0,,skip
+reverse,tail,317 740 335 740 176 002 920 491,176,0,,skip
+reverse,context,317 740 335 740 176 002 920 491,176,0,,skip
+reverse,tail,382 760 382 002 820,760,0,,skip
+reverse,context,382 760 382 002 820,760,0,,skip
+reverse,tail,390 004 455 371 741 590,455,0,,skip
+reverse,context,390 004 455 371 741 590,455,0,,skip
+reverse,tail,400 090 740 100 415,090,0,,skip
+reverse,context,400 090 740 100 415,090,0,,skip
+reverse,tail,400 090 740 400 090,090,0,,skip
+reverse,context,400 090 740 400 090,090,0,,skip
+reverse,tail,400 202 892 220 920,202,0,,skip
+reverse,context,400 202 892 220 920,202,0,,skip
+reverse,tail,400 297 352 892 590 740 176,892,0,,skip
+reverse,context,400 297 352 892 590 740 176,892,0,,skip
+reverse,tail,400 525 550 033 705 220,550,0,,skip
+reverse,context,400 525 550 033 705 220,550,0,,skip
+reverse,tail,400 525 550 033 705 240,550,0,,skip
+reverse,context,400 525 550 033 705 240,550,0,,skip
+reverse,tail,400 740 100 031 705,740,0,,skip
+reverse,context,400 740 100 031 705,740,0,,skip
+reverse,tail,400 740 100 176 175,740,0,,skip
+reverse,context,400 740 100 176 175,740,0,,skip
+reverse,tail,400 740 176 700 033,740,0,,skip
+reverse,context,400 740 176 700 033,740,0,,skip
+reverse,tail,400 740 220 415 798,740,0,,skip
+reverse,context,400 740 220 415 798,740,0,,skip
+reverse,tail,400 740 335 482 175,740,0,,skip
+reverse,context,400 740 335 482 175,740,0,,skip
+reverse,tail,400 740 388 717 705,740,0,,skip
+reverse,context,400 740 388 717 705,740,0,,skip
+reverse,tail,400 740 405 590 235 806,405,0,,skip
+reverse,context,400 740 405 590 235 806,405,0,,skip
+reverse,tail,400 740 690 436 255,740,0,,skip
+reverse,context,400 740 690 436 255,740,0,,skip
+reverse,tail,400 740 798 365 415 001,798,0,,skip
+reverse,context,400 740 798 365 415 001,798,0,,skip
+reverse,tail,400 740 920 320 233 240 798,320,0,,skip
+reverse,context,400 740 920 320 233 240 798,320,0,,skip
+reverse,tail,400 921 690 435 255 055,690,1,690,hit
+reverse,context,400 921 690 435 255 055,690,0,,skip
+reverse,tail,407 005 741 500 561,005,0,,skip
+reverse,context,407 005 741 500 561,005,0,,skip
+reverse,tail,408 817 920 002 861,817,0,,skip
+reverse,context,408 817 920 002 861,817,0,,skip
+reverse,tail,520 033 705 235 832 002 817,235,0,,skip
+reverse,context,520 033 705 235 832 002 817,235,0,,skip
+reverse,tail,520 220 240 002 820,220,0,,skip
+reverse,context,520 220 240 002 820,220,0,,skip
+reverse,tail,520 220 415 240 803,220,0,,skip
+reverse,context,520 220 415 240 803,220,0,,skip
+reverse,tail,520 233 049 002 861,233,0,,skip
+reverse,context,520 233 049 002 861,233,0,,skip
+reverse,tail,520 240 002 405 501,240,0,,skip
+reverse,context,520 240 002 405 501,240,0,,skip
+reverse,tail,700 032 690 368 817,032,0,,skip
+reverse,context,700 032 690 368 817,032,0,,skip
+reverse,tail,700 032 740 335 575 413,740,3,711,miss
+reverse,context,700 032 740 335 575 413,740,0,,skip
+reverse,tail,700 033 137 002 820,033,0,,skip
+reverse,context,700 033 137 002 820,033,0,,skip
+reverse,tail,700 033 151 706 031 002 817,706,0,,skip
+reverse,context,700 033 151 706 031 002 817,706,0,,skip
+reverse,tail,700 033 400 740 388,033,0,,skip
+reverse,context,700 033 400 740 388,033,0,,skip
+reverse,tail,700 033 711 335 575 413,711,3,711 740,skip
+reverse,context,700 033 711 335 575 413,711,2,711,hit
+reverse,tail,712 840 400 740 440,840,0,,skip
+reverse,context,712 840 400 740 440,840,0,,skip
+reverse,tail,740 033 711 335 575 413,711,3,711 740,skip
+reverse,context,740 033 711 335 575 413,711,2,711,hit
+reverse,tail,740 100 175 630 705,100,0,,skip
+reverse,context,740 100 175 630 705,100,0,,skip
+reverse,tail,740 100 415 176 792 102,415,0,,skip
+reverse,context,740 100 415 176 792 102,415,0,,skip
+reverse,tail,740 142 062 002 817,142,0,,skip
+reverse,context,740 142 062 002 817,142,0,,skip
+reverse,tail,740 176 031 060 201,176,0,,skip
+reverse,context,740 176 031 060 201,176,0,,skip
+reverse,tail,740 390 590 060 550,390,0,,skip
+reverse,context,740 390 590 060 550,390,0,,skip
+reverse,tail,740 390 590 235 368 806,590,0,,skip
+reverse,context,740 390 590 235 368 806,590,0,,skip
+reverse,tail,740 407 590 690 436 255 920 318 220 415 803,318,0,,skip
+reverse,context,740 407 590 690 436 255 920 318 220 415 803,318,0,,skip
+reverse,tail,740 482 240 002 861,482,0,,skip
+reverse,context,740 482 240 002 861,482,0,,skip
+reverse,tail,740 603 240 060 692,603,2,636 642,skip
+reverse,context,740 603 240 060 692,603,2,636 642,skip
+reverse,tail,740 615 495 002 817,615,0,,skip
+reverse,context,740 615 495 002 817,615,0,,skip
+reverse,tail,740 636 240 060 692,636,2,603 642,skip
+reverse,context,740 636 240 060 692,636,2,603 642,skip
+reverse,tail,740 642 240 001 692,642,0,,skip
+reverse,context,740 642 240 001 692,642,0,,skip
+reverse,tail,740 642 240 060 692,642,2,603 636,skip
+reverse,context,740 642 240 060 692,642,2,603 636,skip
+reverse,tail,740 642 240 204 705 621,240,0,,skip
+reverse,context,740 642 240 204 705 621,240,0,,skip
+reverse,tail,740 690 435 176 233 803,435,0,,skip
+reverse,context,740 690 435 176 233 803,435,0,,skip
+reverse,tail,740 690 435 255 055,690,1,690,hit
+reverse,context,740 690 435 255 055,690,0,,skip
+reverse,tail,740 752 070 255 832,752,1,520,miss
+reverse,context,740 752 070 255 832,752,0,,skip
+reverse,tail,740 752 175 002 861,752,0,,skip
+reverse,context,740 752 175 002 861,752,0,,skip
+reverse,tail,740 752 463 495 240 415,463,0,,skip
+reverse,context,740 752 463 495 240 415,463,0,,skip
+reverse,tail,740 760 061 060 692,760,0,,skip
+reverse,context,740 760 061 060 692,760,0,,skip
+reverse,tail,740 760 268 233 220,760,0,,skip
+reverse,context,740 760 268 233 220,760,0,,skip
+reverse,tail,740 798 803 002 390 530 741,002,0,,skip
+reverse,context,740 798 803 002 390 530 741,002,0,,skip
+reverse,tail,740 803 741 031 032 716,741,0,,skip
+reverse,context,740 803 741 031 032 716,741,0,,skip
+reverse,tail,740 803 892 031 002 861,892,0,,skip
+reverse,context,740 803 892 031 002 861,892,0,,skip
+reverse,tail,740 904 240 002 817,904,0,,skip
+reverse,context,740 904 240 002 817,904,0,,skip
+reverse,tail,851 740 705 924 156,740,0,,skip
+reverse,context,851 740 705 924 156,740,0,,skip
+fair,tail,033 711 335 575 413,711,2,711 740,skip
+fair,context,033 711 335 575 413,711,1,711,hit
+fair,tail,090 740 176 741 347,740,0,,skip
+fair,context,090 740 176 741 347,740,0,,skip
+fair,tail,167 705 368 005 741 060 920,005,0,,skip
+fair,context,167 705 368 005 741 060 920,005,0,,skip
+fair,tail,317 740 335 740 176 002 920 491,176,0,,skip
+fair,context,317 740 335 740 176 002 920 491,176,0,,skip
+fair,tail,390 004 455 371 741 590,455,0,,skip
+fair,context,390 004 455 371 741 590,455,0,,skip
+fair,tail,400 090 740 100 415,090,0,,skip
+fair,context,400 090 740 100 415,090,0,,skip
+fair,tail,400 090 740 400 090,090,0,,skip
+fair,context,400 090 740 400 090,090,0,,skip
+fair,tail,400 202 892 220 920,202,0,,skip
+fair,context,400 202 892 220 920,202,0,,skip
+fair,tail,400 297 352 892 590 740 176,892,0,,skip
+fair,context,400 297 352 892 590 740 176,892,0,,skip
+fair,tail,400 525 550 033 705 220,550,0,,skip
+fair,context,400 525 550 033 705 220,550,0,,skip
+fair,tail,400 525 550 033 705 240,550,0,,skip
+fair,context,400 525 550 033 705 240,550,0,,skip
+fair,tail,400 740 100 031 705,740,0,,skip
+fair,context,400 740 100 031 705,740,0,,skip
+fair,tail,400 740 100 176 175,740,0,,skip
+fair,context,400 740 100 176 175,740,0,,skip
+fair,tail,400 740 176 700 033,740,0,,skip
+fair,context,400 740 176 700 033,740,0,,skip
+fair,tail,400 740 220 415 798,740,0,,skip
+fair,context,400 740 220 415 798,740,0,,skip
+fair,tail,400 740 335 482 175,740,0,,skip
+fair,context,400 740 335 482 175,740,0,,skip
+fair,tail,400 740 405 590 235 806,405,0,,skip
+fair,context,400 740 405 590 235 806,405,0,,skip
+fair,tail,400 740 690 436 255,740,0,,skip
+fair,context,400 740 690 436 255,740,0,,skip
+fair,tail,400 740 798 365 415 001,798,0,,skip
+fair,context,400 740 798 365 415 001,798,0,,skip
+fair,tail,400 740 920 320 233 240 798,320,0,,skip
+fair,context,400 740 920 320 233 240 798,320,0,,skip
+fair,tail,407 005 741 500 561,005,0,,skip
+fair,context,407 005 741 500 561,005,0,,skip
+fair,tail,408 817 920 002 861,817,0,,skip
+fair,context,408 817 920 002 861,817,0,,skip
+fair,tail,520 220 240 002 820,220,0,,skip
+fair,context,520 220 240 002 820,220,0,,skip
+fair,tail,520 220 415 240 803,220,0,,skip
+fair,context,520 220 415 240 803,220,0,,skip
+fair,tail,520 233 049 002 861,233,0,,skip
+fair,context,520 233 049 002 861,233,0,,skip
+fair,tail,520 240 002 405 501,240,0,,skip
+fair,context,520 240 002 405 501,240,0,,skip
+fair,tail,700 032 690 368 817,032,0,,skip
+fair,context,700 032 690 368 817,032,0,,skip
+fair,tail,700 032 740 335 575 413,740,2,711,miss
+fair,context,700 032 740 335 575 413,740,0,,skip
+fair,tail,700 033 151 706 031 002 817,706,0,,skip
+fair,context,700 033 151 706 031 002 817,706,0,,skip
+fair,tail,700 033 400 740 388,033,0,,skip
+fair,context,700 033 400 740 388,033,0,,skip
+fair,tail,700 033 711 335 575 413,711,2,711 740,skip
+fair,context,700 033 711 335 575 413,711,1,711,hit
+fair,tail,712 840 400 740 440,840,0,,skip
+fair,context,712 840 400 740 440,840,0,,skip
+fair,tail,740 100 175 630 705,100,0,,skip
+fair,context,740 100 175 630 705,100,0,,skip
+fair,tail,740 142 062 002 817,142,0,,skip
+fair,context,740 142 062 002 817,142,0,,skip
+fair,tail,740 176 031 060 201,176,0,,skip
+fair,context,740 176 031 060 201,176,0,,skip
+fair,tail,740 390 590 060 550,390,0,,skip
+fair,context,740 390 590 060 550,390,0,,skip
+fair,tail,740 390 590 235 368 806,590,0,,skip
+fair,context,740 390 590 235 368 806,590,0,,skip
+fair,tail,740 407 590 690 436 255 920 318 220 415 803,318,0,,skip
+fair,context,740 407 590 690 436 255 920 318 220 415 803,318,0,,skip
+fair,tail,740 482 240 002 861,482,0,,skip
+fair,context,740 482 240 002 861,482,0,,skip
+fair,tail,740 603 240 060 692,603,2,636 642,skip
+fair,context,740 603 240 060 692,603,2,636 642,skip
+fair,tail,740 615 495 002 817,615,0,,skip
+fair,context,740 615 495 002 817,615,0,,skip
+fair,tail,740 636 240 060 692,636,2,603 642,skip
+fair,context,740 636 240 060 692,636,2,603 642,skip
+fair,tail,740 642 240 001 692,642,0,,skip
+fair,context,740 642 240 001 692,642,0,,skip
+fair,tail,740 642 240 060 692,642,2,603 636,skip
+fair,context,740 642 240 060 692,642,2,603 636,skip
+fair,tail,740 642 240 204 705 621,240,0,,skip
+fair,context,740 642 240 204 705 621,240,0,,skip
+fair,tail,740 690 435 176 233 803,435,0,,skip
+fair,context,740 690 435 176 233 803,435,0,,skip
+fair,tail,740 690 435 255 055,690,0,,skip
+fair,context,740 690 435 255 055,690,0,,skip
+fair,tail,740 752 070 255 832,752,1,520,miss
+fair,context,740 752 070 255 832,752,0,,skip
+fair,tail,740 752 175 002 861,752,0,,skip
+fair,context,740 752 175 002 861,752,0,,skip
+fair,tail,740 752 463 495 240 415,463,0,,skip
+fair,context,740 752 463 495 240 415,463,0,,skip
+fair,tail,740 760 061 060 692,760,0,,skip
+fair,context,740 760 061 060 692,760,0,,skip
+fair,tail,740 760 268 233 220,760,0,,skip
+fair,context,740 760 268 233 220,760,0,,skip
+fair,tail,740 798 803 002 390 530 741,002,0,,skip
+fair,context,740 798 803 002 390 530 741,002,0,,skip
+fair,tail,740 803 741 031 032 716,741,0,,skip
+fair,context,740 803 741 031 032 716,741,0,,skip
+fair,tail,740 803 892 031 002 861,892,0,,skip
+fair,context,740 803 892 031 002 861,892,0,,skip
+fair,tail,740 904 240 002 817,904,0,,skip
+fair,context,740 904 240 002 817,904,0,,skip
+fair,tail,851 740 705 924 156,740,0,,skip
+fair,context,851 740 705 924 156,740,0,,skip

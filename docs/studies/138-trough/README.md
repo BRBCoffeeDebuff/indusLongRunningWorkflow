@@ -1,5 +1,7 @@
 # Study 138 · Which goblets were in the trough?
 
+**Earlier work on H-1959.** Studies 68 and 69 already proposed a crocodilian from the full five signs and checked the size of H-1961. The comparison of different endings here revisits that prediction. [Study 139](../139-street/) confirms the material and context correction for H-172 and [preserves both scoring rules](../139-street/plan.md). The photograph of H-1959 remains unverified.
+
 [Four-page PDF](../../trough.pdf) · [Sources](sources.csv) · [Test choices](plan.md) · [Methods](../../methods.md#reproduce-study-138) · [Code](../../../tools/trough.py)
 
 **Correction to [Study 137](../137-spacing/).** I said that two goblets in a trough carried two rows of five. The excavator reported two goblets stamped alike. The drawing I used to identify that stamp is cited for three finds. An earlier report gives the pair a field number, and the photograph under that number leaves the signs uncertain. I withdraw the comparison of five or ten with the two vessels found.

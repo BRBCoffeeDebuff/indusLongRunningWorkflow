@@ -89,6 +89,7 @@ The [baseline guide](docs/baseline.md) starts with one public transcription, 4,6
 | [136 · What goes on the fourth face?](docs/studies/136-fourth/) | Compare a four-sided bar with gaming pieces, match the fork and five across three sites and locate a miniature goblet on the excavation plan. |
 | [137 · Four and two, or six?](docs/studies/137-spacing/) | Measure the gap between stroke groups on H-719 and eleven seals. Check a goblet drawing cited for three different finds. |
 | [138 · Which goblets were in the trough?](docs/studies/138-trough/) | Correct a stamp attribution, check the scale of H-167 and compare a mark on pottery with three signs on gharial tablets. |
+| [139 · Two tablets beside a street](docs/studies/139-street/) | Compare the excavation drawings with two damaged inscriptions. Do a bent sign and a pair of ovals identify the animal? |
 
 ## Repository guide
 
@@ -97,6 +98,8 @@ The [baseline guide](docs/baseline.md) starts with one public transcription, 4,6
 - [docs/figures/](docs/figures/) contains schematic drawings. [docs/](docs/) also holds illustrated PDFs and two interactive viewers. The large source archives, historical working files and private copies of scans stay outside the repository.
 
 ## Current work on tablets, seals and pottery
+
+**[Study 139](docs/studies/139-street/) returns to the drawings of two faience tablets from houses beside a street at Harappa.** Two outlined ovals are visible at the end of one damaged inscription. A crossed cup fits a gap on the other tablet, although the cross itself remains uncertain. A proposed sign for “crocodile” matches the picture on only one of eight tablets with a specific motif label. [See the two prisms](docs/figures/street-pair.svg) or [download the illustrated report](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/street.pdf).
 
 **[Study 138](docs/studies/138-trough/) traces the goblets in trough 470 to an earlier report.** I withdraw the identification of their stamp as two rows of five. A separate mark common on pottery also occurs in two tablet lines that share the ending `400 740 440`. Four of the five tablets have a gharial label. The fifth, H-1959, offers a check on this prediction. Only one reading is graded Fair or better. [See the tablet comparison](docs/figures/trough-tablets.svg) or [download the illustrated report](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/trough.pdf).
 
@@ -218,6 +221,7 @@ Can the signs labelled 176 and 178 be distinguished on the original surfaces? [T
 
 ## Downloads
 
+- [Two tablets beside a street · Four-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/street.pdf) · [Object records · CSV](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/studies/139-street/inventory.csv)
 - [The goblets in trough 470 · Four-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/trough.pdf) · [Tablet comparisons · CSV](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/studies/138-trough/groups.csv)
 - [Four and two, or six? · Four-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/spacing.pdf) · [Stroke measurements · CSV](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/studies/137-spacing/offsets.csv)
 - [What goes on the fourth face? · Four-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/fourth.pdf) · [Seven objects · CSV](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/studies/136-fourth/fives.csv)
