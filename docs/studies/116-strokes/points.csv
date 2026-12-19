@@ -1,0 +1,12 @@
+feature,x319,y319,x331,y331,role
+top_left_upper,209,139,209,104,fit
+bottom_left_upper,210,353,227,299,fit
+top_left_lower,273,361,307,307,fit
+top_right_lower,462,387,535,317,fit
+bottom_right_lower,442,602,523,517,fit
+bottom_left_lower,287,595,330,520,fit
+upper_crack_turn,474,360,542,298,check
+upper_crack_dark_fork,518,319,591,262,check
+lower_crack_left_step,269,484,310,418,check
+lower_left_notch,279,546,316,472,check
+lower_crack_centre,374,443,445,373,check

@@ -18,6 +18,8 @@ The diagrams simplify the shapes. Numbers identify catalogue signs. Brown marks 
 
 ## Where the evidence got stronger
 
+**Does a whole tablet line fit inside a seal inscription?** [Study 116](studies/116-strokes/) finds the five signs of copper tablet M-605 on H-134, followed by two short strokes and a diamond. Three other seal designs at Fair or better with at least four signs before the selected ending match a complete tablet field. Two use the same beginning. A different test predicts a wheel after one short stroke in 11 of 11 choices between three shapes, falling to 11 of 32 when any shape is allowed. Only one of the successes is a tablet. The association with weights remains unconfirmed.
+
 **Can we recover text on both sides of a break?** [Study 115](studies/115-hoard/) predicts an arrow and an X on opposite sides of H-2150. The complete pair on H-941 and H-2149 fits two fragments. For breaks like H-2150 the method returned a unique design in 75 of 156 trials, correct in 69. Without any surviving copy, it predicted both signs next to the break correctly in only eight of 19 unanimous attempts. The match to an axe covers only two signs. None of seven assays can be tied securely to a marked tool from the jar at Harappa.
 
 **Do the wheels mean “king of kings”?** [Study 114](studies/114-metal/) finds no consistent association with large seals at Mohenjo-daro. The short inscription on H-176 also occurs on a 21.1 mm seal. The closest three tin percentages in a doorway deposit belong to implements with the same catalogue inscription, but two readings are in doubt. Using six strokes alone to predict the mass of a smaller axe underestimates its measured mass by 111 grams.

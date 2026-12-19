@@ -66,6 +66,7 @@ The [baseline guide](docs/baseline.md) starts with one public transcription, 4,6
 | [113 · What could the three strokes count?](docs/studies/113-pieces/) | A three-sign group links tablets to seals with different animals. A possible gaming piece has the same three strokes and four original projections. |
 | [114 · Three tools and two wheels](docs/studies/114-metal/) | A short group connects two tablets and a seal. Measured tools and seals test proposals about bronze, weight and royal titles. |
 | [115 · Two broken tablets and the Harappa hoard](docs/studies/115-hoard/) | Two parallel inscriptions predict missing signs on H-2150 and H-2151. Excavation records separate a jar of tools from a group of six seals. |
+| [116 · Where does the tablet line end on a seal?](docs/studies/116-strokes/) | A complete five-sign line on copper tablet M-605 recurs on seal H-134 before two high strokes and a diamond. |
 
 ## Repository guide
 
@@ -74,6 +75,10 @@ The [baseline guide](docs/baseline.md) starts with one public transcription, 4,6
 - [docs/figures/](docs/figures/) contains schematic drawings. [docs/](docs/) also holds illustrated PDFs and two interactive viewers. The large source archives, historical working files and private copies of scans stay outside the repository.
 
 ## Current work on tablets, seals and pottery
+
+[Study 116](docs/studies/116-strokes/) finds a possible division on a Harappa seal. The three strokes after the fish also finish a line on a copper tablet at Mohenjo-daro. The seal adds two shorter strokes and a diamond. An independent check at Lothal rules out reading the two strokes as the exact number of surviving stamp impressions.
+
+![Five signs on a copper tablet in one city and a longer steatite seal inscription in another.](docs/figures/strokes-bridge.svg)
 
 [Study 115](docs/studies/115-hoard/) predicts an arrow before a fish and comb on the broken tablet H-2150. On the opposite face, two similar tablets suggest an X where others would allow a fish. The proposed restoration of H-2151 is less certain. Hiding signs on intact tablets shows how much the method relies on a surviving copy.
 
@@ -137,6 +142,7 @@ Can the signs labelled 176 and 178 be distinguished on the original surfaces? [T
 
 ## Downloads
 
+- [Where the tablet line ends · Five-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/strokes.pdf) · [Seal and tablet matches · CSV](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/studies/116-strokes/bridges.csv)
 - [Two broken tablets and the Harappa hoard · Four-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/hoard.pdf) · [Tablet register · CSV](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/studies/115-hoard/register.csv)
 - [Three tools and two wheels · Four-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/metal.pdf) · [Objects and inscriptions · CSV](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/studies/114-metal/witnesses.csv)
 - [What could the three strokes count? · Four-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/pieces.pdf) · [Kalibangan finds · CSV](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/studies/113-pieces/ledger.csv)

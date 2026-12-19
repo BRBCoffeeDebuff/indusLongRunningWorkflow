@@ -1,0 +1,10 @@
+filter,group,keys,placed,room,close,matches
+all,one,5,4,0,0,
+all,two,24,19,0,0,
+all,neither,598,508,11,3,M-1783 M-1904 M-973
+readable,one,4,3,0,0,
+readable,two,22,17,0,0,
+readable,neither,496,421,8,2,M-1904 M-973
+fair_readable,one,3,2,0,0,
+fair_readable,two,20,16,0,0,
+fair_readable,neither,433,366,8,2,M-1904 M-973

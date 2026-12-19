@@ -1,0 +1,12 @@
+feature,role,predicted_x331,predicted_y331,error_px,pct_stamp_width
+top_left_upper,fit,212.02,103.78,3.02,1.33
+bottom_left_upper,fit,225.2,301.09,2.76,1.21
+top_left_lower,fit,302.7,304.75,4.85,2.13
+top_right_lower,fit,535.32,317.59,0.67,0.29
+bottom_right_lower,fit,522.87,517.06,0.14,0.06
+bottom_left_lower,fit,332.9,519.74,2.91,1.27
+upper_crack_turn,check,548.49,291.98,8.85,3.88
+upper_crack_dark_fork,check,600.02,251.57,13.78,6.04
+lower_crack_left_step,check,304.68,418.43,5.34,2.34
+lower_left_notch,check,320.37,475.02,5.31,2.33
+lower_crack_centre,check,430.82,374.42,14.26,6.25
