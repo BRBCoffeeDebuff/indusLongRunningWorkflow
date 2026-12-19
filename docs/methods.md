@@ -18,7 +18,7 @@ A **field** is a separately recorded line. A **design** is an exact sequence of 
 
 Start with the plate and check any alternate view. Match its catalogue label to the excavation identifier before using an area, building or phase. For example, compare [H-248](https://ignca.gov.in/Asi_data/76884.pdf#page=253), the [museum index](https://ignca.gov.in/Asi_data/76884.pdf#page=407) and [Vats’s entry 3](https://archive.org/details/in.gov.ignca.18220/page/n126/mode/1up). Field 12538 is better supported than the conflicting digital 12588. The two chert weights in the same square have a different recorded depth.
 
-The evidence graph keeps an object, a source observation and a proposed reading separate. A shared sequence links objects. A findspot records deposition. Neither link proves identical ownership or meaning. The [claims table](studies/093-discs/readings.csv) illustrates the separation. The cumulative SQLite graph lives in the research archive.
+The evidence graph keeps an object, a source observation and a proposed reading separate. A shared sequence links objects. A findspot records deposition. Neither link proves identical ownership or meaning. The [claims table](studies/093-discs/readings.csv) illustrates the separation. The [cumulative graph guide](../graph/) explains the offline viewer, SQLite tables, CSV export and checks. The four-sign viewer below focuses on one analysis in Study 96.
 
 ## Reproduce Study 93
 
@@ -84,7 +84,7 @@ python3 tools/explore.py data
 
 [The independent check](../tools/check_graph.py) recomputes the exchanges by joining the four-sign data four times in SQLite. [The viewer generator](../tools/explore.py) validates the HTML against the graph and the two pinned inputs. Add `--write` to rebuild both the viewer and its standalone ZIP.
 
-The optional [archive script](../tools/append_graph.py) requires the separate study 93 database. Run `python3 tools/append_graph.py data phase93.sqlite.gz phase96.sqlite.gz` with Python 3.11 or later and SQLite serialization support. It adds study results, observation links, and the 378 designs to a new copy. Transcription records have their own nodes. Links to older catalogue records require matching keys, site and label. Both readings of Harappa 11794 point to a shared excavation identifier. The archive is separate from the public-facing documentation.
+The optional [archive script](../tools/append_graph.py) requires the separate study 93 database. Run `python3 tools/append_graph.py data phase93.sqlite.gz phase96.sqlite.gz` with Python 3.11 or later and SQLite serialization support. It adds study results, observation links, and the 378 designs to a new copy. Transcription records have their own nodes. Links to older catalogue records require matching keys, site and label. Both readings of Harappa 11794 point to a shared excavation identifier. The [published graph](../graph/) already includes these results. Use its refresh command to update the links to later studies. The Study 93 input to the archive script remains separate.
 
 ## Reproduce the four tables for study 97
 

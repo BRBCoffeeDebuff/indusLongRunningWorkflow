@@ -1,0 +1,83 @@
+# Indus knowledge graph
+
+[Download the offline viewer · ZIP](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/graph/explore.zip) · [Download SQLite · gzip](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/graph/indus.sqlite.gz) · [Project overview](../README.md)
+
+**Extract the ZIP and open `Indus graph.html` in a browser.** Search and exploration work offline. Links to reports, tables and external sources need internet access. The file `viewer.html` in this folder is the build template.
+
+The snapshot contains **50,506 nodes and 164,788 links**. It preserves the historical research graph through Study 96 and adds an index of all 52 reports from Studies 93–144, 559 CSV tables and 1,854 source entries. Browse [node counts](nodes-by-kind.csv) and [link counts](edges-by-kind.csv) directly on GitHub.
+
+## Try three paths
+
+Choose a starting point or search by label, sign number, study number or node ID. Select a connected card to move to it. The arrows show the direction of the stored link. Use the dropdown to choose a relationship and expand the corresponding line below the diagram to inspect its evidence. **Back** restores the previous filters.
+
+| Start | Follow | What to check |
+|---|---|---|
+| **Disc H-248** | Select the H-248 transcription record under **catalogue cross reference**. Look at the two fields, then follow **transcribed sign** to 798. | The disc has seven signs on one face and two codes on the other. Compare the [order test](../docs/studies/093-discs/) with the four **shape comparison** links on 798. The readings *ka* and *še* (barley) belong to the comparison scripts. [Study 100](../docs/studies/100-comparison/) tests what those resemblances predict. |
+| **Landscape** | Filter connections for `sources`, select the table and follow **lists reference**. | Open the photograph URL and read the observation. [Study 122](../docs/studies/122-landscape/) compares trees, rivers and relief with the goblet markings. A modern view alone cannot establish the ancient setting. |
+| **Stroke groups** | Filter for `editions`, select the table, then choose **mentions record** and C-54. | The [first data row](../docs/studies/144-gaps/editions.csv) records a seal from Chanhu-daro. Two occurrences of 031 occupy positions 3 and 5. Expand each link to see the difference. |
+
+```mermaid
+flowchart LR
+    S["Study 144"] -->|publishes| T["editions.csv"]
+    T -->|mentions_record| C["Seal C-54"]
+    C -->|"transcribed_sign · position 3"| A["Indus 031"]
+    C -->|"transcribed_sign · position 5"| A
+    C -->|"transcribed_sign · position 2"| B["Indus 032"]
+```
+
+## Reading the evidence
+
+- **Historical records.** All 45,444 nodes and 130,812 links in the Study 96 snapshot retain their original identifiers and properties. These include candidates, rejected hypotheses, earlier catalogue readings and comparisons with other systems. Check the [research history](../docs/history.md) and [later findings](../docs/progress.md) for revisions. A catalogue entry and a transcription of that entry can refer to the same find. Counting nodes will overstate the number of objects.
+- **Repository links.** New node IDs begin with `kg:`. New links carry `"origin":"repository"`. Each report links to its CSV files. Each `sources.csv` row has its own reference node, so repeated citations and unavailable sources remain visible. These are table and citation links. Individual conclusions still need to be checked in the reports.
+- **Record matching.** A `mentions_record` link requires a numeric `key` and an exact label from the first available column among `cisi`, `object`, `label` and `tablet`. The site must match when given. The link lists one-based data rows, excluding the header. This connects 2,877 distinct transcription records. An unmatched row stays in its table. The two transcriptions use some different site names, so a missing cross-reference can reflect spelling.
+- **Sign occurrences.** The 12,925 `transcribed_sign` links retain field ID, condition, line and position within the line. Numbering starts at one in transcription order. Codes 000 and 999 retain their places in the field but do not create sign links. Keep repeated links when reconstructing a sequence. A recorded order can still be disputed.
+- **Visual comparisons.** Each of 637 Indus signs has two Linear B or Aegean matches and two Sumerian matches. Each link carries rank, cosine similarity and a [Study 100 table row](../docs/studies/100-comparison/matches.csv). Similarity supplies no independent evidence for an Indus reading.
+
+## Query or export the graph
+
+Decompress `indus.sqlite.gz` with a gzip utility and open the resulting file in SQLite. To verify the whole release and export both graph tables, run these commands from the repository root with Python 3.11+ and SQLite serialization support. The second command creates a new directory containing `indus.sqlite`, `nodes.csv` and `edges.csv`.
+
+```sh
+python3 tools/knowledge_graph.py
+python3 tools/knowledge_graph.py --export ../indus-graph-export
+```
+
+The graph has two main tables. `nodes(id, kind, properties)` uses unique text IDs. `edges(src, dst, kind, properties)` stores directed links between those IDs. Both `properties` columns hold JSON. The viewer includes these two tables. SQLite also contains the historical `catalog`, `occurrence`, `anchors` and `source` tables.
+
+**Which signs occur on C-54 in the Study 144 comparison?** The seven rows give 842, 032, 031, 592, 031, 060 and 920 in order.
+
+```sql
+SELECT json_extract(e.properties, '$.field') AS field,
+       json_extract(e.properties, '$.line') AS line,
+       json_extract(e.properties, '$.position') AS position, e.dst
+FROM edges AS t JOIN edges AS e ON t.dst = e.src
+WHERE t.src = 'kg:table:144:editions' AND t.kind = 'mentions_record'
+  AND t.dst = 'kg:record:64' AND e.kind = 'transcribed_sign'
+ORDER BY field, line, position;
+```
+
+**Which four shapes were compared with 798?** Read the script and rank alongside the reference name.
+
+```sql
+SELECT json_extract(n.properties, '$.reference') AS script,
+       json_extract(n.properties, '$.name') AS name,
+       json_extract(e.properties, '$.rank') AS rank,
+       json_extract(e.properties, '$.cosine') AS cosine
+FROM edges AS e JOIN nodes AS n ON e.dst = n.id
+WHERE e.src = 'Indus:798' AND e.kind = 'shape_comparison'
+ORDER BY script, rank;
+```
+
+## Provenance and updates
+
+The public database omits the duplicate `catalog.raw_json` copy of the upstream catalogue. The original [texts.js](https://github.com/tejesh-raut/indus-valley-script/blob/8dc5837469bc6694c05f9b310eee90b08399df9e/data/texts.js) and [face-indexed transcription](https://github.com/yajnadevam/lipi/blob/fc8813a52e183d19c441631dc26c33a4dccbea39/src/assets/data/inscriptions.csv) are pinned to specific revisions. The [baseline](../docs/baseline.md) explains the different samples. Original scans and early notebooks remain separate.
+
+To refresh the graph after adding or changing studies, obtain the two pinned inputs using [the methods guide](../docs/methods.md). Keep the existing `graph/indus.sqlite.gz` as the historical base. The [builder](../tools/knowledge_graph.py) copies the historical rows into a fresh database and regenerates the repository links, inventories, viewer and [checksums](SHA256SUMS). It does not reconstruct the earlier research from the two transcriptions.
+
+```sh
+python3 tools/knowledge_graph.py --refresh data
+python3 tools/knowledge_graph.py
+python3 -m unittest discover -s tools -p test_knowledge_graph.py
+```
+
+Verification checks SQLite integrity, link endpoints, study coverage, table hashes, inventories, viewer contents and both archive checksums. The tests also compare the historical nodes and links with row digests from the original Study 96 snapshot.

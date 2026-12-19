@@ -2,7 +2,7 @@
 
 **Can we recover the meaning of signs on actual Indus tablets, seals, impressions and pottery?** This project works toward translations that make a correct, specific prediction about another object. It focuses on the short inscriptions of the Harappan civilization in South Asia, especially the urban period around 2600–1900 BCE. The underlying language, the extent to which the signs record speech and the meanings of individual signs remain open questions.
 
-[Research baseline](docs/baseline.md) · [Earlier work](docs/history.md) · [Findings](docs/progress.md) · [Methods and code](docs/methods.md) · [Download the repository](https://github.com/BRBCoffeeDebuff/indusLongRunningWorkflow/archive/refs/heads/main.zip)
+[Knowledge graph](graph/) · [Research baseline](docs/baseline.md) · [Earlier work](docs/history.md) · [Findings](docs/progress.md) · [Methods and code](docs/methods.md) · [Download the repository](https://github.com/BRBCoffeeDebuff/indusLongRunningWorkflow/archive/refs/heads/main.zip)
 
 ## What can we read today?
 
@@ -98,6 +98,7 @@ The [baseline guide](docs/baseline.md) starts with one public transcription, 4,6
 
 ## Repository guide
 
+- [graph/](graph/) connects catalogue entries, signs, observations and tests to the research record. [Download the offline viewer](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/graph/explore.zip), extract it and open `Indus graph.html`. Try **Landscape** to trace the goblet photographs or **Stroke groups** to find the seals from Chanhu-daro.
 - [docs/studies/](docs/studies/) contains the individual reports, plans, sources, proposed readings and results in CSV files. Start with the README inside each study.
 - [docs/methods.md](docs/methods.md) explains the identifiers, source versions, filters and reproduction commands. [tools/](tools/) contains the Python scripts. Most calculation checks use the standard library. Image comparisons need the additional packages listed in the methods.
 - [docs/figures/](docs/figures/) contains schematic drawings. [docs/](docs/) also holds illustrated PDFs and two interactive viewers. The large source archives, historical working files and private copies of scans stay outside the repository.
@@ -236,6 +237,7 @@ Can the signs labelled 176 and 178 be distinguished on the original surfaces? [T
 
 ## Downloads
 
+- [Knowledge graph viewer · ZIP](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/graph/explore.zip) · [SQLite database · gzip](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/graph/indus.sqlite.gz) · [Guide, example queries and CSV export](graph/)
 - [When does a gap matter? · Five-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/gaps.pdf) · [Stroke spacing · CSV](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/studies/144-gaps/spacing.csv)
 - [What came before four strokes? · Four-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/four.pdf) · [Finds by excavation unit · CSV](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/studies/143-four/objects.csv)
 - [One fish, three counts · Four-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/animals.pdf) · [Illustration checks · CSV](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/studies/142-animals/observations.csv)
