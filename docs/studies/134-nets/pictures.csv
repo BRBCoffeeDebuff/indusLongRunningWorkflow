@@ -1,0 +1,119 @@
+key,cisi,site,type,grade,shape,symbol,picture,signs,raw_fields
+220,H-1142,Harappa,TAB:B,Fair,oval,Fish,fish,154,+400-154-440-220+
+234,-,Harappa,TAB:I,Poor,rectangular-round,None,,156,+868-705-590+ | +400-156-435-255+
+253,H-1165,Harappa,TAB:I,Poor,rectangular,Fish,fish,,+520-400-000+
+257,H-1309,Harappa,TAB:I,Fair,rectangular-round,None,,156,+156-176-741-060-920+ | +700-032+
+264,H-1287,Harappa,TAB:I,Poor,rectangular,None,,156,+400-156-140-032+ | +700-033+
+274,-,Harappa,TAB:I,Poor,prism,None,,154,+154-435-255+ | +700-034+
+308,-,Harappa,TAB:I,Poor,fish,None,fish_shape,,+700-033+ | +000-220+
+374,H-1893,Harappa,TAB:B,Good,rectangular,None,,151,+000-151-097-001-820+ | +390-003-060-550+
+390,H-2063,Harappa,TAB:I,Good,rectangular,None,,156,+868-706-590+ | +400-156-435-255+
+391,H-2041,Harappa,TAB:I,Poor,-,Fish,fish,,]100-000+
+405,H-2192,Harappa,TAB:I,Fair,fish,None,fish_shape,,+690-368-817+ | +740-630-240-031-032-171+
+420,H-2174,Harappa,TAB:I,Good,rectangular-round,Fish,fish,,+090-100-415-717+
+449,H-1914,Harappa,TAB:B,Poor,fish,None,fish_shape,,+033-000[ | +740-642[
+470,H-2215,Harappa,TAB:I,Poor,prism,None,,156,+700-033+ | +156+ | +000+
+506,H-1867,Harappa,TAB:B,Fair,rectangular,None,,151,+700-034+ | +151-740-221+
+508,H-1869,Harappa,TAB:B,Fair,rectangular,None,,151,+700-034+ | +151-740-222+
+509,H-1868,Harappa,TAB:B,Fair,rectangular,None,,151,+700-034+ | +151-740-222+
+519,H-2186,Harappa,TAB:I,Fair,rectangular-round,None,,155,+700-032+ | +390-004-155-390+
+533,H-2175,Harappa,TAB:I,Good,rectangular-round,Fish,fish,,+090-740-101-031+
+547,H-2202,Harappa,TAB:I,Poor,prism,Fish,fish,,+700[ | +740-776[
+549,H-2208,Harappa,TAB:I,Fair,prism,Fish,fish,,+034-700+ | +400-740-032-027+
+581,H-1990,Harappa,TAB:B,Fair,rectangular,None,,156,+851-740-705-924-156+ | +700-033-711-335-575-413+
+592,H-1999,Harappa,TAB:B,Fair,twisted cuboid,Mult,,154,+400-154-806-467+
+597,H-2039,Harappa,TAB:I,Fair,rectangular,Fish,fish,,+740-690-436-255+
+627,H-1917,Harappa,TAB:B,Fair,triangular,None,,151,+700-004+ | +400-151-097+
+630,H-2207,Harappa,TAB:I,Good,prism,Fish,fish,,+700-031-033+ | +400-740-032-027+
+638,H-2209,Harappa,TAB:I,Fair,prism,Fish,fish,,+700-033+ | +400-740-032-025+
+641,H-2205,Harappa,TAB:I,Poor,prism,Fish,fish,,]034+ | ]740-032-027+
+647,H-2062,Harappa,TAB:I,Fair,rectangular,None,,156,+400-156-435-255+ | +868-705-590+
+659,H-2204,Harappa,TAB:I,Good,prism,Fish,fish,,+700-034+ | +400-740-032-027+
+671,H-2066,Harappa,TAB:I,Good,rectangular,None,,156,+868-706-590+ | +400-156-435-255+
+687,H-1989,Harappa,TAB:B,Fair,rectangular,None,,156,+851-740-705-924-156+ | +700-033-711-335-575-413+
+689,H-1988,Harappa,TAB:B,Fair,rectangular,None,,156,+851-740-705-924-156+ | +700-033-711-335-575-413+
+691,H-2056,Harappa,TAB:I,Fair,rectangular,Fish,fish,,+740-240-235[
+693,H-2238,Harappa,TAB:I,Fair,prism,None,,156,+700-033+ | +861-003+ | +156-003+
+746,H-2200,Harappa,TAB:I,Fair,prism,Fish,fish,,+400-740-176-240+
+753,H-2201,Harappa,TAB:I,Poor,prism,Fish,fish,,+700-032+ | +400-740-176-240+
+760,H-2040,Harappa,TAB:I,Fair,rectangular,Fish,fish,,+740-803-060-550+
+769,H-2239,Harappa,TAB:I,Good,prism,None,,156,+861-003+ | +700-034+ | +156-003+
+772,H-1831,Harappa,TAB:B,Poor,rectangular,None,,156,+700-034+ | +156-176+
+773,H-1830,Harappa,TAB:B,Good,rectangular,None,,156,+700-034+ | +156-176+
+780,H-1844,Harappa,TAB:B,Good,rectangular,None,,154,+700-034+ | +400-154-690+
+782,H-2203,Harappa,TAB:I,Poor,-,Fish,fish,,]000[ | ]700+ | ]740[
+784,H-1871,Harappa,TAB:B,Fair,rectangular,None,,151,+700-034+ | +151-740-235+
+794,H-2237,Harappa,TAB:I,Fair,prism,None,,154,+700-034+ | +861-003+ | +154-003+
+804,H-2064,Harappa,TAB:I,Poor,rectangular,None,,156,+868-706[ | ]156-435-255+
+805,H-1788,Harappa,TAB:B,Poor,rectangular,None,,154,+154-806-470-002-861+
+832,H-2229,Harappa,TAB:I,Good,prism,None,,156,+861-003+ | +700-034+ | +156-003+
+844,H-2221,Harappa,TAB:I,Fair,prism,None,,156,+700-034+ | +861-003+ | +156-003+
+845,H-2222,Harappa,TAB:I,Good,prism,None,,156,+861-003+ | +700-034+ | +156-003+
+846,H-2223,Harappa,TAB:I,Good,prism,None,,156,+861-003+ | +700-034+ | +156-003+
+847,H-2236,Harappa,TAB:I,Fair,prism,None,,156,+861-003+ | +700-034+ | +156-003+
+850,H-2230,Harappa,TAB:I,Fair,prism,None,,156,+700-034+ | +861-003+ | +156-003+
+851,H-2220,Harappa,TAB:I,Poor,prism,None,,156,+861-003+ | +700-034+ | +156-003+
+852,H-2226,Harappa,TAB:I,Fair,prism,None,,156,+700-034+ | +861-003+ | +156-003+
+853,H-2227,Harappa,TAB:I,Fair,prism,None,,156,+700-034+ | +861-003+ | +156-003+
+854,H-2225,Harappa,TAB:I,Fair,prism,None,,156,+861-003+ | +700-034+ | +156-003+
+855,H-2228,Harappa,TAB:I,Fair,prism,None,,156,+700-034+ | +861-003+ | +156-003+
+856,H-2219,Harappa,TAB:I,Fair,prism,None,,156,+861-003+ | +700-034+ | +156-003+
+857,H-2224,Harappa,TAB:I,Fair,prism,None,,156,+861-003+ | +700-034+ | +156-003+
+858,H-2218,Harappa,TAB:I,Fair,prism,None,,156,+861-003+ | +700-034+ | +156-003+
+859,H-2231,Harappa,TAB:I,Fair,prism,None,,156,+861-003+ | +700-034+ | +156-003+
+860,H-2232,Harappa,TAB:I,Fair,prism,None,,156,+861-003+ | +700-034+ | +156-003+
+861,H-2234,Harappa,TAB:I,Fair,prism,None,,156,+861-003+ | +700-034+ | +156-003+
+869,H-1995,Harappa,TAB:B,Good,cylindrical,None,,151,+700-033+ | +400-151-142+
+870,H-2235,Harappa,TAB:I,Fair,prism,None,,156,+700-034+ | +861-003+ | +156-003+
+871,H-2206,Harappa,TAB:I,Poor,prism,Fish,fish,,+700-034+ | +740-032-025+
+872,H-2067,Harappa,TAB:I,Poor,rectangular,None,,154,+154[ | ]706-590+
+878,H-2233,Harappa,TAB:I,Fair,prism,None,,156,+700-034+ | +861-003+ | +156-003+
+890,H-1829,Harappa,TAB:B,Good,rectangular,None,,156,+156-176+ | +700-034+
+895,H-1828,Harappa,TAB:B,Poor,rectangular,None,,156,+156-176+ | +700-034+
+910,H-2176,Harappa,TAB:I,Poor,oval,Fish,fish,,+740[
+919,H-2044,Harappa,TAB:I,Poor,-,Bult,,156,]156-031+
+923,H-1945,Harappa,TAB:B,Poor,prism,Fish,fish,,+032-700+ | +400-740-388-717-705+
+1054,H-1325,Harappa,TAB:I,Poor,fish,None,fish_shape,,+690-368-817+ | +740-032-165-000+
+1211,H-177,Harappa,TAB:B,Fair,rectangular,Scene,,151,+700-033-151-706-031-002-817+
+1214,H-180,Harappa,TAB:B,Poor,rectangular,Scene,,151,+151-390-590-741-330-368+ | +151-390-590-741-330-368+
+1243,H-212,Harappa,TAB:B,Fair,rectangular,None,,156,+400-156-118+ | +032-700+
+1262,H-236,Harappa,TAB:B,Fair,fish,None,fish_shape,,+690-368-817+ | +740-032-840-679+
+1263,H-237,Harappa,TAB:B,Fair,fish,None,fish_shape,,+740-642-240-060-692+ | +700-033+
+1310,H-288,Harappa,TAB:I,Poor,rectangular,Fish,fish,156,+156-003+
+1319,H-297,Harappa,TAB:I,Fair,rectangular,None,,151,+400-151-336-630-706+ | +700-034+
+1321,H-299,Harappa,TAB:I,Fair,rectangular,None,,156,+868-706-590+ | +400-156-435-255+
+1346,H-324,Harappa,TAB:I,Poor,rectangular-round,None,,156,+400-156-384-031+ | +700-034+
+1349,H-327,Harappa,TAB:I,Poor,crescent,None,,156,+156-000-000+ | +700-032+
+1351,H-329,Harappa,TAB:I,Poor,fish,None,fish_shape,,+520-220+ | +700-033+
+1352,H-330,Harappa,TAB:I,Poor,fish,None,fish_shape,,]032+ | ]013+
+1369,H-350,Harappa,TAB:I,Fair,prism,Fish,fish,,+740-690-642-240+ | +700-034+
+1377,H-358,Harappa,TAB:I,Poor,prism,None,,156,+400-156-435-255+ | +034-700+ | +740-000+
+1383,H-364,Harappa,TAB:I,Fair,cuboid,Fish,fish,,+520-220-415+
+1385,H-366,Harappa,TAB:I,Fair,cuboid,Fish,fish,154,+154-003+
+1617,H-713,Harappa,TAB:B,Poor,rectangular,None,,156,]240-000+ | +156-388[
+1653,H-761,Harappa,TAB:B,Poor,rectangular,None,,154 156,+400-156-435-255+ | +400-154-440-220+
+1662,H-770,Harappa,TAB:B,Fair,rectangular,None,,151,+151-840-416+ | +700-033+
+1683,H-792,Harappa,TAB:B,Good,rectangular,None,,154,+400-154-896+ | +033-700+
+1684,H-793,Harappa,TAB:B,Good,rectangular,None,,154,+400-154-896+ | +033-700+
+1710,H-821,Harappa,TAB:B,Good,fish,None,fish_shape,,+700-033+ | +740-642-240-001-692+
+1711,H-822,Harappa,TAB:B,Fair,fish,None,fish_shape,,+700-033+ | +740-642-240-001-692+
+1735,H-849,Harappa,TAB:B,Fair,prism,Fish,fish,,+400-740-892-617+ | +032-700+
+1736,H-850,Harappa,TAB:B,Poor,prism,Fish,fish,,+400-740-892-617+ | +032-700+
+1778,H-896,Harappa,TAB:I,Fair,rectangular,None,,156,+868-705-590+ | +400-156-435-255+
+1779,H-1181,Harappa,TAB:I,Fair,rectangular,None,,156,+868-706-590+ | +400-156-435-255+
+1780,H-898,Harappa,TAB:I,Poor,rectangular,None,,156,]590+ | ]156-435-255+
+1788,H-906,Harappa,TAB:I,Poor,rectangular,None,,151,+824-892-413+ | +151-229+
+1828,H-948,Harappa,TAB:I,Good,rectangular,None,,151,+400-151-229+ | +700-033+
+1829,H-949,Harappa,TAB:I,Poor,rectangular,None,,151,+700-033+ | +151-229+
+1853,H-976,Harappa,TAB:I,Good,prism,Fish,fish,,+400-137+ | +700-033+
+1854,H-977,Harappa,TAB:I,Poor,prism,Fish,fish,,+400-740-032-000[ | ]000-034+
+1861,H-985,Harappa,TAB:I,Poor,prism,None,,156,+700-034+ | +156-435-255+
+2959,M-474,Mohenjo-daro,TAB:B,Poor,rectangular,None,,151,+151-031-000-000-000+ | +000+
+2975,M-494,Mohenjo-daro,TAB:B,Poor,prism,None,,151,+390-697-151-740-176-798-838+ | +032-840-221-150-741-070-255+ | +921-100-415-904-017-032-820-740-904-741+
+2976,M-495,Mohenjo-daro,TAB:B,Fair,prism,None,,151,+390-697-151-740-176-798-838+ | +032-840-267-150-741-070+ | +740-100-415-904-017-032-820-740-904-741+
+3976,H-1140,Harappa,TAB:B,Poor,fish,None,fish_shape,,+690-368-817+ | +740-032-840-679+
+4052,H-897,Harappa,TAB:I,Fair,rectangular,None,,156,+400-156-435-255+ | +868-706-590+
+4935,H-1141,Harappa,TAB:B,Poor,fish,Fish,fish,,+690-368-817+ | +740-032-840-679+
+4946,H-1139,Harappa,TAB:B,Poor,fish,Fish,fish,,+740-000-000+
+4950,M-1405,Mohenjo-daro,TAB:B,Poor,cuboid,Mult,,156,+156[
+5242,-,Lakhanjo-daro,TAB:B,Fair,T-shaped,Swas,,156,+156+ | +382-382-382+

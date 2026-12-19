@@ -1,0 +1,17 @@
+quality,medium,set,lines,with_figure,after_figure
+all,all,229,2,2,2
+all,tablet,229,2,2,2
+all,all,230,3,1,1
+all,tablet,230,0,0,0
+all,all,240,188,6,1
+all,tablet,240,43,0,0
+all,all,229+240,190,8,3
+all,tablet,229+240,45,2,2
+fair,all,229,1,1,1
+fair,tablet,229,1,1,1
+fair,all,230,3,1,1
+fair,tablet,230,0,0,0
+fair,all,240,148,5,1
+fair,tablet,240,36,0,0
+fair,all,229+240,149,6,2
+fair,tablet,229+240,37,1,1

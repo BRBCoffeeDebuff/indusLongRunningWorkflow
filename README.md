@@ -84,6 +84,7 @@ The [baseline guide](docs/baseline.md) starts with one public transcription, 4,6
 | [131 · Turning the Harappa tablets](docs/studies/131-prisms/) | Follow the diamond as a tablet turns. Test whether the cuts count recovered pieces and see how the pattern changes outside a deposit of sixteen. |
 | [132 · Do similar seals share inscriptions?](docs/studies/132-style/) | Compare 55 published carving groups and follow a line from Harappa tablets to two clay discs bearing the imprint of matting at Mohenjo-daro. |
 | [133 · What was tied to the clay?](docs/studies/133-cords/) | Compare a Harappa tablet with a probable package sealing, test whether two clay discs share a stamp and reconstruct a damaged impression on a pot. |
+| [134 · A carrier by the river?](docs/studies/134-nets/) | Compare a painted fishing scene and a seal from the same excavation square. Test how two forms of the carrying figure occur with fish signs. |
 
 ## Repository guide
 
@@ -92,6 +93,8 @@ The [baseline guide](docs/baseline.md) starts with one public transcription, 4,6
 - [docs/figures/](docs/figures/) contains schematic drawings. [docs/](docs/) also holds illustrated PDFs and two interactive viewers. The large source archives, historical working files and private copies of scans stay outside the repository.
 
 ## Current work on tablets, seals and pottery
+
+**[Study 134](docs/studies/134-nets/) finds a painted fishing scene and a two-sign seal in the same 100-foot square at Harappa.** The [trench plan](docs/studies/134-nets/square0.jpg) and field entries put limits on how closely we can connect them. A carrier with two hanging ends and a marked fish are visible on H-73. The word “fisherman” remains a guess. The [illustrated report](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/nets.pdf) shows how to test a prediction about a tablet’s other face.
 
 **[Study 133](docs/studies/133-cords/) follows a fork and three strokes from a Harappa tablet to a probable package sealing at Mohenjo-daro.** The [back of the clay](docs/studies/133-cords/cord.jpg) bears knotted cords and matting. On a pot from Kalibangan, two seal parallels suggest a fork where only a stem survives. A nearby counterexample keeps that restoration uncertain. The [illustrated report](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/cords.pdf) shows what we can infer about use and which marks remain unread.
 
@@ -203,6 +206,7 @@ Can the signs labelled 176 and 178 be distinguished on the original surfaces? [T
 
 ## Downloads
 
+- [A carrier by the river? · Five-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/nets.pdf) · [Matched groups · CSV](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/studies/134-nets/contrast.csv)
 - [What was tied to the clay? · Four-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/cords.pdf) · [Restoration tests · CSV](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/studies/133-cords/restoration.csv)
 - [Do similar seals share inscriptions? · Five-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/style.pdf) · [Seal register · CSV](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/studies/132-style/members.csv) · [Tablet links · CSV](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/studies/132-style/tablet.csv)
 - [Turning the Harappa tablets · Four-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/prisms.pdf) · [Prism register · CSV](docs/studies/131-prisms/layout.csv)
