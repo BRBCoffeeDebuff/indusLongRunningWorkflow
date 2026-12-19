@@ -82,6 +82,7 @@ The [baseline guide](docs/baseline.md) starts with one public transcription, 4,6
 | [129 · Three tablets from one room](docs/studies/129-icons/) | Two surviving endings on J250 point to H-300. Does a shared line name a fish when we control for inscription length? |
 | [130 · Four pots of fish?](docs/studies/130-pots/) | A caption points to the wrong tablet. Check the photographs, the four incised pieces, and their distance from the stamped goblets. |
 | [131 · Turning the Harappa tablets](docs/studies/131-prisms/) | Follow the diamond as a tablet turns. Test whether the cuts count recovered pieces and see how the pattern changes outside a deposit of sixteen. |
+| [132 · Do similar seals share inscriptions?](docs/studies/132-style/) | Compare 55 published carving groups and follow a line from Harappa tablets to two clay discs bearing the imprint of matting at Mohenjo-daro. |
 
 ## Repository guide
 
@@ -90,6 +91,8 @@ The [baseline guide](docs/baseline.md) starts with one public transcription, 4,6
 - [docs/figures/](docs/figures/) contains schematic drawings. [docs/](docs/) also holds illustrated PDFs and two interactive viewers. The large source archives, historical working files and private copies of scans stay outside the repository.
 
 ## Current work on tablets, seals and pottery
+
+**[Study 132](docs/studies/132-style/) tracks a carrying figure beside three strokes.** The same two signs appear on seals, Harappa tablets and [two clay discs with woven impressions](docs/studies/132-style/#a-house-facing-first-street) found in different rooms of one building. The evidence for a workshop signature is weak. A [two-sided seal](docs/figures/style-links.svg) shows how complete lines could recur in different combinations.
 
 **[Study 131](docs/studies/131-prisms/) follows the marks as a prism turns.** On sixteen tablets from Harappa the carrying figure and diamond each have three strokes. The open outline has four even when it changes position. [Compare the three layouts](docs/figures/prisms-turn.svg) and the [photographed tablets](https://www.harappa.com/slide/sixteen-three-sided-tablets).
 
@@ -197,6 +200,7 @@ Can the signs labelled 176 and 178 be distinguished on the original surfaces? [T
 
 ## Downloads
 
+- [Do similar seals share inscriptions? · Five-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/style.pdf) · [Seal register · CSV](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/studies/132-style/members.csv) · [Tablet links · CSV](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/studies/132-style/tablet.csv)
 - [Turning the Harappa tablets · Four-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/prisms.pdf) · [Prism register · CSV](docs/studies/131-prisms/layout.csv)
 - [Four pots of fish? · Four-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/pots.pdf) · [Excavation register · CSV](docs/studies/130-pots/finds.csv)
 - [Three tablets from one room · Four-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/icons.pdf) · [Twelve catalogue comparisons · CSV](docs/studies/129-icons/links.csv)

@@ -18,6 +18,8 @@ The diagrams simplify the shapes. Numbers identify catalogue signs. Brown marks 
 
 ## Where the evidence got stronger
 
+**What touched the clay?** [Study 132](studies/132-style/) connects 156 003 on seals and tablets with two clay discs from Block 3, House II at Mohenjo-daro. Both backs preserve matting. Drying clay on a mat and sealing a wrapped bale could both leave this trace. [Comparing 216 pairs of similarly carved seals](figures/style-test.svg) gives ten shared sign pairs against six expected. The closest groups give little evidence for a routine workshop signature. [M-330](figures/style-links.svg) shares its faces separately with another seal and a design on four Harappa tablets.
+
 **Which marks stay together when a tablet turns?** [Study 131](studies/131-prisms/) tracks the small inner cell of the diamond. On 14 legible faces the three cuts stay on the same side once the cell is at the top. The other eight drawings are unclear. In the deposit of sixteen, all three engraving groups put four beside the open outline despite containing five, seven and four pieces. A count of recovered objects fails. A payment or unit remains unverified.
 
 **Can we read “four pots of fish”?** [Study 130](studies/130-pots/) matches the cited photograph to H-912. The printed H-902 belongs to another excavation area. A fish, a vessel and four marks are recognizable. We cannot identify the contents or establish an offering. The only separate Harappa find with the same repetition of fish across unequal fields could have a picture above a bull. On the fish-shaped J329, three four-sign comparisons support overlapping loops in the disputed third position, each with a different ending.
