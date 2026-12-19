@@ -1,0 +1,98 @@
+key,label,site,type,grade,material,symbol,excavation,reference,M77,area,section,block,house,room,level_ft,phase,fields
+10,Ad-5,Allahdino,SEAL:S,Poor,Steatite,Bull1,AD74-123,,0,,,C6,NW Quad,,-34,,+156-460-510+
+105,C-17,Chanhu-daro,SEAL:S,Good,Steatite,Bull1:I,CH 3207,Pl. LI:22,6122,,,,sq. 9/B,loc.442,+7.7,,+740-100+
+131,-,Dholavira,SEAL:S,Good,Steatite,Bull1:S,349,ASI 90,0,,,,,,,,+520-460-495+
+133,-,Dholavira,SEAL:S,Poor,Steatite,None,374,ASI 93,0,,,,,,,,+520-460+
+198,H-1138,Harappa,TAB:B,Fair,Faience,None,,346,4346,,,,,,,,+740-603-240-060-692+ | +700-034+
+280,-,Harappa,TAB:B,Fair,Clay,Bull2,3801,314,4314,F,,,,3,-6.5,Stratum IV,+740-904-240-002-817+ | +700-032+
+316,-,Harappa,TAB:B,Good,Faience,None,Af,670,4670,F,,,,,,,+740-904-240+ | +033-700+
+405,H-2192,Harappa,TAB:I,Fair,Steatite,None,H2000-4452,Figure 38.05,-1,E,,Trench 54,,,,B/C,+690-368-817+ | +740-630-240-031-032-171+
+406,H-1895,Harappa,TAB:B,Fair,Faience,None,H2000-4457,Figure 39.03,-1,E,,Trench 54,,,,B/C,+700-034+ | +400-740-100-240+
+410,H-1897,Harappa,TAB:B,Good,Faience,None,H2000-4463,Figure 42.09,-1,E,,Trench 54,,,,B/C,+033-700+ | +400-740-904-240+
+424,H-1845,Harappa,TAB:B,Good,Faience,None,H2000-4484,Figure 42.05,-1,E,,Trench 54,,,-0.0,B/C,+700-034+ | +740-642-240-060-692+
+437,H-1912,Harappa,TAB:B,Good,Faience,None,H2000-5041,Figure 43.15,-1,E,,Trench 54,,,,B,+033-700+ | +520-240+
+459,H-1991,Harappa,TAB:B,Fair,Clay,None,H2001-5073,Figure 44.04,-1,E,,Trench 54,,,,B,+824-892-413+ | +740-100-415+
+515,H-1908,Harappa,TAB:B,Good,Faience,None,H90-1627,,-1,,,,,,,B/C,+700-033+ | +520-240+
+569,H-1922,Harappa,TAB:B,Good,Faience,None,H94-2247,Figure 20.b,-1,ET,,Trench 27,,,,B/C,+700-032+ | +400-740-920-320-233-240-798+
+601,H-2021,Harappa,TAB:B,Fair,Clay,Phyt,H95-2523,Figure 20.01,-1,ET,,Trench 27,,,,B/C,+740-752-070-255-832+ | +740-752-463-495-240-415+
+686,H-1846,Harappa,TAB:B,Good,Faience,None,H95-2596b,Figure 30.13,-1,E,,Trench 10W/11,,,,,+700-034+ | +740-603-240-060-692+
+743,H-1907,Harappa,TAB:B,Good,Faience,None,H96-2768,Figure 21.07,-1,E,,Trench 11,,,,B/C,+520-240+ | +700-034+
+753,H-2201,Harappa,TAB:I,Poor,Steatite,Fish,H96-2781,Figure 20.08,-1,E,,Trench 11,,,,B/C,+700-032+ | +400-740-176-240+
+1057,H-733,Harappa,TAB:B,Poor,Faience,Phyt,J533,911,5222,D,,,Q30/19,,-2.58,Stratum III,+740-390-590-240+ | +700-033+
+1058,H-1308,Harappa,TAB:I,Poor,Steatite,None,J582,445,4445,D,,,Q30/18,,-5.0,Stratum III,+740-690-636-240+ | +700-033+
+1142,H-86,Harappa,SEAL:S,Fair,Steatite,Zebu,9080,233,4233,F,,,J7/9,,-17.17,Stratum VI,+520-460-031+
+1168,H-102,Harappa,SEAL:S,Good,-,Bull1:W,13341,,5056,,,,,,,,+741-861+ | +740-630-240-741-861+
+1220,H-187,Harappa,TAB:B,Good,-,Phyt,13668,140,5282,,,,,,,,+400-740-463-495+
+1224,H-191,Harappa,TAB:B,Poor,Faience,Phyt,J10,332,4332,D,,,S30/1,,-1.0,Stratum I,+740-798-463-354+
+1237,H-206,Harappa,TAB:B,Good,-,None,J462,345,4345,D,,,Q30/15,,-6.17,Stratum III,+740-642-240-204-705-621+ | +700-033+
+1258,H-231,Harappa,TAB:B,Fair,Faience,None,11381,673,4673,F,,,O11/16,,-5.58,Stratum III,+520-220-240-002-820+ | +700-033+
+1263,H-237,Harappa,TAB:B,Fair,-,None,,,5337,,,,,,,,+740-642-240-060-692+ | +700-033+
+1273,H-248,Harappa,TAB:B,Good,Faience,None,12588,371,4371,F,,,M12/18,,-10.25,Stratum IV,+400-740-920-320-233-240-798+ | +700-033+
+1276,H-251,Harappa,TAB:B,Fair,Faience,Gaur,8800,342,4342,F,,,I9/22,,-12.0,Stratum V,+400-740-100-240+ | +700-032+
+1343,H-321,Harappa,TAB:I,Good,Steatite,None,J575,,5402,D,,,,,-4.0,,+740-690-630-240+ | +032-700+
+1345,H-323,Harappa,TAB:I,Good,Steatite,None,10186,497,4497,F,,,M12/9,,-13.0,Stratum VI,+740-100-240+ | +033-700+
+1369,H-350,Harappa,TAB:I,Fair,Steatite,Fish,3534a,576,4576,F,,,,,-10.0,,+740-690-642-240+ | +700-034+
+1492,H-515,Harappa,SEAL:S,Good,Steatite,Bull1:S,12066,162,4162,F,,,I13/12,,-11.58,Stratum V,+740-798-463-350-741-590-032+
+1602,H-697,Harappa,TAB:B,Fair,Clay,Bull2,10965,,5264,F,,,,,,Stratum I,+740-904-240-002-817+ | +700-032+
+1630,H-728,Harappa,TAB:B,Poor,-,Phyt,,,0,,,,,,,,+740-798-460-015+
+1631,H-729,Harappa,TAB:B,Poor,Faience,Phyt,11244,331,4331,F,,,O10/16,,-5.5,Stratum II,+740-798-463-354+
+1633,H-734,Harappa,TAB:B,Poor,-,Phyt,13752,,5286,,,,,,,,+740-390-590-240+ | +700-033+
+1672,H-781,Harappa,TAB:B,Good,-,None,Af19,,0,,,,,,,,+033-700+ | +740-904-240+
+1708,H-819,Harappa,TAB:B,Fair,-,None,12955,,5302,,,,,,,,+520-240+ | +700-034+
+1710,H-821,Harappa,TAB:B,Good,-,None,13858,,0,,,,,,,,+700-033+ | +740-642-240-001-692+
+1711,H-822,Harappa,TAB:B,Fair,-,None,13095,,0,,,,,,,,+700-033+ | +740-642-240-001-692+
+1712,H-823,Harappa,TAB:B,Fair,-,None,H88-1196,,-1,,,,,,,,+700-034+ | +740-636-240-060-692+
+1733,H-847,Harappa,TAB:B,Poor,Faience,None,10140,,0,F,,,K9/5,,-20.5,Stratum VI,+000-690-000+ | +700-033+ | +740-100-415+
+1842,H-965,Harappa,TAB:I,Poor,Steatite,None,3397,562,4562,F,,,M11/21,,-10.42,Stratum IV,+740-690-636-240+ | +700-032+
+1843,H-966,Harappa,TAB:I,Fair,-,None,13823,,5479,,,,,,,,+740-690-636-240+ | +700-032+
+1859,H-983,Harappa,TAB:I,Fair,Steatite,Bult,2528,582,4582,F,,,N9/10,,-17.83,Stratum VI,+400-740-637-240+ | +700-034+
+1893,K-18,Kalibangan,SEAL:S,Fair,Steatite,Bull1:X,KLB2 17529 or 17574,,8040,,,,,F16,,II,+307-002-762-463-140+
+1980,Kd-16,Kot-Diji,POT:T:g,Poor,Clay,None,KD3937,,0,,,,,,,,+463+
+2246,M-457,Mohenjo-daro,TAB:B,Good,Faience,Xcrs,DK12238,90.22,2814,DK,G. (N),18,,22,-8.5,III,+740-630+
+2306,M-1886,Mohenjo-daro,SEAL:S,Good,Steatite,Gaur,DK5332,380,2380,DK,G. (S),Loop Lane,,,-12.0,I,+740-100-415+
+2365,M-1982,Mohenjo-daro,SEAL:R,Good,Steatite,None,DK7694,526,2526,DK,G. (S),5,III,8,-15.7,II,+740-100-240-031+
+2406,M-1980,Mohenjo-daro,SEAL:R,Good,Steatite,None,DK9187,499,2499,DK,G. (S),2,I,7,-14.8,II,+740-463-503+
+2460,M-1820,Mohenjo-daro,SEAL:S,Poor,Steatite,Bull1,HR4400,201,1201,HR,,,,,-2.0,,+740-460-510+
+2470,M-1972,Mohenjo-daro,SEAL:R,Poor,Steatite,None,HR5147,420,1420,DK,,,,,-8.0,,+740-455-235-798-742-460-353+
+2507,M-1730,Mohenjo-daro,SEAL:S,Poor,Steatite,Bull1:S,VS1468,130,1130,VS,A,4,XXIII,21,-2.5,,+740-460-510-220-065-393+
+2548,M-20,Mohenjo-daro,SEAL:S,Good,Steatite,Bull1:W,VS3594,054,1054,VS,A,1,VI,50,-5.0,,+390-005-002-861-036-460-513+
+2576,M-48,Mohenjo-daro,SEAL:S,Fair,Steatite,Bull1:J,DKE1008,186,1186,DK,E,Trench E,,,-3.0,,+390-820-463-060-368-920+
+2579,M-51,Mohenjo-daro,SEAL:S,Fair,Steatite,Bull1:J,DM135,555,1555,DK,,,,,-17.5,,+740-798-460-350-235-741-390-140+
+2586,M-58,Mohenjo-daro,SEAL:S,Good,Steatite,Bull1:W,DK7147,680,2680,DK,G. (S),Long Lane,,,-23.8,I,+740-460-503-002-817+
+2619,M-92,Mohenjo-daro,SEAL:S,Good,Steatite,Bull1:S,DK6422,407,2407,DK,G. (S),10,I,10,-12.5,I,+740-798-460-350-002-814-084+
+2671,M-144,Mohenjo-daro,SEAL:S,Good,Steatite,Bull1:J,DK11295,48,2048,DK,G,,,,,,+740-100-415-240-002-817+
+2768,M-245,Mohenjo-daro,SEAL:S,Good,Steatite,Gaur,DK4458,290,2290,DK,G. (S),Crooked Lane,1(III)/2,,-9.7,III,+740-760-070-921-460-503-002-817+
+2790,M-267,Mohenjo-daro,SEAL:S,Fair,Steatite,Buff,DK3416,257,2257,DK,G. (S),4,,13,-9.1,III,+740-630-155-002-679+
+2802,M-281,Mohenjo-daro,SEAL:S,Poor,Steatite,Elep,DK-i 471,,3115,DK,,,,,,,+740-460-510-250-853+
+2875,M-379,Mohenjo-daro,SEAL:R,Good,Steatite,None,DK3540,159,2159,DK,G. (S),7,II,29,-7.4,III,+154-798-463-353+
+2930,M-444,Mohenjo-daro,SEAL,Poor,-,None,DK9193,,3223,DK,,,,,,,+740-100+
+2944,M-459,Mohenjo-daro,TAB:B,Good,-,Xcrs,DK10100,,3225,DK,,,,,,,+740-630+
+2945,M-460,Mohenjo-daro,TAB:B,Poor,-,Xcrs,DK10257,,3228,DK,,,,,,,+740-630+
+2946,M-461,Mohenjo-daro,TAB:B,Fair,Faience,Xcrs,DK10272,90.14,2806,DK,G. (N),18,,55,-5.0,I,+740-630+
+2948,M-463,Mohenjo-daro,TAB:B,Good,Faience,Xcrs,DK11002,90.21,2813,DK,G. (N),18,,35,-6.2,II,+740-630+
+2956,M-471,Mohenjo-daro,TAB:B,Fair,-,None,DK12742,,3232,DK,,,,,,,+740-100-415-191-002-817+ | +400-740-904-798-460-350+
+3119,M-683,Mohenjo-daro,SEAL:S,Poor,Steatite,Bull1,DK12124,174,2174,DK,G. (N),West Street,,,-7.7,III,+740-798-231-002-298-460-032+
+3147,M-723,Mohenjo-daro,SEAL:S,Fair,Steatite,Bull1,DK11649,54,2054,DK,G. (N),16,II,11,-4.6,I,+740-460-510-235-220-032-002-861+
+3222,M-809,Mohenjo-daro,SEAL:S,Good,Steatite,Bull1,DK5707,548,2548,DK,G. (S),4,,13,-16.4,III,+520-460-495-002-595-906+
+3251,M-839,Mohenjo-daro,SEAL:S,Good,Steatite,Bull1:L,DK5709,476,2476,DK,G. (S),1,III,2,-14.0,II,+740-100-415-002-817+
+3280,M-870,Mohenjo-daro,SEAL:S,Poor,Steatite,Bull1:L,DKE1809,160,1160,DK,E,Trench E,II,8,-9.0,,+740-460-741-060-920+
+3297,M-892,Mohenjo-daro,SEAL:S,Poor,Steatite,Bull1:J,HR2595,247,1247,HR,A,3,VII,1,-3.0,,+740-798-463-350-742-706-032+
+3331,M-936,Mohenjo-daro,SEAL:S,Poor,Steatite,Bull1:J,DKC3202,197,1197,DK,C,10,,12,-2.75,,+520-460+
+3332,M-937,Mohenjo-daro,SEAL:S,Fair,Steatite,Bull1:J,DK11690,66,2066,DK,G. (N),16,II,11,-5.0,I,+740-460-503-031-002-900-615+
+3356,M-961,Mohenjo-daro,SEAL:S,Poor,Steatite,Bull1:X,VS3389,163,1163,VS,A,2,VIII,1,-4.0,,+400-158-460-503+
+3459,M-1085,Mohenjo-daro,SEAL:S,Good,Steatite,Gaur,HR4318,322,1322,HR,B,5,XXIII,1,-2.0,,+740-100-415-798-460-350-002-817+
+3612,M-1307,Mohenjo-daro,SEAL:R,Good,Steatite,None,L702,526b,1561,L,,,,,-3.5,,+740-460-503+
+3623,M-1318,Mohenjo-daro,SEAL:R,Fair,Steatite,None,D150,416,1416,DK,C,Trench D,,,-1.5,,+740-460-503-002-880+
+3698,M-1409,Mohenjo-daro,TAB:B,Fair,-,Xcrs,DK10834,,0,DK,,,,,,,+740-630+
+3699,M-1410,Mohenjo-daro,TAB:B,Poor,-,-,DK7996,,0,DK,,,,,,,+740-630+
+3700,M-1411,Mohenjo-daro,TAB:B,Poor,-,-,DK12234,,0,DK,,,,,,,+740-630+
+3701,M-1412,Mohenjo-daro,TAB:B,Poor,-,Crs,DK5689,,0,DK,,,,,,,+740-630+
+3705,M-1418,Mohenjo-daro,TAB:B,Fair,Faience,None,HR5971,CXVI:16,1616,HR,B,2,IX,87,-8.0,,+176-103+ | +740-100-415-240+
+3782,M-1532,Mohenjo-daro,TAB:C,Poor   ,Copper,Othr,,,0,,,,,,,,+407-004-002-365-460-495+ | +617-142-597-032-905+
+3843,M-1654,Mohenjo-daro,MISC,Fair,-,Bult,DK8906,CXXXIX:20,2951,DK,,,,,,,+740-100-031+
+3959,H-1100,Harappa,TAB:B,Fair,-,Bull2,,797,0,,,,,,,,+740-904-240-002-817+ | +700-032+
+3987,M-1773,Mohenjo-daro,SEAL:S,Good,-,Bull1,RMW/MD 50.71,602,3154,,,,,,,,+740-752-460-510+
+4227,-,Dholavira,SEAL:S,Poor,-,Bull1,,ASI 15133,0,Middle Town,,55 x 56 x 4,,,,,+740-630-098-368-824+
+4229,-,Dholavira,SEAL:S,Fair,Steatite,Bull1:V,,ASI 24820,0,East Reservoir,,37 x 35 x 1,,,-280,,+740-390-590-220-463-240-001-820-060+
+5220,-,Bhirrana,SEAL:S,Good,Steatite,Bull1:II,,,0,,,,,,0,,+520-463-510+
+5272,C-94,Chanhu-daro,MISC,Fair,Copper,None,CH 2529G,Pl. LXIII:3,0,,,,sq. 8/C,loc. 297,+10.4,,+740-463-503+ | +909+

@@ -431,6 +431,25 @@ For each known number, omit that number, sort by absolute difference and resolve
 
 The [location table](studies/120-columns/locations.csv) repeats the two searches for each member of the series. Compare the two unanimous columns for each field number. For M-457 test 12238 and 12338 separately. A blank indicates no assignment at that resolution. No measured location or digital label is altered.
 
+## Reproduce Study 121
+
+Run `python3 tools/two_faces.py data` with the [two pinned inputs](#reproduce-the-eleven-tables-for-studies-95-and-96). Use `--write` to regenerate ten tables. The [plan](studies/121-two-faces/plan.md) records which comparisons motivated the search. The [source register](studies/121-two-faces/sources.csv) is curated separately. [Objects](studies/121-two-faces/objects.csv) gives catalogue readings and locations before corrections. M77 numbers identify Mahadevan texts where available. Use object keys to distinguish unnumbered finds. Shapes in the figures are schematics in the transcription order. They illustrate the positions tested.
+
+### Reconstructing complete lines
+
+Use the Study 95 complete fields. Keep sign variants and order. Take ordered pairs of distinct field records on one TAB key. The host needs two or more signs, the source at least three. At every gap, delete zero, one, two or three consecutive host signs while keeping at least one or two on each side, according to the row. Insert each contiguous triple from the source that does not already occur anywhere in the host. Compare with complete SEAL fields from any site. For the control use the same host and positions, taking the source from a different eligible TAB key of the same site, with the same source field length. Within that pool deduplicate by source key and line. The full catalogue can contain copies. Controls and edits have unequal opportunities and are dependent.
+
+* [Trials](studies/121-two-faces/joins.csv) counts keys making at least one proposal, raw edits, distinct proposed lines, matching edits and distinct matching lines. [Hits](studies/121-two-faces/hits.csv) gives one-based positions.
+* [Gaps](studies/121-two-faces/gaps.csv) holds the two outside groups fixed and checks all seals before looking at the three-sign windows on the other face. Keep two signs each side, remove one. Count eligible seal key and triple combinations. The same location may recur for different companion fields. The last column searches all complete tablet fields for the required triple.
+* The split run rewrites every 191 to 190 190 on all eligible objects, approximating a second segmentation of a doubled form. This is the sole change to the Fair or better pool for that run.
+
+### Comparing substitutions across different frames
+
+Use distinct full strings. Split each as left, selected part and right. Either outside part may be empty. Require a minimum total number of fixed outside signs. Index by the exact ordered pair of outside parts. Compare a single code with a consecutive run of two, three or four codes containing no instance of that single code. [Variation](studies/121-two-faces/variation.csv) counts distinct pairs of alternatives and how many occur in multiple frames. The last column counts frames of 240 versus 798 460 350, so only three-code runs can register there. [Alternatives](studies/121-two-faces/alternatives.csv) lists every comparison at length three and minimum three fixed signs. Reusing an object in two comparisons gives no independent replication.
+
+* [Fish](studies/121-two-faces/fish.csv) lists exact matches after deleting one 240. [Squares](studies/121-two-faces/squares.csv) requires four complete lines B, BX, BY, BXY with B at least two signs, X one sign and Y one or two signs starting differently from X. These counts in variation.csv do not depend on the alternative lengths or thresholds. MD means Mohenjo-daro. Only the all sample includes grades below Fair. Alternate readings are run separately.
+* [Motifs](studies/121-two-faces/motifs.csv) uses raw catalogue categories for seals with 240 or the exact trio. [Counts](studies/121-two-faces/counts.csv) requires a separate Harappa tablet field with just 700 and one of 032, 033, 034 in either order. Position is relative to the stored line. Count fields as written and do not infer their function. Compare the photographs where possible.
+
 ## Adding a study
 
 Give each study its own numbered directory. Record what was already known at the time of the prediction. Include the objects and source pages, the count of independent designs, alternative readings, the control, failed predictions and what would change the conclusion. Link corrections to the earlier study so readers can follow the change.

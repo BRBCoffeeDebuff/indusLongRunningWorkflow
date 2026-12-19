@@ -1,0 +1,145 @@
+key,label,site,grade,motif,fish,trio,line
+77,C-51,Chanhu-daro,Fine,Bull1:W,True,False,151 740 100 240
+97,C-9,Chanhu-daro,Good,Bull1:J,True,False,151 233 803 033 705 240
+123,Dlp-1,Desalpur,Good,None,True,False,740 920 324 233 240 013 817
+149,-,Farmana,Good,Bull1,True,False,240 220
+199,H-423,Harappa,Poor,Bull1,True,False,520 220 240 798 060 692
+261,H-1052,Harappa,Poor,Bull1,True,False,503 233 240
+731,H-1670,Harappa,Good,Bull1:J,True,False,740 760 033 033 240 002 824
+920,H-1678,Harappa,Good,Bull1:W,True,False,520 233 240 220 032
+939,H-1705,Harappa,Good,None,True,False,740 904 231 240 798 060 692
+1073,H-12,Harappa,Good,Bull1:W,True,False,740 690 435 255 803 220 240 235 002 817
+1075,H-14,Harappa,Fine,Bull1:W,True,False,740 772 240 060 415 056
+1077,H-17,Harappa,Poor,Bull1:W,True,False,520 233 240 060 201
+1086,H-26,Harappa,Good,Bull1:W,True,False,740 388 231 240 798 001 820
+1098,H-39,Harappa,Good,Bull1:W,True,False,740 390 590 231 240 235 745 060 920
+1110,H-51,Harappa,Fair,Bull1:W,True,False,740 643 240 002 861
+1123,H-64,Harappa,Fair,Bull1:W,True,False,520 070 921 240
+1134,H-76,Harappa,Good,Gaur,True,False,740 100 240 235 741 175 132
+1145,H-89,Harappa,Good,Elep,True,False,232 240 741 060 920
+1168,H-102,Harappa,Good,Bull1:W,True,False,740 630 240 741 861
+1189,H-148,Harappa,Fine,None,True,False,520 240 235
+1296,H-272,Harappa,Poor,Bull1,True,False,740 585 017 240 002 305 032 904
+1400,H-386,Harappa,Fair,Bull1:W,True,False,527 555 740 055 240 415 798 060 201
+1413,H-408,Harappa,Fair,Bull1:W,True,False,740 176 240 002 702 503
+1415,H-411,Harappa,Good,Bull1:J,True,False,740 440 240 001 820
+1423,H-421,Harappa,Poor,Bull1:W,True,False,679 740 240 060 550
+1430,H-440,Harappa,Fine,Bull1:W,True,False,090 740 240 031
+1439,H-449,Harappa,Good,Bull1:W,True,False,740 390 590 240 741 390 728
+1440,H-450,Harappa,Fair,Bull1:J,True,False,740 100 240 741 702 900 003
+1541,H-598,Harappa,Good,Bull1:W,True,False,740 639 240 002 435 255 777
+1564,H-649,Harappa,Poor,None,True,False,520 033 705 233 240 806 002 820
+1574,H-659,Harappa,Fair,None,True,False,407 845 140 740 233 240 798 365 263
+1575,H-660,Harappa,Good,None,True,False,520 095 033 706 240 798
+1880,K-5,Kalibangan,Fine,Bull1:W,True,False,520 233 240 803 741 125
+2003,L-26,Lothal,Good,Bull1:W,True,False,740 798 240 060 111 166
+2037,L-83,Lothal,Poor,None,True,False,740 806 240 002 820
+2060,L-111,Lothal,Good,None,True,False,740 904 240 235
+2180,-,Dholavira,Good,Bull1:V,True,False,740 840 416 240 741 500 091
+2193,M-1766,Mohenjo-daro,Poor,Bull1:W,True,False,740 032 845 240 002 269 892 810 033
+2224,M-1676,Mohenjo-daro,Poor,Bull1:S,True,False,740 760 070 255 832 240 002 595 504 803
+2254,M-1756,Mohenjo-daro,Good,Bull1:J,True,False,151 240 235 741 892
+2256,M-1753,Mohenjo-daro,Good,Bull1:L,True,False,740 760 519 240 002 861
+2265,M-888,Mohenjo-daro,Fair,Bull1:S,True,False,520 220 240 741 440
+2276,M-1726,Mohenjo-daro,Good,Bull1:W,True,False,740 615 495 240 002 861
+2277,M-1990,Mohenjo-daro,Poor,None,True,False,740 760 440 240 220 002 861
+2282,M-1879,Mohenjo-daro,Fair,Gaur,True,False,740 636 240 066 556
+2283,M-1746,Mohenjo-daro,Good,Bull1:S,True,False,090 740 100 415 240 002 817
+2285,M-1760,Mohenjo-daro,Fair,Bull1:S,True,False,740 923 240 235 060 820
+2286,M-1712,Mohenjo-daro,Poor,Bull1:J,True,False,240 741 390 458
+2293,M-808,Mohenjo-daro,Good,Bull1:J,True,False,740 455 240 235 060 820
+2312,M-1900,Mohenjo-daro,Fair,Zebu,True,False,520 240 741 590 575
+2314,M-1891,Mohenjo-daro,Good,Gaur,True,False,400 740 017 503 240
+2337,M-1885,Mohenjo-daro,Fair,Gaur,True,False,151 055 240 235
+2339,M-1757,Mohenjo-daro,Good,Bull1:S,True,False,504 350 240 741 060 920
+2348,M-1988,Mohenjo-daro,Good,None,True,False,740 772 240
+2365,M-1982,Mohenjo-daro,Good,None,True,False,740 100 240 031
+2388,-,Mohenjo-daro,Fair,Bull1:S,True,False,740 637 240 002 861
+2403,M-1690,Mohenjo-daro,Good,Bull1:W,True,False,520 070 220 032 240 838 741 958 220 278
+2410,M-1691,Mohenjo-daro,Good,Bull1:L,True,False,740 690 435 255 240 741 906
+2414,M-1910,Mohenjo-daro,Poor,Rhin,True,False,520 240 031 001 740 121
+2417,M-1728,Mohenjo-daro,Good,Bull1:W,True,False,161 055 240 220 032 002 820
+2420,M-1814,Mohenjo-daro,Poor,Bull1:S,True,False,520 220 415 240
+2428,M-1738,Mohenjo-daro,Poor,Bull1:S,True,False,226 240 235 060 692
+2434,M-1719,Mohenjo-daro,Good,Bull1:W,True,False,740 643 240
+2439,M-1887,Mohenjo-daro,Fair,Gaur,True,False,740 083 235 240
+2473,M-1665,Mohenjo-daro,Fair,Bull1:W,True,False,520 033 705 233 240 002 610 125 032
+2484,M-1720,Mohenjo-daro,Good,Bull1:W,True,False,679 740 233 240
+2506,M-1716,Mohenjo-daro,Good,Bull1:W,True,False,520 220 240 803 002 820
+2534,M-5,Mohenjo-daro,Fair,Bull1:W,True,False,740 773 240 235 060 692
+2536,M-7,Mohenjo-daro,Good,Bull1:W,True,False,407 845 140 740 101 923 240 002 861
+2552,M-24,Mohenjo-daro,Good,Bull1:W,True,False,090 740 240 235 002 906 140
+2557,M-29,Mohenjo-daro,Good,Bull1:W,True,False,740 055 240 235 806 002 220 455 503
+2558,M-30,Mohenjo-daro,Good,Bull1:W,True,False,740 752 017 503 240 235 806
+2566,M-38,Mohenjo-daro,Good,Bull1:J,True,False,740 690 435 255 220 032 240 235 002 390 125 632 032
+2569,M-41,Mohenjo-daro,Good,Bull1:W,True,False,740 636 240 233 235 002 405 125 820
+2570,M-42,Mohenjo-daro,Fair,Bull1:S,True,False,527 550 240 002 817
+2574,M-46,Mohenjo-daro,Good,Bull1:W,True,False,740 798 240 235 002 220 065 215
+2577,M-49,Mohenjo-daro,Poor,Bull1:W,True,False,527 550 240 220 032 002 300 350 032 190
+2578,M-50,Mohenjo-daro,Good,Bull1:W,True,False,740 585 017 033 705 240 798 002 820
+2579,M-51,Mohenjo-daro,Fair,Bull1:J,False,True,740 798 460 350 235 741 390 140
+2582,M-54,Mohenjo-daro,Good,Bull1:W,True,False,236 240 033 705 798 002 820
+2608,M-81,Mohenjo-daro,Good,Bull1:S,True,False,527 555 240 002 617 070
+2611,M-84,Mohenjo-daro,Poor,Bull1:W,True,False,740 765 240 001 368 920
+2619,M-92,Mohenjo-daro,Good,Bull1:S,False,True,740 798 460 350 002 814 084
+2620,M-93,Mohenjo-daro,Good,Bull1:J,True,False,156 003 240 741 345
+2656,M-129,Mohenjo-daro,Good,Bull1:W,True,False,520 233 240 235 741 360
+2660,M-133,Mohenjo-daro,Good,Bull1:W,True,False,527 550 240 220 255 812 906 388
+2671,M-144,Mohenjo-daro,Good,Bull1:J,True,False,740 100 415 240 002 817
+2691,M-166,Mohenjo-daro,Poor,Bull1:I,True,False,390 844 240 806 002 861
+2711,M-186,Mohenjo-daro,Fair,Bull1:J,True,False,520 240
+2724,M-199,Mohenjo-daro,Fair,Bull1:S,True,False,090 740 100 415 240 002 861
+2732,M-208,Mohenjo-daro,Good,Bull1:J,True,False,520 240
+2752,M-228,Mohenjo-daro,Fair,Bull1:J,True,False,740 636 240
+2759,M-236,Mohenjo-daro,Good,Gaur,True,False,520 033 706 240 233 803
+2763,M-240,Mohenjo-daro,Good,Gaur,True,False,520 240 220 032 002 861 603
+2801,M-280,Mohenjo-daro,Fair,Elep,True,False,740 482 240 002 944 920 140
+2806,M-285,Mohenjo-daro,Fine,Elep,True,False,504 350 240 002 861
+2809,M-289,Mohenjo-daro,Fine,Tigr,True,False,740 176 240 002 817
+2817,M-297,Mohenjo-daro,Good,Othr,True,False,090 740 240 575 703 060
+2837,M-319,Mohenjo-daro,Good,Tigr,True,False,740 812 033 240 220 032
+2853,M-357,Mohenjo-daro,Fine,None,True,False,740 100 806 472 240 806 001 820
+2854,M-358,Mohenjo-daro,Good,None,True,False,003 001 520 240 806 002 502 031
+2865,M-369,Mohenjo-daro,Good,None,True,False,740 690 435 255 240 220 415 806 742 060 920
+2873,M-377,Mohenjo-daro,Good,None,True,False,740 690 435 255 240 235
+2889,M-393,Mohenjo-daro,Good,None,True,False,679 740 575 017 240 806 002 540
+2901,M-405,Mohenjo-daro,Good,None,True,False,740 923 240 235 806
+2907,M-411,Mohenjo-daro,Good,None,True,False,390 840 233 240 744 033 272
+3080,M-629,Mohenjo-daro,Fine,Bull1:W,True,False,679 740 176 240 798 002 861
+3081,M-631,Mohenjo-daro,Good,Bull1:W,True,False,520 033 706 240 220 032 368 263
+3087,M-638,Mohenjo-daro,Poor,None,True,False,740 482 055 240 235 745 740 590
+3089,M-644,Mohenjo-daro,Fair,Bull1:W,True,False,740 585 017 740 240 002 817 090 370
+3095,M-651,Mohenjo-daro,Fair,Bull1:W,True,False,740 717 220 240 002 820
+3098,M-657,Mohenjo-daro,Fair,Bull1:W,True,False,520 240
+3110,M-671,Mohenjo-daro,Fair,Bull1:W,True,False,740 690 435 255 240 235 745 060 920
+3132,M-705,Mohenjo-daro,Fair,Bull1:W,True,False,740 772 240 803
+3133,M-706,Mohenjo-daro,Poor,Bull1:W,True,False,740 773 240 002 861 031
+3146,M-722,Mohenjo-daro,Poor,Bull1,True,False,740 585 240 220 032 002 817
+3181,M-758,Mohenjo-daro,Good,Bull1:W,True,False,740 760 001 240 742 530 786
+3182,M-759,Mohenjo-daro,Fair,None,True,False,520 240 806
+3207,M-793,Mohenjo-daro,Poor,Bull1:W,True,False,740 388 235 240 798 002 861
+3227,M-814,Mohenjo-daro,Good,Bull1:S,True,False,740 176 033 705 240 235 803
+3232,M-819,Mohenjo-daro,Good,Bull1:J,True,False,520 233 240 803 002 817
+3245,M-833,Mohenjo-daro,Good,Bull1:W,True,False,527 550 740 240 002 808
+3271,M-860,Mohenjo-daro,Poor,Bull1:S,True,False,520 033 705 240
+3276,M-865,Mohenjo-daro,Poor,Bull1:W,True,False,090 740 240 235 001 820
+3346,M-951,Mohenjo-daro,Poor,Bull1:S,True,False,740 927 240 031
+3353,M-958,Mohenjo-daro,Good,Bull1:J,True,False,740 772 240 002 900 003 590
+3355,M-960,Mohenjo-daro,Poor,Bull1,True,False,520 240 740 590 575
+3357,M-962,Mohenjo-daro,Fair,Bull1:W,True,False,520 220 240 235
+3459,M-1085,Mohenjo-daro,Good,Gaur,False,True,740 100 415 798 460 350 002 817
+3468,M-1096,Mohenjo-daro,Good,Gaur,True,False,740 455 240 235
+3511,M-1150,Mohenjo-daro,Poor,Elep,True,False,621 520 231 240 002 456
+3526,M-1166,Mohenjo-daro,Good,Tigr,True,False,740 923 240 002 817
+3572,M-1265,Mohenjo-daro,Good,None,True,False,740 055 240 220 032 806
+3576,M-1269,Mohenjo-daro,Fine,None,True,False,520 033 706 240 235
+3589,M-1284,Mohenjo-daro,Poor,None,True,False,416 001 520 240 806 002 502 031
+3620,M-1315,Mohenjo-daro,Good,None,True,False,617 142 240
+3625,M-1320,Mohenjo-daro,Good,None,True,False,527 555 231 240 798
+3854,Ns-6,Nausharo,Good,Bull1:J,True,False,520 240 060 922
+3890,-,Unknown,Poor,Bull1:W,True,False,740 585 231 240 060 820
+3984,M-1727,Mohenjo-daro,Good,Bull1:W,True,False,520 070 503 240
+3985,M-1736,Mohenjo-daro,Fair,Bull1:S,True,False,520 033 705 235 240 741 903 903
+4229,-,Dholavira,Fair,Bull1:V,True,False,740 390 590 220 463 240 001 820 060
+5216,-,Gola Dhoro (Bagasra),Poor,Bull1:S,True,False,090 740 100 415 240 820 033
+5218,-,Gola Dhoro (Bagasra),Good,Bull1:I,True,False,520 070 495 240 060 297 368 632 032

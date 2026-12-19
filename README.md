@@ -71,6 +71,7 @@ The [baseline guide](docs/baseline.md) starts with one public transcription, 4,6
 | [118 · What changes when a comb appears?](docs/studies/118-comb/) | A likely chevron on H-802, an unresolved break on H-893 and a test of three proposed signs for a tenant’s share. |
 | [119 · Three marks, three measures?](docs/studies/119-goblets/) | Two stamped goblets, a test on 1,186 seal inscriptions and a proposed reading of three rounded signs on tablets. |
 | [120 · A probable reading for M-540](docs/studies/120-columns/) | Two signs and a patterned panel on a worn tablet. The carrier figure and the findspots of three copies test two possible meanings. |
+| [121 · Two faces of M-471](docs/studies/121-two-faces/) | A seal combines signs from both faces of a tablet. Where the marked fish can stand, and why a disputed sign on an ivory cube matters. |
 
 ## Repository guide
 
@@ -79,6 +80,10 @@ The [baseline guide](docs/baseline.md) starts with one public transcription, 4,6
 - [docs/figures/](docs/figures/) contains schematic drawings. [docs/](docs/) also holds illustrated PDFs and two interactive viewers. The large source archives, historical working files and private copies of scans stay outside the repository.
 
 ## Current work on tablets, seals and pottery
+
+**[Study 121](docs/studies/121-two-faces/) links a tablet to a seal at Mohenjo-daro.** Keep the first three and last two signs on face A of M-471. Replace the doubled figure between them with the last three signs of face B. This gives the full eight signs of seal M-1085. We can now compare this middle group with a fish-shaped sign in the same position on another seal. The match tells us where to try dividing the text. Its meaning is open.
+
+![Both sides of M-471 and seal M-1085 in catalogue order](docs/figures/faces-join.svg)
 
 [Study 120](docs/studies/120-columns/) proposes a two-sign reading for worn tablet M-540. Its number places it among copper tablets, but a correction in the back of the catalogue links it to relief tablets with a complex cross. The likely last sign is a frame with short internal strokes. [Measurements on seven other tablets](docs/studies/120-columns/layout.csv) support the outline. A new photograph could test the interior.
 
@@ -162,6 +167,7 @@ Can the signs labelled 176 and 178 be distinguished on the original surfaces? [T
 
 ## Downloads
 
+- [Two faces of M-471 · Four-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/two-faces.pdf) · [Matching inscriptions · CSV](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/studies/121-two-faces/alternatives.csv)
 - [A probable reading for M-540 · Four-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/columns.pdf) · [Tablet measurements · CSV](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/studies/120-columns/layout.csv)
 - [Three marks, three measures? · Four-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/goblets.pdf) · [Capacity estimates · CSV](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/studies/119-goblets/capacity.csv)
 - [The comb on Harappa tablets · Four-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/comb.pdf) · [Masked sign tests · CSV](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/studies/118-comb/masked.csv)
