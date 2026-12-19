@@ -2,6 +2,8 @@
 
 [Illustrated PDF](../../horn.pdf) · [Source pages](sources.csv) · [Object records](records.csv) · [Test plan and additions](plan.md) · [Reproduce the results](../../methods.md#reproduce-study-104)
 
+> **Correction from [Study 105](../105-provenance/)** — The number 4309 beside H-174 in the inventory and records tables reproduces the digital source. The excavation account and photographs favor J478 on Mound D, nine inches below the surface. The transcription and the comparisons in this study are unchanged. M-1408 remains in the counts as a disputed reading.
+
 Two seals from different cities differ by one stroke. **H-70 at Harappa has a fork, three strokes and a curved wedge with one bar. L-20 at Lothal has four strokes in the same place.** The fork and strokes can stand on their own. We can identify the position that changes more confidently than we can say what changes in the world.
 
 ![The three and four stroke groups with a wedge at Harappa and Lothal and without one at Mohenjo-daro and Banawali.](../../figures/fork-wedge.svg)

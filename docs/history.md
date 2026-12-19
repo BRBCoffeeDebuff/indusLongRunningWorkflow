@@ -77,7 +77,7 @@ This index preserves the original chronology. The first six phases developed the
 ## A face-indexed source, shape variants and measurement
 
 65. Two fixed rows and a changing count
-66. What sits beside the striped triangle?
+66. What sits beside the striped triangle? [Correction to the findspot of H-174](studies/105-provenance/)
 67. A missing sign on a Harappa tablet
 68. Can the signs predict the picture?
 69. The archer and the two fish

@@ -1,0 +1,236 @@
+key,cisi,excavation,number,m77,site,area,house,room,depth,type,label,stand,material,condition,state,direction,csv_fields,js_field,notes
+6,Ad-1,AD74-147,,0,Allahdino,,SW Quad,,-0-20 ,SEAL:S,Bull1,,Steatite,Poor,fragment,R/L,+740-390-590+,+740-390-590+,
+33,B-9,BNL1 1028,,0,Banawali,,,,,SEAL:S,Goat:3,None,Steatite,Fair,complete,R/L,+390-004+,+390-004+,
+39,B-19,,,0,Banawali,,,,,SEAL:S,None,None,,Fair,complete,R/L,+740-803+,+740-803+,
+90,C-2,CH 2293,Pl. LI:28,6128,Chanhujo-daro,,sq. 10/E,loc. 261,+9.3,SEAL:S,Bull1:L,SAN,Steatite,Good,complete,R/L,+740-390-590+,+740-390-590+,
+215,-,10645,,5263,Harappa,F,J12/19,,-4.5,TAB:B,None,SAN,Faience,Poor,complete,R/l,+400-740-100-176-000+,+400-740-100-176-000+,
+234,-,11756,478,4478,Harappa,F,I13/11,,-13.0,TAB:I,None,None,Steatite,Poor,complete,L/R,+868-705-590+ +400-156-435-255+,+868-705-590+,
+249,H-1133,12562,610,4610,Harappa,F,M12/18,,-12.58,TAB:B,None,None,Faience,Fair,complete,R/L,+400-892-831+ +700-032+,+700-032+,"Vats, Excavations at Harappa, 1940"
+258,H-1121,2270,356,4356,Harappa,F,N9/3,,-16.17,TAB:B,None,None,Faience,Poor,complete,L/R,+400-520-220-016+ +700-033-711-817-000+,+400-520-220-016+,
+260,-,2355,542,0,Harappa,F,,,-15.25,TAB:I,None,None,Steatite,Good,complete,R/L,+700-033+ +400-740-176+,+700-033+,"The CISI gives VATS:2355 = H-959 but while VATS:#405 does match, this record VATS:#542 does not."
+265,H-1273,2568,508,4508,Harappa,F,N9/10,,-19.5,TAB:I,None,None,Steatite,Good,complete,R/L,+400-740-176+ +700-034+,+700-034+,
+266,H-1158,2570,435,4435,Harappa,F,M11/25,,-11.5,TAB:I,Gavi,None,Steatite,Poor,complete,L/R,+400-740-760-605+,+400-740-760-605+,
+267,-,262,516,4516,Harappa,G,,,-10.0,TAB:I,None,None,Steatite,Poor,complete,L/R,+400-740-176+ +000-700+,+000-700+,
+291,-,4532,334,4334,Harappa,F,K8/5,,-6.75,TAB:B,Gavi,None,Clay,Poor,complete,R/L,+740-407-590-690-436-255-920-318-220-415-803+,+740-407-590-690-436-255-920-318-220-415-803+,
+292,H-1032,4553,033,4033,Harappa,AB,P24/16,,-7.42,SEAL:S,Bull1:W,SAN,Steatite,Fair,complete,R/L,+740-100-140-003+,+740-100-140-003+,
+316,-,Af,670,4670,Harappa,F,,,,TAB:B,None,None,Faience,Good,complete,R/L,+740-904-240+ +033-700+,+033-700+,
+317,H-1321,Af97,556,4556,Harappa,F,,,-5.25,TAB:B,None,None,Steatite,Poor,complete,R/L,+400-226-032+ +700-032+,+700-032+,
+390,H-2063,H2000-4411,Figure 41.01,-1,Harappa,E,,,,TAB:I,None,None,Steatite,Good,complete,R/L,+868-706-590+ +400-156-435-255+,+868-706-590+,
+406,H-1895,H2000-4457,Figure 39.03,-1,Harappa,E,,,,TAB:B,None,None,Faience,Fair,complete,L/R,+700-034+ +400-740-100-240+,+700-034+,
+410,H-1897,H2000-4463,Figure 42.09,-1,Harappa,E,,,,TAB:B,None,None,Faience,Good,complete,R/L,+033-700+ +400-740-904-240+,+033-700+,
+416,H-2035,H2000-4471,Figure 38.02,-1,Harappa,E,,,,TAB:I,Gavi,None,Steatite,Poor,complete,R/L,+220-233+,+220-233+,
+423,H-1997,H2000-4483,Figure 39.09,-1,Harappa,E,,,,TAB:B,Mult,None,Faience,Good,complete,R/L,+400-740-176-235+,+400-740-176-235+,
+427,H-1854,H2000-4489,Figure 46.01,-1,Harappa,E,,,,TAB:B,None,None,Faience,Good,complete,R/L,+700-034+ +400-740-717+,+700-034+,
+447,H-2018,H2001-5061,Figure 45.05,-1,Harappa,E,,,,TAB:B,Gavi,None,Clay,Poor,complete,,+033-820+,+033-820+,
+453,H-1909,H2001-5066,Figure 45.07,-1,Harappa,E,,,,TAB:B,None,None,Faience,Good,complete,R/L,+700-032+ +740-817-491+,+700-032+,
+454,H-1778,H2001-5067,Figure 45.04,-1,Harappa,E,,,,TAB:B,Gavi,None,Faience,Fair,complete,R/L,+740-817-491+,+740-817-491+,
+459,H-1991,H2001-5073,Figure 44.04,-1,Harappa,E,,,,TAB:B,None,None,Clay,Fair,complete,R/L,+824-892-413+ +740-100-415+,+824-892-413+,
+463,H-1827,H2001-5078,Figure 44.02,-1,Harappa,E,,,,TAB:B,None,None,Faience,Good,complete,R/L,+700-032-690-368-817+ +400-740-176+,+700-032-690-365-817+,
+480,H-1850,H2001-5141,Figure 48.07,-1,Harappa,E,,,,TAB:B,None,None,Faience,Fair,complete,R/L,+700-034+ +400-740-760-382+,+700-034+,
+494,H-741,,,0,Harappa,,,,,TAB:B,None,SAN,,Poor,complete,R/L,+400-740-100-176-175+,+400-740-100-176-175+,
+504,H-1932,H90-1591,,-1,Harappa,,,,,TAB:B,Gavi,None,,Poor,complete,R/L,+032-700+ +400-740-000-832-000+,+032-700+,
+526,H-1770,H93-2009,Figure 16.j,-1,Harappa,E,,,,TAB:B,Gaur,Trough,Faience,Good,complete,R/L,+400-520-233+,+400-520-233+,
+534,H-2036,H93-2128,Figure 16.f,-1,Harappa,E-ET,,,,TAB:I,Gavi,None,Steatite,Poor,complete,R/L,+400-740-637+,+400-740-637+,
+535,H-1977,H93-2167,Figure 16.h,-1,Harappa,E-ET,,,,TAB:B,Mult,None,Clay,Good,complete,R/L,+740-032-840+ +740-032-840+,+740-032-840+,
+544,H-2115,H94-2172,Figure 20.d,-1,Harappa,E,,,,TAB:I,None,None,Steatite,Good,complete,R/L,+700-033+ +400-740-032-028+,+700-033+,
+548,H-1931,H94-2177,Figure 17.08,-1,Harappa,,,,-0.0,TAB:B,Gavi,None,Faience,Good,complete,R/L,+700-032+ +400-740-176-791+,+700-032+,
+567,H-1923,H94-2217,Figure 28.01,-1,Harappa,E,,,,TAB:B,None,None,Faience,Good,complete,R/L,+700-032+ +400-740-032-840+,+700-032+,
+585,H-1954,H94-2319,Figure 19.07,-1,Harappa,ET,,,,TAB:B,Bull,,Clay,Poor,complete,R/L,+400-740-176+,+400-740-176+,
+597,H-2039,H95-2496,Figure 21.06,-1,Harappa,ET,,,,TAB:I,Fish,None,Steatite,Fair,slightly chipped,R/L,+740-690-436-255+,+740-690-436-255+,
+627,H-1917,H95-2411,Figure 22.05,-1,Harappa,ET,,,,TAB:B,None,None,Faience,Fair,complete,R/L,+700-004+ +400-151-097+,+700-004+,
+638,H-2209,H95-2423,,-1,Harappa,,,,,TAB:I,Fish,None,Steatite,Fair,complete,R/L,+700-033+ +400-740-032-025+,+700-033+,
+647,H-2062,H95-2436,Figure 27.07,-1,Harappa,E,,,,TAB:I,None,None,Steatite,Fair,complete,R/L,+400-156-435-255+ +868-705-590+,+400-156-435-255+,
+654,H-1863,H95-2444,Figure 29.09,-1,Harappa,E,,,,TAB:B,None,None,Faience,Poor,complete,L/R,+400-740-388+ +368-091+,+400-740-388+,
+671,H-2066,H95-2497,Figure 27.08,-1,Harappa,E,,,,TAB:I,None,None,Steatite,Good,complete,R/L,+868-706-590+ +400-156-435-255+,+590-706-868+,
+694,H-2187,H95-2614,Figure 30.14,-1,Harappa,E,,,,TAB:I,None,None,Steatite,Fair,complete,R/L,+740-032-840+,+740-032-840+,
+702,H-2368,H95-2832,,-1,Harappa,,,,,POT:T:g,None,None,Clay,Fair,fragment,R/L,+740-176+,+740-176+,
+719,-,H95-4652-01,Figure 40.07,-1,Harappa,E-ET,,,,POT:T:g,None,None,Clay,Poor,complete,R/L,+740-176+,+740-176+,
+730,-,H96-2709,Figure 17.03,-1,Harappa,F,,,,TAB:B,Gavi,None,Faience,Fair,complete,R/L,+400-740-017-503+,+400-740-017-503+,
+737,H-1964,H96-2763,Figure 17.08,-1,Harappa,F,,,,TAB:B,Gavi,None,Clay,Poor,complete,R/L,+400-740-016-503+,+400-740-016-503+,
+771,H-1930,H96-3049,Figure 18.10,-1,Harappa,ET,,,,TAB:B,Gavi,None,Faience,Fair,complete,R/L,+032-700-601+ +408-817-920-002-861+,+032-700-601+,
+776,H-1958,H96-3055,Figure 20.12,-1,Harappa,E,,,,TAB:B,Gavi,None,Clay,Fair,complete,R/L,+712-840-400-740-440+,+712-840-400-740-440+,
+790,H-1961,H96-3120,Figure 20.14,-1,Harappa,E,,,,TAB:B,Gavi,None,Clay,Poor,chipped,R/L,+400-740-440+,+400-740-440+,
+801,H-2173,H96-3132,Figure 20.06,-1,Harappa,E,,,,TAB:I,None,None,Steatite,Good,complete,R/L,+700-032+ +400-740-817-491+,+700-032+,
+863,H-1896,H97-3325,Figure 14.08,-1,Harappa,E,,,,TAB:B,None,None,Faience,Fair,complete,R/L,+700-033+ +400-892-831+,+700-033+,
+869,H-1995,H97-3331,Figure 13.05,-1,Harappa,E,,,,TAB:B,None,None,Clay,Good,complete,R/L,+700-033+ +400-151-142+,+700-033+,
+871,H-2206,H97-3334,Figure 15.05,-1,Harappa,E,,,,TAB:I,Fish,None,Steatite,Poor,chipped,R/L,+700-034+ +740-032-025+,+700-034+,
+902,H-2020,H97-3381,Figure 13.02,-1,Harappa,E,,,,TAB:B,Gavi,None,Clay,Poor,complete,R/L,+090-740-240-235+ +690-590-032-220+,+090-740-240-235+,
+904,H-2019,H97-3383,Figure 13.01,-1,Harappa,E,,,,TAB:B,Gavi,None,Clay,Good,complete,R/L,+090-740-240-235+ +690-590-032-220+,+090-740-240-235+,
+905,H-2136,H97-3384,Figure 15.13,-1,Harappa,E,,,,TAB:I,None,None,Steatite,Good,complete,R/L,+400-740-717+,+400-740-717+,
+917,H-1933,H97-3422,Figure 14.09,-1,Harappa,E,,,,TAB:B,Gavi,None,Faience,Fair,complete,R/L,+700-033+ +400-520-400-352+,+700-033+,
+1052,-,J229,510,4510,Harappa,D,S30/3,,-5.17,TAB:I,None,None,Steatite,Poor,complete,R/L,+400-740-817-491+ +700-034+,+700-034+,
+1121,H-62,1500,128,4128,Harappa,AB,P24/8,,-9.17,SEAL:S,Bull1:W,SAN,Steatite,Fair,complete,R/L,+740-100-140-003+,+740-100-140-003+,
+1124,H-65,10061,094,4094,Harappa,F,I12/1,,-6.0,SEAL:S,Bull1:U,RAN,Steatite,Good,complete,R/L,+740-032-028+,+740-032-028+,
+1133,H-75,2962,161,4161,Harappa,F,I9/19,,-13.42,SEAL:S,Bull1:I,SAN,Steatite,Fair,complete,R/L,+400-740-390-590+,+400-740-390-590+,
+1179,H-138,13737,,5072,Harappa,,,,,SEAL:R,None,None,,Poor,complete,R/L,+740-388+,+740-388+,
+1188,H-147,4703,629,4629,Harappa,AB,P24/8,,-7.0,SEAL:R,None,None,Faience,Good,complete,R/L,+740-840-013+,+740-840-013+,MISSIDENTIFIED IN THE CISI AS 4937
+1193,H-152,600,,5016,Harappa,,,,,SEAL:R,None,None,,Fair,complete,R/L,+154-806-468+,+154-806-468+,
+1201,H-160,2630,276,4276,Harappa,F,M12/17,,-11.42,SEAL:R,None,None,Steatite,Good,complete,R/L,+400-154-806-468+ +090-017+,+090-017+,
+1207,H-172,XXXII-22,,5305,Harappa,Cemetery R 37,,,,TAB:B,Gavi,None,Steatite,Poor,complete,R/L,+712-840-400-740-440+,+712-840-400-740-440+,
+1208,H-174,4309,338,4338,Harappa,F,K8/5,,-5.58,TAB:B,Gavi,None,Clay,Fair,complete,R/L,+400-740-017-503+,+400-740-017-503+,Given in error as 4309 = H-173 should be H-174
+1212,H-178,7483,318,4318,Harappa,F,H9/25,,-5.08,TAB:B,Anth,None,Clay,Fair,complete,R/L,+400-740-717+,+400-740-717+,
+1215,H-182,201,306,4306,Harappa,AB,Q24/22,,-1..25,TAB:B,Scene,None,Faience,Good,complete,R/L,+740-032-840+ +740-032-840+,+740-032-840+,
+1249,H-218,14063,,5293,Harappa,,,,,TAB:B,None,None,,Poor,complete,R/L,+740-336-176+ +700-033+,+700-033+,
+1254,H-227,2867,322,4322,Harappa,F,J10/16,,-9.42,TAB:B,None,None,Clay,Poor,complete,R/L,+400-158-904-736+,+400-158-904-736+,
+1260,H-233,12544,387,4387,Harappa,F,M12/25,,-11.67,TAB:B,None,None,Faience,Good,complete,R/L,+400-740-176+ +700-033+,+700-033+,
+1268,H-243,8650d,664,4664,Harappa,F,,,-7.0,TAB:B,Pipal,None,Faience,Fair,complete,R/L,+400-520-233+,+400-520-233+,
+1274,H-249,11027,374,4374,Harappa,F,P10/2,,-6.0,TAB:B,None,None,Faience,Good,complete,R/L,+033-700+ +520-233+,+033-700+,
+1276,H-251,8800,342,4342,Harappa,F,I9/22,,-12.0,TAB:B,Gaur,Trough,Faience,Fair,complete,R/L,+400-740-100-240+ +700-032+,+700-032+,
+1300,H-278,Af29,,5205,Harappa,F,,,-3.25,TAB:B,Gavi,None,Steatite,Fair,complete,R/L,+740-407-590-690-436-255-920-318-220-415-803+,+740-407-590-690-436-255-920-318-220-415-803+,Texts reconstructed using H-871 to 873 and H-278 to 284 -- all from the same mold.
+1301,H-279,4261,,5256,Harappa,F,J9/25,,-5.25,TAB:B,Gavi,None,Clay,Poor,complete,R/L,+740-407-590-690-436-255-920-318-220-415-803+,+740-407-590-690-436-255-920-318-220-415-803+,Texts reconstructed using H-871 to 873 and H-278 to 284 -- all from the same mold.
+1302,H-280,1201,335,4335,Harappa,F,J9/19,,-4.0,TAB:B,Gavi,None,Clay,Poor,complete,R/L,+740-407-590-690-436-255-920-318-220-415-803+,+740-407-590-690-436-255-920-318-220-415-803+,
+1303,H-281,4531,336,4336,Harappa,F,K8/5,,-4.0,TAB:B,Gavi,None,Clay,Fair,complete,R/L,+740-407-590-690-436-255-920-318-220-415-803+,+740-407-590-690-436-255-920-318-220-415-803+,
+1304,H-282,768,,5227,Harappa,,M12/16,,-10.0,TAB:B,Gavi,None,,Fair,complete,R/L,+740-407-590-690-436-255-920-318-220-415-803+,+740-407-590-690-436-255-920-318-220-415-803+,
+1305,H-283,13429,,5253,Harappa,,,,,TAB:B,Gavi,None,,Fair,complete,R/L,+740-407-590-690-436-255-920-318-220-415-803+,+740-407-590-690-436-255-920-318-220-415-803+,"Mahadevan (1977) lists the excavation no. 3429, but CISI 2 lists 13429."
+1306,H-284,1123,,5229,Harappa,F,J9/19,,-5.5,TAB:B,Gavi,None,Clay,Poor,complete,R/L,+740-407-590-690-436-255-920-318-220-415-803+,+740-407-590-690-436-255-920-318-220-415-803+,Texts reconstructed using H-871 to 873 and H-278 to 284 -- all from the same mold.
+1309,H-287,1234,430,4430,Harappa,F,M11/13,,-19.0,TAB:I,Gavi,None,Steatite,Good,complete,L/R,+400-740-760-605+,+400-740-760-605+,
+1320,H-298,13177,,5473,Harappa,,,,,TAB:I,None,None,,Fair,complete,R/L,+400-740-636-240+ +700-126+,+700-126+,
+1321,H-299,J213,,0,Harappa,,,,,TAB:I,None,None,,Fair,slightly chipped,L/R,+868-706-590+ +400-156-435-255+,+590-706-868+,
+1326,H-304,J235,,5401,Harappa,D,S30/8,,-7.33,TAB:I,None,None,Steatite,Poor,complete,R/L,+690-681+ +740-032-059+,+690-681+,
+1328,H-306,13270,,5474,Harappa,,,,,TAB:I,None,None,,Fair,complete,R/L,+740-032-840+ +700-033+,+700-033+,
+1330,H-308,2569,,5427,Harappa,F,M10/20,,-14.0,TAB:I,None,None,Steatite,Fair,complete,R/L,+400-740-176+ +700-034+,+700-034+,
+1331,H-309,2056(1),,5419,Harappa,F,M10/20,,-12.0,TAB:I,None,None,Steatite,Good,complete,R/L,+400-740-176+ +700-033+,+700-033+,
+1334,H-312,2483,,5426,Harappa,F,M11/11,,-15.0,TAB:I,None,None,Steatite,Fair,complete,R/L,+400-740-176+ +700-034+,+700-034+,
+1335,H-313,2648,,5432,Harappa,F,M11/16,,-16.0,TAB:I,None,None,Steatite,Fair,complete,R/L,+400-740-176+ +700-034+,+700-034+,
+1336,H-314,3091,,5447,Harappa,F,M11/17,,-12.58,TAB:I,None,None,Steatite,Good,complete,R/L,+400-740-176+ +700-034+,+700-034+,
+1337,H-315,10185c,,5464,Harappa,F,,,-5.0,TAB:I,None,None,Steatite,Fair,complete,R/L,+400-740-176+ +700-032+,+700-032+,
+1338,H-316,2480,,5425,Harappa,,,,,TAB:I,None,None,,Good,complete,R/L,+400-740-176+ +700-033+,+700-033+,
+1339,H-317,3025,,5442,Harappa,F,,,-12.0,TAB:I,None,None,Steatite,Fair,slightly chipped,R/L,+400-740-176+ +700-034+,+700-034+,
+1344,H-322,,,5498,Harappa,,,,,TAB:I,None,None,,Poor,complete,R/L,+400-740-032-028+ +700-032+,+700-032+,
+1345,H-323,10186,497,4497,Harappa,F,M12/9,,-13.0,TAB:I,None,None,Steatite,Good,complete,R/L,+740-100-240+ +033-700+,+033-700+,
+1348,H-326,1171,564,4564,Harappa,F,M11/13,,-12.75,TAB:I,None,None,Steatite,Fair,complete,R/L,+740-840-013+ +700-033+,+700-033+,
+1362,H-341,4080,419,4419,Harappa,D,Q30/10,,-1.0,TAB:I,None,None,Steatite,Poor,fragment,R/L,+400-740-336-176+ +700-032+,+700-032+,
+1371,H-352,1278,575,4575,Harappa,F,M/11/18,,-13.0,SEAL:R,Bult,None,Steatite,Fair,complete,R/L,+400-740-176+ +700-033+,+700-033+,
+1372,H-353,1348,,5416,Harappa,F,M11/18,,-13.0,TAB:I,Bult,None,Steatite,Good,complete,R/L,+400-740-176+ +700-033+,+700-033+,
+1373,H-354,1278,,5499,Harappa,F,M/11/18,,-13.0,SEAL:R,Bult,None,Steatite,Fair,complete,R/L,+400-740-176+ +700-033+,+700-033+,
+1374,H-355,1274,,5413,Harappa,,,,,TAB:I,None,None,,Poor,complete,R/L,+400-740-176+ +700-033+ +700-033+,+700-033+,
+1375,H-356,2478,,0,Harappa,F,N9/10,,-16.42,TAB:I,Bult,None,,Fair,complete,R/L,+700-033+ +400-740-176+,+700-033+,
+1376,H-357,2917,,5437,Harappa,F,M11/17,,12.0-,TAB:I,Bult,None,Steatite,Poor,complete,R/L,+400-740-176+ +700-033+,+700-033+,
+1377,H-358,11390,579,4579,Harappa,F,O9/19,,-10.0,TAB:I,None,None,Steatite,Poor,slightly chipped,R/L,+400-156-435-255+ +034-700+ +740-000+,+740-000+,Uncertain sign identification on H-358 C.
+1518,H-565,11500,621,4621,Harappa,F,P10/10,,-3.25,SEAL:S,,,Steatite,Poor,complete,R/L,+090-740-035-171-061+,+090-740-035-171-061+,
+1585,H-670,10485,,5105,Harappa,F,J12/3,,-3.0,SEAL:R,None,None,Steatite,Poor,complete,R/L,+154-806-468+,+154-806-468+,
+1588,H-681,14366,,0,Harappa,,,,,SEAL:R,None,None,,Poor,complete,R/L,+154-806-468+,+154-806-468+,
+1601,H-696,J409,677,4677,Harappa,D,Q31/12,,-9.0,TAB:B,Bull1,,Faience,Poor,chipped,R/L,+740-176+,+740-176+,
+1603,H-698,11714,659,4659,Harappa,F,I13/16,,-12.0,TAB:B,Gaur,Trough,Faience,Good,complete,R/L,+400-520-233+,+400-520-233+,
+1610,H-705,2430,337,4337,Harappa,F,M10/10,,-1.0,TAB:B,Gavi,None,Clay,Poor,complete,R/L,+712-840-400-740-440+,+712-840-400-740-440+,
+1611,H-706,9041,340,4340,Harappa,F,I8/17,,-8.0,TAB:B,Gavi,None,Faience,Poor,complete,R/L,+700-033-137-002-820+,+700-033-137-002-820+,Maybe sign 740 in terminal position?
+1612,H-707,7591,339,4339,Harappa,F,,,-5.0,TAB:B,Gavi,None,Clay,Poor,chipped,R/L,]740-017-503+,]740-017-503+,Maybe a fragment of a larger object. Sign 17 reconstructed based on H-708.
+1613,H-708,13633,,5280,Harappa,,,,,TAB:B,Gavi,None,,Fair,chipped,R/L,]740-017-503+,]740-017-503+,Maybe a fragment of a larger object.
+1614,H-709,7055,,5260,Harappa,F,K9/1,,-10.67,TAB:B,Gavi,None,Clay,Poor,complete,R/L,+400-740-016-503+,+400-740-016-503+,Text reconstructed from H-707 to H-710.
+1615,H-710,2866,,5249,Harappa,F,J10/16,,-9.42,TAB:B,Gavi,None,Clay,Poor,complete,R/L,+400-740-016-503+,+400-740-016-503+,Text reconstructed from H-707 to H-710.
+1625,H-723,H775,,0,Harappa,,,,,TAB:B,Phyt,None,,Good,complete,R/L,+740-032-840+,+740-032-840+,
+1635,H-740,14396,,0,Harappa,,,,,TAB:B,None,SAN,,Poor,complete,R/L,+400-740-100-176-000+,+400-740-100-176-000+,
+1636,H-742,4971,320,4320,Harappa,F,J9/19,,-9.0,TAB:B,None,SAN,Faience,Good,complete,R/L,+400-740-100-176-175+,+400-740-100-176-175+,
+1653,H-761,,,0,Harappa,,,,,TAB:B,None,None,,Poor,complete,R/L,+400-156-435-255+ +400-154-440-220+,+400-156-435-255+,
+1672,H-781,Af19,,0,Harappa,,,,,TAB:B,None,None,,Good,complete,R/L,+033-700+ +740-904-240+,+033-700+,
+1680,H-789,12549,604,4604,Harappa,,M12/7,,-14.75,TAB:B,None,None,Faience,Good,complete,R/L,+400-520-220-016+ +033-700+,+033-700+,
+1705,H-816,10614a,602,4602,Harappa,F,I12/11,,-5.75,TAB:B,None,None,Faience,Fair,complete,R/L,+400-740-390-590+ +033-700+,+033-700+,
+1706,H-817,1235,369,4369,Harappa,F,M11/19,,-12.75,TAB:B,None,None,Faience,Fair,complete,R/L,+400-740-336-018+ +032-700+,+032-700+,
+1707,H-818,J449,376,4376,Harappa,D,Q31/7,,-8.83,TAB:B,None,None,Faience,Fair,complete,R/L,+740-336-018+ +700-033+,+700-033+,
+1715,H-825,13358,,5324,Harappa,,,,,TAB:B,None,None,,Poor,chipped,R/L,+368-817+ +740-032-840+,+368-817+,
+1720,H-834,4078,666,4666,Harappa,F,M11/11,,-13.25,TAB:B,None,None,Faience,Fair,complete,R/L,+400-740-690-436-255+ +700-033+,+700-033+,
+1728,H-842,11452,,0,Harappa,F,,,,TAB:B,None,None,Faience,Fair,complete,R/L,+400-740-861+,+400-740-861+,
+1732,H-846,12750,641,4641,Harappa,,,,-1.5,TAB:B,Gavi,None,Faience,Fair,complete,R/L,+400-740-100-031-705+ +700-033+,+700-033+,
+1733,H-847,10140,,0,Harappa,F,K9/5,,-20.5,TAB:B,None,None,Faience,Poor,complete,R/L,+000-690-000+ +700-033+ +740-100-415+,+000-690-000+,
+1754,H-871,1459,,5234,Harappa,F,I8/22,,-7.5,TAB:B,Gavi,None,Clay,Poor,complete,R/L,+740-407-590-690-436-255-920-318-220-415-803+,+740-407-590-690-436-255-920-318-220-415-803+,Texts reconstructed using H-871 to 873 and H-278 to 280 -- all from the same mold.
+1755,H-872,1236,,5230,Harappa,F,J9/24,,-8.0,TAB:B,Gavi,None,Clay,Poor,complete,R/L,+740-407-590-690-436-255-920-318-220-415-803+,+740-407-590-690-436-255-920-318-220-415-803+,Texts reconstructed using H-871 to 873 and H-278 to 284 -- all from the same mold.
+1756,H-873,Af168,,0,Harappa,F,,,-3.0,TAB:B,Gavi,None,Clay,Poor,complete,R/L,+740-407-590-690-436-255-920-318-220-415-803+,+740-407-590-690-436-255-920-318-220-415-803+,Texts reconstructed using H-871 to 873 and H-278 to 284 -- all from the same mold.
+1758,H-875,Ae279,651,4651,Harappa,F,,,-6.25,TAB:B,None,None,Clay,Fair,complete,R/L,+400-740-840-013+ +617-798-003+,+617-798-003+,
+1762,H-879,614,431,4431,Harappa,F,M11/11,,-16.67,TAB:I,Gavi,None,Steatite,Good,complete,L/R,+400-740-760-605+,+400-740-760-605+,
+1763,H-880,8650b,433,4433,Harappa,F,,,-7.0,TAB:B,Gavi,None,Steatite,Fair,complete,L/R,+400-740-760-605+,+400-740-760-605+,
+1764,H-881,2542,434,4434,Harappa,F,M11/11,,-16.0,TAB:I,Gavi,None,,Poor,fragment,L/R,+400-740-760-605+,+400-740-760-605+,fragment
+1765,H-882,12575,436,4436,Harappa,F,M11/25,,-18.58,TAB:I,Gavi,None,Steatite,Poor,complete,L/R,+400-740-760-605+,+400-740-760-605+,
+1774,H-892,995,451,4451,Harappa,F,M12/16,,-13.0,TAB:I,None,None,Steatite,Fair,complete,R/L,+400-740-336-176+ +034-700+,+034-700+,
+1776,H-894,1419,487,4487,Harappa,F,M11/10,,-7.5,TAB:I,None,None,Steatite,Fair,complete,R/L,+400-740-636-240+ +700-125+,+400-740-636-240+,
+1778,H-896,1497,480,4480,Harappa,F,M11/18,,,TAB:I,None,None,Steatite,Fair,complete,R/L,+868-705-590+ +400-156-435-255+,+400-156-435-255+,
+1779,H-1181,10830,447,4447,Harappa,F,P10/5,,-5.5,TAB:I,None,None,Steatite,Fair,complete,R/L,+868-706-590+ +400-156-435-255+,+400-156-435-255+,identical to H-897
+1782,H-900,10059,455/504,4455,Harappa,F,I12/1,,-6.0,TAB:I,None,None,Steatite,Poor,complete,R/L,+400-740-817-491+ +700-033+,+700-033+,Given twice by Vats and by Mahadevan (4455 and 4504).
+1788,H-906,131,,5494,Harappa,,,,,TAB:I,None,None,,Poor,complete,R/L,+824-892-413+ +151-229+,+824-892-413+,
+1790,H-908,8650b,488,4488,Harappa,F,,,-7.0,TAB:I,None,None,Steatite,Fair,complete,,+824-852+ +892-831+,+824-852+,
+1796,H-916,12516,456,4456,Harappa,F,M12/21,,-14.17,TAB:I,None,None,Steatite,Poor,complete,R/L,+400-740-032-059+ +700-033+,+700-033+,
+1799,H-919,13508?,,0,Harappa,,,,,TAB:I,None,None,,Poor,fragment,R/L,+690-687+ +740-636-240+,+690-687+,
+1804,H-924,3286,,5452,Harappa,F,,,-10,TAB:I,None,None,,Good,complete,R/L,+740-840-013+ +700-033+,+700-033+,
+1805,H-925,3286,512,4512,Harappa,F,M11/21,,-12.5,TAB:I,None,None,Steatite,Fair,complete,R/L,+740-840-013+ +700-033+,+700-033+,
+1812,H-932,8102,403,4403,Harappa,F,K12/10,,-5.25,TAB:I,None,None,Steatite,Poor,chipped,,+400-740-176+ +000-000+,+000-000+,
+1813,H-933,G252,,0,Harappa,,,,,TAB:I,None,None,,Fair,complete,L/R,+034-700+ +400-740-176+,+700-034+,
+1814,H-934,11380,,0,Harappa,F,O9/23,,-9.0,TAB:I,None,None,Steatite,Fair,complete,R/L,+700-033+ +400-740-176+,+700-033+,
+1815,H-935,1280,509,4509,Harappa,F,M11/18,,-13.0,TAB:I,None,None,Steatite,Poor,complete,R/L,+400-740-176+ +700-033+,+700-033+,
+1816,H-936,1242,,5405,Harappa,F,M11/17,,-12.0,TAB:I,None,None,Steatite,Poor,complete,R/L,+400-740-176+ +700-034+,+700-034+,
+1817,H-937,3535,,5458,Harappa,F,,,-14.0,TAB:I,None,None,Steatite,Poor,fragment,R/L,+400-740-176+ +000-033+,+000-033+,Two fragments of one object.
+1822,H-942,5152,490,4490,Harappa,AB,P24/16,,-8.0,TAB:I,None,None,Steatite,Fair,complete,L/R,+520-220-016+ +033-700+,+700-033+,
+1828,H-948,8650b,489,4489,Harappa,F,,,-7.0,TAB:I,None,None,Steatite,Good,complete,R/L,+400-151-229+ +700-033+,+400-151-229+,
+1829,H-949,J580,479,4479,Harappa,D,Q30/20,,-6.58,TAB:I,None,None,Steatite,Poor,complete,R/L,+700-033+ +151-229+,+700-033+,
+1837,H-960,,,0,Harappa,,,,,TAB:I,None,None,,Fair,complete,R/L,+700-034+ +400-740-176+,+700-034+,
+1839,H-962,2642,548,4548,Harappa,F,M11/16,,-16.0,TAB:I,None,None,Steatite,Fair,complete,R/L,+400-740-176+ +700-032+,+700-032+,
+1844,H-967,12104,563,4563,Harappa,F,O11/23,,-1.0,TAB:I,None,None,Steatite,Good,complete,R/L,+400-740-032-028+,+400-740-032-028+,Note sign 28 is inverted here
+1852,H-975,2256,402,4402,Harappa,F,,,-15.0,TAB:I,,None,Steatite,Poor,complete,R/L,+740-760-382+ +700-032+,+700-032+,
+1855,H-978,1277,,5412,Harappa,F,M11/18,,-13.0,TAB:I,Bult,None,Steatite,Good,complete,R/L,+400-740-176+ +700-033+,+700-033+,
+1856,H-979,3534b,,0,Harappa,,,,,TAB:I,Bult,None,,Fair,slightly chipped,R/L,+700-033+ +400-740-176+,+700-033+,
+1861,H-985,2528,,5492,Harappa,F,N9/10,,-17.83,TAB:I,None,None,,Poor,slightly chipped,R/L,+700-034+ +156-435-255+,+700-034+,
+1863,H-987,11715,586,4586,Harappa,F,I13/21,,-13.25,TAB:I,None,None,Steatite,Fair,complete,R/L,+690-365-817+ +700-033+ +400-740-176+,+700-033+,
+1913,K-50,KLB2 14982,,8031,Kalibangan,,,A7,,SEAL:S,Comp,None,Steatite,Fine,complete,L/R,+390-004+,+390-004+,
+1935,K-78,KLB2 3844,,8104,Kalibangan,,,XA2,-1.3,TAB:B,Gavi,None,Terracotta,Good,complete,R/L,+740-817-390-002-820+,+740-817-390-002-820+,CF H-278 TO H-284 BUT DIFFERENT SHAPE.
+2000,L-22,05450,(S015) CLVI-C4,7035,Lothal,SRG 2,,,-6.75,SEAL:S,Bull1:U,SAN,Steatite,Good,complete,R/L,+740-840-013+,+740-840-013+,
+2026,L-59,17127,(S085),7097,Lothal,,,,,SEAL:S,None,None,Steatite,Fair,complete,R/L,+740-032-840+,+740-032-840+,
+2177,M-1742,DKB383,133,1133,Mohenjo-daro,DK,VII,11,-4.0,SEAL:S,Bull1:W,SAN,Steatite,Fair,complete,R/L,+390-004+,+390-004+,Franke-Vogt (1991:373) gives Room 12.
+2223,M-1986,DK10567,39,2039,Mohenjo-daro,DK,I,47,-4.8,SEAL:R,None,None,Steatite,Good,fragment,R/L,+154-806-468+,+154-806-468+,Might be a fragment but uncertain.
+2241,M-1795,DK11926,270,2270,Mohenjo-daro,DK,I,2,-9.8,SEAL:S,Bull1:S,SAN,Steatite,Good,complete,R/L,+390-844+,+390-844+,
+2244,M-1807,DK12202,139,2139,Mohenjo-daro,DK,,87,-6.8,SEAL:S,Bull1:S,SAN,Steatite,Good,complete,R/L,+400-390-844+,+400-390-844+,
+2259,M-1819,DK1510,279,1279,Mohenjo-daro,DK,,24,-2.0,SEAL:S,Bull1:I,SAN,Steatite,Poor,complete,R/L,+740-176+,+740-176+,Franke-Vogt (1991:383) gives the alternative location west of room 24..
+2262,M-1827,DKC160,254,1254,Mohenjo-daro,DK,,,-5.0,SEAL:S,Bull1:I,SAN,Steatite,Good,complete,R/L,+520-233+,+520-233+,Excavated on N-side of drain.
+2273,M-1839,DK6340,389,2389,Mohenjo-daro,DK,IV,87,-12.2,SEAL:S,Bull1:I,RAN,Steatite,Good,complete,R/L,+151-097+,+151-097+,
+2288,M-1846,DK3889,540,2540,Mohenjo-daro,DK,,,-16.1,SEAL:S,Bull1:I,SAN,Steatite,Fair,complete,R/L,+400-158-003+,+400-158-003+,General erosion. Excavated east of Block 1 (House I).
+2306,M-1886,DK5332,380,2380,Mohenjo-daro,DK,,,-12.0,SEAL:S,Gaur,Trough,Steatite,Good,complete,R/L,+740-100-415+,+740-100-415+,
+2314,M-1891,DK5640,457,2457,Mohenjo-daro,DK,I,13,-13.5,SEAL:S,Gaur,Trough,Steatite,Good,complete,R/L,+400-740-017-503-240+,+400-740-017-503-240+,
+2320,M-1803,DK5718,294,2294,Mohenjo-daro,DK,III,52,-9.7,SEAL:S,Bull1:I,SAN,Steatite,Good,complete,R/L,+740-615-503+,+740-615-503+,
+2328,M-1816,DK6209,602,2602,Mohenjo-daro,DK,,,-18.1,SEAL:S,Bull1,SAN,Steatite,Fair,complete,R/L,+151-097+,+151-097+,General erosion.
+2406,M-1980,DK9187,499,2499,Mohenjo-daro,DK,I,7,-14.8,SEAL:R,None,None,Steatite,Good,complete,R/L,+740-463-503+,+740-460-503+,
+2411,M-1725,DM67,116,1116,Mohenjo-daro,SD,Court,,-6.0,SEAL:S,Bull1:S,SAN,Steatite,Good,complete,R/L,+400-740-100-140-003+,+400-740-100-140-003+,Excavated north-side of Stupa (NW-court) in debris where all traces of 2nd floor are destroyed.
+2426,M-1836,DKE268,261,1261,Mohenjo-daro,DK,,,-5.5,SEAL:S,Bull1:I,SAN,Steatite,Poor,complete,R/L,+520-233+,+520-233+,
+2452,M-1915,HR4055,366,1366,Mohenjo-daro,HR,,,-3.0,SEAL:S,Elep,None,Steatite,Fair,complete,R/L,+740-840-013+,+740-840-013+,Excavated square 05.
+2466,M-1798,HR4872,226,1226,Mohenjo-daro,HR,LVII,13,-3.5,SEAL:S,Bull1:W,SAN,Steatite,Poor,complete,R/L,+740-717+,+740-717+,
+2479,M-1774,HR5772,257,1257,Mohenjo-daro,HR,XII,102,-7.0,SEAL:S,Bull1:U,SAN,Steatite,Poor,complete,R/L,+740-840-013+,+740-840-013+,
+2499,M-1813,SD2735,695,2695,Mohenjo-daro,SD,,,+2.1,SEAL:S,Bull1:U,SAN,Steatite,Good,complete,R/L,+740-017-503+,+740-017-503+,
+2511,-,VS210,CXVI:29,1629,Mohenjo-daro,VS,XXVII,,-2.0,TAB:B,Scene,None,Faience,Poor,complete,R/L,+740-032-840+,+740-032-840+,
+2514,M-1797,VS2374,217,1217,Mohenjo-daro,VS,XVI,104,-5.5,SEAL:S,Bull1:W,SAN,Steatite,Good,partly damaged,R/L,+740-803+,+740-803+,Lower right part missing.
+2522,-,VS3500,CXVII:7,1707,Mohenjo-daro,VS,I,15,-3.0,TAB:C,Rhin,Trough,Copper,Poor,complete,R/L,+740-615-503+,+740-615-503+,Excavated at doorway.
+2624,M-97,DK5418,549,2549,Mohenjo-daro,DK,,,-16.4,SEAL:S,Bull1:J,SAN,Steatite,Good,complete,R/L,+156-435-255+,+156-435-255+,
+2752,M-228,DK7676,502,2502,Mohenjo-daro,DK,I,22,-14.9,SEAL:S,Bull1:J,SAN,Steatite,Fair,complete,R/L,+740-636-240+,+740-636-240+,General erosion.
+2755,M-231,DK8346,444,2444,Mohenjo-daro,DK,II,11,-13.2,SEAL:S,Bull1:I,SAN,Steatite,Good,complete,R/L,+400-740-100-415+,+400-740-100-415+,
+2788,M-265,DK8014,155,2155,Mohenjo-daro,DK,VIII,14,-7.1,SEAL:S,Zebu,None,Steatite,Good,complete,R/L,+090-740-035-171-061+,+090-740-035-171-061+,
+2820,M-301,DK12194,258,2258,Mohenjo-daro,DK,I,7,-9.2,SEAL:S,CompBull,,Steatite,Fair,slightly chipped,R/L,+740-176+,+740-176+,Bottom right corner missing.
+2931,M-445,DK8149,92.3a-3b,2821,Mohenjo-daro,DK,III,34,-9.7,TAB:B,Bull1,SAN,Paste,Good,complete,R/L,+740-176-235+,+740-176-235+,Light Yellow paste; Turquoise blue glaze. Mackay pl. 91.6 and 92.3.
+2966,M-482,DKE2500,CXVI:20,1620,Mohenjo-daro,DK,,,-2.0,TAB:B,Mult,None,Clay,Fair,complete,R/L,+400-740-803+,+400-740-803+,
+2992,M-516,VS2590,,3398,Mohenjo-daro,VS,XIII,"73,75-76",-4.5,TAB:C,None,None,Copper,Good,complete,R/L,+341+ +740-615-503+,+740-615-503+,
+2993,M-517,DK9015,,3334,Mohenjo-daro,DK,,,,TAB:C,None,None,Copper,Good,complete,R/L,+341+ +740-615-503+,+740-615-503+,Text reconstructed from M-0516
+3135,M-710,UPM/MD-523,,3159,Mohenjo-daro,,,,,SEAL:S,Bull1:J,SAF,,Good,complete,R/L,+400-390-004+,+400-390-004+,
+3272,M-861,HR3732[a],123,1123,Mohenjo-daro,HR,,,-2.33,SEAL:S,Bull1:S,SAF,Steatite,Fair,complete,R/L,+740-007-503+,+740-007-503+,
+3342,M-947,DK7571,404,2404,Mohenjo-daro,DK,VII,57,-12.4,SEAL:S,Bull1,S,Steatite,Fair,fragment,R/L,+400-090-740-035-171-061+,+400-090-740-035-171-061+,"Bottom 1/3 missing, heavy erosion."
+3370,M-977,,,3152,Mohenjo-daro,,,,,SEAL:S,Bull1:X,,Steatite,Poor,partly damaged,L/R,+740-803+,+740-803+,
+3379,M-986,DK12621,341,2341,Mohenjo-daro,DK,,15,-10.9,SEAL:S,Bull1,,Steatite,Poor,fragment,R/L,+740-760-605+,+740-760-605+,Bottom half missing.
+3479,M-1108,DKB2137,339,1339,Mohenjo-daro,DK,XIV,2,-3.0,SEAL:S,Zebu,None,Steatite,Fine,complete,R/L,+740-100-140-003+,+740-100-140-003+,
+3546,M-1195,DK11492,,0,Mohenjo-daro,DK,,,,SEAL:S,None,None,,Good,complete,R/L,+740-176+,+740-176+,
+3612,M-1307,L702,526b,1561,Mohenjo-daro,L,,,-3.5,SEAL:R,None,None,Steatite,Good,complete,R/L,+740-460-503+,+740-460-503+,
+3617,M-1312,DK11824,318,2318,Mohenjo-daro,DK,I,5,-10.5,SEAL:R,None,None,Steatite,Fair,complete,R/L,+400-740-220+,+400-740-220+,Some erosion.
+3643,M-1338,DK3335,20,2020,Mohenjo-daro,DK,II,22,-4.2,SEAL:R,None,None,Steatite,Poor,fragment,R/L,+154-388-717-000[,+154-388-717-000[,Maybe a fragment of a larger object.
+3697,M-1408,DK7909,92.8,0,Mohenjo-daro,DK,II,22,-5.6,TAB:B,None,SAN,Clay,Poor,complete,R/L,+400-740-033-503+,+400-740-033-503+,Baked clay;  Light pink. Mackay pl. 91.2 and 92.8.
+3952,-,,ASI 11157,0,Dholavira,Middle Town,,,97-110,TAG,,,,Poor,complete,L/R,+740-220+,+740-220+,
+4031,H-1178,13942,481,5481,Harappa,,,,,TAB:I,None,None,,Fair,slightly chipped,R/L,+400-740-636-240+ +700-125+,+400-740-636-240+,CISI vol. 3.1
+4036,M-2097,DK6663,686,3502,Mohenjo-daro,DK,,,,ROD,None,None,Ivory,Good,complete,R/L,+400-740-176+,+400-740-176+,CISI vol. 3.1
+4052,H-897,10830,688,0,Harappa,,,,,TAB:I,None,None,,Fair,complete,R/L,+400-156-435-255+ +868-706-590+,+400-156-435-255+,identical to H-1181
+4073,H-1302,2366,880,5423,Harappa,,,,,TAB:I,None,None,,Good,complete,L/R,+400-740-176+ +700-033+,+400-740-176+,CISI vol. 3.1
+4077,H-1303,2357,879,5422,Harappa,,,,,TAB:I,None,None,,Fair,complete,L/R,+400-740-176+ +700-033+,+400-740-176+,CISI vol. 3.1
+4085,H-1344,,752,0,Harappa,,,,,TAB:I,Bult,None,,Fair,complete,R/L,+400-740-176+ +700-033+,+400-740-176+,CISI vol. 3.1
+4086,H-1345,3509,902,5457,Harappa,,,,,TAB:I,Bult,None,,Poor,complete,R/L,+400-740-176+ +700-033+,+400-740-176+,CISI vol. 3.1
+4087,H-1346,2894,900,5434,Harappa,,,,,TAB:I,Bult,None,,Fair,slightly chipped,R/L,+400-740-176+ +700-033+,+400-740-176+,CISI vol. 3.1
+4088,H-1347,1262,896,5409,Harappa,,,,,TAB:I,Bult,None,,Fair,chipped,R/L,+400-740-176+ +700-033+,+400-740-176+,CISI vol. 3.1
+4090,H-1350,,211,5484,Harappa,,,,,TAB:I,Bult,None,,Poor,complete,R/L,+226-032+,+226-032+,CISI vol. 3.1
+4240,-,,ASI 10616,0,Dholavira,Middle Town,,,77,SEAL:S,Bull1:I,SAN,,Good,complete,R/L,+151-142+,+151-142+,
+4290,-,,,0,Rajanpur,,,,0,TAB:B,Maze,None,,Good,complete,R/L,+400-740-690-436-255+ +700-033+,+400-740-690-436-255+,Kenoyer Harappa Mangalore 1a.pdf: slide 17.
+4413,H-173,J478,333,4333,Harappa,D,Q30/23,,-9,TAB:B,Gavi,None,Ceramic,Poor,complete,,]000+,]000+,Given as J478=H-174 CISI but the photos don't match.  4309 = Vats338 = H-174 is correct even though the artifact bears the number 4309. either Vats or the CISI is in error I think Vats.
+4490,,7541,,-1,Harappa,F,House II,,-5.33,TAB:B,,,Ceramic,,,,,,
+5272,C-94,CH 2529G,Pl. LXIII:3,0,Chanhujo-daro,,sq. 8/C,loc. 297,+10.4,MISC,None,None,Copper,Fair,complete,R/L,+740-463-503+ +909+,+740-460-503+,CISI 3.2: copper axe of size 58-81mm.
+5311,K-380,KLB2 21559,,0,Kalibangan,,,XA14,,POT:T:g,None,None,Clay,Poor,complete,,+158-003+,+158-003+,CISI 3.2
+5369,Ns-68,,,0,Nausharo,,,,,POT:T:g,,,Clay,Poor,fragment,R/L,+740-861+,+740-861+,CISI 3.2
+5470,H-1304,,,,,,,,,,,,,,,,+400-740-176+ +700-033+,,
+5495,K-475,,,,,,,,,,,,,,,,+740-840-013+,,

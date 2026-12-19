@@ -1,0 +1,1113 @@
+sample,match,site,type,length,pool,omit,remainder,hit,controls,hits
+all,length,-,-,3,other,400,032,0,162,22
+all,length,-,-,3,other,740,032,0,162,5
+all,length,-,-,3,other_740,400,032,0,18,4
+all,length,-,-,3,other_740,740,032,0,18,0
+all,local,Harappa,TAB:I,3,other,400,032,0,35,9
+all,local,Harappa,TAB:I,3,other,740,032,0,35,0
+all,local,Harappa,TAB:I,3,other_740,400,032,0,4,2
+all,local,Harappa,TAB:I,3,other_740,740,032,0,4,0
+all,length,-,-,4,other,400,032 014,0,230,13
+all,length,-,-,4,other,740,032 014,0,230,1
+all,length,-,-,4,other_740,400,032 014,0,14,4
+all,length,-,-,4,other_740,740,032 014,0,14,0
+all,local,Harappa,TAB:I,4,other,400,032 014,0,28,3
+all,local,Harappa,TAB:I,4,other,740,032 014,0,28,0
+all,local,Harappa,TAB:I,4,other_740,400,032 014,0,5,0
+all,local,Harappa,TAB:I,4,other_740,740,032 014,0,5,0
+all,length,-,-,4,other,400,032 015,0,230,13
+all,length,-,-,4,other,740,032 015,0,230,1
+all,length,-,-,4,other_740,400,032 015,0,14,4
+all,length,-,-,4,other_740,740,032 015,0,14,0
+all,local,Harappa,TAB:I,4,other,400,032 015,0,28,3
+all,local,Harappa,TAB:I,4,other,740,032 015,0,28,0
+all,local,Harappa,TAB:I,4,other_740,400,032 015,0,5,0
+all,local,Harappa,TAB:I,4,other_740,740,032 015,0,5,0
+all,length,-,-,4,other,400,032 025,1,230,13
+all,length,-,-,4,other,740,032 025,0,230,1
+all,length,-,-,4,other_740,400,032 025,1,14,4
+all,length,-,-,4,other_740,740,032 025,0,14,0
+all,local,Harappa,TAB:I,4,other,400,032 025,1,28,3
+all,local,Harappa,TAB:I,4,other,740,032 025,0,28,0
+all,local,Harappa,TAB:I,4,other_740,400,032 025,1,5,0
+all,local,Harappa,TAB:I,4,other_740,740,032 025,0,5,0
+all,length,-,-,4,other,400,032 027,0,230,13
+all,length,-,-,4,other,740,032 027,0,230,1
+all,length,-,-,4,other_740,400,032 027,0,14,4
+all,length,-,-,4,other_740,740,032 027,0,14,0
+all,local,Harappa,TAB:I,4,other,400,032 027,0,28,3
+all,local,Harappa,TAB:I,4,other,740,032 027,0,28,0
+all,local,Harappa,TAB:I,4,other_740,400,032 027,0,5,0
+all,local,Harappa,TAB:I,4,other_740,740,032 027,0,5,0
+all,length,-,-,4,other,400,032 028,1,230,13
+all,length,-,-,4,other,740,032 028,0,230,1
+all,length,-,-,4,other_740,400,032 028,1,14,4
+all,length,-,-,4,other_740,740,032 028,0,14,0
+all,local,Harappa,TAB:I,4,other,400,032 028,1,28,3
+all,local,Harappa,TAB:I,4,other,740,032 028,0,28,0
+all,local,Harappa,TAB:I,4,other_740,400,032 028,1,5,0
+all,local,Harappa,TAB:I,4,other_740,740,032 028,0,5,0
+all,length,-,-,4,other,400,032 059,1,230,13
+all,length,-,-,4,other,740,032 059,0,230,1
+all,length,-,-,4,other_740,400,032 059,1,14,4
+all,length,-,-,4,other_740,740,032 059,0,14,0
+all,local,Harappa,TAB:I,4,other,400,032 059,1,28,3
+all,local,Harappa,TAB:I,4,other,740,032 059,0,28,0
+all,local,Harappa,TAB:I,4,other_740,400,032 059,1,5,0
+all,local,Harappa,TAB:I,4,other_740,740,032 059,0,5,0
+all,length,-,-,5,other,400,032 060 013,0,312,7
+all,length,-,-,5,other,740,032 060 013,0,312,3
+all,length,-,-,5,other_740,400,032 060 013,0,27,4
+all,length,-,-,5,other_740,740,032 060 013,0,27,0
+all,local,Harappa,TAB:I,5,other,400,032 060 013,0,10,0
+all,local,Harappa,TAB:I,5,other,740,032 060 013,0,10,0
+all,local,Harappa,TAB:I,5,other_740,400,032 060 013,0,0,0
+all,local,Harappa,TAB:I,5,other_740,740,032 060 013,0,0,0
+all,length,-,-,4,other,400,032 840,1,229,12
+all,length,-,-,4,other,740,032 840,0,229,1
+all,length,-,-,4,other_740,400,032 840,1,14,4
+all,length,-,-,4,other_740,740,032 840,0,14,0
+all,local,Harappa,TAB:B,4,other,400,032 840,1,44,1
+all,local,Harappa,TAB:B,4,other,740,032 840,0,44,0
+all,local,Harappa,TAB:B,4,other_740,400,032 840,1,1,0
+all,local,Harappa,TAB:B,4,other_740,740,032 840,0,1,0
+all,length,-,-,4,other,400,061 140,0,230,13
+all,length,-,-,4,other,740,061 140,0,230,1
+all,length,-,-,4,other_740,400,061 140,0,14,4
+all,length,-,-,4,other_740,740,061 140,0,14,0
+all,local,Harappa,TAB:B,4,other,400,061 140,0,44,1
+all,local,Harappa,TAB:B,4,other,740,061 140,0,44,0
+all,local,Harappa,TAB:B,4,other_740,400,061 140,0,1,0
+all,local,Harappa,TAB:B,4,other_740,740,061 140,0,1,0
+all,length,-,-,4,other,400,067 100,0,230,13
+all,length,-,-,4,other,740,067 100,0,230,1
+all,length,-,-,4,other_740,400,067 100,0,14,4
+all,length,-,-,4,other_740,740,067 100,0,14,0
+all,local,Harappa,TAB:B,4,other,400,067 100,0,44,1
+all,local,Harappa,TAB:B,4,other,740,067 100,0,44,0
+all,local,Harappa,TAB:B,4,other_740,400,067 100,0,1,0
+all,local,Harappa,TAB:B,4,other_740,740,067 100,0,1,0
+all,length,-,-,5,other,400,100 031 705,0,312,7
+all,length,-,-,5,other,740,100 031 705,0,312,3
+all,length,-,-,5,other_740,400,100 031 705,0,27,4
+all,length,-,-,5,other_740,740,100 031 705,0,27,0
+all,local,Harappa,TAB:B,5,other,400,100 031 705,0,32,0
+all,local,Harappa,TAB:B,5,other,740,100 031 705,0,32,1
+all,local,Harappa,TAB:B,5,other_740,400,100 031 705,0,2,0
+all,local,Harappa,TAB:B,5,other_740,740,100 031 705,0,2,0
+all,length,-,-,5,other,400,100 140 003,1,312,7
+all,length,-,-,5,other,740,100 140 003,0,312,3
+all,length,-,-,5,other_740,400,100 140 003,1,27,4
+all,length,-,-,5,other_740,740,100 140 003,0,27,0
+all,local,Mohenjo-daro,SEAL:S,5,other,400,100 140 003,1,145,3
+all,local,Mohenjo-daro,SEAL:S,5,other,740,100 140 003,0,145,1
+all,local,Mohenjo-daro,SEAL:S,5,other_740,400,100 140 003,1,10,2
+all,local,Mohenjo-daro,SEAL:S,5,other_740,740,100 140 003,0,10,0
+all,length,-,-,5,other,400,100 176 175,0,312,7
+all,length,-,-,5,other,740,100 176 175,0,312,3
+all,length,-,-,5,other_740,400,100 176 175,0,27,4
+all,length,-,-,5,other_740,740,100 176 175,0,27,0
+all,local,Harappa,TAB:B,5,other,400,100 176 175,0,32,0
+all,local,Harappa,TAB:B,5,other,740,100 176 175,0,32,1
+all,local,Harappa,TAB:B,5,other_740,400,100 176 175,0,2,0
+all,local,Harappa,TAB:B,5,other_740,740,100 176 175,0,2,0
+all,length,-,-,4,other,400,100 240,1,229,12
+all,length,-,-,4,other,740,100 240,0,229,1
+all,length,-,-,4,other_740,400,100 240,1,13,3
+all,length,-,-,4,other_740,740,100 240,0,13,0
+all,local,Harappa,TAB:B,4,other,400,100 240,1,44,1
+all,local,Harappa,TAB:B,4,other,740,100 240,0,44,0
+all,local,Harappa,TAB:B,4,other_740,400,100 240,1,1,0
+all,local,Harappa,TAB:B,4,other_740,740,100 240,0,1,0
+all,length,-,-,4,other,400,100 415,1,229,12
+all,length,-,-,4,other,740,100 415,0,229,1
+all,length,-,-,4,other_740,400,100 415,1,14,4
+all,length,-,-,4,other_740,740,100 415,0,14,0
+all,local,Mohenjo-daro,SEAL:S,4,other,400,100 415,1,75,5
+all,local,Mohenjo-daro,SEAL:S,4,other,740,100 415,0,75,1
+all,local,Mohenjo-daro,SEAL:S,4,other_740,400,100 415,1,6,2
+all,local,Mohenjo-daro,SEAL:S,4,other_740,740,100 415,0,6,0
+all,length,-,-,3,other,400,141,0,163,22
+all,length,-,-,3,other,740,141,0,163,5
+all,length,-,-,3,other_740,400,141,0,18,4
+all,length,-,-,3,other_740,740,141,0,18,0
+all,local,Harappa,TAB:B,3,other,400,141,0,46,8
+all,local,Harappa,TAB:B,3,other,740,141,0,46,1
+all,local,Harappa,TAB:B,3,other_740,400,141,0,4,1
+all,local,Harappa,TAB:B,3,other_740,740,141,0,4,0
+all,length,-,-,4,other,400,152 240,0,230,13
+all,length,-,-,4,other,740,152 240,0,230,1
+all,length,-,-,4,other_740,400,152 240,0,14,4
+all,length,-,-,4,other_740,740,152 240,0,14,0
+all,local,Harappa,TAB:B,4,other,400,152 240,0,44,1
+all,local,Harappa,TAB:B,4,other,740,152 240,0,44,0
+all,local,Harappa,TAB:B,4,other_740,400,152 240,0,1,0
+all,local,Harappa,TAB:B,4,other_740,740,152 240,0,1,0
+all,length,-,-,3,other,400,176,1,162,21
+all,length,-,-,3,other,740,176,0,162,5
+all,length,-,-,3,other_740,400,176,1,17,3
+all,length,-,-,3,other_740,740,176,0,17,0
+all,local,Harappa,SEAL:R,3,other,400,176,1,13,1
+all,local,Harappa,SEAL:R,3,other,740,176,0,13,1
+all,local,Harappa,SEAL:R,3,other_740,400,176,1,1,0
+all,local,Harappa,SEAL:R,3,other_740,740,176,0,1,0
+all,local,Harappa,TAB:B,3,other,400,176,1,45,7
+all,local,Harappa,TAB:B,3,other,740,176,0,45,1
+all,local,Harappa,TAB:B,3,other_740,400,176,1,4,1
+all,local,Harappa,TAB:B,3,other_740,740,176,0,4,0
+all,local,Harappa,TAB:I,3,other,400,176,1,35,8
+all,local,Harappa,TAB:I,3,other,740,176,0,35,0
+all,local,Harappa,TAB:I,3,other_740,400,176,1,4,2
+all,local,Harappa,TAB:I,3,other_740,740,176,0,4,0
+all,local,Mohenjo-daro,ROD,3,other,400,176,1,4,1
+all,local,Mohenjo-daro,ROD,3,other,740,176,0,4,0
+all,local,Mohenjo-daro,ROD,3,other_740,400,176,1,0,0
+all,local,Mohenjo-daro,ROD,3,other_740,740,176,0,0,0
+all,length,-,-,4,other,400,176 140,0,230,13
+all,length,-,-,4,other,740,176 140,0,230,1
+all,length,-,-,4,other_740,400,176 140,0,14,4
+all,length,-,-,4,other_740,740,176 140,0,14,0
+all,local,Mohenjo-daro,ROD,4,other,400,176 140,0,2,0
+all,local,Mohenjo-daro,ROD,4,other,740,176 140,0,2,0
+all,local,Mohenjo-daro,ROD,4,other_740,400,176 140,0,0,0
+all,local,Mohenjo-daro,ROD,4,other_740,740,176 140,0,0,0
+all,length,-,-,4,other,400,176 235,1,230,13
+all,length,-,-,4,other,740,176 235,0,230,1
+all,length,-,-,4,other_740,400,176 235,1,14,4
+all,length,-,-,4,other_740,740,176 235,0,14,0
+all,local,Harappa,TAB:B,4,other,400,176 235,1,44,1
+all,local,Harappa,TAB:B,4,other,740,176 235,0,44,0
+all,local,Harappa,TAB:B,4,other_740,400,176 235,1,1,0
+all,local,Harappa,TAB:B,4,other_740,740,176 235,0,1,0
+all,length,-,-,4,other,400,176 240,0,230,13
+all,length,-,-,4,other,740,176 240,0,230,1
+all,length,-,-,4,other_740,400,176 240,0,14,4
+all,length,-,-,4,other_740,740,176 240,0,14,0
+all,local,Harappa,TAB:I,4,other,400,176 240,0,28,3
+all,local,Harappa,TAB:I,4,other,740,176 240,0,28,0
+all,local,Harappa,TAB:I,4,other_740,400,176 240,0,5,0
+all,local,Harappa,TAB:I,4,other_740,740,176 240,0,5,0
+all,length,-,-,4,other,400,176 519,0,230,13
+all,length,-,-,4,other,740,176 519,0,230,1
+all,length,-,-,4,other_740,400,176 519,0,14,4
+all,length,-,-,4,other_740,740,176 519,0,14,0
+all,local,Harappa,TAB:B,4,other,400,176 519,0,44,1
+all,local,Harappa,TAB:B,4,other,740,176 519,0,44,0
+all,local,Harappa,TAB:B,4,other_740,400,176 519,0,1,0
+all,local,Harappa,TAB:B,4,other_740,740,176 519,0,1,0
+all,length,-,-,5,other,400,176 700 033,0,312,7
+all,length,-,-,5,other,740,176 700 033,0,312,3
+all,length,-,-,5,other_740,400,176 700 033,0,27,4
+all,length,-,-,5,other_740,740,176 700 033,0,27,0
+all,local,Harappa,TAB:B,5,other,400,176 700 033,0,32,0
+all,local,Harappa,TAB:B,5,other,740,176 700 033,0,32,1
+all,local,Harappa,TAB:B,5,other_740,400,176 700 033,0,2,0
+all,local,Harappa,TAB:B,5,other_740,740,176 700 033,0,2,0
+all,length,-,-,4,other,400,176 791,0,230,13
+all,length,-,-,4,other,740,176 791,0,230,1
+all,length,-,-,4,other_740,400,176 791,0,14,4
+all,length,-,-,4,other_740,740,176 791,0,14,0
+all,local,Harappa,TAB:B,4,other,400,176 791,0,44,1
+all,local,Harappa,TAB:B,4,other,740,176 791,0,44,0
+all,local,Harappa,TAB:B,4,other_740,400,176 791,0,1,0
+all,local,Harappa,TAB:B,4,other_740,740,176 791,0,1,0
+all,length,-,-,4,other,400,177 519,0,230,13
+all,length,-,-,4,other,740,177 519,0,230,1
+all,length,-,-,4,other_740,400,177 519,0,14,4
+all,length,-,-,4,other_740,740,177 519,0,14,0
+all,local,Harappa,TAB:B,4,other,400,177 519,0,44,1
+all,local,Harappa,TAB:B,4,other,740,177 519,0,44,0
+all,local,Harappa,TAB:B,4,other_740,400,177 519,0,1,0
+all,local,Harappa,TAB:B,4,other_740,740,177 519,0,1,0
+all,length,-,-,3,other,400,178,0,163,22
+all,length,-,-,3,other,740,178,0,163,5
+all,length,-,-,3,other_740,400,178,0,18,4
+all,length,-,-,3,other_740,740,178,0,18,0
+all,local,Harappa,TAB:I,3,other,400,178,0,36,9
+all,local,Harappa,TAB:I,3,other,740,178,0,36,0
+all,local,Harappa,TAB:I,3,other_740,400,178,0,4,2
+all,local,Harappa,TAB:I,3,other_740,740,178,0,4,0
+all,length,-,-,3,other,400,220,1,162,21
+all,length,-,-,3,other,740,220,0,162,5
+all,length,-,-,3,other_740,400,220,1,17,3
+all,length,-,-,3,other_740,740,220,0,17,0
+all,local,Mohenjo-daro,SEAL:R,3,other,400,220,1,15,4
+all,local,Mohenjo-daro,SEAL:R,3,other,740,220,0,15,0
+all,local,Mohenjo-daro,SEAL:R,3,other_740,400,220,1,2,0
+all,local,Mohenjo-daro,SEAL:R,3,other_740,740,220,0,2,0
+all,length,-,-,5,other,400,220 415 798,0,311,7
+all,length,-,-,5,other,740,220 415 798,0,311,3
+all,length,-,-,5,other_740,400,220 415 798,0,27,4
+all,length,-,-,5,other_740,740,220 415 798,0,27,0
+all,local,Harappa,TAB:B,5,other,400,220 415 798,0,32,0
+all,local,Harappa,TAB:B,5,other,740,220 415 798,0,32,1
+all,local,Harappa,TAB:B,5,other_740,400,220 415 798,0,2,0
+all,local,Harappa,TAB:B,5,other_740,740,220 415 798,0,2,0
+all,local,Mohenjo-daro,TAB:B,5,other,400,220 415 798,0,6,1
+all,local,Mohenjo-daro,TAB:B,5,other,740,220 415 798,0,6,0
+all,local,Mohenjo-daro,TAB:B,5,other_740,400,220 415 798,0,2,1
+all,local,Mohenjo-daro,TAB:B,5,other_740,740,220 415 798,0,2,0
+all,length,-,-,3,other,400,263,0,162,22
+all,length,-,-,3,other,740,263,0,162,5
+all,length,-,-,3,other_740,400,263,0,18,4
+all,length,-,-,3,other_740,740,263,0,18,0
+all,local,Kalibangan,TAB:B,3,other,400,263,0,0,0
+all,local,Kalibangan,TAB:B,3,other,740,263,0,0,0
+all,local,Kalibangan,TAB:B,3,other_740,400,263,0,0,0
+all,local,Kalibangan,TAB:B,3,other_740,740,263,0,0,0
+all,length,-,-,4,other,400,335 003,0,230,13
+all,length,-,-,4,other,740,335 003,0,230,1
+all,length,-,-,4,other_740,400,335 003,0,14,4
+all,length,-,-,4,other_740,740,335 003,0,14,0
+all,local,Harappa,TAB:B,4,other,400,335 003,0,44,1
+all,local,Harappa,TAB:B,4,other,740,335 003,0,44,0
+all,local,Harappa,TAB:B,4,other_740,400,335 003,0,1,0
+all,local,Harappa,TAB:B,4,other_740,740,335 003,0,1,0
+all,length,-,-,5,other,400,335 482 175,0,312,7
+all,length,-,-,5,other,740,335 482 175,0,312,3
+all,length,-,-,5,other_740,400,335 482 175,0,27,4
+all,length,-,-,5,other_740,740,335 482 175,0,27,0
+all,local,Harappa,TAB:B,5,other,400,335 482 175,0,32,0
+all,local,Harappa,TAB:B,5,other,740,335 482 175,0,32,1
+all,local,Harappa,TAB:B,5,other_740,400,335 482 175,0,2,0
+all,local,Harappa,TAB:B,5,other_740,740,335 482 175,0,2,0
+all,length,-,-,4,other,400,336 018,1,230,13
+all,length,-,-,4,other,740,336 018,0,230,1
+all,length,-,-,4,other_740,400,336 018,1,14,4
+all,length,-,-,4,other_740,740,336 018,0,14,0
+all,local,Harappa,TAB:B,4,other,400,336 018,1,44,1
+all,local,Harappa,TAB:B,4,other,740,336 018,0,44,0
+all,local,Harappa,TAB:B,4,other_740,400,336 018,1,1,0
+all,local,Harappa,TAB:B,4,other_740,740,336 018,0,1,0
+all,length,-,-,4,other,400,336 176,1,230,13
+all,length,-,-,4,other,740,336 176,0,230,1
+all,length,-,-,4,other_740,400,336 176,1,14,4
+all,length,-,-,4,other_740,740,336 176,0,14,0
+all,local,Harappa,TAB:I,4,other,400,336 176,1,28,3
+all,local,Harappa,TAB:I,4,other,740,336 176,0,28,0
+all,local,Harappa,TAB:I,4,other_740,400,336 176,1,5,0
+all,local,Harappa,TAB:I,4,other_740,740,336 176,0,5,0
+all,length,-,-,3,other,400,337,0,163,22
+all,length,-,-,3,other,740,337,0,163,5
+all,length,-,-,3,other_740,400,337,0,18,4
+all,length,-,-,3,other_740,740,337,0,18,0
+all,local,Harappa,TAB:I,3,other,400,337,0,36,9
+all,local,Harappa,TAB:I,3,other,740,337,0,36,0
+all,local,Harappa,TAB:I,3,other_740,400,337,0,4,2
+all,local,Harappa,TAB:I,3,other_740,740,337,0,4,0
+all,length,-,-,3,other,400,382,0,162,22
+all,length,-,-,3,other,740,382,0,162,5
+all,length,-,-,3,other_740,400,382,0,18,4
+all,length,-,-,3,other_740,740,382,0,18,0
+all,local,Harappa,TAB:B,3,other,400,382,0,46,8
+all,local,Harappa,TAB:B,3,other,740,382,0,46,1
+all,local,Harappa,TAB:B,3,other_740,400,382,0,4,1
+all,local,Harappa,TAB:B,3,other_740,740,382,0,4,0
+all,length,-,-,4,other,400,384 033,0,230,13
+all,length,-,-,4,other,740,384 033,0,230,1
+all,length,-,-,4,other_740,400,384 033,0,14,4
+all,length,-,-,4,other_740,740,384 033,0,14,0
+all,local,Harappa,TAB:B,4,other,400,384 033,0,44,1
+all,local,Harappa,TAB:B,4,other,740,384 033,0,44,0
+all,local,Harappa,TAB:B,4,other_740,400,384 033,0,1,0
+all,local,Harappa,TAB:B,4,other_740,740,384 033,0,1,0
+all,length,-,-,3,other,400,388,1,163,22
+all,length,-,-,3,other,740,388,0,163,5
+all,length,-,-,3,other_740,400,388,1,18,4
+all,length,-,-,3,other_740,740,388,0,18,0
+all,local,Harappa,TAB:B,3,other,400,388,1,46,8
+all,local,Harappa,TAB:B,3,other,740,388,0,46,1
+all,local,Harappa,TAB:B,3,other_740,400,388,1,4,1
+all,local,Harappa,TAB:B,3,other_740,740,388,0,4,0
+all,length,-,-,5,other,400,388 717 705,0,312,7
+all,length,-,-,5,other,740,388 717 705,0,312,3
+all,length,-,-,5,other_740,400,388 717 705,0,27,4
+all,length,-,-,5,other_740,740,388 717 705,0,27,0
+all,local,Harappa,TAB:B,5,other,400,388 717 705,0,32,0
+all,local,Harappa,TAB:B,5,other,740,388 717 705,0,32,1
+all,local,Harappa,TAB:B,5,other_740,400,388 717 705,0,2,0
+all,local,Harappa,TAB:B,5,other_740,740,388 717 705,0,2,0
+all,length,-,-,4,other,400,390 590,1,230,13
+all,length,-,-,4,other,740,390 590,0,230,1
+all,length,-,-,4,other_740,400,390 590,1,14,4
+all,length,-,-,4,other_740,740,390 590,0,14,0
+all,local,Harappa,SEAL:S,4,other,400,390 590,1,27,2
+all,local,Harappa,SEAL:S,4,other,740,390 590,0,27,0
+all,local,Harappa,SEAL:S,4,other_740,400,390 590,1,2,1
+all,local,Harappa,SEAL:S,4,other_740,740,390 590,0,2,0
+all,local,Harappa,TAB:B,4,other,400,390 590,1,44,1
+all,local,Harappa,TAB:B,4,other,740,390 590,0,44,0
+all,local,Harappa,TAB:B,4,other_740,400,390 590,1,1,0
+all,local,Harappa,TAB:B,4,other_740,740,390 590,0,1,0
+all,length,-,-,6,other,400,405 590 235 806,0,226,3
+all,length,-,-,6,other,740,405 590 235 806,0,226,0
+all,length,-,-,6,other_740,400,405 590 235 806,0,16,2
+all,length,-,-,6,other_740,740,405 590 235 806,0,16,0
+all,local,Harappa,TAB:B,6,other,400,405 590 235 806,0,15,1
+all,local,Harappa,TAB:B,6,other,740,405 590 235 806,0,15,0
+all,local,Harappa,TAB:B,6,other_740,400,405 590 235 806,0,1,0
+all,local,Harappa,TAB:B,6,other_740,740,405 590 235 806,0,1,0
+all,local,Mohenjo-daro,TAB:B,6,other,400,405 590 235 806,0,5,0
+all,local,Mohenjo-daro,TAB:B,6,other,740,405 590 235 806,0,5,0
+all,local,Mohenjo-daro,TAB:B,6,other_740,400,405 590 235 806,0,0,0
+all,local,Mohenjo-daro,TAB:B,6,other_740,740,405 590 235 806,0,0,0
+all,length,-,-,3,other,400,440,0,162,22
+all,length,-,-,3,other,740,440,0,162,5
+all,length,-,-,3,other_740,400,440,0,18,4
+all,length,-,-,3,other_740,740,440,0,18,0
+all,local,Harappa,TAB:B,3,other,400,440,0,45,8
+all,local,Harappa,TAB:B,3,other,740,440,0,45,1
+all,local,Harappa,TAB:B,3,other_740,400,440,0,4,1
+all,local,Harappa,TAB:B,3,other_740,740,440,0,4,0
+all,length,-,-,3,other,400,455,0,163,22
+all,length,-,-,3,other,740,455,0,163,5
+all,length,-,-,3,other_740,400,455,0,18,4
+all,length,-,-,3,other_740,740,455,0,18,0
+all,local,Harappa,TAB:B,3,other,400,455,0,46,8
+all,local,Harappa,TAB:B,3,other,740,455,0,46,1
+all,local,Harappa,TAB:B,3,other_740,400,455,0,4,1
+all,local,Harappa,TAB:B,3,other_740,740,455,0,4,0
+all,length,-,-,4,other,400,463 495,0,230,13
+all,length,-,-,4,other,740,463 495,0,230,1
+all,length,-,-,4,other_740,400,463 495,0,14,4
+all,length,-,-,4,other_740,740,463 495,0,14,0
+all,local,Harappa,TAB:B,4,other,400,463 495,0,44,1
+all,local,Harappa,TAB:B,4,other,740,463 495,0,44,0
+all,local,Harappa,TAB:B,4,other_740,400,463 495,0,1,0
+all,local,Harappa,TAB:B,4,other_740,740,463 495,0,1,0
+all,length,-,-,5,other,400,575 017 798,0,311,7
+all,length,-,-,5,other,740,575 017 798,0,311,3
+all,length,-,-,5,other_740,400,575 017 798,0,26,4
+all,length,-,-,5,other_740,740,575 017 798,0,26,0
+all,local,Harappa,TAB:I,5,other,400,575 017 798,0,10,0
+all,local,Harappa,TAB:I,5,other,740,575 017 798,0,10,0
+all,local,Harappa,TAB:I,5,other_740,400,575 017 798,0,0,0
+all,local,Harappa,TAB:I,5,other_740,740,575 017 798,0,0,0
+all,length,-,-,5,other,400,575 017 920,0,312,7
+all,length,-,-,5,other,740,575 017 920,0,312,3
+all,length,-,-,5,other_740,400,575 017 920,0,27,4
+all,length,-,-,5,other_740,740,575 017 920,0,27,0
+all,local,Harappa,TAB:I,5,other,400,575 017 920,0,10,0
+all,local,Harappa,TAB:I,5,other,740,575 017 920,0,10,0
+all,local,Harappa,TAB:I,5,other_740,400,575 017 920,0,0,0
+all,local,Harappa,TAB:I,5,other_740,740,575 017 920,0,0,0
+all,length,-,-,9,other,400,575 017 920 320 798 002 861,0,38,0
+all,length,-,-,9,other,740,575 017 920 320 798 002 861,0,38,0
+all,length,-,-,9,other_740,400,575 017 920 320 798 002 861,0,2,0
+all,length,-,-,9,other_740,740,575 017 920 320 798 002 861,0,2,0
+all,local,Harappa,SEAL:S,9,other,400,575 017 920 320 798 002 861,0,5,0
+all,local,Harappa,SEAL:S,9,other,740,575 017 920 320 798 002 861,0,5,0
+all,local,Harappa,SEAL:S,9,other_740,400,575 017 920 320 798 002 861,0,0,0
+all,local,Harappa,SEAL:S,9,other_740,740,575 017 920 320 798 002 861,0,0,0
+all,length,-,-,5,other,400,585 838 240,0,312,7
+all,length,-,-,5,other,740,585 838 240,0,312,3
+all,length,-,-,5,other_740,400,585 838 240,0,27,4
+all,length,-,-,5,other_740,740,585 838 240,0,27,0
+all,local,Mohenjo-daro,ROD,5,other,400,585 838 240,0,0,0
+all,local,Mohenjo-daro,ROD,5,other,740,585 838 240,0,0,0
+all,local,Mohenjo-daro,ROD,5,other_740,400,585 838 240,0,0,0
+all,local,Mohenjo-daro,ROD,5,other_740,740,585 838 240,0,0,0
+all,length,-,-,4,other,400,636 240,1,229,12
+all,length,-,-,4,other,740,636 240,0,229,1
+all,length,-,-,4,other_740,400,636 240,1,14,4
+all,length,-,-,4,other_740,740,636 240,0,14,0
+all,local,Harappa,TAB:I,4,other,400,636 240,1,27,2
+all,local,Harappa,TAB:I,4,other,740,636 240,0,27,0
+all,local,Harappa,TAB:I,4,other_740,400,636 240,1,5,0
+all,local,Harappa,TAB:I,4,other_740,740,636 240,0,5,0
+all,length,-,-,7,other,400,636 240 031 032 171,0,153,2
+all,length,-,-,7,other,740,636 240 031 032 171,0,153,0
+all,length,-,-,7,other_740,400,636 240 031 032 171,0,19,1
+all,length,-,-,7,other_740,740,636 240 031 032 171,0,19,0
+all,local,Harappa,TAB:I,7,other,400,636 240 031 032 171,0,0,0
+all,local,Harappa,TAB:I,7,other,740,636 240 031 032 171,0,0,0
+all,local,Harappa,TAB:I,7,other_740,400,636 240 031 032 171,0,0,0
+all,local,Harappa,TAB:I,7,other_740,740,636 240 031 032 171,0,0,0
+all,length,-,-,3,other,400,637,0,162,22
+all,length,-,-,3,other,740,637,0,162,5
+all,length,-,-,3,other_740,400,637,0,18,4
+all,length,-,-,3,other_740,740,637,0,18,0
+all,local,Harappa,TAB:I,3,other,400,637,0,36,9
+all,local,Harappa,TAB:I,3,other,740,637,0,36,0
+all,local,Harappa,TAB:I,3,other_740,400,637,0,4,2
+all,local,Harappa,TAB:I,3,other_740,740,637,0,4,0
+all,length,-,-,4,other,400,637 240,0,230,13
+all,length,-,-,4,other,740,637 240,0,230,1
+all,length,-,-,4,other_740,400,637 240,0,14,4
+all,length,-,-,4,other_740,740,637 240,0,14,0
+all,local,Harappa,TAB:I,4,other,400,637 240,0,28,3
+all,local,Harappa,TAB:I,4,other,740,637 240,0,28,0
+all,local,Harappa,TAB:I,4,other_740,400,637 240,0,5,0
+all,local,Harappa,TAB:I,4,other_740,740,637 240,0,5,0
+all,length,-,-,3,other,400,681,0,163,22
+all,length,-,-,3,other,740,681,0,163,5
+all,length,-,-,3,other_740,400,681,0,18,4
+all,length,-,-,3,other_740,740,681,0,18,0
+all,local,Harappa,TAB:I,3,other,400,681,0,36,9
+all,local,Harappa,TAB:I,3,other,740,681,0,36,0
+all,local,Harappa,TAB:I,3,other_740,400,681,0,4,2
+all,local,Harappa,TAB:I,3,other_740,740,681,0,4,0
+all,length,-,-,5,other,400,690 436 255,1,312,7
+all,length,-,-,5,other,740,690 436 255,0,312,3
+all,length,-,-,5,other_740,400,690 436 255,1,27,4
+all,length,-,-,5,other_740,740,690 436 255,0,27,0
+all,local,Harappa,TAB:B,5,other,400,690 436 255,1,32,0
+all,local,Harappa,TAB:B,5,other,740,690 436 255,0,32,1
+all,local,Harappa,TAB:B,5,other_740,400,690 436 255,1,2,0
+all,local,Harappa,TAB:B,5,other_740,740,690 436 255,0,2,0
+all,local,Rajanpur,TAB:B,5,other,400,690 436 255,1,0,0
+all,local,Rajanpur,TAB:B,5,other,740,690 436 255,0,0,0
+all,local,Rajanpur,TAB:B,5,other_740,400,690 436 255,1,0,0
+all,local,Rajanpur,TAB:B,5,other_740,740,690 436 255,0,0,0
+all,length,-,-,3,other,400,717,1,162,21
+all,length,-,-,3,other,740,717,0,162,5
+all,length,-,-,3,other_740,400,717,1,18,4
+all,length,-,-,3,other_740,740,717,0,18,0
+all,local,Harappa,TAB:B,3,other,400,717,1,46,8
+all,local,Harappa,TAB:B,3,other,740,717,0,46,1
+all,local,Harappa,TAB:B,3,other_740,400,717,1,4,1
+all,local,Harappa,TAB:B,3,other_740,740,717,0,4,0
+all,local,Harappa,TAB:I,3,other,400,717,1,36,9
+all,local,Harappa,TAB:I,3,other,740,717,0,36,0
+all,local,Harappa,TAB:I,3,other_740,400,717,1,4,2
+all,local,Harappa,TAB:I,3,other_740,740,717,0,4,0
+all,length,-,-,5,other,400,760 220 416,0,312,7
+all,length,-,-,5,other,740,760 220 416,0,312,3
+all,length,-,-,5,other_740,400,760 220 416,0,27,4
+all,length,-,-,5,other_740,740,760 220 416,0,27,0
+all,local,Harappa,TAB:I,5,other,400,760 220 416,0,10,0
+all,local,Harappa,TAB:I,5,other,740,760 220 416,0,10,0
+all,local,Harappa,TAB:I,5,other_740,400,760 220 416,0,0,0
+all,local,Harappa,TAB:I,5,other_740,740,760 220 416,0,0,0
+all,length,-,-,4,other,400,760 382,1,230,13
+all,length,-,-,4,other,740,760 382,0,230,1
+all,length,-,-,4,other_740,400,760 382,1,14,4
+all,length,-,-,4,other_740,740,760 382,0,14,0
+all,local,Harappa,TAB:B,4,other,400,760 382,1,44,1
+all,local,Harappa,TAB:B,4,other,740,760 382,0,44,0
+all,local,Harappa,TAB:B,4,other_740,400,760 382,1,1,0
+all,local,Harappa,TAB:B,4,other_740,740,760 382,0,1,0
+all,length,-,-,5,other,400,760 435 690,0,312,7
+all,length,-,-,5,other,740,760 435 690,0,312,3
+all,length,-,-,5,other_740,400,760 435 690,0,27,4
+all,length,-,-,5,other_740,740,760 435 690,0,27,0
+all,local,Mohenjo-daro,ROD,5,other,400,760 435 690,0,0,0
+all,local,Mohenjo-daro,ROD,5,other,740,760 435 690,0,0,0
+all,local,Mohenjo-daro,ROD,5,other_740,400,760 435 690,0,0,0
+all,local,Mohenjo-daro,ROD,5,other_740,740,760 435 690,0,0,0
+all,length,-,-,4,other,400,760 605,1,230,13
+all,length,-,-,4,other,740,760 605,0,230,1
+all,length,-,-,4,other_740,400,760 605,1,14,4
+all,length,-,-,4,other_740,740,760 605,0,14,0
+all,local,Harappa,TAB:B,4,other,400,760 605,1,44,1
+all,local,Harappa,TAB:B,4,other,740,760 605,0,44,0
+all,local,Harappa,TAB:B,4,other_740,400,760 605,1,1,0
+all,local,Harappa,TAB:B,4,other_740,740,760 605,0,1,0
+all,local,Harappa,TAB:I,4,other,400,760 605,1,28,3
+all,local,Harappa,TAB:I,4,other,740,760 605,0,28,0
+all,local,Harappa,TAB:I,4,other_740,400,760 605,1,5,0
+all,local,Harappa,TAB:I,4,other_740,740,760 605,0,5,0
+all,length,-,-,5,other,400,767 220 416,0,312,7
+all,length,-,-,5,other,740,767 220 416,0,312,3
+all,length,-,-,5,other_740,400,767 220 416,0,27,4
+all,length,-,-,5,other_740,740,767 220 416,0,27,0
+all,local,Harappa,TAB:I,5,other,400,767 220 416,0,10,0
+all,local,Harappa,TAB:I,5,other,740,767 220 416,0,10,0
+all,local,Harappa,TAB:I,5,other_740,400,767 220 416,0,0,0
+all,local,Harappa,TAB:I,5,other_740,740,767 220 416,0,0,0
+all,length,-,-,4,other,400,776 495,0,230,13
+all,length,-,-,4,other,740,776 495,0,230,1
+all,length,-,-,4,other_740,400,776 495,0,14,4
+all,length,-,-,4,other_740,740,776 495,0,14,0
+all,local,Harappa,TAB:I,4,other,400,776 495,0,28,3
+all,local,Harappa,TAB:I,4,other,740,776 495,0,28,0
+all,local,Harappa,TAB:I,4,other_740,400,776 495,0,5,0
+all,local,Harappa,TAB:I,4,other_740,740,776 495,0,5,0
+all,local,Kalibangan,SEAL:R,4,other,400,776 495,0,2,0
+all,local,Kalibangan,SEAL:R,4,other,740,776 495,0,2,0
+all,local,Kalibangan,SEAL:R,4,other_740,400,776 495,0,0,0
+all,local,Kalibangan,SEAL:R,4,other_740,740,776 495,0,0,0
+all,length,-,-,3,other,400,790,0,162,22
+all,length,-,-,3,other,740,790,0,162,5
+all,length,-,-,3,other_740,400,790,0,18,4
+all,length,-,-,3,other_740,740,790,0,18,0
+all,local,Harappa,TAB:B,3,other,400,790,0,45,8
+all,local,Harappa,TAB:B,3,other,740,790,0,45,1
+all,local,Harappa,TAB:B,3,other_740,400,790,0,4,1
+all,local,Harappa,TAB:B,3,other_740,740,790,0,4,0
+all,length,-,-,6,other,400,798 365 415 001,0,226,3
+all,length,-,-,6,other,740,798 365 415 001,0,226,0
+all,length,-,-,6,other_740,400,798 365 415 001,0,16,2
+all,length,-,-,6,other_740,740,798 365 415 001,0,16,0
+all,local,Harappa,TAB:B,6,other,400,798 365 415 001,0,15,1
+all,local,Harappa,TAB:B,6,other,740,798 365 415 001,0,15,0
+all,local,Harappa,TAB:B,6,other_740,400,798 365 415 001,0,1,0
+all,local,Harappa,TAB:B,6,other_740,740,798 365 415 001,0,1,0
+all,length,-,-,3,other,400,803,1,162,21
+all,length,-,-,3,other,740,803,0,162,5
+all,length,-,-,3,other_740,400,803,1,18,4
+all,length,-,-,3,other_740,740,803,0,18,0
+all,local,Mohenjo-daro,TAB:B,3,other,400,803,1,6,3
+all,local,Mohenjo-daro,TAB:B,3,other,740,803,0,6,0
+all,local,Mohenjo-daro,TAB:B,3,other_740,400,803,1,1,0
+all,local,Mohenjo-daro,TAB:B,3,other_740,740,803,0,1,0
+all,length,-,-,4,other,400,817 175,0,230,13
+all,length,-,-,4,other,740,817 175,0,230,1
+all,length,-,-,4,other_740,400,817 175,0,14,4
+all,length,-,-,4,other_740,740,817 175,0,14,0
+all,local,Harappa,TAB:I,4,other,400,817 175,0,28,3
+all,local,Harappa,TAB:I,4,other,740,817 175,0,28,0
+all,local,Harappa,TAB:I,4,other_740,400,817 175,0,5,0
+all,local,Harappa,TAB:I,4,other_740,740,817 175,0,5,0
+all,length,-,-,4,other,400,817 276,0,230,13
+all,length,-,-,4,other,740,817 276,0,230,1
+all,length,-,-,4,other_740,400,817 276,0,14,4
+all,length,-,-,4,other_740,740,817 276,0,14,0
+all,local,Harappa,TAB:I,4,other,400,817 276,0,28,3
+all,local,Harappa,TAB:I,4,other,740,817 276,0,28,0
+all,local,Harappa,TAB:I,4,other_740,400,817 276,0,5,0
+all,local,Harappa,TAB:I,4,other_740,740,817 276,0,5,0
+all,length,-,-,4,other,400,817 491,1,230,13
+all,length,-,-,4,other,740,817 491,0,230,1
+all,length,-,-,4,other_740,400,817 491,1,14,4
+all,length,-,-,4,other_740,740,817 491,0,14,0
+all,local,Harappa,TAB:I,4,other,400,817 491,1,28,3
+all,local,Harappa,TAB:I,4,other,740,817 491,0,28,0
+all,local,Harappa,TAB:I,4,other_740,400,817 491,1,5,0
+all,local,Harappa,TAB:I,4,other_740,740,817 491,0,5,0
+all,length,-,-,4,other,400,840 013,1,229,12
+all,length,-,-,4,other,740,840 013,0,229,1
+all,length,-,-,4,other_740,400,840 013,1,14,4
+all,length,-,-,4,other_740,740,840 013,0,14,0
+all,local,Harappa,TAB:B,4,other,400,840 013,1,44,1
+all,local,Harappa,TAB:B,4,other,740,840 013,0,44,0
+all,local,Harappa,TAB:B,4,other_740,400,840 013,1,1,0
+all,local,Harappa,TAB:B,4,other_740,740,840 013,0,1,0
+all,length,-,-,5,other,400,840 013 240,0,312,7
+all,length,-,-,5,other,740,840 013 240,0,312,3
+all,length,-,-,5,other_740,400,840 013 240,0,27,4
+all,length,-,-,5,other_740,740,840 013 240,0,27,0
+all,local,Mohenjo-daro,ROD,5,other,400,840 013 240,0,0,0
+all,local,Mohenjo-daro,ROD,5,other,740,840 013 240,0,0,0
+all,local,Mohenjo-daro,ROD,5,other_740,400,840 013 240,0,0,0
+all,local,Mohenjo-daro,ROD,5,other_740,740,840 013 240,0,0,0
+all,length,-,-,3,other,400,861,1,162,21
+all,length,-,-,3,other,740,861,0,162,5
+all,length,-,-,3,other_740,400,861,1,18,4
+all,length,-,-,3,other_740,740,861,0,18,0
+all,local,Harappa,TAB:B,3,other,400,861,1,46,8
+all,local,Harappa,TAB:B,3,other,740,861,0,46,1
+all,local,Harappa,TAB:B,3,other_740,400,861,1,4,1
+all,local,Harappa,TAB:B,3,other_740,740,861,0,4,0
+all,length,-,-,4,other,400,892 617,0,230,13
+all,length,-,-,4,other,740,892 617,0,230,1
+all,length,-,-,4,other_740,400,892 617,0,14,4
+all,length,-,-,4,other_740,740,892 617,0,14,0
+all,local,Harappa,TAB:B,4,other,400,892 617,0,44,1
+all,local,Harappa,TAB:B,4,other,740,892 617,0,44,0
+all,local,Harappa,TAB:B,4,other_740,400,892 617,0,1,0
+all,local,Harappa,TAB:B,4,other_740,740,892 617,0,1,0
+all,local,Harappa,TAB:I,4,other,400,892 617,0,28,3
+all,local,Harappa,TAB:I,4,other,740,892 617,0,28,0
+all,local,Harappa,TAB:I,4,other_740,400,892 617,0,5,0
+all,local,Harappa,TAB:I,4,other_740,740,892 617,0,5,0
+all,length,-,-,4,other,400,898 617,0,230,13
+all,length,-,-,4,other,740,898 617,0,230,1
+all,length,-,-,4,other_740,400,898 617,0,14,4
+all,length,-,-,4,other_740,740,898 617,0,14,0
+all,local,Harappa,TAB:B,4,other,400,898 617,0,44,1
+all,local,Harappa,TAB:B,4,other,740,898 617,0,44,0
+all,local,Harappa,TAB:B,4,other_740,400,898 617,0,1,0
+all,local,Harappa,TAB:B,4,other_740,740,898 617,0,1,0
+all,length,-,-,4,other,400,904 240,1,230,13
+all,length,-,-,4,other,740,904 240,0,230,1
+all,length,-,-,4,other_740,400,904 240,1,14,4
+all,length,-,-,4,other_740,740,904 240,0,14,0
+all,local,Harappa,TAB:B,4,other,400,904 240,1,44,1
+all,local,Harappa,TAB:B,4,other,740,904 240,0,44,0
+all,local,Harappa,TAB:B,4,other_740,400,904 240,1,1,0
+all,local,Harappa,TAB:B,4,other_740,740,904 240,0,1,0
+all,length,-,-,6,other,400,904 798 460 350,0,226,3
+all,length,-,-,6,other,740,904 798 460 350,0,226,0
+all,length,-,-,6,other_740,400,904 798 460 350,0,16,2
+all,length,-,-,6,other_740,740,904 798 460 350,0,16,0
+all,local,Mohenjo-daro,TAB:B,6,other,400,904 798 460 350,0,5,0
+all,local,Mohenjo-daro,TAB:B,6,other,740,904 798 460 350,0,5,0
+all,local,Mohenjo-daro,TAB:B,6,other_740,400,904 798 460 350,0,0,0
+all,local,Mohenjo-daro,TAB:B,6,other_740,740,904 798 460 350,0,0,0
+all,length,-,-,3,other,400,920,0,162,22
+all,length,-,-,3,other,740,920,0,162,5
+all,length,-,-,3,other_740,400,920,0,18,4
+all,length,-,-,3,other_740,740,920,0,18,0
+all,local,Dholavira,SEAL:S,3,other,400,920,0,8,3
+all,local,Dholavira,SEAL:S,3,other,740,920,0,8,0
+all,local,Dholavira,SEAL:S,3,other_740,400,920,0,1,0
+all,local,Dholavira,SEAL:S,3,other_740,740,920,0,1,0
+all,length,-,-,7,other,400,920 320 233 240 798,0,153,2
+all,length,-,-,7,other,740,920 320 233 240 798,0,153,0
+all,length,-,-,7,other_740,400,920 320 233 240 798,0,19,1
+all,length,-,-,7,other_740,740,920 320 233 240 798,0,19,0
+all,local,Harappa,TAB:B,7,other,400,920 320 233 240 798,0,5,0
+all,local,Harappa,TAB:B,7,other,740,920 320 233 240 798,0,5,0
+all,local,Harappa,TAB:B,7,other_740,400,920 320 233 240 798,0,0,0
+all,local,Harappa,TAB:B,7,other_740,740,920 320 233 240 798,0,0,0
+all,length,-,-,5,other,400,923 226 032,0,312,7
+all,length,-,-,5,other,740,923 226 032,0,312,3
+all,length,-,-,5,other_740,400,923 226 032,0,27,4
+all,length,-,-,5,other_740,740,923 226 032,0,27,0
+all,local,Mohenjo-daro,SEAL:R,5,other,400,923 226 032,0,23,2
+all,local,Mohenjo-daro,SEAL:R,5,other,740,923 226 032,0,23,0
+all,local,Mohenjo-daro,SEAL:R,5,other_740,400,923 226 032,0,2,0
+all,local,Mohenjo-daro,SEAL:R,5,other_740,740,923 226 032,0,2,0
+strict,length,-,-,4,other,400,032 014,0,144,9
+strict,length,-,-,4,other,740,032 014,0,144,1
+strict,length,-,-,4,other_740,400,032 014,0,13,4
+strict,length,-,-,4,other_740,740,032 014,0,13,0
+strict,local,Harappa,TAB:I,4,other,400,032 014,0,17,0
+strict,local,Harappa,TAB:I,4,other,740,032 014,0,17,0
+strict,local,Harappa,TAB:I,4,other_740,400,032 014,0,5,0
+strict,local,Harappa,TAB:I,4,other_740,740,032 014,0,5,0
+strict,length,-,-,4,other,400,032 015,0,144,9
+strict,length,-,-,4,other,740,032 015,0,144,1
+strict,length,-,-,4,other_740,400,032 015,0,13,4
+strict,length,-,-,4,other_740,740,032 015,0,13,0
+strict,local,Harappa,TAB:I,4,other,400,032 015,0,17,0
+strict,local,Harappa,TAB:I,4,other,740,032 015,0,17,0
+strict,local,Harappa,TAB:I,4,other_740,400,032 015,0,5,0
+strict,local,Harappa,TAB:I,4,other_740,740,032 015,0,5,0
+strict,length,-,-,4,other,400,032 025,0,144,9
+strict,length,-,-,4,other,740,032 025,0,144,1
+strict,length,-,-,4,other_740,400,032 025,0,13,4
+strict,length,-,-,4,other_740,740,032 025,0,13,0
+strict,local,Harappa,TAB:I,4,other,400,032 025,0,17,0
+strict,local,Harappa,TAB:I,4,other,740,032 025,0,17,0
+strict,local,Harappa,TAB:I,4,other_740,400,032 025,0,5,0
+strict,local,Harappa,TAB:I,4,other_740,740,032 025,0,5,0
+strict,length,-,-,4,other,400,032 027,0,144,9
+strict,length,-,-,4,other,740,032 027,0,144,1
+strict,length,-,-,4,other_740,400,032 027,0,13,4
+strict,length,-,-,4,other_740,740,032 027,0,13,0
+strict,local,Harappa,TAB:I,4,other,400,032 027,0,17,0
+strict,local,Harappa,TAB:I,4,other,740,032 027,0,17,0
+strict,local,Harappa,TAB:I,4,other_740,400,032 027,0,5,0
+strict,local,Harappa,TAB:I,4,other_740,740,032 027,0,5,0
+strict,length,-,-,4,other,400,032 028,1,144,9
+strict,length,-,-,4,other,740,032 028,0,144,1
+strict,length,-,-,4,other_740,400,032 028,1,13,4
+strict,length,-,-,4,other_740,740,032 028,0,13,0
+strict,local,Harappa,TAB:I,4,other,400,032 028,1,17,0
+strict,local,Harappa,TAB:I,4,other,740,032 028,0,17,0
+strict,local,Harappa,TAB:I,4,other_740,400,032 028,1,5,0
+strict,local,Harappa,TAB:I,4,other_740,740,032 028,0,5,0
+strict,length,-,-,5,other,400,032 060 013,0,199,4
+strict,length,-,-,5,other,740,032 060 013,0,199,3
+strict,length,-,-,5,other_740,400,032 060 013,0,17,2
+strict,length,-,-,5,other_740,740,032 060 013,0,17,0
+strict,local,Harappa,TAB:I,5,other,400,032 060 013,0,9,0
+strict,local,Harappa,TAB:I,5,other,740,032 060 013,0,9,0
+strict,local,Harappa,TAB:I,5,other_740,400,032 060 013,0,0,0
+strict,local,Harappa,TAB:I,5,other_740,740,032 060 013,0,0,0
+strict,length,-,-,4,other,400,032 840,1,143,8
+strict,length,-,-,4,other,740,032 840,0,143,1
+strict,length,-,-,4,other_740,400,032 840,1,13,4
+strict,length,-,-,4,other_740,740,032 840,0,13,0
+strict,local,Harappa,TAB:B,4,other,400,032 840,1,30,1
+strict,local,Harappa,TAB:B,4,other,740,032 840,0,30,0
+strict,local,Harappa,TAB:B,4,other_740,400,032 840,1,1,0
+strict,local,Harappa,TAB:B,4,other_740,740,032 840,0,1,0
+strict,length,-,-,4,other,400,061 140,0,144,9
+strict,length,-,-,4,other,740,061 140,0,144,1
+strict,length,-,-,4,other_740,400,061 140,0,13,4
+strict,length,-,-,4,other_740,740,061 140,0,13,0
+strict,local,Harappa,TAB:B,4,other,400,061 140,0,30,1
+strict,local,Harappa,TAB:B,4,other,740,061 140,0,30,0
+strict,local,Harappa,TAB:B,4,other_740,400,061 140,0,1,0
+strict,local,Harappa,TAB:B,4,other_740,740,061 140,0,1,0
+strict,length,-,-,5,other,400,100 031 705,0,199,4
+strict,length,-,-,5,other,740,100 031 705,0,199,3
+strict,length,-,-,5,other_740,400,100 031 705,0,17,2
+strict,length,-,-,5,other_740,740,100 031 705,0,17,0
+strict,local,Harappa,TAB:B,5,other,400,100 031 705,0,26,0
+strict,local,Harappa,TAB:B,5,other,740,100 031 705,0,26,1
+strict,local,Harappa,TAB:B,5,other_740,400,100 031 705,0,2,0
+strict,local,Harappa,TAB:B,5,other_740,740,100 031 705,0,2,0
+strict,length,-,-,5,other,400,100 140 003,1,199,4
+strict,length,-,-,5,other,740,100 140 003,0,199,3
+strict,length,-,-,5,other_740,400,100 140 003,1,17,2
+strict,length,-,-,5,other_740,740,100 140 003,0,17,0
+strict,local,Mohenjo-daro,SEAL:S,5,other,400,100 140 003,1,86,2
+strict,local,Mohenjo-daro,SEAL:S,5,other,740,100 140 003,0,86,1
+strict,local,Mohenjo-daro,SEAL:S,5,other_740,400,100 140 003,1,6,1
+strict,local,Mohenjo-daro,SEAL:S,5,other_740,740,100 140 003,0,6,0
+strict,length,-,-,5,other,400,100 176 175,0,199,4
+strict,length,-,-,5,other,740,100 176 175,0,199,3
+strict,length,-,-,5,other_740,400,100 176 175,0,17,2
+strict,length,-,-,5,other_740,740,100 176 175,0,17,0
+strict,local,Harappa,TAB:B,5,other,400,100 176 175,0,26,0
+strict,local,Harappa,TAB:B,5,other,740,100 176 175,0,26,1
+strict,local,Harappa,TAB:B,5,other_740,400,100 176 175,0,2,0
+strict,local,Harappa,TAB:B,5,other_740,740,100 176 175,0,2,0
+strict,length,-,-,4,other,400,100 240,1,143,8
+strict,length,-,-,4,other,740,100 240,0,143,1
+strict,length,-,-,4,other_740,400,100 240,1,12,3
+strict,length,-,-,4,other_740,740,100 240,0,12,0
+strict,local,Harappa,TAB:B,4,other,400,100 240,1,30,1
+strict,local,Harappa,TAB:B,4,other,740,100 240,0,30,0
+strict,local,Harappa,TAB:B,4,other_740,400,100 240,1,1,0
+strict,local,Harappa,TAB:B,4,other_740,740,100 240,0,1,0
+strict,length,-,-,4,other,400,100 415,1,143,8
+strict,length,-,-,4,other,740,100 415,0,143,1
+strict,length,-,-,4,other_740,400,100 415,1,13,4
+strict,length,-,-,4,other_740,740,100 415,0,13,0
+strict,local,Mohenjo-daro,SEAL:S,4,other,400,100 415,1,47,4
+strict,local,Mohenjo-daro,SEAL:S,4,other,740,100 415,0,47,0
+strict,local,Mohenjo-daro,SEAL:S,4,other_740,400,100 415,1,5,2
+strict,local,Mohenjo-daro,SEAL:S,4,other_740,740,100 415,0,5,0
+strict,length,-,-,3,other,400,141,0,124,7
+strict,length,-,-,3,other,740,141,0,124,2
+strict,length,-,-,3,other_740,400,141,0,15,2
+strict,length,-,-,3,other_740,740,141,0,15,0
+strict,local,Harappa,TAB:B,3,other,400,141,0,42,3
+strict,local,Harappa,TAB:B,3,other,740,141,0,42,1
+strict,local,Harappa,TAB:B,3,other_740,400,141,0,3,0
+strict,local,Harappa,TAB:B,3,other_740,740,141,0,3,0
+strict,length,-,-,4,other,400,152 240,0,144,9
+strict,length,-,-,4,other,740,152 240,0,144,1
+strict,length,-,-,4,other_740,400,152 240,0,13,4
+strict,length,-,-,4,other_740,740,152 240,0,13,0
+strict,local,Harappa,TAB:B,4,other,400,152 240,0,30,1
+strict,local,Harappa,TAB:B,4,other,740,152 240,0,30,0
+strict,local,Harappa,TAB:B,4,other_740,400,152 240,0,1,0
+strict,local,Harappa,TAB:B,4,other_740,740,152 240,0,1,0
+strict,length,-,-,3,other,400,176,1,123,6
+strict,length,-,-,3,other,740,176,0,123,2
+strict,length,-,-,3,other_740,400,176,1,14,1
+strict,length,-,-,3,other_740,740,176,0,14,0
+strict,local,Harappa,SEAL:R,3,other,400,176,1,12,0
+strict,local,Harappa,SEAL:R,3,other,740,176,0,12,1
+strict,local,Harappa,SEAL:R,3,other_740,400,176,1,1,0
+strict,local,Harappa,SEAL:R,3,other_740,740,176,0,1,0
+strict,local,Harappa,TAB:B,3,other,400,176,1,41,2
+strict,local,Harappa,TAB:B,3,other,740,176,0,41,1
+strict,local,Harappa,TAB:B,3,other_740,400,176,1,3,0
+strict,local,Harappa,TAB:B,3,other_740,740,176,0,3,0
+strict,local,Harappa,TAB:I,3,other,400,176,1,21,2
+strict,local,Harappa,TAB:I,3,other,740,176,0,21,0
+strict,local,Harappa,TAB:I,3,other_740,400,176,1,3,1
+strict,local,Harappa,TAB:I,3,other_740,740,176,0,3,0
+strict,local,Mohenjo-daro,ROD,3,other,400,176,1,2,0
+strict,local,Mohenjo-daro,ROD,3,other,740,176,0,2,0
+strict,local,Mohenjo-daro,ROD,3,other_740,400,176,1,0,0
+strict,local,Mohenjo-daro,ROD,3,other_740,740,176,0,0,0
+strict,length,-,-,4,other,400,176 140,0,144,9
+strict,length,-,-,4,other,740,176 140,0,144,1
+strict,length,-,-,4,other_740,400,176 140,0,13,4
+strict,length,-,-,4,other_740,740,176 140,0,13,0
+strict,local,Mohenjo-daro,ROD,4,other,400,176 140,0,1,0
+strict,local,Mohenjo-daro,ROD,4,other,740,176 140,0,1,0
+strict,local,Mohenjo-daro,ROD,4,other_740,400,176 140,0,0,0
+strict,local,Mohenjo-daro,ROD,4,other_740,740,176 140,0,0,0
+strict,length,-,-,4,other,400,176 235,1,144,9
+strict,length,-,-,4,other,740,176 235,0,144,1
+strict,length,-,-,4,other_740,400,176 235,1,13,4
+strict,length,-,-,4,other_740,740,176 235,0,13,0
+strict,local,Harappa,TAB:B,4,other,400,176 235,1,30,1
+strict,local,Harappa,TAB:B,4,other,740,176 235,0,30,0
+strict,local,Harappa,TAB:B,4,other_740,400,176 235,1,1,0
+strict,local,Harappa,TAB:B,4,other_740,740,176 235,0,1,0
+strict,length,-,-,4,other,400,176 240,0,144,9
+strict,length,-,-,4,other,740,176 240,0,144,1
+strict,length,-,-,4,other_740,400,176 240,0,13,4
+strict,length,-,-,4,other_740,740,176 240,0,13,0
+strict,local,Harappa,TAB:I,4,other,400,176 240,0,17,0
+strict,local,Harappa,TAB:I,4,other,740,176 240,0,17,0
+strict,local,Harappa,TAB:I,4,other_740,400,176 240,0,5,0
+strict,local,Harappa,TAB:I,4,other_740,740,176 240,0,5,0
+strict,length,-,-,4,other,400,176 519,0,144,9
+strict,length,-,-,4,other,740,176 519,0,144,1
+strict,length,-,-,4,other_740,400,176 519,0,13,4
+strict,length,-,-,4,other_740,740,176 519,0,13,0
+strict,local,Harappa,TAB:B,4,other,400,176 519,0,30,1
+strict,local,Harappa,TAB:B,4,other,740,176 519,0,30,0
+strict,local,Harappa,TAB:B,4,other_740,400,176 519,0,1,0
+strict,local,Harappa,TAB:B,4,other_740,740,176 519,0,1,0
+strict,length,-,-,4,other,400,176 791,0,144,9
+strict,length,-,-,4,other,740,176 791,0,144,1
+strict,length,-,-,4,other_740,400,176 791,0,13,4
+strict,length,-,-,4,other_740,740,176 791,0,13,0
+strict,local,Harappa,TAB:B,4,other,400,176 791,0,30,1
+strict,local,Harappa,TAB:B,4,other,740,176 791,0,30,0
+strict,local,Harappa,TAB:B,4,other_740,400,176 791,0,1,0
+strict,local,Harappa,TAB:B,4,other_740,740,176 791,0,1,0
+strict,length,-,-,3,other,400,220,0,123,7
+strict,length,-,-,3,other,740,220,0,123,2
+strict,length,-,-,3,other_740,400,220,0,15,2
+strict,length,-,-,3,other_740,740,220,0,15,0
+strict,local,Mohenjo-daro,SEAL:R,3,other,400,220,0,12,0
+strict,local,Mohenjo-daro,SEAL:R,3,other,740,220,0,12,0
+strict,local,Mohenjo-daro,SEAL:R,3,other_740,400,220,0,2,0
+strict,local,Mohenjo-daro,SEAL:R,3,other_740,740,220,0,2,0
+strict,length,-,-,5,other,400,220 415 798,0,199,4
+strict,length,-,-,5,other,740,220 415 798,0,199,3
+strict,length,-,-,5,other_740,400,220 415 798,0,17,2
+strict,length,-,-,5,other_740,740,220 415 798,0,17,0
+strict,local,Harappa,TAB:B,5,other,400,220 415 798,0,26,0
+strict,local,Harappa,TAB:B,5,other,740,220 415 798,0,26,1
+strict,local,Harappa,TAB:B,5,other_740,400,220 415 798,0,2,0
+strict,local,Harappa,TAB:B,5,other_740,740,220 415 798,0,2,0
+strict,local,Mohenjo-daro,TAB:B,5,other,400,220 415 798,0,2,0
+strict,local,Mohenjo-daro,TAB:B,5,other,740,220 415 798,0,2,0
+strict,local,Mohenjo-daro,TAB:B,5,other_740,400,220 415 798,0,0,0
+strict,local,Mohenjo-daro,TAB:B,5,other_740,740,220 415 798,0,0,0
+strict,length,-,-,5,other,400,335 482 175,0,199,4
+strict,length,-,-,5,other,740,335 482 175,0,199,3
+strict,length,-,-,5,other_740,400,335 482 175,0,17,2
+strict,length,-,-,5,other_740,740,335 482 175,0,17,0
+strict,local,Harappa,TAB:B,5,other,400,335 482 175,0,26,0
+strict,local,Harappa,TAB:B,5,other,740,335 482 175,0,26,1
+strict,local,Harappa,TAB:B,5,other_740,400,335 482 175,0,2,0
+strict,local,Harappa,TAB:B,5,other_740,740,335 482 175,0,2,0
+strict,length,-,-,4,other,400,336 018,0,144,9
+strict,length,-,-,4,other,740,336 018,0,144,1
+strict,length,-,-,4,other_740,400,336 018,0,13,4
+strict,length,-,-,4,other_740,740,336 018,0,13,0
+strict,local,Harappa,TAB:B,4,other,400,336 018,0,30,1
+strict,local,Harappa,TAB:B,4,other,740,336 018,0,30,0
+strict,local,Harappa,TAB:B,4,other_740,400,336 018,0,1,0
+strict,local,Harappa,TAB:B,4,other_740,740,336 018,0,1,0
+strict,length,-,-,4,other,400,336 176,0,144,9
+strict,length,-,-,4,other,740,336 176,0,144,1
+strict,length,-,-,4,other_740,400,336 176,0,13,4
+strict,length,-,-,4,other_740,740,336 176,0,13,0
+strict,local,Harappa,TAB:I,4,other,400,336 176,0,17,0
+strict,local,Harappa,TAB:I,4,other,740,336 176,0,17,0
+strict,local,Harappa,TAB:I,4,other_740,400,336 176,0,5,0
+strict,local,Harappa,TAB:I,4,other_740,740,336 176,0,5,0
+strict,length,-,-,4,other,400,384 033,0,144,9
+strict,length,-,-,4,other,740,384 033,0,144,1
+strict,length,-,-,4,other_740,400,384 033,0,13,4
+strict,length,-,-,4,other_740,740,384 033,0,13,0
+strict,local,Harappa,TAB:B,4,other,400,384 033,0,30,1
+strict,local,Harappa,TAB:B,4,other,740,384 033,0,30,0
+strict,local,Harappa,TAB:B,4,other_740,400,384 033,0,1,0
+strict,local,Harappa,TAB:B,4,other_740,740,384 033,0,1,0
+strict,length,-,-,4,other,400,390 590,1,144,9
+strict,length,-,-,4,other,740,390 590,0,144,1
+strict,length,-,-,4,other_740,400,390 590,1,13,4
+strict,length,-,-,4,other_740,740,390 590,0,13,0
+strict,local,Harappa,SEAL:S,4,other,400,390 590,1,19,2
+strict,local,Harappa,SEAL:S,4,other,740,390 590,0,19,0
+strict,local,Harappa,SEAL:S,4,other_740,400,390 590,1,2,1
+strict,local,Harappa,SEAL:S,4,other_740,740,390 590,0,2,0
+strict,local,Harappa,TAB:B,4,other,400,390 590,1,30,1
+strict,local,Harappa,TAB:B,4,other,740,390 590,0,30,0
+strict,local,Harappa,TAB:B,4,other_740,400,390 590,1,1,0
+strict,local,Harappa,TAB:B,4,other_740,740,390 590,0,1,0
+strict,length,-,-,6,other,400,405 590 235 806,0,141,0
+strict,length,-,-,6,other,740,405 590 235 806,0,141,0
+strict,length,-,-,6,other_740,400,405 590 235 806,0,11,0
+strict,length,-,-,6,other_740,740,405 590 235 806,0,11,0
+strict,local,Harappa,TAB:B,6,other,400,405 590 235 806,0,11,0
+strict,local,Harappa,TAB:B,6,other,740,405 590 235 806,0,11,0
+strict,local,Harappa,TAB:B,6,other_740,400,405 590 235 806,0,0,0
+strict,local,Harappa,TAB:B,6,other_740,740,405 590 235 806,0,0,0
+strict,local,Mohenjo-daro,TAB:B,6,other,400,405 590 235 806,0,4,0
+strict,local,Mohenjo-daro,TAB:B,6,other,740,405 590 235 806,0,4,0
+strict,local,Mohenjo-daro,TAB:B,6,other_740,400,405 590 235 806,0,0,0
+strict,local,Mohenjo-daro,TAB:B,6,other_740,740,405 590 235 806,0,0,0
+strict,length,-,-,3,other,400,455,0,124,7
+strict,length,-,-,3,other,740,455,0,124,2
+strict,length,-,-,3,other_740,400,455,0,15,2
+strict,length,-,-,3,other_740,740,455,0,15,0
+strict,local,Harappa,TAB:B,3,other,400,455,0,42,3
+strict,local,Harappa,TAB:B,3,other,740,455,0,42,1
+strict,local,Harappa,TAB:B,3,other_740,400,455,0,3,0
+strict,local,Harappa,TAB:B,3,other_740,740,455,0,3,0
+strict,length,-,-,4,other,400,463 495,0,144,9
+strict,length,-,-,4,other,740,463 495,0,144,1
+strict,length,-,-,4,other_740,400,463 495,0,13,4
+strict,length,-,-,4,other_740,740,463 495,0,13,0
+strict,local,Harappa,TAB:B,4,other,400,463 495,0,30,1
+strict,local,Harappa,TAB:B,4,other,740,463 495,0,30,0
+strict,local,Harappa,TAB:B,4,other_740,400,463 495,0,1,0
+strict,local,Harappa,TAB:B,4,other_740,740,463 495,0,1,0
+strict,length,-,-,4,other,400,636 240,1,144,9
+strict,length,-,-,4,other,740,636 240,0,144,1
+strict,length,-,-,4,other_740,400,636 240,1,13,4
+strict,length,-,-,4,other_740,740,636 240,0,13,0
+strict,local,Harappa,TAB:I,4,other,400,636 240,1,17,0
+strict,local,Harappa,TAB:I,4,other,740,636 240,0,17,0
+strict,local,Harappa,TAB:I,4,other_740,400,636 240,1,5,0
+strict,local,Harappa,TAB:I,4,other_740,740,636 240,0,5,0
+strict,length,-,-,7,other,400,636 240 031 032 171,0,107,1
+strict,length,-,-,7,other,740,636 240 031 032 171,0,107,0
+strict,length,-,-,7,other_740,400,636 240 031 032 171,0,14,1
+strict,length,-,-,7,other_740,740,636 240 031 032 171,0,14,0
+strict,local,Harappa,TAB:I,7,other,400,636 240 031 032 171,0,0,0
+strict,local,Harappa,TAB:I,7,other,740,636 240 031 032 171,0,0,0
+strict,local,Harappa,TAB:I,7,other_740,400,636 240 031 032 171,0,0,0
+strict,local,Harappa,TAB:I,7,other_740,740,636 240 031 032 171,0,0,0
+strict,length,-,-,4,other,400,637 240,0,144,9
+strict,length,-,-,4,other,740,637 240,0,144,1
+strict,length,-,-,4,other_740,400,637 240,0,13,4
+strict,length,-,-,4,other_740,740,637 240,0,13,0
+strict,local,Harappa,TAB:I,4,other,400,637 240,0,17,0
+strict,local,Harappa,TAB:I,4,other,740,637 240,0,17,0
+strict,local,Harappa,TAB:I,4,other_740,400,637 240,0,5,0
+strict,local,Harappa,TAB:I,4,other_740,740,637 240,0,5,0
+strict,length,-,-,5,other,400,690 436 255,0,199,4
+strict,length,-,-,5,other,740,690 436 255,0,199,3
+strict,length,-,-,5,other_740,400,690 436 255,0,17,2
+strict,length,-,-,5,other_740,740,690 436 255,0,17,0
+strict,local,Harappa,TAB:B,5,other,400,690 436 255,0,26,0
+strict,local,Harappa,TAB:B,5,other,740,690 436 255,0,26,1
+strict,local,Harappa,TAB:B,5,other_740,400,690 436 255,0,2,0
+strict,local,Harappa,TAB:B,5,other_740,740,690 436 255,0,2,0
+strict,local,Rajanpur,TAB:B,5,other,400,690 436 255,0,0,0
+strict,local,Rajanpur,TAB:B,5,other,740,690 436 255,0,0,0
+strict,local,Rajanpur,TAB:B,5,other_740,400,690 436 255,0,0,0
+strict,local,Rajanpur,TAB:B,5,other_740,740,690 436 255,0,0,0
+strict,length,-,-,3,other,400,717,0,123,7
+strict,length,-,-,3,other,740,717,0,123,2
+strict,length,-,-,3,other_740,400,717,0,15,2
+strict,length,-,-,3,other_740,740,717,0,15,0
+strict,local,Harappa,TAB:B,3,other,400,717,0,42,3
+strict,local,Harappa,TAB:B,3,other,740,717,0,42,1
+strict,local,Harappa,TAB:B,3,other_740,400,717,0,3,0
+strict,local,Harappa,TAB:B,3,other_740,740,717,0,3,0
+strict,local,Harappa,TAB:I,3,other,400,717,0,22,3
+strict,local,Harappa,TAB:I,3,other,740,717,0,22,0
+strict,local,Harappa,TAB:I,3,other_740,400,717,0,3,1
+strict,local,Harappa,TAB:I,3,other_740,740,717,0,3,0
+strict,length,-,-,5,other,400,760 220 416,0,199,4
+strict,length,-,-,5,other,740,760 220 416,0,199,3
+strict,length,-,-,5,other_740,400,760 220 416,0,17,2
+strict,length,-,-,5,other_740,740,760 220 416,0,17,0
+strict,local,Harappa,TAB:I,5,other,400,760 220 416,0,9,0
+strict,local,Harappa,TAB:I,5,other,740,760 220 416,0,9,0
+strict,local,Harappa,TAB:I,5,other_740,400,760 220 416,0,0,0
+strict,local,Harappa,TAB:I,5,other_740,740,760 220 416,0,0,0
+strict,length,-,-,4,other,400,760 382,0,144,9
+strict,length,-,-,4,other,740,760 382,0,144,1
+strict,length,-,-,4,other_740,400,760 382,0,13,4
+strict,length,-,-,4,other_740,740,760 382,0,13,0
+strict,local,Harappa,TAB:B,4,other,400,760 382,0,30,1
+strict,local,Harappa,TAB:B,4,other,740,760 382,0,30,0
+strict,local,Harappa,TAB:B,4,other_740,400,760 382,0,1,0
+strict,local,Harappa,TAB:B,4,other_740,740,760 382,0,1,0
+strict,length,-,-,5,other,400,767 220 416,0,199,4
+strict,length,-,-,5,other,740,767 220 416,0,199,3
+strict,length,-,-,5,other_740,400,767 220 416,0,17,2
+strict,length,-,-,5,other_740,740,767 220 416,0,17,0
+strict,local,Harappa,TAB:I,5,other,400,767 220 416,0,9,0
+strict,local,Harappa,TAB:I,5,other,740,767 220 416,0,9,0
+strict,local,Harappa,TAB:I,5,other_740,400,767 220 416,0,0,0
+strict,local,Harappa,TAB:I,5,other_740,740,767 220 416,0,0,0
+strict,length,-,-,4,other,400,776 495,0,144,9
+strict,length,-,-,4,other,740,776 495,0,144,1
+strict,length,-,-,4,other_740,400,776 495,0,13,4
+strict,length,-,-,4,other_740,740,776 495,0,13,0
+strict,local,Kalibangan,SEAL:R,4,other,400,776 495,0,2,0
+strict,local,Kalibangan,SEAL:R,4,other,740,776 495,0,2,0
+strict,local,Kalibangan,SEAL:R,4,other_740,400,776 495,0,0,0
+strict,local,Kalibangan,SEAL:R,4,other_740,740,776 495,0,0,0
+strict,length,-,-,3,other,400,790,0,123,7
+strict,length,-,-,3,other,740,790,0,123,2
+strict,length,-,-,3,other_740,400,790,0,15,2
+strict,length,-,-,3,other_740,740,790,0,15,0
+strict,local,Harappa,TAB:B,3,other,400,790,0,41,3
+strict,local,Harappa,TAB:B,3,other,740,790,0,41,1
+strict,local,Harappa,TAB:B,3,other_740,400,790,0,3,0
+strict,local,Harappa,TAB:B,3,other_740,740,790,0,3,0
+strict,length,-,-,6,other,400,798 365 415 001,0,141,0
+strict,length,-,-,6,other,740,798 365 415 001,0,141,0
+strict,length,-,-,6,other_740,400,798 365 415 001,0,11,0
+strict,length,-,-,6,other_740,740,798 365 415 001,0,11,0
+strict,local,Harappa,TAB:B,6,other,400,798 365 415 001,0,11,0
+strict,local,Harappa,TAB:B,6,other,740,798 365 415 001,0,11,0
+strict,local,Harappa,TAB:B,6,other_740,400,798 365 415 001,0,0,0
+strict,local,Harappa,TAB:B,6,other_740,740,798 365 415 001,0,0,0
+strict,length,-,-,3,other,400,803,1,123,6
+strict,length,-,-,3,other,740,803,0,123,2
+strict,length,-,-,3,other_740,400,803,1,15,2
+strict,length,-,-,3,other_740,740,803,0,15,0
+strict,local,Mohenjo-daro,TAB:B,3,other,400,803,1,3,0
+strict,local,Mohenjo-daro,TAB:B,3,other,740,803,0,3,0
+strict,local,Mohenjo-daro,TAB:B,3,other_740,400,803,1,0,0
+strict,local,Mohenjo-daro,TAB:B,3,other_740,740,803,0,0,0
+strict,length,-,-,4,other,400,817 276,0,144,9
+strict,length,-,-,4,other,740,817 276,0,144,1
+strict,length,-,-,4,other_740,400,817 276,0,13,4
+strict,length,-,-,4,other_740,740,817 276,0,13,0
+strict,local,Harappa,TAB:I,4,other,400,817 276,0,17,0
+strict,local,Harappa,TAB:I,4,other,740,817 276,0,17,0
+strict,local,Harappa,TAB:I,4,other_740,400,817 276,0,5,0
+strict,local,Harappa,TAB:I,4,other_740,740,817 276,0,5,0
+strict,length,-,-,4,other,400,817 491,1,144,9
+strict,length,-,-,4,other,740,817 491,0,144,1
+strict,length,-,-,4,other_740,400,817 491,1,13,4
+strict,length,-,-,4,other_740,740,817 491,0,13,0
+strict,local,Harappa,TAB:I,4,other,400,817 491,1,17,0
+strict,local,Harappa,TAB:I,4,other,740,817 491,0,17,0
+strict,local,Harappa,TAB:I,4,other_740,400,817 491,1,5,0
+strict,local,Harappa,TAB:I,4,other_740,740,817 491,0,5,0
+strict,length,-,-,4,other,400,840 013,1,143,8
+strict,length,-,-,4,other,740,840 013,0,143,1
+strict,length,-,-,4,other_740,400,840 013,1,13,4
+strict,length,-,-,4,other_740,740,840 013,0,13,0
+strict,local,Harappa,TAB:B,4,other,400,840 013,1,30,1
+strict,local,Harappa,TAB:B,4,other,740,840 013,0,30,0
+strict,local,Harappa,TAB:B,4,other_740,400,840 013,1,1,0
+strict,local,Harappa,TAB:B,4,other_740,740,840 013,0,1,0
+strict,length,-,-,5,other,400,840 013 240,0,199,4
+strict,length,-,-,5,other,740,840 013 240,0,199,3
+strict,length,-,-,5,other_740,400,840 013 240,0,17,2
+strict,length,-,-,5,other_740,740,840 013 240,0,17,0
+strict,local,Mohenjo-daro,ROD,5,other,400,840 013 240,0,0,0
+strict,local,Mohenjo-daro,ROD,5,other,740,840 013 240,0,0,0
+strict,local,Mohenjo-daro,ROD,5,other_740,400,840 013 240,0,0,0
+strict,local,Mohenjo-daro,ROD,5,other_740,740,840 013 240,0,0,0
+strict,length,-,-,3,other,400,861,0,123,7
+strict,length,-,-,3,other,740,861,0,123,2
+strict,length,-,-,3,other_740,400,861,0,15,2
+strict,length,-,-,3,other_740,740,861,0,15,0
+strict,local,Harappa,TAB:B,3,other,400,861,0,42,3
+strict,local,Harappa,TAB:B,3,other,740,861,0,42,1
+strict,local,Harappa,TAB:B,3,other_740,400,861,0,3,0
+strict,local,Harappa,TAB:B,3,other_740,740,861,0,3,0
+strict,length,-,-,4,other,400,892 617,0,144,9
+strict,length,-,-,4,other,740,892 617,0,144,1
+strict,length,-,-,4,other_740,400,892 617,0,13,4
+strict,length,-,-,4,other_740,740,892 617,0,13,0
+strict,local,Harappa,TAB:B,4,other,400,892 617,0,30,1
+strict,local,Harappa,TAB:B,4,other,740,892 617,0,30,0
+strict,local,Harappa,TAB:B,4,other_740,400,892 617,0,1,0
+strict,local,Harappa,TAB:B,4,other_740,740,892 617,0,1,0
+strict,local,Harappa,TAB:I,4,other,400,892 617,0,17,0
+strict,local,Harappa,TAB:I,4,other,740,892 617,0,17,0
+strict,local,Harappa,TAB:I,4,other_740,400,892 617,0,5,0
+strict,local,Harappa,TAB:I,4,other_740,740,892 617,0,5,0
+strict,length,-,-,4,other,400,904 240,1,144,9
+strict,length,-,-,4,other,740,904 240,0,144,1
+strict,length,-,-,4,other_740,400,904 240,1,13,4
+strict,length,-,-,4,other_740,740,904 240,0,13,0
+strict,local,Harappa,TAB:B,4,other,400,904 240,1,30,1
+strict,local,Harappa,TAB:B,4,other,740,904 240,0,30,0
+strict,local,Harappa,TAB:B,4,other_740,400,904 240,1,1,0
+strict,local,Harappa,TAB:B,4,other_740,740,904 240,0,1,0
+strict,length,-,-,6,other,400,904 798 460 350,0,141,0
+strict,length,-,-,6,other,740,904 798 460 350,0,141,0
+strict,length,-,-,6,other_740,400,904 798 460 350,0,11,0
+strict,length,-,-,6,other_740,740,904 798 460 350,0,11,0
+strict,local,Mohenjo-daro,TAB:B,6,other,400,904 798 460 350,0,4,0
+strict,local,Mohenjo-daro,TAB:B,6,other,740,904 798 460 350,0,4,0
+strict,local,Mohenjo-daro,TAB:B,6,other_740,400,904 798 460 350,0,0,0
+strict,local,Mohenjo-daro,TAB:B,6,other_740,740,904 798 460 350,0,0,0
+strict,length,-,-,7,other,400,920 320 233 240 798,0,107,1
+strict,length,-,-,7,other,740,920 320 233 240 798,0,107,0
+strict,length,-,-,7,other_740,400,920 320 233 240 798,0,14,1
+strict,length,-,-,7,other_740,740,920 320 233 240 798,0,14,0
+strict,local,Harappa,TAB:B,7,other,400,920 320 233 240 798,0,4,0
+strict,local,Harappa,TAB:B,7,other,740,920 320 233 240 798,0,4,0
+strict,local,Harappa,TAB:B,7,other_740,400,920 320 233 240 798,0,0,0
+strict,local,Harappa,TAB:B,7,other_740,740,920 320 233 240 798,0,0,0

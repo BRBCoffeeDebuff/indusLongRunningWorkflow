@@ -1,0 +1,9 @@
+sample,match,scope,groups,designs,observed,expected
+all,length,every,6,77,24,21.82174
+all,length,variable,5,76,24,21.82174
+all,local,every,26,88,31,25.72416
+all,local,variable,12,66,29,23.72416
+strict,length,every,5,52,13,12.30278
+strict,length,variable,4,49,13,12.30278
+strict,local,every,22,61,17,13.16169
+strict,local,variable,8,39,15,11.16169

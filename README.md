@@ -55,6 +55,7 @@ The [baseline guide](docs/baseline.md) starts with one public transcription, 4,6
 | [102 · What can the overlapping loops predict?](docs/studies/102-bangles/) | Two recurring arrangements suggest how to read an unclear sign on two tablets. A separate size test links field records to 19 marked bangles. |
 | [103 · The rhinoceros and the rods](docs/studies/103-rods/) | A bracketed group accompanies a rhinoceros on five tablets. Its use in longer lines and a disputed sixth example limit the reading. |
 | [104 · The fork and the wedge](docs/studies/104-horn/) | A Dholavira photograph resolves a disputed stroke count. Three and four strokes alternate in five settings, including one shared by Harappa and Lothal. |
+| [105 · Two tablets, two mounds](docs/studies/105-provenance/) | The photographed field number and the trench description favor Mound D for H-174. Three and six strokes on proposed parallels remain uncertain. |
 
 ## Repository guide
 
@@ -63,6 +64,10 @@ The [baseline guide](docs/baseline.md) starts with one public transcription, 4,6
 - [docs/figures/](docs/figures/) contains schematic drawings. [docs/](docs/) also holds illustrated PDFs and two interactive viewers. The large source archives, historical working files and private copies of scans stay outside the repository.
 
 ## Current work on tablets and seals
+
+[Study 105](docs/studies/105-provenance/) corrects an earlier identification. The number 4309 is visible on H-173, the blurred cylinder beside the seven-stroke tablet H-174 in the catalogue. The excavation account puts H-174 on a different mound. A [source table](docs/studies/105-provenance/corrections.csv) keeps the conflicting records visible.
+
+![Preferred links between H-173, H-174, their field numbers and Mounds F and D.](docs/figures/harappa-numbers.svg)
 
 [Study 104](docs/studies/104-horn/) compares three strokes on a Harappa seal with four on a Lothal seal. The two openings occur with the same four endings and can also stand alone. A [photograph of Dholavira 9697](https://archive.org/details/dholavirareportpreliminaryjan2015_860_K/page/n283/mode/1up) supports four where one catalogue gives three. The pattern tells us where a contrast occurs. To tell a quantity from a category, we still need evidence of what was marked.
 
@@ -86,6 +91,7 @@ Can the signs labelled 176 and 178 be distinguished on the original surfaces? [T
 
 ## Downloads
 
+- [Two tablets, two mounds · Three-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/provenance.pdf) · [Object corrections · CSV](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/studies/105-provenance/corrections.csv)
 - [The fork and the wedge · Three-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/horn.pdf) · [Seal comparisons · CSV](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/studies/104-horn/endings.csv)
 - [The rhinoceros and the rods · Three-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/rods.pdf) · [Compare seven records · CSV](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/studies/103-rods/crosswalk.csv)
 - [Overlapping loops on tablets, seals and bangles · Illustrated PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/bangles.pdf)

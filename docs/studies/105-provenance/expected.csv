@@ -1,0 +1,17 @@
+sample,match,pool,omit,positions,matched,observed,expected
+all,length,other,400,77,77,24,4.87029
+all,length,other,740,77,77,0,0.87456
+all,length,other_740,400,77,77,24,17.14375
+all,length,other_740,740,77,77,0,0.0
+all,local,other,400,88,82,30,7.44304
+all,local,other,740,88,82,0,0.513
+all,local,other_740,400,88,70,29,7.28333
+all,local,other_740,740,88,70,0,0.0
+strict,length,other,400,52,52,13,2.44408
+strict,length,other,740,52,52,0,0.48216
+strict,length,other_740,400,52,52,13,11.18947
+strict,length,other_740,740,52,52,0,0.0
+strict,local,other,400,61,58,17,1.35289
+strict,local,other,740,61,58,0,0.43129
+strict,local,other_740,400,61,45,15,1.73333
+strict,local,other_740,740,61,45,0,0.0
