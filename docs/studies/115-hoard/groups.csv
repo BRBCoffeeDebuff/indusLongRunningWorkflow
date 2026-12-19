@@ -1,0 +1,73 @@
+area,grid,phase,filter,count,readable,equal_pairs,endings,objects
+AB-,-P24/8,Stratum IV,all,2,2,0,,H-62 H-144
+AB-,-P24/8,Stratum IV,fair_plus,2,2,0,,H-62 H-144
+AB-,-P24/8,Stratum IV,distinct,2,2,0,,H-62 H-144
+AB-,-Q24/3,Stratum III,all,2,2,0,,H-369 H-658
+AB-,-Q24/3,Stratum III,fair_plus,0,0,0,,
+AB-,-Q24/3,Stratum III,distinct,2,2,0,,H-369 H-658
+AB-,-Q24/5,Stratum III,all,3,3,0,,H-1043 H-596 H-602
+AB-,-Q24/5,Stratum III,fair_plus,0,0,0,,
+AB-,-Q24/5,Stratum III,distinct,3,3,0,,H-1043 H-596 H-602
+AB-,-Q28/16,Stratum IV,all,2,2,0,,H-73 H-610
+AB-,-Q28/16,Stratum IV,fair_plus,0,0,0,,
+AB-,-Q28/16,Stratum IV,distinct,2,2,0,,H-73 H-610
+AB-,-R24/2,Stratum I,all,2,2,0,,H-1050 H-385
+AB-,-R24/2,Stratum I,fair_plus,0,0,0,,
+AB-,-R24/2,Stratum I,distinct,2,2,0,,H-1050 H-385
+D-,-Q30/20,Stratum II,all,2,2,0,,H-50 H-80
+D-,-Q30/20,Stratum II,fair_plus,1,1,0,,H-80
+D-,-Q30/20,Stratum II,distinct,2,2,0,,H-50 H-80
+FGranery,-I7/24,Stratum III,all,2,1,0,,H-27 H-406
+FGranery,-I7/24,Stratum III,fair_plus,1,1,0,,H-27
+FGranery,-I7/24,Stratum III,distinct,2,1,0,,H-27 H-406
+FGranery,-I9/19,Stratum V,all,2,1,0,,H-75 H-544
+FGranery,-I9/19,Stratum V,fair_plus,1,1,0,,H-75
+FGranery,-I9/19,Stratum V,distinct,2,1,0,,H-75 H-544
+FGranery,-J9/14,Stratum IV,all,2,1,0,,H-489 H-519
+FGranery,-J9/14,Stratum IV,fair_plus,0,0,0,,
+FGranery,-J9/14,Stratum IV,distinct,2,1,0,,H-489 H-519
+FGranery,-J9/23,Stratum IV,all,2,2,0,,H-96 H-597
+FGranery,-J9/23,Stratum IV,fair_plus,2,2,0,,H-96 H-597
+FGranery,-J9/23,Stratum IV,distinct,2,2,0,,H-96 H-597
+FGranery,-K9/1,Stratum IV,all,2,0,0,,H-461 H-569
+FGranery,-K9/1,Stratum IV,fair_plus,1,0,0,,H-461
+FGranery,-K9/1,Stratum IV,distinct,2,0,0,,H-461 H-569
+FGranery,-K9/2,Stratum IV,all,2,2,0,,H-88 H-653
+FGranery,-K9/2,Stratum IV,fair_plus,1,1,0,,H-88
+FGranery,-K9/2,Stratum IV,distinct,2,2,0,,H-88 H-653
+FTrench I,-M/11/18,Stratum V,all,2,2,1,740-176,H-352 H-354
+FTrench I,-M/11/18,Stratum V,fair_plus,2,2,1,740-176,H-352 H-354
+FTrench I,-M/11/18,Stratum V,distinct,1,1,0,,H-354
+FTrench I,-M11/15,Stratum III,all,6,6,1,001-820,H-9 H-12 H-26 H-97 H-135 H-411
+FTrench I,-M11/15,Stratum III,fair_plus,5,5,1,001-820,H-9 H-12 H-26 H-135 H-411
+FTrench I,-M11/15,Stratum III,distinct,6,6,1,001-820,H-9 H-12 H-26 H-97 H-135 H-411
+FTrench I,-M11/19,Stratum II,all,2,2,0,,H-1033 H-47
+FTrench I,-M11/19,Stratum II,fair_plus,1,1,0,,H-47
+FTrench I,-M11/19,Stratum II,distinct,2,2,0,,H-1033 H-47
+FTrench I,-M11/7,Stratum V,all,2,2,0,,H-82 H-574
+FTrench I,-M11/7,Stratum V,fair_plus,0,0,0,,
+FTrench I,-M11/7,Stratum V,distinct,2,2,0,,H-82 H-574
+FTrench I,-M12/7,Stratum VI,all,2,2,0,,H-51 H-92
+FTrench I,-M12/7,Stratum VI,fair_plus,2,2,0,,H-51 H-92
+FTrench I,-M12/7,Stratum VI,distinct,2,2,0,,H-51 H-92
+FTrench III,-N9/13,Stratum V,all,2,2,0,,H-452 H-612
+FTrench III,-N9/13,Stratum V,fair_plus,0,0,0,,
+FTrench III,-N9/13,Stratum V,distinct,2,2,0,,H-452 H-612
+FTrench III,-N9/9,Stratum VI,all,6,2,0,,H-1038 H-69 H-413 H-482 H-507 H-551
+FTrench III,-N9/9,Stratum VI,fair_plus,0,0,0,,
+FTrench III,-N9/9,Stratum VI,distinct,6,2,0,,H-1038 H-69 H-413 H-482 H-507 H-551
+FTrench IV+V,-I12/1,Stratum IV,all,2,2,0,,H-65 H-295
+FTrench IV+V,-I12/1,Stratum IV,fair_plus,1,1,0,,H-65
+FTrench IV+V,-I12/1,Stratum IV,distinct,2,2,0,,H-65 H-295
+FTrench IV+V,-K12/18,Stratum II,all,2,2,0,,H-410 H-649
+FTrench IV+V,-K12/18,Stratum II,fair_plus,1,1,0,,H-410
+FTrench IV+V,-K12/18,Stratum II,distinct,2,2,0,,H-410 H-649
+FTrench VI,-O10/19,Stratum III,all,2,1,0,,H-1042 H-466
+FTrench VI,-O10/19,Stratum III,fair_plus,0,0,0,,
+FTrench VI,-O10/19,Stratum III,distinct,2,1,0,,H-1042 H-466
+FTrench VI,-O9/18,Stratum V,all,2,0,0,,H-1053 H-485
+FTrench VI,-O9/18,Stratum V,fair_plus,0,0,0,,
+FTrench VI,-O9/18,Stratum V,distinct,2,0,0,,H-1053 H-485
+FTrench VI,-O9/23,Stratum IV,all,2,2,0,,H-455 H-572
+FTrench VI,-O9/23,Stratum IV,fair_plus,0,0,0,,
+FTrench VI,-O9/23,Stratum IV,distinct,2,2,0,,H-455 H-572

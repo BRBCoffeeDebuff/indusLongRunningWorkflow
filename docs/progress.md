@@ -18,6 +18,8 @@ The diagrams simplify the shapes. Numbers identify catalogue signs. Brown marks 
 
 ## Where the evidence got stronger
 
+**Can we recover text on both sides of a break?** [Study 115](studies/115-hoard/) predicts an arrow and an X on opposite sides of H-2150. The complete pair on H-941 and H-2149 fits two fragments. For breaks like H-2150 the method returned a unique design in 75 of 156 trials, correct in 69. Without any surviving copy, it predicted both signs next to the break correctly in only eight of 19 unanimous attempts. The match to an axe covers only two signs. None of seven assays can be tied securely to a marked tool from the jar at Harappa.
+
 **Do the wheels mean “king of kings”?** [Study 114](studies/114-metal/) finds no consistent association with large seals at Mohenjo-daro. The short inscription on H-176 also occurs on a 21.1 mm seal. The closest three tin percentages in a doorway deposit belong to implements with the same catalogue inscription, but two readings are in doubt. Using six strokes alone to predict the mass of a smaller axe underestimates its measured mass by 111 grams.
 
 **What can the strokes count?** [Study 113](studies/113-pieces/) finds the same three signs on Harappa tablets, a seal with an elephant and another with a one-horned animal. A possible fourth site depends on a worn Kalibangan piece. Three strokes on it disagree with the four original projections. Its two published find descriptions disagree on the deposit. A second test of the single stroke beside a chevron succeeded on 11 of 16 complete designs and only 4 of 12 additional ones.

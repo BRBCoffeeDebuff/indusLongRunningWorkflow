@@ -65,6 +65,7 @@ The [baseline guide](docs/baseline.md) starts with one public transcription, 4,6
 | [112 · Where does the inscription end?](docs/studies/112-stand/) | Two Bhirrana seals share a fork and six strokes in different layouts. Adding a separate mark to nine seal texts gives one whole match on another seal and none on tablets. |
 | [113 · What could the three strokes count?](docs/studies/113-pieces/) | A three-sign group links tablets to seals with different animals. A possible gaming piece has the same three strokes and four original projections. |
 | [114 · Three tools and two wheels](docs/studies/114-metal/) | A short group connects two tablets and a seal. Measured tools and seals test proposals about bronze, weight and royal titles. |
+| [115 · Two broken tablets and the Harappa hoard](docs/studies/115-hoard/) | Two parallel inscriptions predict missing signs on H-2150 and H-2151. Excavation records separate a jar of tools from a group of six seals. |
 
 ## Repository guide
 
@@ -73,6 +74,10 @@ The [baseline guide](docs/baseline.md) starts with one public transcription, 4,6
 - [docs/figures/](docs/figures/) contains schematic drawings. [docs/](docs/) also holds illustrated PDFs and two interactive viewers. The large source archives, historical working files and private copies of scans stay outside the repository.
 
 ## Current work on tablets, seals and pottery
+
+[Study 115](docs/studies/115-hoard/) predicts an arrow before a fish and comb on the broken tablet H-2150. On the opposite face, two similar tablets suggest an X where others would allow a fish. The proposed restoration of H-2151 is less certain. Hiding signs on intact tablets shows how much the method relies on a surviving copy.
+
+![Complete readings on two Harappa tablets and proposed missing signs in dashed frames on H-2150 and H-2151.](docs/figures/hoard-fragments.svg)
 
 [Study 114](docs/studies/114-metal/) connects a Harappa tablet to a small seal at Mohenjo-daro and a longer text at Lothal. The paired wheels also appear in a different inscription on tools. The other Mohenjo-daro seals with paired wheels are ordinary in size. The three proposed tool copies are on tin-rich implements, but only one gives a strong visual match.
 
@@ -132,6 +137,7 @@ Can the signs labelled 176 and 178 be distinguished on the original surfaces? [T
 
 ## Downloads
 
+- [Two broken tablets and the Harappa hoard · Four-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/hoard.pdf) · [Tablet register · CSV](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/studies/115-hoard/register.csv)
 - [Three tools and two wheels · Four-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/metal.pdf) · [Objects and inscriptions · CSV](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/studies/114-metal/witnesses.csv)
 - [What could the three strokes count? · Four-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/pieces.pdf) · [Kalibangan finds · CSV](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/studies/113-pieces/ledger.csv)
 - [Where does the inscription end? · Four-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/stand.pdf) · [Tablet comparisons · CSV](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/studies/112-stand/neighbours.csv)

@@ -1,0 +1,13 @@
+group,key,object,number,area,grid,phase,depth,type,quality,first_field,ending,tool_codes
+prediction,256,H-1038,2118,FTrench III,-N9/9,Stratum VI,-15. ft,SEAL:S,Poor,+740-519-002-297-000[,,
+east,1070,H-9,115,FTrench I,-M11/15,Stratum III,-5.75 ft,SEAL:S,Good,+220-017+,220 017,
+east,1073,H-12,116,FTrench I,-M11/15,Stratum III,-5.66 ft,SEAL:S,Good,+740-690-435-255-803-220-240-235-002-817+,002 817,
+east,1086,H-26,145,FTrench I,-M11/15,Stratum III,-5.8 ft,SEAL:S,Good,+740-388-231-240-798-001-820+,001 820,
+prediction,1128,H-69,2532,FTrench III,-N9/9,Stratum VI,-17.5 ft,SEAL:S,Poor,+740-061+,740 061,
+east,1152,H-97,113,FTrench I,-M11/15,Stratum III,-5.67 ft,SEAL,Poor,+065-599/798-706-928+,706 928,
+east,1176,H-135,114,FTrench I,-M11/15,Stratum III,-5.67 ft,SEAL:R,Fine,+740-773-231-806-002-861+,002 861,
+east,1415,H-411,117,FTrench I,-M11/15,Stratum III,-5.67 ft,SEAL:S,Good,+740-440-240-001-820+,001 820,
+prediction,1417,H-413,2392,FTrench III,-N9/9,Stratum VI,-15..42 ft,SEAL:S,Poor,]000-931+,,
+prediction,1470,H-482,2694,FTrench III,-N9/9,Stratum VI,-15.67 ft,SEAL:S,Poor,]921+,,
+prediction,1485,H-507,2121,FTrench III,-N9/9,Stratum VI,-15.0 ft,SEAL:S,Poor,]000-032-002-820+,002 820,
+prediction,1511,H-551,2530,FTrench III,-N9/9,Stratum VI,-10.33 ft,SEAL:S,Poor,]156[,,
