@@ -285,6 +285,22 @@ python3 tools/plate_match.py vats2.pdf cisi1.pdf cisi2.pdf
 
 Use `--write` to regenerate [photographs.csv](studies/111-layers/photographs.csv). The [manual windows](studies/111-layers/windows.csv) use PDF page numbers starting at one. Render each page at a scale of 2400 divided by its original width in points, with x rightward and y downward from the top left. The boxes enclose the photographed object on A and B, excluding the right and bottom pixel limits. Use the principal uppercase views. Include the ovals on CISI I pp. 225–226 with the repeated three signs, H-960 from CISI II and H-319 as a control for Vats 544. Convert to greyscale and resample to 80 by 50 pixels. For each face compare the central 64 by 40 pixels by Pearson correlation. Repeat allowing integer translations up to four pixels along each axis, maximizing correlation separately per face. Rank by the mean of the two correlations. No rotation or reflection is fitted. The absolute scores depend on the crops and the scans. The photographs are small and the selection was exploratory.
 
+## Reproduce Study 112
+
+From the repository root, use the [same two pinned source files](#reproduce-the-eleven-tables-for-studies-95-and-96) as Study 95.
+
+```sh
+python3 tools/stand.py data
+python3 -m unittest discover -s tools
+```
+
+The script checks ten tables in [Study 112](studies/112-stand/). Add `--write` to regenerate them. The [page references](studies/112-stand/sources.csv) and diagram interpretations are manual. The [plan](studies/112-stand/plan.md) records the initial comparisons. The open search over all signs, tablet neighbour audit and stroke layout checks are follow-ups.
+
+* **Sample.** Use the complete simple fields from `boundaries.read`. Exclude the union of keys with S and three digits in either catalogue column `cult` or `cult_object` or in the exported `cult` column. See `marks.csv`. The queries are the nine seal keys with S390 or S520 in the catalogue's primary column. Use export site names literally and remove the query site. An unknown site can remain in the pool. Grades are not a filter unless indicated.
+* **Insertion.** The ones and zeros in `tests.csv` indicate presence and absence. Insert the candidate at every boundary including both ends. Check equality, contiguous inclusion, and contact with any row sign in either order. Reverse only the original row in a separate pass. A palindrome gives the same flags twice. In `links.csv` each witness occupies one row per query and candidate, including reversed hits. `options.csv` independently deletes each possible sign from windows one sign longer than the row and counts distinct fields supporting each repair. `neighbours.csv` links each supported ordered tablet pair to designs and catalogue keys.
+* **Comparisons.** In `allocation.csv` enumerate choices of four arrow positions. Retain all choices or preserve the counts by row length or site. Whole, block and neighbour scores count supported queries. The distinct sum adds supporting design counts per query so a shared design can contribute more than once. In `motifs.csv` take the animal category before the first colon in the export. Count a seal once if any eligible field has the sign. Sum the product of sign and category counts divided by stratum size over site and sorted field-length strata. Designs are sets of distinct eligible sequences per object. A design may occur with more than one animal.
+* **Strokes.** In `layouts.csv` require a nonempty preceding group and one final code 002–009 or 012–019. Keep the two layouts separate. A final 003 after another 003 counts as a final three in this table. In `strokes.csv` keep complete groups starting with 390, 520 or 520 220 followed only by short ticks. Include single strokes, and treat 003 003 as six for the sensitivity check. The reconstructed rows put the separate mark first. `rivals.csv` tests every possible single initial sign before the stroke-only queries in the unmodified comparison pool. Compare strict codes and equal totals. Fair or better means Fair, Good or Fine.
+
 ## Adding a study
 
 Give each study its own numbered directory. Record what was already known at the time of the prediction. Include the objects and source pages, the count of independent designs, alternative readings, the control, failed predictions and what would change the conclusion. Link corrections to the earlier study so readers can follow the change.

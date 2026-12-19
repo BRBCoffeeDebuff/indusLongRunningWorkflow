@@ -18,6 +18,8 @@ The diagrams simplify the shapes. Numbers identify catalogue signs. Brown marks 
 
 ## Where the evidence got stronger
 
+**Which marks belong in a transcription?** [Study 112](studies/112-stand/) tests the fork and arrow that sometimes stand by an animal’s muzzle. A pair of Bhirrana seals preserves the fork and a total of six strokes as the animal and layout change. Of nine attempts to include such marks in a line, one gives a whole match on another seal. None gives a full match on a tablet. The [paired layouts](figures/stand-count.svg) show how a claim about a numerical value can be tested separately from the name of what was counted.
+
 The original research already recognized recurring openings, endings and sign families. Subsequent work asked what we could predict with information hidden and whether a physical object supported the proposed division.
 
 **1　A distinction inside a sign family**

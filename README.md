@@ -62,6 +62,7 @@ The [baseline guide](docs/baseline.md) starts with one public transcription, 4,6
 | [109 · Six cells or eight?](docs/studies/109-grids/) | H-1951 differs from seal H-49 in the number of grid cells as well as the oval. The oval failed to predict the reverse scene on two other designs. |
 | [110 · The two grids and the room at Harappa](docs/studies/110-panels/) | Paired grids agree on 14 of 15 seals. A copper tablet breaks the pattern. Two fish prisms and a disc from one room share a two-stroke field. |
 | [111 · One inscription, three counts](docs/studies/111-layers/) | Repeated signs accompany two, three and four strokes in two local pairs. A comparison of both faces links an excavation illustration to a different candidate tablet. |
+| [112 · Where does the inscription end?](docs/studies/112-stand/) | Two Bhirrana seals share a fork and six strokes in different layouts. Adding a separate mark to nine seal texts gives one whole match on another seal and none on tablets. |
 
 ## Repository guide
 
@@ -70,6 +71,8 @@ The [baseline guide](docs/baseline.md) starts with one public transcription, 4,6
 - [docs/figures/](docs/figures/) contains schematic drawings. [docs/](docs/) also holds illustrated PDFs and two interactive viewers. The large source archives, historical working files and private copies of scans stay outside the repository.
 
 ## Current work on tablets, seals and pottery
+
+[Study 112](docs/studies/112-stand/) asks whether a mark in front of an animal belongs with the signs above it. [Two seals from Bhirrana](docs/figures/stand-pair.svg) show a fork with six strokes together or in two groups of three. On a Kalibangan seal and a Harappa tablet, an arrow and fish accompany six strokes in different layouts. This supports comparing counts across layouts while leaving the subject of the count open.
 
 [Study 111](docs/studies/111-layers/) follows the same three signs across four small steatite tablets at Harappa. Two ovals from the same square at the same depth differ between two and four strokes. A second pair differs between three and four. A house and a workshop dump each have more than one count. The evidence favors a field that can vary alongside a repeated designation. Its economic or social meaning remains unknown.
 
@@ -119,6 +122,7 @@ Can the signs labelled 176 and 178 be distinguished on the original surfaces? [T
 
 ## Downloads
 
+- [Where does the inscription end? · Four-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/stand.pdf) · [Tablet comparisons · CSV](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/studies/112-stand/neighbours.csv)
 - [One inscription, three counts · Four-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/layers.pdf) · [Finds and excavation evidence · CSV](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/studies/111-layers/ledger.csv)
 - [The two grids and the room at Harappa · Three-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/panels.pdf) · [Excavation register · CSV](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/studies/110-panels/rooms.csv)
 - [Six cells or eight? · Three-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/grids.pdf) · [Objects and findspots · CSV](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/studies/109-grids/objects.csv)

@@ -1,0 +1,25 @@
+key,mark,ticks,mode,medium,quality,candidates,mark_hits,alternatives
+34,390,7,codes,SEAL,all,0,0,
+34,390,7,codes,SEAL,fair_plus,0,0,
+34,390,7,codes,TAB,all,0,0,
+34,390,7,codes,TAB,fair_plus,0,0,
+34,390,7,same_total,SEAL,all,4,1,090 = 1201 | 220 = 1070 | 390 = 3551 | 405 = 3112
+34,390,7,same_total,SEAL,fair_plus,3,0,090 = 1201 | 220 = 1070 | 405 = 3112
+34,390,7,same_total,TAB,all,0,0,
+34,390,7,same_total,TAB,fair_plus,0,0,
+51,390,6,codes,SEAL,all,0,0,
+51,390,6,codes,SEAL,fair_plus,0,0,
+51,390,6,codes,TAB,all,0,0,
+51,390,6,codes,TAB,fair_plus,0,0,
+51,390,6,same_total,SEAL,all,3,6,220 = 318 | 390 = 1130 2353 2704 3235 3380 3664 | 617 = 3291
+51,390,6,same_total,SEAL,fair_plus,2,2,390 = 2353 3664 | 617 = 3291
+51,390,6,same_total,TAB,all,0,0,
+51,390,6,same_total,TAB,fair_plus,0,0,
+2387,390,6,codes,SEAL,all,1,1,390 = 50
+2387,390,6,codes,SEAL,fair_plus,1,1,390 = 50
+2387,390,6,codes,TAB,all,0,0,
+2387,390,6,codes,TAB,fair_plus,0,0,
+2387,390,6,same_total,SEAL,all,2,2,220 = 318 | 390 = 50 1130
+2387,390,6,same_total,SEAL,fair_plus,1,1,390 = 50
+2387,390,6,same_total,TAB,all,0,0,
+2387,390,6,same_total,TAB,fair_plus,0,0,

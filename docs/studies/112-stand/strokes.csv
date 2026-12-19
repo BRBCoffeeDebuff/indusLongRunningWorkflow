@@ -1,0 +1,30 @@
+key,object,site,medium,animal,grade,field,prefix,ticks,reconstructed
+26,-,Banawali,SEAL,Goat:3,Fair,520 001,520,1,0
+33,B-9,Banawali,SEAL,Goat:3,Fair,390 004,390,4,0
+50,-,Bhirrana,SEAL,Buff,Fine,390 003 003,390,6,0
+464,H-585,Harappa,SEAL,Zebu,Good,390 003,390,3,0
+489,H-2210,Harappa,TAB,Bult,Fair,390 003,390,3,0
+1130,H-71,Harappa,SEAL,Bull1:I,Poor,390 016,390,6,0
+1539,H-596,Harappa,SEAL,None,Poor,390 003,390,3,0
+1822,H-942,Harappa,TAB,None,Fair,520 220 016,520 220,6,0
+1913,K-50,Kalibangan,SEAL,Comp,Fine,390 004,390,4,0
+1924,K-65,Kalibangan,SEAL,Scene,Fine,390 003,390,3,0
+2177,M-1742,Mohenjo-daro,SEAL,Bull1:W,Fair,390 004,390,4,0
+2191,M-1857,Mohenjo-daro,SEAL,Bull1,Poor,390 003,390,3,0
+2353,M-1799,Mohenjo-daro,SEAL,Bull1:S,Good,390 016,390,6,0
+2441,M-1912,Mohenjo-daro,SEAL,Elep,Fair,520 220 003,520 220,3,0
+2472,M-1983,Mohenjo-daro,SEAL,None,Good,390 005,390,5,0
+2704,M-178,Mohenjo-daro,SEAL,Bull1:L,Poor,390 016,390,6,0
+2705,M-179,Mohenjo-daro,SEAL,Bull1:S,Fair,390 003,390,3,0
+2804,M-283,Mohenjo-daro,SEAL,Elep,Good,390 018,390,8,0
+3235,M-822,Mohenjo-daro,SEAL,Bull1:S,Poor,390 016,390,6,0
+3380,M-987,Mohenjo-daro,SEAL,Bull1,Poor,390 016,390,6,0
+3551,M-1200,Mohenjo-daro,SEAL,Bull1,Poor,390 017,390,7,0
+3664,M-1365,Mohenjo-daro,SEAL,Othr,Fair,390 016,390,6,0
+5277,K-150,Kalibangan,SEAL,Gaur,Fine,520 220 006,520 220,6,0
+5441,-,Banawali,SEAL,Scene,Fair,520 001,520,1,0
+5444,MQ-12,Miri Qalat,SEAL,Bull3,Poor,520 013,520,3,0
+28,B-3,Banawali,SEAL,Bull1,Poor,520 220 014,520 220,4,1
+34,B-10,Banawali,SEAL,Goat:3,Fair,390 007,390,7,1
+51,-,Bhirrana,SEAL,Goat:3,Good,390 006,390,6,1
+2387,M-1904,Mohenjo-daro,SEAL,Goat,Good,390 003 003,390,6,1
