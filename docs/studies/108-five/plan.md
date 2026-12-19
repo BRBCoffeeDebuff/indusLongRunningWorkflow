@@ -1,0 +1,16 @@
+# Can we distinguish five tall strokes from two arms and three?
+
+Study 69 had counted the neighbors of 171. Study 107 published the H-1881 puzzle and compared H-219 and H-801. This follow-up has already checked the rival catalogue forms and seen the drawing of H-219 in Mahadevan. The complete and partial transcription lists have been inspected. This is an exploratory study.
+
+1. Look for an independent image of H-1881. If none is available, test whether the *other* contexts predict 035 immediately before 171 or favor the unusual reading 700 033. Leave out the fork group and its variants. Compare against a third option, 031 032, and check how often a contextual choice fails on other works. Distinguish a likely transcription from a normalization of an ancient variant.
+2. The incomplete Lothal field L-12 ends in 002 130 035 in the digital record. The specific candidate immediately beyond it is 171. Check whether the object is broken at that end, whether there is space for another sign and what the early editions show. An intact end would count against automatically restoring 171.
+3. Check the damaged Harappa tablet H-971 separately. If it shares the fork design, predict 415 before 035 and the angular sign on the damaged reverse. Look for limits from object shape, broken edges, surviving strokes and older readings. Check the source of the apparent Dholavira example and how much weight it deserves.
+4. Test whether 035 171 travels together as a group on distinct objects. Examine alternate layouts, including the two fields of M-1202 and the two lines of M-1112. A successful restoration cannot on its own establish a word, number or commodity.
+
+## Follow-up after examining the records
+
+The room search was prompted by the two seals sharing 130. Inspecting the qualifying pairs also revealed the pair sharing 745. Both contain a member with 171. The 0.1 ft cutoff is the observed difference for 130. The frequency cutoff of two includes both signs in the southern square-seal pool. These choices followed inspection. We will count *any* qualifying rare match, repeat with broader cuts, and compare with reassignment of entire inscriptions within blocks and within phase groups. The search cannot make the discovery sample independent.
+
+## Independent search area
+
+Two pairs in DK-G South passed the closest comparison with a frequency limit of two. Before inspecting any such pairs in the remaining locations, fix the same test in the rest of Mohenjo-daro. Pool distinct square seal records that pass the same numeric room, block, house, negative level and readable-sign filters and have a known area. Match rooms inside identical area, section, block and house. Keep records from DK-G South out. Use the first transcription in the second export. The primary rule is a separation of 0.1 ft or less and a shared sign occurring on just two eligible seals in this new pool. Count pairs and compare to 20,000 block shuffles preserving area and section. Report the 0.5 and 2 ft versions separately. Few available pairs could make this inconclusive. Prior studies have already explored individual objects elsewhere in the city. This is a new comparison on a separate pool, with no claim the city was previously unseen.

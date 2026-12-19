@@ -58,6 +58,7 @@ The [baseline guide](docs/baseline.md) starts with one public transcription, 4,6
 | [105 · Two tablets, two mounds](docs/studies/105-provenance/) | The photographed field number and the trench description favor Mound D for H-174. Three and six strokes on proposed parallels remain uncertain. |
 | [106 · What do the tall strokes measure?](docs/studies/106-impressions/) | One tall stroke changes to two on seals from two cities. Three weighed discs share a stamp and fit one of four regional weight ranges. |
 | [107 · What fits in a Harappan jar?](docs/studies/107-vessels/) | Three large vessels suggest a local scale. A small pot rules out using either proposed large measure for all such marks. |
+| [108 · Two pairs of seals](docs/studies/108-five/) | Two pairs share locally rare signs at closely matched findspots in Mohenjo-daro. The same test found no matches in 11 pairs elsewhere in the city. |
 
 ## Repository guide
 
@@ -66,6 +67,10 @@ The [baseline guide](docs/baseline.md) starts with one public transcription, 4,6
 - [docs/figures/](docs/figures/) contains schematic drawings. [docs/](docs/) also holds illustrated PDFs and two interactive viewers. The large source archives, historical working files and private copies of scans stay outside the repository.
 
 ## Current work on tablets, seals and pottery
+
+[Study 108](docs/studies/108-five/) follows a group of five strokes and paired loops from Harappa tablets to Mohenjo-daro seals. The most common sign before the loops gives the wrong prediction on both comparison tablets. Two pairs of seals share unusual signs at nearly identical recorded levels. The excavation plans limit what we can infer about the people who used those buildings.
+
+![The two seals from location 70 share a human figure. The two from location 74 share a marked vessel shape.](docs/figures/five-seals.svg)
 
 [Study 107](docs/studies/107-vessels/) tests whether strokes on jars can tell us how to read similar groups on tablets. Three large Harappa vessels fit about 40 litres per stroke under one disputed reading. On H-373, even a cylinder twice the apparent height and diameter falls short of the smallest prediction. On tablets, two strokes inside a longer inscription can stay fixed while the count in another field changes from three to four.
 
@@ -101,6 +106,7 @@ Can the signs labelled 176 and 178 be distinguished on the original surfaces? [T
 
 ## Downloads
 
+- [Two pairs of seals · Three-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/five.pdf) · [Seal pairs by findspot · CSV](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/studies/108-five/pairs.csv)
 - [What fits in a Harappan jar? · Three-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/vessels.pdf) · [Paired tablet counts · CSV](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/studies/107-vessels/paired.csv)
 - [What do the tall strokes measure? · Three-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/impressions.pdf) · [Dholavira sealing register · CSV](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/studies/106-impressions/register.csv)
 - [Two tablets, two mounds · Three-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/provenance.pdf) · [Object corrections · CSV](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/studies/105-provenance/corrections.csv)

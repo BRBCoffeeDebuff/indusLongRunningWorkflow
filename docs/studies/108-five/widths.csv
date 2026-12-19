@@ -1,0 +1,6 @@
+object,CISI,page,pdf_page,last_bar,bar_height,loop_end,limit,estimate
+M-16,I,12,48,600,84,666,,impression
+M-699,II,41,76,640,50,683,,impression
+M-1112,II,119,154,540,48,594,,impression
+L-12,I,241,277,690,46,,738,full_width
+L-12,I,241,277,690,46,,726,worn_corner
