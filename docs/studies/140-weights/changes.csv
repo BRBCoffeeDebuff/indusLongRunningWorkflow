@@ -1,0 +1,8 @@
+run,site,type,templates,first,second,first_labels,second_labels,change
+tall,Harappa,TAB:B,415 T 171 / 700 T,035 033,035 036,H-219,H-801,one
+tall,Harappa,TAB:I,400 740 T 027 / 700 T,032 033,032 034,H-303,H-2204,one
+tall,Harappa,TAB:I,400 740 T 028 / 700 T,032 032,032 033,H-322,H-2115,one
+expanded,Harappa,TAB:B,171 T 415 / 700 T,035 033,035 036,H-219,H-801,one
+expanded,Harappa,TAB:I,027 T 740 400 / 700 T,032 033,032 034,H-303,H-2208 H-2204,one
+expanded,Harappa,TAB:I,028 T 740 400 / 700 T,032 032,032 033,H-322,H-2115,one
+expanded,Harappa,TAB:I,415 578 T 824 / 700 T / 740 760 840 799,032 033,032 034,H-2213,H-2246,one

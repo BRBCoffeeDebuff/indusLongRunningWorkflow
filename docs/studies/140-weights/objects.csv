@@ -1,0 +1,290 @@
+key,cisi,type,grade,status,shape,area,family,count,short,other,canonical
+198,H-1138,TAB:B,Fair,complete,rectangular,--,other,4,700 034,740 603 240 060 692,692 060 240 603 740
+225,-,TAB:B,Poor,complete,circular,F-,other,3,700 033,804 740 219,219 740 804
+229,H-1312,TAB:I,Fair,fragment,oval,FTrench I,other,2,700 032,740 031 904 001 032,032 001 904 031 740
+249,H-1133,TAB:B,Fair,complete,conical,FTrench I,other,2,700 032,400 892 831,400 892 831
+255,H-1319,TAB:I,Fair,complete,notched oval,AB-,other,2,700 032,400 678,400 678
+257,H-1309,TAB:I,Fair,complete,rectangular-round,FTrench III,other,2,700 032,156 176 741 060 920,156 176 741 060 920
+260,-,TAB:I,Good,complete,oval,F-,other,3,700 033,400 740 176,176 740 400
+264,H-1287,TAB:I,Poor,complete,rectangular,F-,other,3,700 033,400 156 140 032,032 140 156 400
+265,H-1273,TAB:I,Good,complete,rectangular,FTrench III,other,4,700 034,400 740 176,176 740 400
+270,H-1156,TAB:B,Poor,complete,rectangular,FTrench I,other,2,700 032,200 705 380,200 705 380
+273,H-1102,TAB:B,Poor,complete,rectangular,FGranery,other,2,700 032,400 740 382,382 740 400
+274,-,TAB:I,Poor,complete,prism,FTrench I,other,4,700 034,154 435 255,154 435 255
+280,-,TAB:B,Fair,complete,rectangular,F-,other,2,700 032,740 904 240 002 817,740 904 240 002 817
+282,H-1330,TAB:I,Fair,complete,circular,FTrench I,other,2,700 032,520 220,220 520
+313,H-1123,TAB:B,Good,complete,rectangular,FGranery,other,2,700 032,525 550 220,220 550 525
+316,-,TAB:B,Good,complete,rectangular,F-,other,3,033 700,740 904 240,240 904 740
+317,H-1321,TAB:B,Poor,complete,notched oval,F-,other,2,700 032,400 226 032,032 226 400
+371,H-1771,TAB:B,Fair,complete,rectangular,--,other,2,700 032,740 031 001 140,140 001 031 740
+373,H-1924,TAB:B,Fair,complete,circular,--,other,3,033 700,550 003 435,435 003 550
+375,H-1881,TAB:B,Fair,complete,rectangular,ETrench 54,other,6,700 036,415 700 033 171,171 033 700 415
+377,H-1878,TAB:B,Poor,complete,rectangular,E-,other,3,033 700,167 705,167 705
+382,H-1894,TAB:B,Poor,complete,rectangular,E-,other,4,700 034,400 740 061 140,140 061 740 400
+383,H-1773,TAB:B,Poor,complete,rectangular,E-,other,2,700 032,740 031 001 140,140 001 031 740
+386,H-1853,TAB:B,Good,complete,rectangular,ETrench 54,other,2,700 032,400 617 829,400 617 829
+392,H-1858,TAB:B,Good,complete,rectangular,ETrench 54,other,3,033 700,400 137,137 400
+394,H-1987,TAB:B,Fair,complete,rectangular,ETrench 54,other,4,700 034,390 004 455 371 741 590,390 004 455 371 741 590
+395,H-1994,TAB:B,Good,complete,cylindrical,ETrench 54,other,3,700 033,200 705 380,200 705 380
+396,H-1877,TAB:B,Good,complete,rectangular,ETrench 54,other,4,034 700,400 775 516,400 775 516
+397,H-2141,TAB:I,Fair,complete,rectangular,ETrench 54,other,4,700 034,565 740 176 231,231 176 740 565
+400,H-1772,TAB:B,Good,complete,rectangular,ETrench 54,other,2,700 032,740 031 001 140,140 001 031 740
+406,H-1895,TAB:B,Fair,complete,oval,ETrench 54,other,4,700 034,400 740 100 240,240 100 740 400
+409,H-1942,TAB:B,Good,complete,prism,ETrench 54,other,2,032 700,405 035 002 861,405 035 002 861
+410,H-1897,TAB:B,Good,complete,isosceles trapezoid,ETrench 54,other,3,033 700,400 740 904 240,240 904 740 400
+414,H-1915,TAB:B,Fair,complete,rectangular,ETrench 54,other,3,700 033,032 920 491,032 920 491
+415,H-1832,TAB:B,Fair,complete,rectangular,ETrench 54,other,4,700 034,400 297 352 892 590 740 176,176 740 590 892 352 297 400
+418,H-2140,TAB:I,Good,complete,rectangular,ETrench 54,other,4,700 034,565 740 176 231,231 176 740 565
+419,H-1898,TAB:B,Poor,complete,isosceles trapezoid,ETrench 54,other,3,700 033,400 368 741,400 368 741
+422,H-1943,TAB:B,Good,complete,prism,ETrench 54,other,4,700 034,740 384 031,031 384 740
+424,H-1845,TAB:B,Good,complete,rectangular,ETrench 54,other,4,700 034,740 642 240 060 692,692 060 240 642 740
+425,H-2125,TAB:I,Fair,complete,rectangular,ETrench 54,other,3,700 033,740 143 067,067 143 740
+427,H-1854,TAB:B,Good,complete,rectangular,ETrench 55,other,4,700 034,400 740 717,400 740 717
+433,H-1905,TAB:B,Fair,complete,notched oval,ETrench 55,other,3,700 033,740 843,740 843
+437,H-1912,TAB:B,Good,complete,leaf,ETrench 54,other,3,033 700,520 240,240 520
+453,H-1909,TAB:B,Good,complete,semi-circular,ETrench 54,other,2,700 032,740 817 491,491 817 740
+458,H-1940,TAB:B,Good,complete,prism,ETrench 54,other,3,700 033,400 740 067 100,100 067 740 400
+461,H-1919,TAB:B,Poor,chipped,prism,E-,other,1,700 031,740 892,740 892
+467,H-1825,TAB:B,Good,complete,rectangular,ETrench 54,other,4,700 034,740 176 220,220 176 740
+468,H-1876,TAB:B,Fair,complete,rectangular,ETrench 54,other,4,034 700,400 775 516,400 775 516
+476,H-2094,TAB:I,Fair,complete,rectangular,ETrench 11,other,4,700 034,002 861 416,002 861 416
+480,H-1850,TAB:B,Fair,complete,rectangular,ETrench 11,other,4,700 034,400 740 760 382,382 760 740 400
+488,H-2097,TAB:I,Good,complete,rectangular,ETrench 11,other,4,034 700,002 861 416,002 861 416
+490,H-2184,TAB:I,Fair,complete,rectangular-round,ETrench 11,start,2,700 032,400 740 032 015,015 032 740 400
+506,H-1867,TAB:B,Fair,complete,rectangular,EC,other,4,700 034,151 740 221,151 740 221
+508,H-1869,TAB:B,Fair,complete,rectangular,EC,other,4,700 034,151 740 222,151 740 222
+509,H-1868,TAB:B,Fair,complete,rectangular,EC,other,4,700 034,151 740 222,151 740 222
+515,H-1908,TAB:B,Good,complete,semi-circular,EC,other,3,700 033,520 240,240 520
+516,H-1938,TAB:B,Good,complete,prism,EA,other,3,033 700,740 690 435 255,255 435 690 740
+518,H-2095,TAB:I,Fair,complete,rectangular,EC,other,4,700 034,002 861 416,002 861 416
+519,H-2186,TAB:I,Fair,complete,rectangular-round,EC,other,2,700 032,390 004 155 390,390 004 155 390
+544,H-2115,TAB:I,Good,complete,rectangular,ETrench 10W/11,start,3,700 033,400 740 032 028,028 032 740 400
+548,H-1931,TAB:B,Good,complete,prism,--,other,2,700 032,400 740 176 791,400 740 176 791
+549,H-2208,TAB:I,Fair,complete,prism,ETrench 10W/11,start,4,034 700,400 740 032 027,027 032 740 400
+550,H-1822,TAB:B,Fair,complete,cuboid,ETrench 10W/11,other,3,700 033,400 740 176 519,400 740 176 519
+554,H-1906,TAB:B,Fair,complete,heart,--,other,2,700 032,400 090 740 400 090,090 400 740 090 400
+557,H-1855,TAB:B,Fair,complete,rectangular,--,other,2,032 700,400 153 118,118 153 400
+560,H-1873,TAB:B,Good,complete,rectangular,--,other,3,700 033,400 236 233,233 236 400
+567,H-1923,TAB:B,Good,complete,circular,ETrench 10W/11,start,2,700 032,400 740 032 840,400 740 032 840
+569,H-1922,TAB:B,Good,complete,circular,ETTrench 27,other,2,700 032,400 740 920 320 233 240 798,400 740 920 320 233 240 798
+570,H-1797,TAB:B,Good,complete,rectangular,ETrench 7/8,other,2,032 700,740 690 435 255 055,055 255 435 690 740
+578,H-2197,TAB:I,Fair,complete,circular,ETTrench 28,other,3,700 033,400 090 740 100 390 231,231 390 100 740 090 400
+593,H-1839,TAB:B,Fair,complete,rectangular,ETTrench 19,other,3,700 033,740 100 175 630 705,705 630 175 100 740
+596,H-2139,TAB:I,Fair,complete,rectangular,--,other,2,700 032,740 176 033 705 235,235 705 033 176 740
+598,H-1859,TAB:B,Good,complete,rectangular,ETTrench 19,other,3,033 700,400 137,137 400
+599,H-1864,TAB:B,Fair,complete,rectangular,--,other,2,032 700,740 142 062 002 817,740 142 062 002 817
+621,-,TAB:I,Good,complete,rectangular,ETrench 10W/11,other,4,700 034,002 861 416,002 861 416
+624,H-1817,TAB:B,Good,complete,rectangular,ETrench 10W/11,other,4,700 034,400 525 554,400 525 554
+631,H-1842,TAB:B,Fair,complete,rectangular,ETrench 10W/11,other,3,033 700,740 690 435 176 233 803,740 690 435 176 233 803
+637,H-1860,TAB:B,Good,complete,rectangular,ETrench 10W/11,other,4,700 034,400 097,097 400
+638,H-2209,TAB:I,Fair,complete,prism,--,start,3,700 033,400 740 032 025,025 032 740 400
+642,H-2105,TAB:I,Poor,complete,rectangular,ETrench 10W/11,other,4,700 034,137,137
+643,H-2198,TAB:I,Good,complete,circular,ETrench 10W/11,other,2,700 032,740 255 032,032 255 740
+646,H-1824,TAB:B,Good,complete,rectangular,ETrench 10W/11,other,4,700 034,740 176 031 060 201,201 060 031 176 740
+649,H-1823,TAB:B,Fair,complete,rectangular,ETrench 10W/11,other,4,700 034,400 740 798 365 415 001,001 415 365 798 740 400
+652,H-1841,TAB:B,Poor,chipped,rectangular,ETrench 10W/11,other,2,700 032,740 540 204 255,255 204 540 740
+659,H-2204,TAB:I,Good,complete,prism,ETrench 10W/11,start,4,700 034,400 740 032 027,027 032 740 400
+665,H-2096,TAB:I,Good,complete,rectangular,--,other,4,700 034,002 861 416,002 861 416
+675,H-1903,TAB:B,Good,complete,hexagonal,ETTrench 27,other,3,033 700,740 923 235,235 923 740
+682,H-1146,TAB:B,Fair,complete,circular,--,other,2,700 032,526 554 002 820,526 554 002 820
+686,H-1846,TAB:B,Good,complete,rectangular,ETrench 10W/11,other,4,700 034,740 603 240 060 692,692 060 240 603 740
+699,H-1856,TAB:B,Good,complete,rectangular,ABTrench 39S,other,3,033 700,951 090,090 951
+732,H-2131,TAB:I,Fair,complete,rectangular,FTrench 37,other,3,700 033,368 900,368 900
+740,-,TAB:I,Fair,complete,rectangular,F-,other,4,700 034,090 740 792,090 740 792
+743,H-1907,TAB:B,Good,complete,heart,ETrench 11,other,4,700 034,520 240,240 520
+749,H-2183,TAB:I,Poor,complete,rectangular-round,FTrench 37,other,2,700 032,400 740 575 017 798,400 740 575 017 798
+751,H-1872,TAB:B,Good,complete,rectangular,FTrench 37,other,3,700 033,400 236 220,220 236 400
+752,H-2143,TAB:I,Good,complete,rectangular,--,other,4,700 034,090 740 792,090 740 792
+753,H-2201,TAB:I,Poor,complete,prism,ETrench 11,other,2,700 032,400 740 176 240,240 176 740 400
+758,H-1768,TAB:B,Fair,complete,square,ETrench 11,other,3,700 033,144,144
+765,H-1936,TAB:B,Fair,complete,prism,F-,other,2,700 032,511 032 142,142 032 511
+772,H-1831,TAB:B,Poor,slightly chipped,rectangular,ETrench 11,other,4,700 034,156 176,156 176
+773,H-1830,TAB:B,Good,complete,rectangular,ETrench 11,other,4,700 034,156 176,156 176
+774,H-1861,TAB:B,Good,complete,rectangular,ETrench 11,other,3,700 033,368 091,091 368
+780,H-1844,TAB:B,Good,complete,rectangular,ETrench 11,other,4,700 034,400 154 690,400 154 690
+784,H-1871,TAB:B,Fair,complete,rectangular,ETrench 11,other,4,700 034,151 740 235,151 740 235
+801,H-2173,TAB:I,Good,complete,oval,ETrench 11,other,2,700 032,400 740 817 491,400 740 817 491
+812,H-2155,TAB:I,Fair,complete,rectangular,ETrench 11,other,4,700 034,400 236,236 400
+814,H-2134,TAB:I,Poor,complete,rectangular,ETrench 11,other,4,700 034,001 480 388 032,001 480 388 032
+815,H-2154,TAB:I,Fair,complete,rectangular,ETrench 11,other,4,034 700,400 226,226 400
+823,H-2130,TAB:I,Fair,complete,rectangular,FTrench 37,other,4,700 034,365 900,365 900
+827,H-2145,TAB:I,Fair,complete,rectangular,ETrench 11,other,4,700 034,074 220 415,074 220 415
+829,H-2211,TAB:I,Fair,chipped,prism,ETrench 11,other,2,700 032,700 840 032 741,700 840 032 741
+831,H-1880,TAB:B,Good,complete,rectangular,ETrench 11,other,4,034 700,520 033 033,033 033 520
+834,H-2185,TAB:I,Fair,complete,rectangular-round,ETrench 11,other,2,700 032,400 158 690,400 158 690
+841,H-2146,TAB:I,Fair,complete,rectangular,ETrench 11,other,2,700 032,520 220 415,415 220 520
+862,H-2070,TAB:I,Fair,complete,rectangular,ETrench 11,other,4,700 034,400 740 817 276,276 817 740 400
+863,H-1896,TAB:B,Fair,complete,oval,ETrench 11,other,3,700 033,400 892 831,400 892 831
+864,H-1925,TAB:B,Good,complete,circular,ETrench 11,other,3,033 700,516 775,516 775
+866,H-2133,TAB:I,Fair,complete,rectangular,ETrench 11,other,4,700 034,031 480 388 032,031 480 388 032
+869,H-1995,TAB:B,Good,complete,cylindrical,ETrench 11,other,3,700 033,400 151 142,142 151 400
+871,H-2206,TAB:I,Poor,chipped,prism,ETrench 11,start,4,700 034,740 032 025,025 032 740
+890,H-1829,TAB:B,Good,complete,rectangular,ETrench 11,other,4,700 034,156 176,156 176
+895,H-1828,TAB:B,Poor,complete,rectangular,ETrench 11,other,4,700 034,156 176,156 176
+901,H-1870,TAB:B,Fair,complete,rectangular,ETrench 11,other,4,700 034,158 221,158 221
+917,H-1933,TAB:B,Fair,complete,prism,ETrench 11,other,3,700 033,400 520 400 352,352 400 520 400
+921,H-1929,TAB:B,Fair,complete,prism,--,other,3,700 033,400 740 061 140,140 061 740 400
+922,H-1902,TAB:B,Good,complete,rectangular-notched,--,other,2,700 032,158 003 494,158 003 494
+923,H-1945,TAB:B,Poor,chipped,prism,--,other,2,032 700,400 740 388 717 705,400 740 388 717 705
+927,H-1941,TAB:B,Fair,complete,prism,--,other,2,700 032,400 236 220,220 236 400
+930,H-1883,TAB:B,Good,complete,rectangular,ETrench 11W,other,3,700 033,740 790 032,032 790 740
+938,H-1937,TAB:B,Good,complete,prism,--,other,4,034 700,740 690 435 255,255 435 690 740
+945,H-2142,TAB:B,Fair,complete,rectangular,FTrench 43,other,3,700 033,526 550 233,233 550 526
+1018,H-2102,TAB:I,Good,complete,rectangular,ETrench 11W,other,4,700 034,137 413,137 413
+1021,H-1774,TAB:B,Good,complete,rectangular,FTrench 43,other,2,700 032,400 740 335 482 175,175 482 335 740 400
+1024,H-1851,TAB:B,Good,complete,rectangular,ETrench 11W,other,3,033 700,740 803 892 031 002 861,740 803 892 031 002 861
+1052,-,TAB:I,Poor,complete,rectangular,D-,other,4,700 034,400 740 817 491,400 740 817 491
+1057,H-733,TAB:B,Poor,complete,cylindrical,D-,other,3,700 033,740 390 590 240,240 590 390 740
+1058,H-1308,TAB:I,Poor,complete,rectangular,D-,box,3,700 033,740 690 636 240,240 636 690 740
+1061,H-1294,TAB:I,Fair,complete,rectangular,AB-,other,2,700 032,527 550 233,233 550 527
+1237,H-206,TAB:B,Good,complete,rectangular,D-,other,3,700 033,740 642 240 204 705 621,621 705 204 240 642 740
+1240,H-209,TAB:B,Poor,complete,rectangular,F-,other,2,700 032,400 921 690 435 255 055,055 255 435 690 921 400
+1242,H-211,TAB:B,Poor,complete,rectangular,--,other,3,033 700,400 740 898 617,400 740 898 617
+1243,H-212,TAB:B,Fair,complete,rectangular,FTrench I,other,2,032 700,400 156 118,118 156 400
+1244,H-213,TAB:B,Good,complete,rectangular,--,other,2,700 032,400 520 400 352,352 400 520 400
+1245,H-214,TAB:B,Fair,complete,cuboid-convex,FTrench I,other,2,700 032,400 520 400 353,353 400 520 400
+1246,H-215,TAB:B,Good,complete,rectangular,--,other,4,700 034,400 137,137 400
+1247,H-216,TAB:B,Fair,complete,rectangular,--,other,3,700 033,740 337 484,484 337 740
+1248,H-217,TAB:B,Fair,complete,rectangular,--,other,2,700 032,740 337 484,484 337 740
+1249,H-218,TAB:B,Poor,complete,rectangular,--,other,3,700 033,740 336 176,176 336 740
+1250,H-219,TAB:B,Good,complete,rectangular,--,other,3,700 033,415 035 171,171 035 415
+1256,H-229,TAB:B,Good,complete,oval,AB-,other,3,700 033,400 740 892 617,400 740 892 617
+1257,H-230,TAB:B,Good,complete,hexagonal,F-,other,2,700 032,520 072 219,219 072 520
+1258,H-231,TAB:B,Fair,complete,elliptical,FTrench VI,other,3,700 033,520 220 240 002 820,520 220 240 002 820
+1259,H-232,TAB:B,Fair,complete,notched oval,H-,other,2,700 032,400 740 177 519,400 740 177 519
+1260,H-233,TAB:B,Good,complete,crescent,FTrench I,other,3,700 033,400 740 176,176 740 400
+1263,H-237,TAB:B,Fair,complete,fish,--,other,3,700 033,740 642 240 060 692,692 060 240 642 740
+1270,H-245,TAB:B,Fair,complete,circular,H-,other,3,700 033,400 807 740 219,219 740 807 400
+1273,H-248,TAB:B,Good,complete,circular,FTrench I,other,3,700 033,400 740 920 320 233 240 798,400 740 920 320 233 240 798
+1274,H-249,TAB:B,Good,complete,circular,FTrench VI,other,3,033 700,520 233,233 520
+1276,H-251,TAB:B,Fair,complete,prism,FGranery,other,2,700 032,400 740 100 240,240 100 740 400
+1318,H-296,TAB:I,Poor,complete,rectangular,F-,other,3,700 033,400 740 575 017 920,400 740 575 017 920
+1319,H-297,TAB:I,Fair,complete,rectangular,--,other,4,700 034,400 151 336 630 706,400 151 336 630 706
+1325,H-303,TAB:I,Fair,complete,rectangular,FTrench VI,start,3,700 033,400 740 032 027,027 032 740 400
+1328,H-306,TAB:I,Fair,complete,rectangular,--,start,3,700 033,740 032 840,740 032 840
+1329,H-307,TAB:I,Fair,slightly chipped,rectangular,FTrench I,other,4,700 034,368 900,368 900
+1330,H-308,TAB:I,Fair,complete,rectangular,FTrench I,other,4,700 034,400 740 176,176 740 400
+1331,H-309,TAB:I,Good,complete,rectangular,FTrench I,other,3,700 033,400 740 176,176 740 400
+1333,H-311,TAB:I,Fair,complete,rectangular-rounded,FTrench I,other,3,700 033,400 740 178,178 740 400
+1334,H-312,TAB:I,Fair,complete,elliptical,FTrench I,other,4,700 034,400 740 176,176 740 400
+1335,H-313,TAB:I,Fair,complete,oval,FTrench I,other,4,700 034,400 740 176,176 740 400
+1336,H-314,TAB:I,Good,complete,oval,FTrench I,other,4,700 034,400 740 176,176 740 400
+1337,H-315,TAB:I,Fair,complete,oval,FTrench I,other,2,700 032,400 740 176,176 740 400
+1338,H-316,TAB:I,Good,complete,oval,FTrench I,other,3,700 033,400 740 176,176 740 400
+1339,H-317,TAB:I,Fair,slightly chipped,oval,FTrench I,other,4,700 034,400 740 176,176 740 400
+1341,H-319,TAB:I,Good,complete,oval,FTrench IV+V,other,4,700 034,520 220 415,415 220 520
+1343,H-321,TAB:I,Good,fragment,rectangular-round,D-,box,2,032 700,740 690 630 240,240 630 690 740
+1344,H-322,TAB:I,Poor,complete,rectangular-round,--,start,2,700 032,400 740 032 028,028 032 740 400
+1345,H-323,TAB:I,Good,complete,rectangular-round,FTrench I,other,3,033 700,740 100 240,240 100 740
+1346,H-324,TAB:I,Poor,complete,rectangular-round,F-,other,4,700 034,400 156 384 031,031 384 156 400
+1348,H-326,TAB:I,Fair,complete,notched oval,FTrench I,other,3,700 033,740 840 013,013 840 740
+1351,H-329,TAB:I,Poor,complete,fish,--,other,3,700 033,520 220,220 520
+1362,H-341,TAB:I,Poor,fragment,triangular,D-,other,2,700 032,400 740 336 176,176 336 740 400
+1363,H-343,TAB:I,Fair,complete,circular,F-,other,3,700 033,740 861 877,740 861 877
+1364,H-344,TAB:I,Poor,complete,circular,F-,other,3,700 033,526 550 220,220 550 526
+1365,H-345,TAB:I,Fair,complete,circular,FGranery,other,3,700 033,090 740 362,090 740 362
+1369,H-350,TAB:I,Fair,complete,prism,F-,box,4,700 034,740 690 642 240,240 642 690 740
+1370,H-351,TAB:I,Good,complete,prism,FTrench III,start,4,700 034,400 740 032 060 013,013 060 032 740 400
+1372,H-353,TAB:I,Good,complete,prism,FTrench I,other,3,700 033,400 740 176,176 740 400
+1375,H-356,TAB:I,Fair,complete,prism,FTrench III,other,3,700 033,400 740 176,176 740 400
+1376,H-357,TAB:I,Poor,chipped,prism,FTrench I,other,3,700 033,400 740 176,176 740 400
+1378,H-359,TAB:I,Poor,complete,prism,FTrench I,other,2,032 700,526 550 220,220 550 526
+1381,H-362,TAB:I,Fair,complete,prism,FTrench IV+V,other,2,700 032,740 760 797,740 760 797
+1602,H-697,TAB:B,Fair,complete,rectangular,F-,other,2,700 032,740 904 240 002 817,740 904 240 002 817
+1607,H-702,TAB:B,Poor,complete,rectangular,FGranery,other,3,700 033,137 002 820,137 002 820
+1620,H-717,TAB:B,Fair,complete,cylindrical,FTrench I,other,2,700 032,705 904,705 904
+1633,H-734,TAB:B,Poor,complete,cylindrical,--,other,3,700 033,740 390 590 240,240 590 390 740
+1658,H-766,TAB:B,Good,complete,rectangular,H-,other,2,700 032,065 826,065 826
+1659,H-767,TAB:B,Fair,complete,plano-convex,FTrench IV+V,other,3,700 033,400 740 220 415 798,400 740 220 415 798
+1662,H-770,TAB:B,Fair,complete,rectangular,FTrench III,other,3,700 033,151 840 416,151 840 416
+1663,H-771,TAB:B,Good,complete,rectangular,FTrench I,other,4,700 034,032 257 840,032 257 840
+1667,H-776,TAB:B,Fair,complete,rectangular,D-,other,3,033 700,740 803 741 031 032 716,716 032 031 741 803 740
+1668,H-777,TAB:B,Fair,complete,rectangular,--,other,2,032 700,390 004 104,104 004 390
+1669,H-778,TAB:B,Good,complete,rectangular,--,other,2,700 032,390 004 817,390 004 817
+1671,H-780,TAB:B,Fair,complete,rectangular,FTrench I,other,4,700 034,740 400 142 061,061 142 400 740
+1672,H-781,TAB:B,Good,complete,rectangular,--,other,3,033 700,740 904 240,240 904 740
+1675,H-784,TAB:B,Poor,complete,oval,FTrench IV+V,other,2,700 032,098,098
+1680,H-789,TAB:B,Good,complete,rectangular,FTrench I,other,3,033 700,400 520 220 016,016 220 520 400
+1681,H-790,TAB:B,Good,complete,rectangular,FTrench I,other,3,700 033,400 740 384 033,033 384 740 400
+1683,H-792,TAB:B,Good,complete,rectangular,FGranery,other,3,033 700,400 154 896,400 154 896
+1684,H-793,TAB:B,Good,complete,rectangular,D-,other,3,033 700,400 154 896,400 154 896
+1685,H-794,TAB:B,Fair,complete,cylindrical,--,other,2,032 700,400 232 235,235 232 400
+1687,H-796,TAB:B,Good,complete,rectangular,--,other,2,700 032,370 455,370 455
+1690,H-799,TAB:B,Fair,complete,rectangular,FTrench IV+V,other,3,700 033,032 820 100 415,032 820 100 415
+1691,H-800,TAB:B,Good,complete,plano-convex,D-,other,3,700 033,740 337 692 490,490 692 337 740
+1692,H-801,TAB:B,Poor,complete,rectangular,--,other,6,700 036,415 035 171,171 035 415
+1701,H-812,TAB:B,Good,complete,twisted rectangular,J-,other,3,033 700,368 035,035 368
+1703,H-814,TAB:B,Poor,complete,rectangular-round,FTrench VI,other,2,700 032,400 820 100 415,400 820 100 415
+1704,H-815,TAB:B,Good,complete,hexagonal,FTrench VI,other,2,700 032,520 072 219,219 072 520
+1705,H-816,TAB:B,Fair,complete,hexagonal,FTrench IV+V,other,3,033 700,400 740 390 590,400 740 390 590
+1706,H-817,TAB:B,Fair,complete,notched oval,FTrench I,other,2,032 700,400 740 336 018,018 336 740 400
+1707,H-818,TAB:B,Fair,complete,notched oval,D-,other,3,700 033,740 336 018,018 336 740
+1708,H-819,TAB:B,Fair,complete,heart,--,other,4,700 034,520 240,240 520
+1710,H-821,TAB:B,Good,complete,fish,--,other,3,700 033,740 642 240 001 692,692 001 240 642 740
+1711,H-822,TAB:B,Fair,complete,fish,--,other,3,700 033,740 642 240 001 692,692 001 240 642 740
+1712,H-823,TAB:B,Fair,complete,rectangular,--,other,4,700 034,740 636 240 060 692,692 060 240 636 740
+1719,H-833,TAB:B,Good,complete,circular,D-,other,2,700 032,526 554 002 820,526 554 002 820
+1720,H-834,TAB:B,Fair,complete,circular,FTrench I,other,3,700 033,400 740 690 436 255,255 436 690 740 400
+1724,H-838,TAB:B,Fair,complete,circular,FTrench VI,other,3,700 033,740 615 495 002 817,740 615 495 002 817
+1725,H-839,TAB:B,Fair,complete,circular,D-,other,2,032 700,400 140,140 400
+1732,H-846,TAB:B,Fair,complete,prism,--,other,3,700 033,400 740 100 031 705,400 740 100 031 705
+1735,H-849,TAB:B,Fair,complete,prism,D-,other,2,032 700,400 740 892 617,400 740 892 617
+1736,H-850,TAB:B,Poor,complete,prism,D-,other,2,032 700,400 740 892 617,400 740 892 617
+1738,H-852,TAB:B,Fair,complete,prism,FTrench VI,other,2,700 032,740 760 268 233 220,220 233 268 760 740
+1739,H-853,TAB:B,Fair,complete,prism,--,other,4,034 700,740 177 231,231 177 740
+1740,H-854,TAB:B,Poor,complete,prism,F-,other,2,700 032,400 740 335 003,003 335 740 400
+1741,H-857,TAB:B,Poor,complete,prism,--,other,3,700 033,740 390 590 235,235 590 390 740
+1759,H-876,TAB:B,Fair,complete,cylindrical,D-,other,3,700 033,200 705 380,200 705 380
+1774,H-892,TAB:I,Fair,complete,rectangular,FTrench I,other,4,034 700,400 740 336 176,176 336 740 400
+1775,H-893,TAB:I,Fair,chipped,rectangular,FTrench I,other,4,700 034,400 740 337,337 740 400
+1782,H-900,TAB:I,Poor,chipped,rectangular,FTrench IV+V,other,3,700 033,400 740 817 491,400 740 817 491
+1792,H-910,TAB:I,Poor,complete,rectangular,FTrench VI,other,4,700 034,002 861 416,002 861 416
+1796,H-916,TAB:I,Poor,complete,rectangular,FTrench I,start,3,700 033,400 740 032 059,059 032 740 400
+1804,H-924,TAB:I,Good,complete,rectangular,FTrench I,other,3,700 033,740 840 013,013 840 740
+1805,H-925,TAB:I,Fair,complete,rectangular,FTrench I,other,3,700 033,740 840 013,013 840 740
+1807,H-927,TAB:I,Fair,complete,rectangular,FTrench I,other,3,700 033,368 900,368 900
+1808,H-928,TAB:I,Good,complete,rectangular,FTrench I,other,3,700 033,368 900,368 900
+1809,H-929,TAB:I,Good,complete,rectangular,FTrench I,other,3,700 033,368 900,368 900
+1810,H-930,TAB:I,Poor,complete,rectangular,D-,other,2,700 032,740 900 004,004 900 740
+1813,H-933,TAB:I,Fair,complete,rectangular,--,other,4,034 700,400 740 176,176 740 400
+1814,H-934,TAB:I,Fair,complete,rectangular,FTrench VI,other,3,700 033,400 740 176,176 740 400
+1815,H-935,TAB:I,Poor,complete,rectangular,FTrench I,other,3,700 033,400 740 176,176 740 400
+1816,H-936,TAB:I,Poor,complete,rectangular,FTrench I,other,4,700 034,400 740 176,176 740 400
+1818,H-938,TAB:I,Good,complete,rectangular,F-,other,4,034 700,520 220 415,415 220 520
+1819,H-939,TAB:I,Poor,complete,rectangular,D-,other,4,700 034,520 220 415,415 220 520
+1822,H-942,TAB:I,Fair,complete,rectangular,AB-,other,3,033 700,520 220 016,016 220 520
+1823,H-943,TAB:I,Poor,complete,rectangular,FTrench I,other,2,700 032,400 158 592,400 158 592
+1824,H-944,TAB:I,Poor,partly damaged,rectangular,FTrench III,other,2,700 032,400 158 592,400 158 592
+1825,H-945,TAB:I,Fair,complete,rectangular,FTrench I,other,4,034 700,400 234,234 400
+1826,H-946,TAB:I,Fair,complete,rectangular,FTrench I,other,4,700 034,400 234,234 400
+1827,H-947,TAB:I,Poor,complete,rectangular,F-,other,4,700 034,400 236,236 400
+1828,H-948,TAB:I,Good,complete,rectangular,F-,other,3,700 033,400 151 229,229 151 400
+1829,H-949,TAB:I,Poor,complete,rectangular,D-,other,3,700 033,151 229,151 229
+1830,H-950,TAB:I,Poor,complete,rectangular,FTrench III,other,3,033 700,710 455 220 032,032 220 455 710
+1831,H-951,TAB:I,Fair,complete,rectangular,FTrench IV+V,other,3,700 033,388 134 368 590,388 134 368 590
+1832,H-952,TAB:I,Poor,complete,rectangular,G-,other,4,700 034,740 564,564 740
+1836,H-959,TAB:I,Fair,complete,oval,FTrench I,other,3,700 033,400 740 178,178 740 400
+1837,H-960,TAB:I,Fair,complete,oval,FTrench I,other,4,700 034,400 740 176,176 740 400
+1839,H-962,TAB:I,Fair,complete,oval,FTrench I,other,2,700 032,400 740 176,176 740 400
+1842,H-965,TAB:I,Poor,chipped,rectangular-round,FTrench I,box,2,700 032,740 690 636 240,240 636 690 740
+1843,H-966,TAB:I,Fair,complete,rectangular-rounded,--,box,2,700 032,740 690 636 240,240 636 690 740
+1845,H-968,TAB:I,Fair,complete,rectangular-round,--,other,2,700 032,526 550 233,233 550 526
+1852,H-975,TAB:I,Poor,chipped,prism,F-,other,2,700 032,740 760 382,382 760 740
+1853,H-976,TAB:I,Good,complete,prism,F-,other,3,700 033,400 137,137 400
+1855,H-978,TAB:I,Good,complete,prism,FTrench I,other,3,700 033,400 740 176,176 740 400
+1856,H-979,TAB:I,Fair,slightly chipped,prism,--,other,3,700 033,400 740 176,176 740 400
+1859,H-983,TAB:I,Fair,complete,prism,FTrench III,other,4,700 034,400 740 637 240,240 637 740 400
+1861,H-985,TAB:I,Poor,slightly chipped,prism,FTrench III,other,4,700 034,156 435 255,156 435 255
+3932,H-2137,TAB:I,Fair,complete,rectangular,ETrench 10W/11,other,4,700 034,740 100 176,176 100 740
+3959,H-1100,TAB:B,Fair,complete,rectangular,--,other,2,700 032,740 904 240 002 817,740 904 240 002 817
+3969,H-1124,TAB:B,Fair,complete,rectangular,--,other,3,700 033,400 236 220,220 236 400
+4059,H-1198,TAB:I,Fair,complete,rectangular,--,other,3,700 033,740 061 001 031 820,740 061 001 031 820
+4069,H-1284,TAB:I,Good,complete,rectangular,--,other,4,700 034,520 220 415,415 220 520
+4072,H-1320,TAB:I,Poor,complete,notched oval,F-,other,2,700 032,400 678,400 678
+4073,H-1302,TAB:I,Good,complete,oval,FTrench I,other,3,700 033,400 740 176,176 740 400
+4077,H-1303,TAB:I,Fair,complete,oval,FTrench I,other,3,700 033,400 740 176,176 740 400
+4085,H-1344,TAB:I,Fair,complete,prism,--,other,3,700 033,400 740 176,176 740 400
+4086,H-1345,TAB:I,Poor,complete,prism,FTrench I,other,3,700 033,400 740 176,176 740 400
+4087,H-1346,TAB:I,Fair,slightly chipped,prism,FTrench I,other,3,700 033,400 740 176,176 740 400
+4088,H-1347,TAB:I,Fair,chipped,prism,FTrench I,other,3,700 033,400 740 176,176 740 400
+5470,H-1304,TAB:I,Poor,fragment,oval,FTrench I,other,3,700 033,400 740 176,176 740 400
