@@ -86,6 +86,7 @@ The [baseline guide](docs/baseline.md) starts with one public transcription, 4,6
 | [133 · What was tied to the clay?](docs/studies/133-cords/) | Compare a Harappa tablet with a probable package sealing, test whether two clay discs share a stamp and reconstruct a damaged impression on a pot. |
 | [134 · A carrier by the river?](docs/studies/134-nets/) | Compare a painted fishing scene and a seal from the same excavation square. Test how two forms of the carrying figure occur with fish signs. |
 | [135 · Can we predict the reverse?](docs/studies/135-reverse/) | Hold out whole inscriptions, check the two readings of H-218 and score predictions of layout and stroke count separately. |
+| [136 · What goes on the fourth face?](docs/studies/136-fourth/) | Compare a four-sided bar with gaming pieces, match the fork and five across three sites and locate a miniature goblet on the excavation plan. |
 
 ## Repository guide
 
@@ -94,6 +95,8 @@ The [baseline guide](docs/baseline.md) starts with one public transcription, 4,6
 - [docs/figures/](docs/figures/) contains schematic drawings. [docs/](docs/) also holds illustrated PDFs and two interactive viewers. The large source archives, historical working files and private copies of scans stay outside the repository.
 
 ## Current work on tablets, seals and pottery
+
+**[Study 136](docs/studies/136-fourth/) finds a fork with five strokes on a clay tablet and three seals.** A second Harappa tablet, a small bar, may have a similar group alongside rows of two, three and four circles. Comparing five rods from Mohenjo-daro shows why those circles alone cannot tell us how to read the fourth face. [See the plates and excavation plan](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/fourth.pdf).
 
 **[Study 135](docs/studies/135-reverse/) tests the four-stroke prediction on known tablets.** Only three of 45 different three-sign lines have two other designs with the same opening. In all three cases the two disagree about the number. On H-218 the older edition and the visible marks favour two where the digital catalogue gives three. That single disputed count changes two scores. [See the illustrated comparison](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/reverse.pdf).
 
@@ -209,6 +212,7 @@ Can the signs labelled 176 and 178 be distinguished on the original surfaces? [T
 
 ## Downloads
 
+- [What goes on the fourth face? · Four-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/fourth.pdf) · [Seven objects · CSV](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/studies/136-fourth/fives.csv)
 - [Can we predict the reverse? · Four-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/reverse.pdf) · [Alternative readings · CSV](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/studies/135-reverse/sensitivity.csv)
 - [A carrier by the river? · Five-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/nets.pdf) · [Matched groups · CSV](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/studies/134-nets/contrast.csv)
 - [What was tied to the clay? · Four-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/cords.pdf) · [Restoration tests · CSV](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/studies/133-cords/restoration.csv)

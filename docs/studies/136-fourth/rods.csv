@@ -1,0 +1,8 @@
+plate_id,plate,no,kind,circles,left,top,right,bottom,notes
+a41,CXXXVIII,41,a,1 2 3,216,4903,1053,5067,Outer circle on the second face worn in print
+a48,CXXXVIII,48,a,3 1 2,203,5315,1281,5472,Plain circles and line face drawn first
+b47,CXLIII,47,a,1 2 3,227,5575,1267,5783,Ignore separators and end
+b49,CXLIII,49,a,1 2 3,2313,5679,3346,5874,Include the open outline on second face
+b51,CXLIII,51,a,1 2 3,240,6413,1267,6634,No dividers
+a43,CXXXVIII,43,a,8 6,1504,4949,2406,5106,Only two circle faces. Other face has curved dividers. Exclude from three-face test
+b41,CXLIII,41,b,3 2 2,208,4698,780,4860,Repeated counts as a negative comparison

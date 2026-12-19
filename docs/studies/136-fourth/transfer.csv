@@ -1,0 +1,457 @@
+mode,tablets,omit,sign,seals,harappa,choices,targets,hits,equal,baseline,base_hits,other_sets,other_equal
+exact,all,-,003,003,,1,0,0,0,005,0,11,0
+exact,all,-,033,,033,0,1,0,0,,0,0,0
+exact,all,-,116,,032,0,1,0,0,,0,0,0
+exact,all,-,142,,033,0,1,0,0,,0,0,0
+exact,all,-,151,033,,1,0,0,0,005,0,11,0
+exact,all,-,154,005,003,1,1,0,0,005,0,11,3
+exact,all,-,155,005,,1,0,0,0,005,0,11,0
+exact,all,-,156,003 004 005 031,003,4,1,1,0,003 004 005 031,1,0,0
+exact,all,-,220,032,,1,0,0,0,005,0,11,0
+exact,all,-,226,,032,0,1,0,0,,0,0,0
+exact,all,-,255,,033,0,1,0,0,,0,0,0
+exact,all,-,368,,035,0,1,0,0,,0,0,0
+exact,all,-,390,003 004 005,003 034 035,3,3,1,0,003 005 031,1,0,0
+exact,all,-,405,005,005,1,1,1,1,005,1,11,3
+exact,all,-,407,005,,1,0,0,0,005,0,11,0
+exact,all,-,408,004,,1,0,0,0,005,0,11,0
+exact,all,-,422,003,,1,0,0,0,005,0,11,0
+exact,all,-,426,003,,1,0,0,0,005,0,11,0
+exact,all,-,520,001 031,031,2,1,1,0,003 005,0,0,0
+exact,all,-,592,031,,1,0,0,0,005,0,11,0
+exact,all,-,690,,004,0,1,0,0,,0,0,0
+exact,all,-,700,,003 004 031 032 033 034 036,0,7,0,0,,0,0,0
+exact,all,-,850,031,,1,0,0,0,005,0,11,0
+exact,all,-,861,,003,0,1,0,0,,0,0,0
+exact,all,Mohenjo-daro,033,,033,0,1,0,0,,0,0,0
+exact,all,Mohenjo-daro,116,,032,0,1,0,0,,0,0,0
+exact,all,Mohenjo-daro,142,,033,0,1,0,0,,0,0,0
+exact,all,Mohenjo-daro,154,005,003,1,1,0,0,003,1,6,3
+exact,all,Mohenjo-daro,155,005,,1,0,0,0,003,0,6,0
+exact,all,Mohenjo-daro,156,003,003,1,1,1,1,003,1,6,2
+exact,all,Mohenjo-daro,220,032,,1,0,0,0,003,0,6,0
+exact,all,Mohenjo-daro,226,,032,0,1,0,0,,0,0,0
+exact,all,Mohenjo-daro,255,,033,0,1,0,0,,0,0,0
+exact,all,Mohenjo-daro,368,,035,0,1,0,0,,0,0,0
+exact,all,Mohenjo-daro,390,003 004,003 034 035,2,3,1,0,003 005,1,1,0
+exact,all,Mohenjo-daro,405,005,005,1,1,1,1,003,0,6,2
+exact,all,Mohenjo-daro,422,003,,1,0,0,0,003,0,6,0
+exact,all,Mohenjo-daro,426,003,,1,0,0,0,003,0,6,0
+exact,all,Mohenjo-daro,520,001 031,031,2,1,1,0,003 005,0,1,0
+exact,all,Mohenjo-daro,690,,004,0,1,0,0,,0,0,0
+exact,all,Mohenjo-daro,700,,003 004 031 032 033 034 036,0,7,0,0,,0,0,0
+exact,all,Mohenjo-daro,861,,003,0,1,0,0,,0,0,0
+exact,all,Kalibangan,003,003,,1,0,0,0,005,0,11,0
+exact,all,Kalibangan,033,,033,0,1,0,0,,0,0,0
+exact,all,Kalibangan,116,,032,0,1,0,0,,0,0,0
+exact,all,Kalibangan,142,,033,0,1,0,0,,0,0,0
+exact,all,Kalibangan,151,033,,1,0,0,0,005,0,11,0
+exact,all,Kalibangan,154,005,003,1,1,0,0,005,0,11,3
+exact,all,Kalibangan,155,005,,1,0,0,0,005,0,11,0
+exact,all,Kalibangan,156,003 004 005 031,003,4,1,1,0,003 004 005 031,1,0,0
+exact,all,Kalibangan,220,032,,1,0,0,0,005,0,11,0
+exact,all,Kalibangan,226,,032,0,1,0,0,,0,0,0
+exact,all,Kalibangan,255,,033,0,1,0,0,,0,0,0
+exact,all,Kalibangan,368,,035,0,1,0,0,,0,0,0
+exact,all,Kalibangan,390,003 004 005,003 034 035,3,3,1,0,003 005 031,1,0,0
+exact,all,Kalibangan,405,005,005,1,1,1,1,005,1,11,3
+exact,all,Kalibangan,407,005,,1,0,0,0,005,0,11,0
+exact,all,Kalibangan,408,004,,1,0,0,0,005,0,11,0
+exact,all,Kalibangan,422,003,,1,0,0,0,005,0,11,0
+exact,all,Kalibangan,426,003,,1,0,0,0,005,0,11,0
+exact,all,Kalibangan,520,001 031,031,2,1,1,0,003 005,0,0,0
+exact,all,Kalibangan,592,031,,1,0,0,0,005,0,11,0
+exact,all,Kalibangan,690,,004,0,1,0,0,,0,0,0
+exact,all,Kalibangan,700,,003 004 031 032 033 034 036,0,7,0,0,,0,0,0
+exact,all,Kalibangan,850,031,,1,0,0,0,005,0,11,0
+exact,all,Kalibangan,861,,003,0,1,0,0,,0,0,0
+exact,fair,-,003,003,,1,0,0,0,005,0,11,0
+exact,fair,-,151,033,,1,0,0,0,005,0,11,0
+exact,fair,-,154,005,003,1,1,0,0,005,0,11,3
+exact,fair,-,155,005,,1,0,0,0,005,0,11,0
+exact,fair,-,156,003 004 005 031,003,4,1,1,0,003 004 005 031,1,0,0
+exact,fair,-,220,032,,1,0,0,0,005,0,11,0
+exact,fair,-,368,,035,0,1,0,0,,0,0,0
+exact,fair,-,390,003 004 005,003 034,3,2,1,0,003 005 031,1,0,0
+exact,fair,-,405,005,,1,0,0,0,005,0,11,0
+exact,fair,-,407,005,,1,0,0,0,005,0,11,0
+exact,fair,-,408,004,,1,0,0,0,005,0,11,0
+exact,fair,-,422,003,,1,0,0,0,005,0,11,0
+exact,fair,-,426,003,,1,0,0,0,005,0,11,0
+exact,fair,-,520,001 031,031,2,1,1,0,003 005,0,0,0
+exact,fair,-,592,031,,1,0,0,0,005,0,11,0
+exact,fair,-,700,,004 032 033 034 036,0,5,0,0,,0,0,0
+exact,fair,-,850,031,,1,0,0,0,005,0,11,0
+exact,fair,-,861,,003,0,1,0,0,,0,0,0
+exact,fair,Mohenjo-daro,154,005,003,1,1,0,0,003,1,6,3
+exact,fair,Mohenjo-daro,155,005,,1,0,0,0,003,0,6,0
+exact,fair,Mohenjo-daro,156,003,003,1,1,1,1,003,1,6,2
+exact,fair,Mohenjo-daro,220,032,,1,0,0,0,003,0,6,0
+exact,fair,Mohenjo-daro,368,,035,0,1,0,0,,0,0,0
+exact,fair,Mohenjo-daro,390,003 004,003 034,2,2,1,0,003 005,1,1,0
+exact,fair,Mohenjo-daro,405,005,,1,0,0,0,003,0,6,0
+exact,fair,Mohenjo-daro,422,003,,1,0,0,0,003,0,6,0
+exact,fair,Mohenjo-daro,426,003,,1,0,0,0,003,0,6,0
+exact,fair,Mohenjo-daro,520,001 031,031,2,1,1,0,003 005,0,1,0
+exact,fair,Mohenjo-daro,700,,004 032 033 034 036,0,5,0,0,,0,0,0
+exact,fair,Mohenjo-daro,861,,003,0,1,0,0,,0,0,0
+exact,fair,Kalibangan,003,003,,1,0,0,0,005,0,11,0
+exact,fair,Kalibangan,151,033,,1,0,0,0,005,0,11,0
+exact,fair,Kalibangan,154,005,003,1,1,0,0,005,0,11,3
+exact,fair,Kalibangan,155,005,,1,0,0,0,005,0,11,0
+exact,fair,Kalibangan,156,003 004 005 031,003,4,1,1,0,003 004 005 031,1,0,0
+exact,fair,Kalibangan,220,032,,1,0,0,0,005,0,11,0
+exact,fair,Kalibangan,368,,035,0,1,0,0,,0,0,0
+exact,fair,Kalibangan,390,003 004 005,003 034,3,2,1,0,003 005 031,1,0,0
+exact,fair,Kalibangan,405,005,,1,0,0,0,005,0,11,0
+exact,fair,Kalibangan,407,005,,1,0,0,0,005,0,11,0
+exact,fair,Kalibangan,408,004,,1,0,0,0,005,0,11,0
+exact,fair,Kalibangan,422,003,,1,0,0,0,005,0,11,0
+exact,fair,Kalibangan,426,003,,1,0,0,0,005,0,11,0
+exact,fair,Kalibangan,520,001 031,031,2,1,1,0,003 005,0,0,0
+exact,fair,Kalibangan,592,031,,1,0,0,0,005,0,11,0
+exact,fair,Kalibangan,700,,004 032 033 034 036,0,5,0,0,,0,0,0
+exact,fair,Kalibangan,850,031,,1,0,0,0,005,0,11,0
+exact,fair,Kalibangan,861,,003,0,1,0,0,,0,0,0
+height,all,-,003,3,,1,0,0,0,3,0,12,0
+height,all,-,033,,3,0,1,0,0,,0,0,0
+height,all,-,116,,2,0,1,0,0,,0,0,0
+height,all,-,142,,3,0,1,0,0,,0,0,0
+height,all,-,151,3,,1,0,0,0,3,0,12,0
+height,all,-,154,5,3,1,1,0,0,3,1,12,4
+height,all,-,155,5,,1,0,0,0,3,0,12,0
+height,all,-,156,1 3 4 5,3,4,1,1,0,1 3 4 5,1,0,0
+height,all,-,220,2,,1,0,0,0,3,0,12,0
+height,all,-,226,,2,0,1,0,0,,0,0,0
+height,all,-,255,,3,0,1,0,0,,0,0,0
+height,all,-,368,,5,0,1,0,0,,0,0,0
+height,all,-,390,3 4 5,3 4 5,3,3,3,1,1 3 5,2,0,0
+height,all,-,405,5,5,1,1,1,1,3,0,12,3
+height,all,-,407,5,,1,0,0,0,3,0,12,0
+height,all,-,408,4,,1,0,0,0,3,0,12,0
+height,all,-,422,3,,1,0,0,0,3,0,12,0
+height,all,-,426,3,,1,0,0,0,3,0,12,0
+height,all,-,520,1,1,1,1,1,1,3,0,12,2
+height,all,-,592,1,,1,0,0,0,3,0,12,0
+height,all,-,690,,4,0,1,0,0,,0,0,0
+height,all,-,700,,1 2 3 4 6,0,5,0,0,,0,0,0
+height,all,-,850,1,,1,0,0,0,3,0,12,0
+height,all,-,861,,3,0,1,0,0,,0,0,0
+height,all,Mohenjo-daro,033,,3,0,1,0,0,,0,0,0
+height,all,Mohenjo-daro,116,,2,0,1,0,0,,0,0,0
+height,all,Mohenjo-daro,142,,3,0,1,0,0,,0,0,0
+height,all,Mohenjo-daro,154,5,3,1,1,0,0,3,1,7,3
+height,all,Mohenjo-daro,155,5,,1,0,0,0,3,0,7,0
+height,all,Mohenjo-daro,156,3,3,1,1,1,1,3,1,7,2
+height,all,Mohenjo-daro,220,2,,1,0,0,0,3,0,7,0
+height,all,Mohenjo-daro,226,,2,0,1,0,0,,0,0,0
+height,all,Mohenjo-daro,255,,3,0,1,0,0,,0,0,0
+height,all,Mohenjo-daro,368,,5,0,1,0,0,,0,0,0
+height,all,Mohenjo-daro,390,3 4,3 4 5,2,3,2,0,3 5,2,0,0
+height,all,Mohenjo-daro,405,5,5,1,1,1,1,3,0,7,2
+height,all,Mohenjo-daro,422,3,,1,0,0,0,3,0,7,0
+height,all,Mohenjo-daro,426,3,,1,0,0,0,3,0,7,0
+height,all,Mohenjo-daro,520,1,1,1,1,1,1,3,0,7,0
+height,all,Mohenjo-daro,690,,4,0,1,0,0,,0,0,0
+height,all,Mohenjo-daro,700,,1 2 3 4 6,0,5,0,0,,0,0,0
+height,all,Mohenjo-daro,861,,3,0,1,0,0,,0,0,0
+height,all,Kalibangan,003,3,,1,0,0,0,3,0,12,0
+height,all,Kalibangan,033,,3,0,1,0,0,,0,0,0
+height,all,Kalibangan,116,,2,0,1,0,0,,0,0,0
+height,all,Kalibangan,142,,3,0,1,0,0,,0,0,0
+height,all,Kalibangan,151,3,,1,0,0,0,3,0,12,0
+height,all,Kalibangan,154,5,3,1,1,0,0,3,1,12,4
+height,all,Kalibangan,155,5,,1,0,0,0,3,0,12,0
+height,all,Kalibangan,156,1 3 4 5,3,4,1,1,0,1 3 4 5,1,0,0
+height,all,Kalibangan,220,2,,1,0,0,0,3,0,12,0
+height,all,Kalibangan,226,,2,0,1,0,0,,0,0,0
+height,all,Kalibangan,255,,3,0,1,0,0,,0,0,0
+height,all,Kalibangan,368,,5,0,1,0,0,,0,0,0
+height,all,Kalibangan,390,3 4 5,3 4 5,3,3,3,1,1 3 5,2,0,0
+height,all,Kalibangan,405,5,5,1,1,1,1,3,0,12,3
+height,all,Kalibangan,407,5,,1,0,0,0,3,0,12,0
+height,all,Kalibangan,408,4,,1,0,0,0,3,0,12,0
+height,all,Kalibangan,422,3,,1,0,0,0,3,0,12,0
+height,all,Kalibangan,426,3,,1,0,0,0,3,0,12,0
+height,all,Kalibangan,520,1,1,1,1,1,1,3,0,12,2
+height,all,Kalibangan,592,1,,1,0,0,0,3,0,12,0
+height,all,Kalibangan,690,,4,0,1,0,0,,0,0,0
+height,all,Kalibangan,700,,1 2 3 4 6,0,5,0,0,,0,0,0
+height,all,Kalibangan,850,1,,1,0,0,0,3,0,12,0
+height,all,Kalibangan,861,,3,0,1,0,0,,0,0,0
+height,fair,-,003,3,,1,0,0,0,3,0,12,0
+height,fair,-,151,3,,1,0,0,0,3,0,12,0
+height,fair,-,154,5,3,1,1,0,0,3,1,12,4
+height,fair,-,155,5,,1,0,0,0,3,0,12,0
+height,fair,-,156,1 3 4 5,3,4,1,1,0,1 3 4 5,1,0,0
+height,fair,-,220,2,,1,0,0,0,3,0,12,0
+height,fair,-,368,,5,0,1,0,0,,0,0,0
+height,fair,-,390,3 4 5,3 4,3,2,2,0,1 3 5,1,0,0
+height,fair,-,405,5,,1,0,0,0,3,0,12,0
+height,fair,-,407,5,,1,0,0,0,3,0,12,0
+height,fair,-,408,4,,1,0,0,0,3,0,12,0
+height,fair,-,422,3,,1,0,0,0,3,0,12,0
+height,fair,-,426,3,,1,0,0,0,3,0,12,0
+height,fair,-,520,1,1,1,1,1,1,3,0,12,2
+height,fair,-,592,1,,1,0,0,0,3,0,12,0
+height,fair,-,700,,2 3 4 6,0,4,0,0,,0,0,0
+height,fair,-,850,1,,1,0,0,0,3,0,12,0
+height,fair,-,861,,3,0,1,0,0,,0,0,0
+height,fair,Mohenjo-daro,154,5,3,1,1,0,0,3,1,7,3
+height,fair,Mohenjo-daro,155,5,,1,0,0,0,3,0,7,0
+height,fair,Mohenjo-daro,156,3,3,1,1,1,1,3,1,7,2
+height,fair,Mohenjo-daro,220,2,,1,0,0,0,3,0,7,0
+height,fair,Mohenjo-daro,368,,5,0,1,0,0,,0,0,0
+height,fair,Mohenjo-daro,390,3 4,3 4,2,2,2,1,3 5,1,0,0
+height,fair,Mohenjo-daro,405,5,,1,0,0,0,3,0,7,0
+height,fair,Mohenjo-daro,422,3,,1,0,0,0,3,0,7,0
+height,fair,Mohenjo-daro,426,3,,1,0,0,0,3,0,7,0
+height,fair,Mohenjo-daro,520,1,1,1,1,1,1,3,0,7,0
+height,fair,Mohenjo-daro,700,,2 3 4 6,0,4,0,0,,0,0,0
+height,fair,Mohenjo-daro,861,,3,0,1,0,0,,0,0,0
+height,fair,Kalibangan,003,3,,1,0,0,0,3,0,12,0
+height,fair,Kalibangan,151,3,,1,0,0,0,3,0,12,0
+height,fair,Kalibangan,154,5,3,1,1,0,0,3,1,12,4
+height,fair,Kalibangan,155,5,,1,0,0,0,3,0,12,0
+height,fair,Kalibangan,156,1 3 4 5,3,4,1,1,0,1 3 4 5,1,0,0
+height,fair,Kalibangan,220,2,,1,0,0,0,3,0,12,0
+height,fair,Kalibangan,368,,5,0,1,0,0,,0,0,0
+height,fair,Kalibangan,390,3 4 5,3 4,3,2,2,0,1 3 5,1,0,0
+height,fair,Kalibangan,405,5,,1,0,0,0,3,0,12,0
+height,fair,Kalibangan,407,5,,1,0,0,0,3,0,12,0
+height,fair,Kalibangan,408,4,,1,0,0,0,3,0,12,0
+height,fair,Kalibangan,422,3,,1,0,0,0,3,0,12,0
+height,fair,Kalibangan,426,3,,1,0,0,0,3,0,12,0
+height,fair,Kalibangan,520,1,1,1,1,1,1,3,0,12,2
+height,fair,Kalibangan,592,1,,1,0,0,0,3,0,12,0
+height,fair,Kalibangan,700,,2 3 4 6,0,4,0,0,,0,0,0
+height,fair,Kalibangan,850,1,,1,0,0,0,3,0,12,0
+height,fair,Kalibangan,861,,3,0,1,0,0,,0,0,0
+pooled,all,-,003,3,,1,0,0,0,3,0,10,0
+pooled,all,-,033,,3,0,1,0,0,,0,0,0
+pooled,all,-,116,,2,0,1,0,0,,0,0,0
+pooled,all,-,142,,3,0,1,0,0,,0,0,0
+pooled,all,-,151,3,,1,0,0,0,3,0,10,0
+pooled,all,-,154,5,3,1,1,0,0,3,1,10,4
+pooled,all,-,155,5,,1,0,0,0,3,0,10,0
+pooled,all,-,156,1 3 4 5,3,4,1,1,0,1 3 4 5,1,0,0
+pooled,all,-,220,2,,1,0,0,0,3,0,10,0
+pooled,all,-,226,,2,0,1,0,0,,0,0,0
+pooled,all,-,255,,3,0,1,0,0,,0,0,0
+pooled,all,-,368,,5,0,1,0,0,,0,0,0
+pooled,all,-,408,4,,1,0,0,0,3,0,10,0
+pooled,all,-,422,3,,1,0,0,0,3,0,10,0
+pooled,all,-,426,3,,1,0,0,0,3,0,10,0
+pooled,all,-,520,1,1,1,1,1,1,3,0,10,2
+pooled,all,-,592,1,,1,0,0,0,3,0,10,0
+pooled,all,-,690,,4,0,1,0,0,,0,0,0
+pooled,all,-,700,,1 2 3 4 6,0,5,0,0,,0,0,0
+pooled,all,-,850,1,,1,0,0,0,3,0,10,0
+pooled,all,-,861,,3,0,1,0,0,,0,0,0
+pooled,all,-,fork,3 4 5,3 4 5,3,3,3,1,1 3 5,2,0,0
+pooled,all,Mohenjo-daro,033,,3,0,1,0,0,,0,0,0
+pooled,all,Mohenjo-daro,116,,2,0,1,0,0,,0,0,0
+pooled,all,Mohenjo-daro,142,,3,0,1,0,0,,0,0,0
+pooled,all,Mohenjo-daro,154,5,3,1,1,0,0,3,1,6,3
+pooled,all,Mohenjo-daro,155,5,,1,0,0,0,3,0,6,0
+pooled,all,Mohenjo-daro,156,3,3,1,1,1,1,3,1,6,2
+pooled,all,Mohenjo-daro,220,2,,1,0,0,0,3,0,6,0
+pooled,all,Mohenjo-daro,226,,2,0,1,0,0,,0,0,0
+pooled,all,Mohenjo-daro,255,,3,0,1,0,0,,0,0,0
+pooled,all,Mohenjo-daro,368,,5,0,1,0,0,,0,0,0
+pooled,all,Mohenjo-daro,422,3,,1,0,0,0,3,0,6,0
+pooled,all,Mohenjo-daro,426,3,,1,0,0,0,3,0,6,0
+pooled,all,Mohenjo-daro,520,1,1,1,1,1,1,3,0,6,0
+pooled,all,Mohenjo-daro,690,,4,0,1,0,0,,0,0,0
+pooled,all,Mohenjo-daro,700,,1 2 3 4 6,0,5,0,0,,0,0,0
+pooled,all,Mohenjo-daro,861,,3,0,1,0,0,,0,0,0
+pooled,all,Mohenjo-daro,fork,3 4 5,3 4 5,3,3,3,1,1 3 5,2,0,0
+pooled,all,Kalibangan,003,3,,1,0,0,0,3,0,10,0
+pooled,all,Kalibangan,033,,3,0,1,0,0,,0,0,0
+pooled,all,Kalibangan,116,,2,0,1,0,0,,0,0,0
+pooled,all,Kalibangan,142,,3,0,1,0,0,,0,0,0
+pooled,all,Kalibangan,151,3,,1,0,0,0,3,0,10,0
+pooled,all,Kalibangan,154,5,3,1,1,0,0,3,1,10,4
+pooled,all,Kalibangan,155,5,,1,0,0,0,3,0,10,0
+pooled,all,Kalibangan,156,1 3 4 5,3,4,1,1,0,1 3 4 5,1,0,0
+pooled,all,Kalibangan,220,2,,1,0,0,0,3,0,10,0
+pooled,all,Kalibangan,226,,2,0,1,0,0,,0,0,0
+pooled,all,Kalibangan,255,,3,0,1,0,0,,0,0,0
+pooled,all,Kalibangan,368,,5,0,1,0,0,,0,0,0
+pooled,all,Kalibangan,408,4,,1,0,0,0,3,0,10,0
+pooled,all,Kalibangan,422,3,,1,0,0,0,3,0,10,0
+pooled,all,Kalibangan,426,3,,1,0,0,0,3,0,10,0
+pooled,all,Kalibangan,520,1,1,1,1,1,1,3,0,10,2
+pooled,all,Kalibangan,592,1,,1,0,0,0,3,0,10,0
+pooled,all,Kalibangan,690,,4,0,1,0,0,,0,0,0
+pooled,all,Kalibangan,700,,1 2 3 4 6,0,5,0,0,,0,0,0
+pooled,all,Kalibangan,850,1,,1,0,0,0,3,0,10,0
+pooled,all,Kalibangan,861,,3,0,1,0,0,,0,0,0
+pooled,all,Kalibangan,fork,3 4 5,3 4 5,3,3,3,1,1 3 5,2,0,0
+pooled,fair,-,003,3,,1,0,0,0,3,0,10,0
+pooled,fair,-,151,3,,1,0,0,0,3,0,10,0
+pooled,fair,-,154,5,3,1,1,0,0,3,1,10,4
+pooled,fair,-,155,5,,1,0,0,0,3,0,10,0
+pooled,fair,-,156,1 3 4 5,3,4,1,1,0,1 3 4 5,1,0,0
+pooled,fair,-,220,2,,1,0,0,0,3,0,10,0
+pooled,fair,-,368,,5,0,1,0,0,,0,0,0
+pooled,fair,-,408,4,,1,0,0,0,3,0,10,0
+pooled,fair,-,422,3,,1,0,0,0,3,0,10,0
+pooled,fair,-,426,3,,1,0,0,0,3,0,10,0
+pooled,fair,-,520,1,1,1,1,1,1,3,0,10,2
+pooled,fair,-,592,1,,1,0,0,0,3,0,10,0
+pooled,fair,-,700,,2 3 4 6,0,4,0,0,,0,0,0
+pooled,fair,-,850,1,,1,0,0,0,3,0,10,0
+pooled,fair,-,861,,3,0,1,0,0,,0,0,0
+pooled,fair,-,fork,3 4 5,3 4,3,2,2,0,1 3 5,1,0,0
+pooled,fair,Mohenjo-daro,154,5,3,1,1,0,0,3,1,6,3
+pooled,fair,Mohenjo-daro,155,5,,1,0,0,0,3,0,6,0
+pooled,fair,Mohenjo-daro,156,3,3,1,1,1,1,3,1,6,2
+pooled,fair,Mohenjo-daro,220,2,,1,0,0,0,3,0,6,0
+pooled,fair,Mohenjo-daro,368,,5,0,1,0,0,,0,0,0
+pooled,fair,Mohenjo-daro,422,3,,1,0,0,0,3,0,6,0
+pooled,fair,Mohenjo-daro,426,3,,1,0,0,0,3,0,6,0
+pooled,fair,Mohenjo-daro,520,1,1,1,1,1,1,3,0,6,0
+pooled,fair,Mohenjo-daro,700,,2 3 4 6,0,4,0,0,,0,0,0
+pooled,fair,Mohenjo-daro,861,,3,0,1,0,0,,0,0,0
+pooled,fair,Mohenjo-daro,fork,3 4 5,3 4,3,2,2,0,1 3 5,1,0,0
+pooled,fair,Kalibangan,003,3,,1,0,0,0,3,0,10,0
+pooled,fair,Kalibangan,151,3,,1,0,0,0,3,0,10,0
+pooled,fair,Kalibangan,154,5,3,1,1,0,0,3,1,10,4
+pooled,fair,Kalibangan,155,5,,1,0,0,0,3,0,10,0
+pooled,fair,Kalibangan,156,1 3 4 5,3,4,1,1,0,1 3 4 5,1,0,0
+pooled,fair,Kalibangan,220,2,,1,0,0,0,3,0,10,0
+pooled,fair,Kalibangan,368,,5,0,1,0,0,,0,0,0
+pooled,fair,Kalibangan,408,4,,1,0,0,0,3,0,10,0
+pooled,fair,Kalibangan,422,3,,1,0,0,0,3,0,10,0
+pooled,fair,Kalibangan,426,3,,1,0,0,0,3,0,10,0
+pooled,fair,Kalibangan,520,1,1,1,1,1,1,3,0,10,2
+pooled,fair,Kalibangan,592,1,,1,0,0,0,3,0,10,0
+pooled,fair,Kalibangan,700,,2 3 4 6,0,4,0,0,,0,0,0
+pooled,fair,Kalibangan,850,1,,1,0,0,0,3,0,10,0
+pooled,fair,Kalibangan,861,,3,0,1,0,0,,0,0,0
+pooled,fair,Kalibangan,fork,3 4 5,3 4,3,2,2,0,1 3 5,1,0,0
+stacked,all,-,003,3,,1,0,0,0,5,0,13,0
+stacked,all,-,033,,3,0,1,0,0,,0,0,0
+stacked,all,-,116,,2,0,1,0,0,,0,0,0
+stacked,all,-,142,,3,0,1,0,0,,0,0,0
+stacked,all,-,151,3,,1,0,0,0,5,0,13,0
+stacked,all,-,154,5,3,1,1,0,0,5,0,13,4
+stacked,all,-,155,5,,1,0,0,0,5,0,13,0
+stacked,all,-,156,1 3 4 5 9,3,5,1,1,0,1 3 4 5 6,1,1,0
+stacked,all,-,220,2,,1,0,0,0,5,0,13,0
+stacked,all,-,226,,2,0,1,0,0,,0,0,0
+stacked,all,-,255,,3,0,1,0,0,,0,0,0
+stacked,all,-,368,,5,0,1,0,0,,0,0,0
+stacked,all,-,390,3 4 5 6 8,3 4 5,5,3,3,0,1 3 4 5 6,3,1,0
+stacked,all,-,405,5 7,5,2,1,1,0,3 5,1,0,0
+stacked,all,-,407,5,,1,0,0,0,5,0,13,0
+stacked,all,-,408,4,,1,0,0,0,5,0,13,0
+stacked,all,-,409,5,,1,0,0,0,5,0,13,0
+stacked,all,-,422,3,,1,0,0,0,5,0,13,0
+stacked,all,-,426,3,,1,0,0,0,5,0,13,0
+stacked,all,-,520,1,1,1,1,1,1,5,0,13,2
+stacked,all,-,592,1,,1,0,0,0,5,0,13,0
+stacked,all,-,617,6,,1,0,0,0,5,0,13,0
+stacked,all,-,690,,4,0,1,0,0,,0,0,0
+stacked,all,-,700,,1 2 3 4 6,0,5,0,0,,0,0,0
+stacked,all,-,850,1,,1,0,0,0,5,0,13,0
+stacked,all,-,861,,3,0,1,0,0,,0,0,0
+stacked,all,Mohenjo-daro,033,,3,0,1,0,0,,0,0,0
+stacked,all,Mohenjo-daro,116,,2,0,1,0,0,,0,0,0
+stacked,all,Mohenjo-daro,142,,3,0,1,0,0,,0,0,0
+stacked,all,Mohenjo-daro,154,5,3,1,1,0,0,3,1,7,2
+stacked,all,Mohenjo-daro,155,5,,1,0,0,0,3,0,7,0
+stacked,all,Mohenjo-daro,156,3 9,3,2,1,1,0,3 5,1,1,0
+stacked,all,Mohenjo-daro,220,2,,1,0,0,0,3,0,7,0
+stacked,all,Mohenjo-daro,226,,2,0,1,0,0,,0,0,0
+stacked,all,Mohenjo-daro,255,,3,0,1,0,0,,0,0,0
+stacked,all,Mohenjo-daro,368,,5,0,1,0,0,,0,0,0
+stacked,all,Mohenjo-daro,390,3 4,3 4 5,2,3,2,0,3 5,2,1,0
+stacked,all,Mohenjo-daro,405,5,5,1,1,1,1,3,0,7,3
+stacked,all,Mohenjo-daro,409,5,,1,0,0,0,3,0,7,0
+stacked,all,Mohenjo-daro,422,3,,1,0,0,0,3,0,7,0
+stacked,all,Mohenjo-daro,426,3,,1,0,0,0,3,0,7,0
+stacked,all,Mohenjo-daro,520,1,1,1,1,1,1,3,0,7,0
+stacked,all,Mohenjo-daro,690,,4,0,1,0,0,,0,0,0
+stacked,all,Mohenjo-daro,700,,1 2 3 4 6,0,5,0,0,,0,0,0
+stacked,all,Mohenjo-daro,861,,3,0,1,0,0,,0,0,0
+stacked,all,Kalibangan,003,3,,1,0,0,0,5,0,13,0
+stacked,all,Kalibangan,033,,3,0,1,0,0,,0,0,0
+stacked,all,Kalibangan,116,,2,0,1,0,0,,0,0,0
+stacked,all,Kalibangan,142,,3,0,1,0,0,,0,0,0
+stacked,all,Kalibangan,151,3,,1,0,0,0,5,0,13,0
+stacked,all,Kalibangan,154,5,3,1,1,0,0,5,0,13,4
+stacked,all,Kalibangan,155,5,,1,0,0,0,5,0,13,0
+stacked,all,Kalibangan,156,1 3 4 5 9,3,5,1,1,0,1 3 4 5 6,1,1,0
+stacked,all,Kalibangan,220,2,,1,0,0,0,5,0,13,0
+stacked,all,Kalibangan,226,,2,0,1,0,0,,0,0,0
+stacked,all,Kalibangan,255,,3,0,1,0,0,,0,0,0
+stacked,all,Kalibangan,368,,5,0,1,0,0,,0,0,0
+stacked,all,Kalibangan,390,3 4 5 6 8,3 4 5,5,3,3,0,1 3 4 5 6,3,1,0
+stacked,all,Kalibangan,405,5 7,5,2,1,1,0,3 5,1,0,0
+stacked,all,Kalibangan,407,5,,1,0,0,0,5,0,13,0
+stacked,all,Kalibangan,408,4,,1,0,0,0,5,0,13,0
+stacked,all,Kalibangan,409,5,,1,0,0,0,5,0,13,0
+stacked,all,Kalibangan,422,3,,1,0,0,0,5,0,13,0
+stacked,all,Kalibangan,426,3,,1,0,0,0,5,0,13,0
+stacked,all,Kalibangan,520,1,1,1,1,1,1,5,0,13,2
+stacked,all,Kalibangan,592,1,,1,0,0,0,5,0,13,0
+stacked,all,Kalibangan,617,6,,1,0,0,0,5,0,13,0
+stacked,all,Kalibangan,690,,4,0,1,0,0,,0,0,0
+stacked,all,Kalibangan,700,,1 2 3 4 6,0,5,0,0,,0,0,0
+stacked,all,Kalibangan,850,1,,1,0,0,0,5,0,13,0
+stacked,all,Kalibangan,861,,3,0,1,0,0,,0,0,0
+stacked,fair,-,003,3,,1,0,0,0,5,0,13,0
+stacked,fair,-,151,3,,1,0,0,0,5,0,13,0
+stacked,fair,-,154,5,3,1,1,0,0,5,0,13,4
+stacked,fair,-,155,5,,1,0,0,0,5,0,13,0
+stacked,fair,-,156,1 3 4 5 9,3,5,1,1,0,1 3 4 5 6,1,1,0
+stacked,fair,-,220,2,,1,0,0,0,5,0,13,0
+stacked,fair,-,368,,5,0,1,0,0,,0,0,0
+stacked,fair,-,390,3 4 5 6 8,3 4,5,2,2,0,1 3 4 5 6,2,1,0
+stacked,fair,-,405,5 7,,2,0,0,0,3 5,0,0,0
+stacked,fair,-,407,5,,1,0,0,0,5,0,13,0
+stacked,fair,-,408,4,,1,0,0,0,5,0,13,0
+stacked,fair,-,409,5,,1,0,0,0,5,0,13,0
+stacked,fair,-,422,3,,1,0,0,0,5,0,13,0
+stacked,fair,-,426,3,,1,0,0,0,5,0,13,0
+stacked,fair,-,520,1,1,1,1,1,1,5,0,13,2
+stacked,fair,-,592,1,,1,0,0,0,5,0,13,0
+stacked,fair,-,617,6,,1,0,0,0,5,0,13,0
+stacked,fair,-,700,,2 3 4 6,0,4,0,0,,0,0,0
+stacked,fair,-,850,1,,1,0,0,0,5,0,13,0
+stacked,fair,-,861,,3,0,1,0,0,,0,0,0
+stacked,fair,Mohenjo-daro,154,5,3,1,1,0,0,3,1,7,2
+stacked,fair,Mohenjo-daro,155,5,,1,0,0,0,3,0,7,0
+stacked,fair,Mohenjo-daro,156,3 9,3,2,1,1,0,3 5,1,1,0
+stacked,fair,Mohenjo-daro,220,2,,1,0,0,0,3,0,7,0
+stacked,fair,Mohenjo-daro,368,,5,0,1,0,0,,0,0,0
+stacked,fair,Mohenjo-daro,390,3 4,3 4,2,2,2,1,3 5,1,1,0
+stacked,fair,Mohenjo-daro,405,5,,1,0,0,0,3,0,7,0
+stacked,fair,Mohenjo-daro,409,5,,1,0,0,0,3,0,7,0
+stacked,fair,Mohenjo-daro,422,3,,1,0,0,0,3,0,7,0
+stacked,fair,Mohenjo-daro,426,3,,1,0,0,0,3,0,7,0
+stacked,fair,Mohenjo-daro,520,1,1,1,1,1,1,3,0,7,0
+stacked,fair,Mohenjo-daro,700,,2 3 4 6,0,4,0,0,,0,0,0
+stacked,fair,Mohenjo-daro,861,,3,0,1,0,0,,0,0,0
+stacked,fair,Kalibangan,003,3,,1,0,0,0,5,0,13,0
+stacked,fair,Kalibangan,151,3,,1,0,0,0,5,0,13,0
+stacked,fair,Kalibangan,154,5,3,1,1,0,0,5,0,13,4
+stacked,fair,Kalibangan,155,5,,1,0,0,0,5,0,13,0
+stacked,fair,Kalibangan,156,1 3 4 5 9,3,5,1,1,0,1 3 4 5 6,1,1,0
+stacked,fair,Kalibangan,220,2,,1,0,0,0,5,0,13,0
+stacked,fair,Kalibangan,368,,5,0,1,0,0,,0,0,0
+stacked,fair,Kalibangan,390,3 4 5 6 8,3 4,5,2,2,0,1 3 4 5 6,2,1,0
+stacked,fair,Kalibangan,405,5 7,,2,0,0,0,3 5,0,0,0
+stacked,fair,Kalibangan,407,5,,1,0,0,0,5,0,13,0
+stacked,fair,Kalibangan,408,4,,1,0,0,0,5,0,13,0
+stacked,fair,Kalibangan,409,5,,1,0,0,0,5,0,13,0
+stacked,fair,Kalibangan,422,3,,1,0,0,0,5,0,13,0
+stacked,fair,Kalibangan,426,3,,1,0,0,0,5,0,13,0
+stacked,fair,Kalibangan,520,1,1,1,1,1,1,5,0,13,2
+stacked,fair,Kalibangan,592,1,,1,0,0,0,5,0,13,0
+stacked,fair,Kalibangan,617,6,,1,0,0,0,5,0,13,0
+stacked,fair,Kalibangan,700,,2 3 4 6,0,4,0,0,,0,0,0
+stacked,fair,Kalibangan,850,1,,1,0,0,0,5,0,13,0
+stacked,fair,Kalibangan,861,,3,0,1,0,0,,0,0,0
