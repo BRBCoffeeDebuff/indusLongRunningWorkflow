@@ -1,0 +1,77 @@
+key,cisi,site,area,grid,raw_id,time,type,grade,motif,line
+124,Dlp-2,Desalpur,--,--,-,-,SEAL:R,Fair,None,590 407 790 440
+173,H-1086,Harappa,--,--,-782,-,POT:T:s,Poor,None,220 016
+176,H-1085,Harappa,--,--,-764,-,POT:T:s,Poor,None,235 033
+193,H-1083,Harappa,--,--,3759CIII:046,-,POT:T:s,Poor,None,697 590
+194,H-1082,Harappa,--,--,8695736,-,POT:T:s,Good,None,697 510
+195,H-1081,Harappa,--,--,8253737,-,POT:T:s,Good,None,697 722
+220,H-1142,Harappa,FTrench VI,-O9/59,11330644,Period 3C-3,TAB:B,Fair,Fish,400 154 440 220
+603,H-1732,Harappa,--,--,H94-2874,Period 3C,POT:T:s,Poor,None,158 805 480
+625,H-1745,Harappa,--,--,H95-2407Figure 39.09,Period 3C,POT:T:s,Fair,None,003 408
+715,H-1734,Harappa,ETrench 10W/11,--,H95-4450-31Figure 39.11,-,POT:T:s,Poor,None,016 220 382
+776,H-1958,Harappa,ETrench 11,--,H96-3055Figure 20.12,Period 3B/C,TAB:B,Fair,Gavi,712 840 400 740 440
+790,H-1961,Harappa,ETrench 11,--,H96-3120Figure 20.14,Period 3B/C,TAB:B,Poor,Gavi,400 740 440
+907,H-1959,Harappa,ETrench 11,--,H97-3398Figure 13.03,Period 3B/C,TAB:B,Poor,-,712 840 400 740 440
+952,H-1753,Harappa,--,--,H98-3812,Period 3C,POT:T:s,Fair,None,416
+1001,-,Harappa,FTrench 43,--,H99-3812Figure 35.04,Period 3C,POT:T:s,Poor,None,416
+1007,H-1726,Harappa,FTrench 43,--,H98-3822Figure 35.07,Period 3C,POT:T:s,Poor,None,740 100 692 491 002 817
+1008,H-1761,Harappa,FTrench 43,--,H98-3823Figure 36.09,Period 3C,POT:T:s,Poor,None,440
+1009,H-1762,Harappa,FTrench 43,--,H98-3824Figure 36.08,Period 3C,POT:T:s,Poor,None,440
+1015,H-1740,Harappa,FTrench 43,--,H99-3956Figure 36.01,Period 3C,POT:T:s,Poor,None,540 540
+1016,H-1756,Harappa,ABTrench 39N,--,H99-3958Figure 36.12,Period 3C,POT:T:s,Poor,None,440
+1017,H-1737,Harappa,FTrench 43,--,H99-3959Figure 35.03,Period 3C,POT:T:s,Poor,None,220 033
+1026,H-1751,Harappa,FTrench 43,--,H99-4112Figure 35.05,Period 3C,POT:T:s,Poor,None,416
+1028,H-1742,Harappa,FTrench 43,--,H99-4208Figure 36.02,Period 3C,POT:T:s,Poor,None,540 540
+1031,H-1758,Harappa,FTrench 43,--,H99-4211Figure 36.13,Period 3C,POT:T:s,Poor,None,440
+1032,H-1736,Harappa,FTrench 43,--,H99-4212Figure 35.02,Period 3C,POT:T:s,Poor,None,220 033
+1033,H-1757,Harappa,FTrench 43,--,H99-4214Figure 36.10,Period 3C,POT:T:s,Poor,None,440
+1037,H-1760,Harappa,FTrench 43,--,H99-4360Figure 36.11,Period 3C,POT:T:s,Poor,None,440
+1038,H-1749,Harappa,FTrench 43,--,H99-4361Figure 36.06,Period 3C,POT:T:s,Poor,None,013
+1039,H-1759,Harappa,FTrench 43,--,H99-4362Figure 36.14,Period 3C,POT:T:s,Poor,None,440
+1040,H-1750,Harappa,FTrench 43,--,H99-4363Figure 36.04,Period 3C,POT:T:s,Poor,None,013
+1041,H-1748,Harappa,FTrench 43,--,H99-4365Figure 36.05,Period 3C,POT:T:s,Poor,None,013
+1042,H-1752,Harappa,FTrench 43,--,H99-4366Figure 35.06,Period 3C,POT:T:s,Poor,None,416
+1043,-,Harappa,FTrench 43,--,H99-4369Figure 36.03,Period 3C,POT:T:s,Poor,None,416
+1044,-,Harappa,FTrench 43,--,H99-4370Figure 36.07,Period 3C,POT:T:s,Poor,None,013
+1045,-,Harappa,FTrench 43,--,H99-4371Figure 36.15,Period 3C,POT:T:s,Poor,None,440
+1063,H-2,Harappa,FGranery,-J9/10,5880012,Period 3C-1,SEAL:S,Good,Bull1:W,232 740 176 745 440 617
+1068,H-7,Harappa,AB-,--,PI-41008,-,SEAL:S,Good,Bull1:W,920 440 692 001 542 250
+1146,H-90,Harappa,FGranery,-I9/4,7786227,Period 3C-1,SEAL:S,Good,Elep,521 368 280 192 440
+1161,H-101,Harappa,--,--,13692,-,SEAL:S,Good,None,740 760 440
+1207,H-172,Harappa,Cemetery R 37-,--,XXXII-22,-,TAB:B,Poor,Gavi,712 840 400 740 440
+1415,H-411,Harappa,FTrench I,-M11/15,117078,Period 3C-2,SEAL:S,Good,Bull1:J,740 440 240 001 820
+1596,H-690,Harappa,--,--,-,-,POT:T:s,Poor,None,697 510
+1610,H-705,Harappa,FTrench I,-M10/10,2430337,Period 3C-4,TAB:B,Poor,Gavi,712 840 400 740 440
+1650,H-757,Harappa,FGranery,-I9/2,5724655,Period 3C-4,TAB:B,Good,None,740 100 440
+1651,H-758,Harappa,--,--,14052,-,TAB:B,Good,None,740 100 440
+1653,H-761,Harappa,--,--,-,-,TAB:B,Poor,None,400 154 440 220
+1902,K-28,Kalibangan,KLB-1-,ZC7-,KLB1 16945,Period 3C,SEAL:S,Good,Gaur,440 411 740 335 002 285 491
+1908,K-40,Kalibangan,KLB-2-,--,KLB2 21705,-,SEAL:S,Fine,Elep,760 031 002 861 791 440 717
+1965,K-121,Kalibangan,KLB-2-,J7-,KLB2 16948,Period 3C,ROD,Fair,None,090 740 240 032 440
+2016,L-45,Lothal,SRG 2B 8,--,05040(S052) CLIX-A4,-,SEAL:S,Good,Gaur,411 440 236 220 741 634
+2192,M-1805,Mohenjo-daro,DKC,11330/0641,DK-C 2692212,-,SEAL:S,Poor,Bull1:S,740 440 741 060 920
+2225,M-1923,Mohenjo-daro,DKG. (S),44-,DK1082945,Period 4,SEAL:S,Fair,Tigr,740 760 440 853 016
+2236,M-1677,Mohenjo-daro,DKG. (N),6-,DK11358130,Period 3C-4,SEAL:S,Fair,Bull1:W,520 382 032 002 820 001 440 012
+2265,M-888,Mohenjo-daro,DKB,322 Q/21,DK-B 1892155,-,SEAL:S,Fair,Bull1:S,520 220 240 741 440
+2277,M-1990,Mohenjo-daro,DKG. (S),52-,DK3473327,Period 3C-2,SEAL,Poor,None,740 760 440 240 220 002 861
+2493,M-709,Mohenjo-daro,DKG. (S),7-,DK1234271,Period 4,SEAL:S,Good,Bull1:W,740 100 001 440 742 060 920
+2641,M-114,Mohenjo-daro,DKG. (N),14-,DK12504166,Period 3C-3,SEAL:S,Good,Bull1:S,740 760 440 002 297 416
+2667,M-140,Mohenjo-daro,DKG. (S),--,DK5432563,Period 3B/C,SEAL:S,Good,Bull1:S,740 336 002 220 065 440 455
+2676,M-149,Mohenjo-daro,DKC,--,D619233,-,SEAL:S,Fair,Bull1:J,740 760 440 060 550
+3078,M-627,Mohenjo-daro,HRA,1337 W/23,HR 582004,-,SEAL:S,Poor,Bull1:W,617 243 741 615 440 220
+3105,M-666,Mohenjo-daro,DKG. (S),90-,DK4747243,Period 3C-4,SEAL:S,Poor,Bull1,740 440 231 060 692
+3169,M-746,Mohenjo-daro,DKB,722 O/23,DK-B 2198081,-,SEAL:S,Poor,Bull1:I,740 440 220 032 741 390 590 032
+3360,M-967,Mohenjo-daro,DKG. (S),--,DK6753460,Period 3C-1,SEAL:S,Fair,Bull1:W,401 861 440 220
+3582,M-1275,Mohenjo-daro,--,--,UPM/MD-238,-,SEAL:R,Good,None,740 752 440 220 032 798
+3826,M-1632,Mohenjo-daro,MN-,--,MN-E 83-612,-,BNGL,Poor,None,440 220 413
+3911,H-1735,Harappa,F-,--,H98-4077Figure 35.09,Period 3C,POT:T:s,fair,None,016
+3927,H-1075,Harappa,--,--,-058,-,SEAL:R,Good,None,742 440 556
+3950,H-1084,Harappa,--,--,-781,-,POT:T:s,Poor,None,220 032
+3954,H-1088,Harappa,FTrench I,-M11/13,1087a/1  3262CII:021  734,Period 3C-1,POT:T:s,Poor,None,020
+3955,H-1092,Harappa,--,--,-783,-,POT:T:s,Fair,None,440
+3956,H-1093,Harappa,--,--,-425,-,POT:T:s,Fair,None,440
+3957,H-1094,Harappa,--,--,-785,-,POT:T:s,Poor,None,440
+3958,H-1098,Harappa,--,--,-427,-,POT:T:s,Fair,None,440
+4001,M-1894,Mohenjo-daro,--,--,RMW/MD 50.77 (1)600,-,SEAL:S,Fair,Zebu,740 440 233 002 413 368 031
+4166,-,Dholavira,Castle-,--,-,-,TAB:I,Good,None,776 440 003 421
+4676,H-1087,Harappa,--,--,12655,-,POT:T:s,Poor,None,066 033

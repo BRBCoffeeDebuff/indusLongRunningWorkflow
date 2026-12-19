@@ -1,0 +1,10 @@
+object,axis,pixels,catalog_mm,print_px_per_mm,vessel_mm,edge_mm
+H-169,horizontal,145,14.0,5.1786,171.86,23.73
+H-169,vertical,136,13.5,5.037,176.69,24.4
+H-170,horizontal,144,14.0,5.1429,173.06,23.9
+H-170,vertical,120,11.4,5.2632,169.1,23.35
+H-171,horizontal,283,26.7,5.2996,167.94,23.19
+H-171,vertical,164,15.2,5.3947,164.98,22.78
+H-172,horizontal,258,25.0,5.16,172.48,23.82
+H-172,vertical,149,14.5,5.1379,173.22,23.92
+median,pooled,,,5.1693,172.17,23.78

@@ -1,0 +1,9 @@
+sample,group,fields,keys,unknown_keys,gharial_keys,lines,gharial_lines
+all,ending,5,5,1,4,2,2
+all,other440,4,4,0,0,2,0
+all,other400_740,62,62,0,8,41,5
+all,rest,596,405,6,21,234,12
+fair_or_better,ending,1,1,0,1,1,1
+fair_or_better,other440,3,3,0,0,2,0
+fair_or_better,other400_740,49,49,0,5,35,4
+fair_or_better,rest,386,239,1,10,174,9

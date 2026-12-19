@@ -88,6 +88,7 @@ The [baseline guide](docs/baseline.md) starts with one public transcription, 4,6
 | [135 · Can we predict the reverse?](docs/studies/135-reverse/) | Hold out whole inscriptions, check the two readings of H-218 and score predictions of layout and stroke count separately. |
 | [136 · What goes on the fourth face?](docs/studies/136-fourth/) | Compare a four-sided bar with gaming pieces, match the fork and five across three sites and locate a miniature goblet on the excavation plan. |
 | [137 · Four and two, or six?](docs/studies/137-spacing/) | Measure the gap between stroke groups on H-719 and eleven seals. Check a goblet drawing cited for three different finds. |
+| [138 · Which goblets were in the trough?](docs/studies/138-trough/) | Correct a stamp attribution, check the scale of H-167 and compare a mark on pottery with three signs on gharial tablets. |
 
 ## Repository guide
 
@@ -96,6 +97,8 @@ The [baseline guide](docs/baseline.md) starts with one public transcription, 4,6
 - [docs/figures/](docs/figures/) contains schematic drawings. [docs/](docs/) also holds illustrated PDFs and two interactive viewers. The large source archives, historical working files and private copies of scans stay outside the repository.
 
 ## Current work on tablets, seals and pottery
+
+**[Study 138](docs/studies/138-trough/) traces the goblets in trough 470 to an earlier report.** I withdraw the identification of their stamp as two rows of five. A separate mark common on pottery also occurs in two tablet lines that share the ending `400 740 440`. Four of the five tablets have a gharial label. The fifth, H-1959, offers a check on this prediction. Only one reading is graded Fair or better. [See the tablet comparison](docs/figures/trough-tablets.svg) or [download the illustrated report](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/trough.pdf).
 
 **[Study 137](docs/studies/137-spacing/) finds a separate raised pair on Harappa tablet H-719.** Its two upper strokes sit almost three stroke spacings to the right of the four below. On one seal, M-1833, we can compare a centred stack with a displaced pair in the same impression. The arrangement helps divide the signs. What they mean remains open. [See the annotated photographs](docs/figures/spacing-plates.jpg) or [download the report](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/spacing.pdf).
 
@@ -215,6 +218,7 @@ Can the signs labelled 176 and 178 be distinguished on the original surfaces? [T
 
 ## Downloads
 
+- [The goblets in trough 470 · Four-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/trough.pdf) · [Tablet comparisons · CSV](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/studies/138-trough/groups.csv)
 - [Four and two, or six? · Four-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/spacing.pdf) · [Stroke measurements · CSV](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/studies/137-spacing/offsets.csv)
 - [What goes on the fourth face? · Four-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/fourth.pdf) · [Seven objects · CSV](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/studies/136-fourth/fives.csv)
 - [Can we predict the reverse? · Four-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/reverse.pdf) · [Alternative readings · CSV](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/studies/135-reverse/sensitivity.csv)
