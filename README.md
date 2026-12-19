@@ -83,6 +83,7 @@ The [baseline guide](docs/baseline.md) starts with one public transcription, 4,6
 | [130 · Four pots of fish?](docs/studies/130-pots/) | A caption points to the wrong tablet. Check the photographs, the four incised pieces, and their distance from the stamped goblets. |
 | [131 · Turning the Harappa tablets](docs/studies/131-prisms/) | Follow the diamond as a tablet turns. Test whether the cuts count recovered pieces and see how the pattern changes outside a deposit of sixteen. |
 | [132 · Do similar seals share inscriptions?](docs/studies/132-style/) | Compare 55 published carving groups and follow a line from Harappa tablets to two clay discs bearing the imprint of matting at Mohenjo-daro. |
+| [133 · What was tied to the clay?](docs/studies/133-cords/) | Compare a Harappa tablet with a probable package sealing, test whether two clay discs share a stamp and reconstruct a damaged impression on a pot. |
 
 ## Repository guide
 
@@ -91,6 +92,8 @@ The [baseline guide](docs/baseline.md) starts with one public transcription, 4,6
 - [docs/figures/](docs/figures/) contains schematic drawings. [docs/](docs/) also holds illustrated PDFs and two interactive viewers. The large source archives, historical working files and private copies of scans stay outside the repository.
 
 ## Current work on tablets, seals and pottery
+
+**[Study 133](docs/studies/133-cords/) follows a fork and three strokes from a Harappa tablet to a probable package sealing at Mohenjo-daro.** The [back of the clay](docs/studies/133-cords/cord.jpg) bears knotted cords and matting. On a pot from Kalibangan, two seal parallels suggest a fork where only a stem survives. A nearby counterexample keeps that restoration uncertain. The [illustrated report](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/cords.pdf) shows what we can infer about use and which marks remain unread.
 
 **[Study 132](docs/studies/132-style/) tracks a carrying figure beside three strokes.** The same two signs appear on seals, Harappa tablets and [two clay discs with woven impressions](docs/studies/132-style/#a-house-facing-first-street) found in different rooms of one building. The evidence for a workshop signature is weak. A [two-sided seal](docs/figures/style-links.svg) shows how complete lines could recur in different combinations.
 
@@ -200,6 +203,7 @@ Can the signs labelled 176 and 178 be distinguished on the original surfaces? [T
 
 ## Downloads
 
+- [What was tied to the clay? · Four-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/cords.pdf) · [Restoration tests · CSV](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/studies/133-cords/restoration.csv)
 - [Do similar seals share inscriptions? · Five-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/style.pdf) · [Seal register · CSV](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/studies/132-style/members.csv) · [Tablet links · CSV](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/studies/132-style/tablet.csv)
 - [Turning the Harappa tablets · Four-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/prisms.pdf) · [Prism register · CSV](docs/studies/131-prisms/layout.csv)
 - [Four pots of fish? · Four-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/pots.pdf) · [Excavation register · CSV](docs/studies/130-pots/finds.csv)
