@@ -98,10 +98,10 @@ This index preserves the original chronology. The first six phases developed the
 81. What changes when a sign is added?
 82. What stays the same when the count changes?
 83. One tablet, three seals
-84. Two tablet inscriptions on one seal
+84. Two tablet inscriptions on one seal. [Revisited in Study 116](studies/116-strokes/)
 85. The missing square on H-1800
-86. Two inscriptions, one copper tablet
-87. The square and the fish
+86. Two inscriptions, one copper tablet. [The 749 pairing in Study 117](studies/117-companions/)
+87. The square and the fish. [M-605 and H-134 in Study 116](studies/116-strokes/)
 88. What does the six count?
 89. Seven strokes at Rupar
 90. The missing oval on H-768

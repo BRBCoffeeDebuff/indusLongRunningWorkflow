@@ -67,6 +67,7 @@ The [baseline guide](docs/baseline.md) starts with one public transcription, 4,6
 | [114 · Three tools and two wheels](docs/studies/114-metal/) | A short group connects two tablets and a seal. Measured tools and seals test proposals about bronze, weight and royal titles. |
 | [115 · Two broken tablets and the Harappa hoard](docs/studies/115-hoard/) | Two parallel inscriptions predict missing signs on H-2150 and H-2151. Excavation records separate a jar of tools from a group of six seals. |
 | [116 · Where does the tablet line end on a seal?](docs/studies/116-strokes/) | A complete five-sign line on copper tablet M-605 recurs on seal H-134 before two high strokes and a diamond. |
+| [117 · What was on the broken copper tablet?](docs/studies/117-companions/) | The first three signs on M-594 predict 255. A comparison at Harappa tests what they predict on the other face. |
 
 ## Repository guide
 
@@ -75,6 +76,10 @@ The [baseline guide](docs/baseline.md) starts with one public transcription, 4,6
 - [docs/figures/](docs/figures/) contains schematic drawings. [docs/](docs/) also holds illustrated PDFs and two interactive viewers. The large source archives, historical working files and private copies of scans stay outside the repository.
 
 ## Current work on tablets, seals and pottery
+
+[Study 117](docs/studies/117-companions/) weighs two doubtful signs proposed in 1977 for broken copper tablet M-594. The first is probable. The marked fish after it depends on just one complete parallel. Four tablets from Harappa with the same opening also share the arrangement of a second field, even when the number of strokes changes.
+
+![M-594, M-1548 and M-1549. Proposed restorations are shown in rust.](docs/figures/companions-tablets.svg)
 
 [Study 116](docs/studies/116-strokes/) finds a possible division on a Harappa seal. The three strokes after the fish also finish a line on a copper tablet at Mohenjo-daro. The seal adds two shorter strokes and a diamond. An independent check at Lothal rules out reading the two strokes as the exact number of surviving stamp impressions.
 
@@ -142,6 +147,7 @@ Can the signs labelled 176 and 178 be distinguished on the original surfaces? [T
 
 ## Downloads
 
+- [The broken copper tablet · Four-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/companions.pdf) · [Object readings · CSV](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/studies/117-companions/witnesses.csv)
 - [Where the tablet line ends · Five-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/strokes.pdf) · [Seal and tablet matches · CSV](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/studies/116-strokes/bridges.csv)
 - [Two broken tablets and the Harappa hoard · Four-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/hoard.pdf) · [Tablet register · CSV](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/studies/115-hoard/register.csv)
 - [Three tools and two wheels · Four-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/metal.pdf) · [Objects and inscriptions · CSV](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/studies/114-metal/witnesses.csv)

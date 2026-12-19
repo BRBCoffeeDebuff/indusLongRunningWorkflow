@@ -1,0 +1,222 @@
+key,tablet,first,second,starts_target,order,direction,class,first_direction_js,shape,period
+198,H-1138,740 603 240 060 692,700 034,0,700 first,R/L,VN,R/L,rectangular,-
+225,-,804 740 219,700 033,0,700 first,R/L,VN,R/L,circular,-
+249,H-1133,400 892 831,700 032,0,700 first,R/L,VN,R/L,conical,-
+270,H-1156,200 705 380,700 032,0,700 first,R/L,VN,,rectangular,-
+273,H-1102,400 740 382,700 032,0,700 first,R/L,VN,R/L,rectangular,-
+280,-,740 904 240 002 817,700 032,0,700 first,R/L,VN,R/L,rectangular,-
+297,H-874,400 740 455,520 233 240,0,,,,R/L,cylindrical,-
+300,-,700 033 711 335 575 413,740 048 741 851,0,,,,R/L,rectangular,-
+305,H-1113,413,692,0,,,,,square,-
+313,H-1123,525 550 220,700 032,0,700 first,R/L,VN,R/L,rectangular,-
+316,-,740 904 240,033 700,0,strokes first,R/L,NV,R/L,rectangular,-
+317,H-1321,400 226 032,700 032,0,700 first,R/L,VN,R/L,notched oval,-
+370,H-2016,317 740 335 740 176 002 920 491,700 032 740 335 575 413,0,,,,R/L,rectangular,3
+371,H-1771,740 031 001 140,700 032,0,700 first,L/R,VN,L/R,rectangular,3
+373,H-1924,550 003 435,033 700,0,strokes first,R/L,NV,R/L,circular,3
+375,H-1881,415 700 033 171,700 036,0,700 first,R/L,VN,R/L,rectangular,3
+377,H-1878,033 700,167 705,0,strokes first,-,NV,,rectangular,3
+382,H-1894,400 740 061 140,700 034,0,700 first,R/L,VN,R/L,rectangular,3
+383,H-1773,740 031 001 140,700 032,0,700 first,L/R,VN,L/R,rectangular,3
+386,H-1853,400 617 829,700 032,0,700 first,R/L,VN,R/L,rectangular,3
+392,H-1858,033 700,400 137,0,strokes first,R/L,NV,R/L,rectangular,3
+394,H-1987,390 004 455 371 741 590,700 034,0,700 first,R/L,VN,R/L,rectangular,3
+395,H-1994,200 705 380,700 033,0,700 first,-,VN,,cylindrical,3
+396,H-1877,400 775 516,034 700,0,strokes first,R/L,NV,R/L,rectangular,3
+400,H-1772,740 031 001 140,700 032,0,700 first,R/L,VN,R/L,rectangular,3
+406,H-1895,400 740 100 240,700 034,0,700 first,L/R,VN,L/R,oval,3
+409,H-1942,405 035 002 861,032 700,0,strokes first,R/L,NV,R/L,prism,3
+410,H-1897,400 740 904 240,033 700,0,strokes first,R/L,NV,R/L,isosceles trapezoid,3
+414,H-1915,032 920 491,700 033,0,700 first,R/L,VN,R/L,rectangular,3
+415,H-1832,400 297 352 892 590 740 176,700 034,0,700 first,R/L,VN,R/L,rectangular,3
+419,H-1898,400 368 741,700 033,0,700 first,R/L,VN,R/L,isosceles trapezoid,3
+422,H-1943,740 384 031,700 034,0,700 first,R/L,VN,R/L,prism,3
+424,H-1845,740 642 240 060 692,700 034,0,700 first,R/L,VN,R/L,rectangular,3
+427,H-1854,400 740 717,700 034,0,700 first,R/L,VN,R/L,rectangular,3
+433,H-1905,700 033,740 843,0,700 first,R/L,VN,L/R,notched oval,3
+437,H-1912,033 700,520 240,0,strokes first,L/R,VN,L/R,leaf,3
+453,H-1909,740 817 491,700 032,0,700 first,R/L,VN,R/L,semi-circular,3
+458,H-1940,400 740 067 100,700 033,0,700 first,L/R,VN,L/R,prism,3
+459,H-1991,740 100 415,824 892 413,0,,,,R/L,cylindrical,3
+461,H-1919,700 031,740 892,0,700 first,R/L,VN,R/L,prism,3
+463,H-1827,700 032 690 368 817,400 740 176,0,,,,R/L,rectangular,3
+466,H-1882,002 820,861 003,0,,,,R/L,rectangular,3
+467,H-1825,740 176 220,700 034,0,700 first,L/R,VN,L/R,rectangular,3
+468,H-1876,400 775 516,034 700,0,strokes first,R/L,NV,R/L,rectangular,3
+480,H-1850,400 740 760 382,700 034,0,700 first,R/L,VN,R/L,rectangular,3
+485,H-1953,520 220 415 240 803,700 032 220,0,,,,R/L,rectangular,3
+499,H-1862,700 033 400 740 388,700 033 368 091,0,,,,L/R,rectangular,-
+506,H-1867,151 740 221,700 034,0,700 first,R/L,VN,R/L,rectangular,3
+508,H-1869,151 740 222,700 034,0,700 first,R/L,VN,R/L,rectangular,3
+509,H-1868,151 740 222,700 034,0,700 first,R/L,VN,R/L,rectangular,3
+510,H-1916,520 070 255 832,700 004,0,,,,R/L,triangular,3
+515,H-1908,520 240,700 033,0,700 first,R/L,VN,R/L,semi-circular,3
+516,H-1938,740 690 435 255,033 700,1,strokes first,R/L,NV,R/L,prism,3
+535,H-1977,740 032 840,740 032 840,0,,,,R/L,rectangular,3
+548,H-1931,400 740 176 791,700 032,0,700 first,R/L,VN,R/L,prism,-
+550,H-1822,400 740 176 519,700 033,0,700 first,R/L,VN,R/L,cuboid,3
+554,H-1906,400 090 740 400 090,700 032,0,700 first,R/L,VN,R/L,heart,-
+556,H-1939,400 740 141,824 892 413,0,,,,R/L,prism,-
+557,H-1855,400 153 118,032 700,0,strokes first,R/L,NV,R/L,rectangular,-
+559,H-1834,298 350 892 590,740 388 031,0,,,,R/L,rectangular,-
+560,H-1873,400 236 233,700 033,0,700 first,R/L,VN,R/L,rectangular,-
+567,H-1923,400 740 032 840,700 032,0,700 first,R/L,VN,R/L,circular,3
+569,H-1922,400 740 920 320 233 240 798,700 032,0,700 first,R/L,VN,R/L,circular,3
+570,H-1797,740 690 435 255 055,032 700,1,strokes first,L/R,VN,R/L,rectangular,3
+581,H-1990,700 033 711 335 575 413,851 740 705 924 156,0,,,,R/L,rectangular,3
+593,H-1839,740 100 175 630 705,700 033,0,700 first,R/L,VN,R/L,rectangular,3
+594,H-2022,740 752 175 002 861,032 850 031,0,,,,R/L,prism,3
+598,H-1859,033 700,400 137,0,strokes first,R/L,NV,R/L,rectangular,3
+599,H-1864,740 142 062 002 817,032 700,0,strokes first,R/L,NV,R/L,rectangular,-
+601,H-2021,740 752 463 495 240 415,740 752 070 255 832,0,,,,R/L,prism,3
+624,H-1817,400 525 554,700 034,0,700 first,R/L,VN,R/L,rectangular,3
+627,H-1917,400 151 097,700 004,0,,,,R/L,triangular,3
+628,H-1899,032 032 700,520 033 033,0,,,,R/L,rectangular-round,3
+631,H-1842,740 690 435 176 233 803,033 700,1,strokes first,R/L,NV,R/L,rectangular,3
+635,H-1814,400 525 550 033 705 240,740 033 711 335 575 413,0,,,,R/L,rectangular,3
+637,H-1860,400 097,700 034,0,700 first,R/L,VN,R/L,rectangular,3
+646,H-1824,740 176 031 060 201,700 034,0,700 first,R/L,VN,R/L,rectangular,3
+649,H-1823,400 740 798 365 415 001,700 034,0,700 first,R/L,VN,R/L,rectangular,3
+652,H-1841,740 540 204 255,700 032,0,700 first,R/L,VN,R/L,rectangular,3
+653,H-1813,400 525 550 033 705 220,700 033 711 335 575 413,0,,,,R/L,rectangular,3
+654,H-1863,400 740 388,368 091,0,,,,L/R,rectangular,3
+675,H-1903,740 923 235,033 700,0,strokes first,R/L,VN,R/L,hexagonal,3
+682,H-1146,526 554 002 820,700 032,0,700 first,R/L,VN,R/L,circular,3
+686,H-1846,740 603 240 060 692,700 034,0,700 first,R/L,VN,R/L,rectangular,-
+687,H-1989,700 033 711 335 575 413,851 740 705 924 156,0,,,,R/L,rectangular,3
+689,H-1988,700 033 711 335 575 413,851 740 705 924 156,0,,,,R/L,rectangular,3
+699,H-1856,033 700,951 090,0,strokes first,-,NV,,rectangular,2/3
+729,H-2010,740 482 240 002 861,740 176 220 235,0,,,,R/L,oval,3
+742,H-1810,033 711 335 575 413,740 048 741 851,0,,,,R/L,rectangular,3
+743,H-1907,520 240,700 034,0,700 first,R/L,VN,R/L,heart,3
+751,H-1872,400 236 220,700 033,0,700 first,R/L,VN,R/L,rectangular,3
+758,H-1768,700 033,144,0,700 first,R/L,VN,,square,3
+765,H-1936,511 032 142,700 032,0,700 first,L/R,VN,L/R,prism,3
+771,H-1930,408 817 920 002 861,032 700 601,0,,,,R/L,prism,3
+772,H-1831,156 176,700 034,0,700 first,R/L,VN,R/L,rectangular,3
+773,H-1830,156 176,700 034,0,700 first,R/L,VN,R/L,rectangular,3
+774,H-1861,368 091,700 033,0,700 first,R/L,VN,R/L,rectangular,3
+780,H-1844,400 154 690,700 034,0,700 first,R/L,VN,R/L,rectangular,3
+784,H-1871,151 740 235,700 034,0,700 first,R/L,VN,R/L,rectangular,3
+788,H-1840,090 740 255 705 060 550,317 272 637,0,,,,R/L,rectangular,3
+806,H-2189,400 740 152 240,824 700,0,,,,R/L,heart,3
+831,H-1880,520 033 033,034 700,0,strokes first,R/L,NV,R/L,rectangular,3
+863,H-1896,400 892 831,700 033,0,700 first,R/L,VN,R/L,oval,3
+864,H-1925,033 700,516 775,0,strokes first,-,NV,,circular,3
+867,H-1812,400 525 550 033 705 240,700 033 711 335 575 413,0,,,,R/L,rectangular,3
+869,H-1995,400 151 142,700 033,0,700 first,R/L,VN,R/L,cylindrical,3
+876,H-1879,032 032 700,520 033 033,0,,,,R/L,rectangular,3
+890,H-1829,156 176,700 034,0,700 first,R/L,VN,R/L,rectangular,3
+895,H-1828,156 176,700 034,0,700 first,R/L,VN,R/L,rectangular,3
+901,H-1870,158 221,700 034,0,700 first,R/L,VN,R/L,rectangular,3
+902,H-2020,090 740 240 235,690 590 032 220,0,,,,R/L,prism,3
+904,H-2019,090 740 240 235,690 590 032 220,0,,,,R/L,prism,3
+913,H-1992,520 220 415,520 220 415,0,,,,R/L,cylindrical,3
+916,H-1811,400 525 550 033 705 240,700 033 711 335 575 413,0,,,,R/L,rectangular,-
+917,H-1933,400 520 400 352,700 033,0,700 first,R/L,VN,R/L,prism,-
+921,H-1929,400 740 061 140,700 033,0,700 first,R/L,VN,R/L,prism,3
+922,H-1902,158 003 494,700 032,0,700 first,R/L,VN,R/L,rectangular-notched,3
+923,H-1945,400 740 388 717 705,032 700,0,strokes first,R/L,VN,R/L,prism,3
+927,H-1941,400 236 220,700 032,0,700 first,R/L,VN,R/L,prism,3
+930,H-1883,740 790 032,700 033,0,700 first,R/L,VN,R/L,rectangular,3
+937,H-2011,740 482 240 002 861,740 176 220 235,0,,,,R/L,elliptical,3
+938,H-1937,740 690 435 255,034 700,1,strokes first,R/L,NV,R/L,prism,3
+945,H-2142,526 550 233,700 033,0,700 first,L/R,VN,L/R,rectangular,3
+1021,H-1774,400 740 335 482 175,700 032,0,700 first,R/L,VN,R/L,rectangular,3
+1023,H-1793,740 752 482 240,700 745,0,,,,R/L,cylindrical,3
+1024,H-1851,740 803 892 031 002 861,033 700,0,strokes first,R/L,NV,R/L,rectangular,3
+1057,H-733,740 390 590 240,700 033,0,700 first,R/L,VN,R/L,cylindrical,-
+1214,H-180,151 390 590 741 330 368,151 390 590 741 330 368,0,,,,R/L,rectangular,-
+1215,H-182,740 032 840,740 032 840,0,,,,R/L,rectangular,-
+1236,H-205,700 033 711 335 575 413,740 048 741 850,0,,,,R/L,rectangular,-
+1237,H-206,740 642 240 204 705 621,700 033,0,700 first,R/L,VN,R/L,rectangular,-
+1240,H-209,400 921 690 435 255 055,700 032,0,700 first,R/L,VN,R/L,rectangular,-
+1241,H-210,740 100 176 101,698,0,,,,,rectangular,-
+1242,H-211,400 740 898 617,033 700,0,strokes first,R/L,NV,R/L,rectangular,-
+1243,H-212,400 156 118,032 700,0,strokes first,R/L,NV,R/L,rectangular,-
+1244,H-213,400 520 400 352,700 032,0,700 first,R/L,VN,R/L,rectangular,-
+1245,H-214,400 520 400 353,700 032,0,700 first,L/R,VN,L/R,cuboid-convex,-
+1246,H-215,400 137,700 034,0,700 first,R/L,VN,R/L,rectangular,-
+1247,H-216,740 337 484,700 033,0,700 first,L/R,VN,L/R,rectangular,-
+1248,H-217,740 337 484,700 032,0,700 first,R/L,VN,R/L,rectangular,-
+1249,H-218,740 336 176,700 033,0,700 first,R/L,VN,R/L,rectangular,-
+1250,H-219,415 035 171,700 033,0,700 first,R/L,VN,R/L,rectangular,-
+1256,H-229,400 740 892 617,700 033,0,700 first,R/L,VN,R/L,oval,-
+1257,H-230,520 072 219,700 032,0,700 first,R/L,VN,R/L,hexagonal,-
+1258,H-231,520 220 240 002 820,700 033,0,700 first,R/L,VN,R/L,elliptical,-
+1259,H-232,400 740 177 519,700 032,0,700 first,R/L,VN,R/L,notched oval,-
+1260,H-233,400 740 176,700 033,0,700 first,R/L,VN,R/L,crescent,-
+1262,H-236,740 032 840 679,690 368 817,0,,,,R/L,fish,-
+1263,H-237,740 642 240 060 692,700 033,0,700 first,L/R,VN,L/R,fish,-
+1269,H-244,104 002 820,034,0,,,,,circular,-
+1270,H-245,400 807 740 219,700 033,0,700 first,R/L,VN,R/L,circular,-
+1273,H-248,400 740 920 320 233 240 798,700 033,0,700 first,R/L,VN,R/L,circular,-
+1274,H-249,033 700,520 233,0,strokes first,R/L,NV,R/L,circular,-
+1276,H-251,400 740 100 240,700 032,0,700 first,R/L,VN,R/L,prism,-
+1602,H-697,740 904 240 002 817,700 032,0,700 first,R/L,VN,R/L,rectangular,-
+1607,H-702,137 002 820,700 033,0,700 first,R/L,VN,R/L,rectangular,-
+1620,H-717,700 032,705 904,0,700 first,R/L,VN,R/L,cylindrical,-
+1633,H-734,740 390 590 240,700 033,0,700 first,R/L,VN,R/L,cylindrical,-
+1637,H-743,740 752 482 240,700 745,0,,,,R/L,cylindrical,-
+1653,H-761,400 154 440 220,400 156 435 255,0,,,,R/L,rectangular,-
+1656,H-764,740 717 790,697,0,,,,,rectangular,-
+1657,H-765,740 717 790,697,0,,,,,rectangular,-
+1658,H-766,065 826,700 032,0,700 first,R/L,VN,R/L,rectangular,-
+1659,H-767,400 740 220 415 798,700 033,0,700 first,R/L,VN,R/L,plano-convex,-
+1662,H-770,151 840 416,700 033,0,700 first,R/L,VN,R/L,rectangular,-
+1663,H-771,032 257 840,700 034,0,700 first,R/L,VN,R/L,rectangular,-
+1665,H-773,740 798 803 002 390 530 741,700 033 711 335 575 413,0,,,,R/L,plano-convex,-
+1666,H-774,400 525 550 033 705 240,700 033 711 335 575 413,0,,,,R/L,rectangular,-
+1667,H-776,740 803 741 031 032 716,033 700,0,strokes first,R/L,NV,R/L,rectangular,-
+1668,H-777,390 004 104,032 700,0,strokes first,R/L,NV,R/L,rectangular,-
+1669,H-778,390 004 817,700 032,0,700 first,R/L,VN,R/L,rectangular,-
+1671,H-780,740 400 142 061,700 034,0,700 first,R/L,VN,R/L,rectangular,-
+1672,H-781,740 904 240,033 700,0,strokes first,R/L,NV,R/L,rectangular,-
+1675,H-784,700 032,098,0,700 first,-,VN,,oval,-
+1677,H-786,520 220 415,824 892 413,0,,,,R/L,rectangular,-
+1678,H-787,400 740 176 700 033,824 892 413,0,,,,L/R,rectangular,-
+1680,H-789,400 520 220 016,033 700,0,strokes first,R/L,NV,R/L,rectangular,-
+1681,H-790,400 740 384 033,700 033,0,700 first,R/L,VN,R/L,rectangular,-
+1683,H-792,400 154 896,033 700,0,strokes first,R/L,NV,R/L,rectangular,-
+1684,H-793,400 154 896,033 700,0,strokes first,R/L,NV,R/L,rectangular,-
+1685,H-794,400 232 235,032 700,0,strokes first,R/L,NV,R/L,cylindrical,-
+1687,H-796,370 455,700 032,0,700 first,R/L,VN,R/L,rectangular,-
+1690,H-799,032 820 100 415,700 033,0,700 first,R/L,VN,R/L,rectangular,-
+1691,H-800,740 337 692 490,700 033,0,700 first,R/L,VN,R/L,plano-convex,-
+1692,H-801,415 035 171,700 036,0,700 first,R/L,VN,R/L,rectangular,-
+1695,H-806,740 482 240 002 861,740 176 220 235,0,,,,R/L,twisted rectangular-rounded,-
+1696,H-807,740 482 240 002 861,740 176 220 235,0,,,,R/L,twisted rectangular-rounded,-
+1697,H-808,740 482 240 002 861,740 176 220 235,0,,,,R/L,twisted rectangular-rounded,-
+1700,H-811,317 740 335 740 176 002 920 491,700 032 740 335 575 413,0,,,,R/L,twisted rectangular,-
+1701,H-812,033 700,368 035,0,strokes first,R/L,NV,R/L,twisted rectangular,-
+1703,H-814,400 820 100 415,700 032,0,700 first,L/R,VN,L/R,rectangular-round,-
+1704,H-815,520 072 219,700 032,0,700 first,R/L,VN,R/L,hexagonal,-
+1705,H-816,400 740 390 590,033 700,0,strokes first,R/L,NV,R/L,hexagonal,-
+1706,H-817,400 740 336 018,032 700,0,strokes first,R/L,NV,R/L,notched oval,-
+1707,H-818,740 336 018,700 033,0,700 first,R/L,VN,R/L,notched oval,-
+1708,H-819,520 240,700 034,0,700 first,R/L,VN,R/L,heart,-
+1710,H-821,740 642 240 001 692,700 033,0,700 first,L/R,VN,L/R,fish,-
+1711,H-822,740 642 240 001 692,700 033,0,700 first,L/R,VN,L/R,fish,-
+1712,H-823,740 636 240 060 692,700 034,0,700 first,R/L,VN,R/L,rectangular,-
+1715,H-825,740 032 840,368 817,0,,,,R/L,crescent,-
+1717,H-829,139 002 820,700 032 390,0,,,,L/R,semi-circular,-
+1719,H-833,526 554 002 820,700 032,0,700 first,R/L,VN,R/L,circular,-
+1720,H-834,400 740 690 436 255,700 033,0,700 first,R/L,VN,R/L,circular,-
+1724,H-838,740 615 495 002 817,700 033,0,700 first,R/L,VN,R/L,circular,-
+1725,H-839,032 700,400 140,0,strokes first,R/L,NV,R/L,circular,-
+1732,H-846,400 740 100 031 705,700 033,0,700 first,R/L,VN,R/L,prism,-
+1735,H-849,400 740 892 617,032 700,0,strokes first,R/L,NV,R/L,prism,-
+1736,H-850,400 740 892 617,032 700,0,strokes first,R/L,NV,R/L,prism,-
+1738,H-852,740 760 268 233 220,700 032,0,700 first,R/L,VN,R/L,prism,-
+1739,H-853,740 177 231,034 700,0,strokes first,R/L,NV,R/L,prism,-
+1740,H-854,400 740 335 003,700 032,0,700 first,L/R,VN,L/R,prism,-
+1741,H-857,740 390 590 235,700 033,0,700 first,R/L,VN,R/L,prism,-
+1758,H-875,400 740 840 013,617 798 003,0,,,,R/L,cuboid,-
+1759,H-876,200 705 380,700 033,0,700 first,R/L,VN,R/L,cylindrical,-
+3949,H-1126,740 850,740 850,0,,,,R/L,plano-convex,-
+3959,H-1100,740 904 240 002 817,700 032,0,700 first,R/L,VN,R/L,rectangular,-
+3969,H-1124,400 236 220,700 033,0,700 first,R/L,VN,R/L,rectangular,-
+3970,H-1130,740 482 240 002 861,740 176 220 235,0,,,,R/L,rectangular-round,-
+3971,H-1131,740 482 240 002 861,740 176 220 235,0,,,,R/L,twisted rectangular,-
+3976,H-1140,740 032 840 679,690 368 817,0,,,,R/L,fish,-
+4935,H-1141,740 032 840 679,690 368 817,0,,,,,fish,-

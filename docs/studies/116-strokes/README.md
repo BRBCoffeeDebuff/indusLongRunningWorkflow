@@ -2,11 +2,11 @@
 
 [Five-page report](../../strokes.pdf) · [Research plan](plan.md) · [Photographs and sources](sources.csv) · [Methods](../../methods.md#reproduce-study-116) · [Code](../../../tools/strokes.py)
 
-**The best new lead is a boundary after five signs.** On a copper tablet at Mohenjo-daro the line finishes with a fish shape and three strokes. On a seal at Harappa it continues with two higher strokes and a diamond. The earlier three strokes remain visible in both. This allows a specific comparison across cities, materials and uses.
+**Study 87 first recorded this five-sign match in our project.** Here I compare divisions before the final two signs across a wider sample. On a copper tablet at Mohenjo-daro the line finishes with a fish shape and three strokes. On a seal at Harappa it continues with two higher strokes and a diamond. The earlier three strokes remain visible in both. This allows a specific comparison across cities, materials and uses.
 
 ![The same five signs on M-605 and H-134. The latter continues with two short marks and a diamond.](../../figures/strokes-bridge.svg)
 
-* **[M-605 A and B](https://ignca.gov.in/Asi_data/76884.pdf#page=188)** comes from the southern part of DK-G at Mohenjo-daro. The catalogue places DK4346 in Block 2, House IV, Room 15 at −10.6 ft. A carries the five signs and B the single sign 841. The 29.7 mm tablet is graded Fair. The digital file lists B first.
+* **[M-605 A and B](https://ignca.gov.in/Asi_data/76884.pdf#page=188)** comes from the southern part of DK-G at Mohenjo-daro. [Mackay, p. 364](https://archive.org/details/in.gov.ignca.18225/page/n386/mode/1up) places DK4346 in Court 15 of House IV, Block 2, at −10.6 ft. A carries the five signs and B the single sign 841. The 29.7 mm tablet is graded Fair. The digital file lists B first.
 * **[H-134 A and a](https://ignca.gov.in/Asi_data/76884.pdf#page=235)** is a 40.6 mm steatite seal from Mound F at Harappa, graded Good. Compare the impression a with the tablet in catalogue order. The three strokes sit lower than the adjacent two. The first strokes have slightly different proportions on the tablet. The code match depends on treating both groups of three as 003. A second photograph of the seal impression would help check the distinction.
 
 A cautious reading of H-134 is **[a group that also stands alone] [two high strokes] [diamond]**. The paired objects support the first boundary. They leave open whether the two new signs work together, whether the strokes close the preceding group and what any of the signs mean. A break in the line on a tablet could also reflect space or the purpose of the object.
@@ -29,8 +29,10 @@ The [four surviving matches](bridges.csv) reduce to three distinct beginnings. B
 | Seal | Additional signs | Other recorded text |
 |---|---|---|
 | [M-816](https://archive.org/details/TheIndusScript.TextConcordanceAndTablesIravathanMahadevan/Corpus%20of%20Indus%20Seals%20and%20Inscriptions.%20Collections%20in%20Pakistan/page/n105/mode/1up) | 002 817 · two strokes and oval | None |
-| [M-1206](https://archive.org/details/TheIndusScript.TextConcordanceAndTablesIravathanMahadevan/Corpus%20of%20Indus%20Seals%20and%20Inscriptions.%20Collections%20in%20Pakistan/page/n181/mode/1up), narrow edge e (1) | 002 861 · two strokes and diamond | 520 220 034 on the broad face |
+| [M-1206](https://archive.org/details/TheIndusScript.TextConcordanceAndTablesIravathanMahadevan/Corpus%20of%20Indus%20Seals%20and%20Inscriptions.%20Collections%20in%20Pakistan/page/n181/mode/1up), [inward wall of the step](https://archive.org/details/in.gov.ignca.18225/page/n364/mode/1up), impression e (1) | 002 861 · two strokes and diamond | 520 220 034 on the broad face |
 | [M-377](https://ignca.gov.in/Asi_data/76884.pdf#page=130) | 240 235 · two different marked fish | None |
+
+Study 84 compared M-816 and M-1206. [Mahadevan 2229](https://archive.org/details/TheIndusScript.TextConcordanceAndTablesIravathanMahadevan/The%20Indus%20Script.%20Text%2C%20Concordance%20and%20Tables%20-Iravathan%20Mahadevan/page/n74/mode/1up) and [2424](https://archive.org/details/TheIndusScript.TextConcordanceAndTablesIravathanMahadevan/The%20Indus%20Script.%20Text%2C%20Concordance%20and%20Tables%20-Iravathan%20Mahadevan/page/n81/mode/1up) group the oval and diamond under [sign 267](https://archive.org/details/TheIndusScript.TextConcordanceAndTablesIravathanMahadevan/The%20Indus%20Script.%20Text%2C%20Concordance%20and%20Tables%20-Iravathan%20Mahadevan/page/n797/mode/1up). The digital catalogue separates them. Mackay [doubts that the writing on the step could be impressed](https://archive.org/details/in.gov.ignca.18225/page/n365/mode/1up) along with the broad face.
 
 M-377 accounts for the sole hit among the 297 comparison designs at Fair or better. M-1206 has four long strokes on its broad face, as does H-1937 on one face. H-1938 also fits the shared line and carries three. No other matching seal here has a second field that can independently test that coincidence. **There is no basis to assign four to the diamond or three to the oval.** A stronger test would predict the other face of a second multi-face seal using its tablet parallels before looking at that face.
 
@@ -113,3 +115,5 @@ I aligned the views using [six corners](points.csv). Five additional landmarks f
 ## What to test next
 
 The strongest comparison is the five signs on M-605 and H-134. A second useful test concerns the four-sign group on H-1937 and H-1938. Check how the same group behaves on differently made objects, including the long-stroke counts and animal images on independent faces. Compare the resulting predictions with other equally common groups of the same length. A function becomes credible if it predicts something about the object or its use beyond the next written shape.
+
+[Study 117](../117-companions/) follows up the four-sign group and tests the evidence from rooms, pictures and the opposite faces of tablets.

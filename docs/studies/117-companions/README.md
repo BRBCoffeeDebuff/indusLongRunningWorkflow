@@ -1,0 +1,90 @@
+# Study 117 · What was on the broken copper tablet?
+
+[Four-page report](../../companions.pdf) · [Plan and sequence of checks](plan.md) · [Sources and plates](sources.csv) · [Methods](../../methods.md#reproduce-study-117) · [Code](../../../tools/companions.py)
+
+**I would restore one sign on M-594 with some confidence.** Its first three shapes usually lead into a striped, crossed figure, sign 255. A particular marked fish may follow. The fish depends heavily on one other copper tablet. Neither sign has a secure translation.
+
+The archaeological question is whether this group identifies an animal, a household or a class of object. It travels between different animals, cities and media. One promising clue is that on Harappa relief tablets the group predicts how a separate set of strokes is arranged in the catalogue. Even when this works it leaves the number of strokes open.
+
+## The broken line at Mohenjo-daro
+
+![Three copper tablets in catalogue order. Rust marks the proposed additions to M-594.](../../figures/companions-tablets.svg)
+
+These are schematic renderings of the [digital readings](witnesses.csv). The two fragments have been lined up for comparison. Empty space does not tell us how many signs are missing. Catalogue order is a convention for comparing shapes.
+
+* **[M-594](https://ignca.gov.in/Asi_data/76884.pdf#page=186)** is DK 1378, ASI 63.10.255. The [register](https://ignca.gov.in/Asi_data/76884.pdf#page=405) distinguishes photographs from [the Sind series](https://ignca.gov.in/Asi_data/76884.pdf#page=402), A and B, from the ASI views A bis and B bis. The first pair shows a wider rectangle. In A bis the surface breaks after the angular third sign. A few lines survive at the edge. B bis has faint angular marks near the right end, consistent with a pair of peaks, and traces of a more complex shape at the fracture. I cannot trace a whole 749 there. The digital record, key 5050, has only one field, +740-690-435-000[.
+* **[M-1548](https://archive.org/details/TheIndusScript.TextConcordanceAndTablesIravathanMahadevan/Corpus%20of%20Indus%20Seals%20and%20Inscriptions.%20Collections%20in%20Pakistan/page/n261/mode/1up)**, MD 937, has the full five-sign line opposite 749 and two peaks, 479. **M-1549**, MD 1008, on the same page has the proposed end of the first line and part of the compound shape on the other face. Its damaged fish gives little independent evidence for the internal stroke. The [register](https://archive.org/details/TheIndusScript.TextConcordanceAndTablesIravathanMahadevan/Corpus%20of%20Indus%20Seals%20and%20Inscriptions.%20Collections%20in%20Pakistan/page/n474/mode/1up) gives no excavation number for either piece.
+* **The proposed end was already in print in 1977.** [Mahadevan’s appendix](https://archive.org/details/TheIndusScript.TextConcordanceAndTablesIravathanMahadevan/The%20Indus%20Script.%20Text%2C%20Concordance%20and%20Tables%20-Iravathan%20Mahadevan/page/n828/mode/1up) identifies DK 1378 with [text 3307](https://archive.org/details/TheIndusScript.TextConcordanceAndTablesIravathanMahadevan/The%20Indus%20Script.%20Text%2C%20Concordance%20and%20Tables%20-Iravathan%20Mahadevan/page/n102/mode/1up). His [asterisks](https://archive.org/details/TheIndusScript.TextConcordanceAndTablesIravathanMahadevan/The%20Indus%20Script.%20Text%2C%20Concordance%20and%20Tables%20-Iravathan%20Mahadevan/page/n29/mode/1up) flag both final signs as doubtful. He records only one field. [Parpola’s 1994 figure 7.14](https://sindhilanguagelibrary.com/assets/documents/pdf/647f088f1fff3.pdf#page=130) and [2008 figure 1b](https://tuhat.helsinki.fi/ws/portalfiles/portal/127257447/Parpola_A_2008._Copper_tablets_from_Mohenjo_daro._ECL_During_Caspers_Vol.pdf#page=4) show a pair of texts under type C3, with a count of three. The diagram describes a type. It cannot supply three independently legible backs. Study 86 also noted how little independent evidence there is for 749.
+
+### Which signs can we defend?
+
+| Place | Proposed reading | What would change the assessment |
+|---|---|---|
+| A, first three | 740 690 435 | The three forms can be compared directly with A bis. |
+| A, fourth | **255 probable** | A clearer view of the break showing the branching figure on H-1842 would favour 176. |
+| A, fifth | **231 possible** | A vertical line inside the fish would help distinguish it from 233 with a crossbar on [M-1156](https://archive.org/details/TheIndusScript.TextConcordanceAndTablesIravathanMahadevan/Corpus%20of%20Indus%20Seals%20and%20Inscriptions.%20Collections%20in%20Pakistan/page/n166/mode/1up). The earlier photograph is too faint to decide this. |
+| B | **749 479 tentative** | Resolve the central detail of 749 and both peaks on this object. The [paired fields](twins.csv) include only one other complete example after exclusions. |
+
+Count complete designs once, even if several pieces carry them. Of 17 beginning 740 690 435, **16 have 255 next**. The count is 14 of 15 at Fair or better, 14 of 14 on seals, 3 of 4 on tablets and 5 of 6 outside Mohenjo-daro. The same four-sign design occurs on both media. These overlapping comparisons share evidence. H-1842, a Fair relief tablet from Harappa, instead has 176 233 803 after the three. That exception rests on the digital reading. The [options](options.csv) leave ten possibilities after 255, including the end of a field. The most frequent is 240, in four designs. Only M-1548 gives 231.
+
+**Check against other openings.** Hold out each distinct line of at least four signs together with all its copies. Of 1,296 designs, 569 have another design with the same first three signs. An unambiguous most frequent fourth sign exists in 351 cases and succeeds in only 93. Within tablets the corresponding result is 17 of 48, within copper 8 of 13. A check requiring at least five other designs and 75% agreement selects just one opening in the pooled test, the very group under study. Its 16 successes all reuse the same small family. [Results for every line](prediction.csv) make clear why 16/17 cannot be treated as a calibrated probability for M-594.
+
+The other face constrains the choice only weakly. M-597 and M-1550 are both graded Poor and put 749 alone with 740 384 233 806. M-596 is broken. Remove the M-1548 design and there is **no independent complete example** from which to learn the 749 479 pairing. Predicting 255 for damaged M-1018 and, if the line continues, M-1069 would test the fourth position again. A photograph showing an alternative at either break should count against that prediction.
+
+## Could the fragments fit together?
+
+![Comparison of widths scaled to the height of each face. The fragments together are too wide under this simple model.](../../figures/companions-width.svg)
+
+If M-1549 broke off M-594, the sum of the surviving widths at the same height should fit inside the earlier rectangle. This assumes intact upper and lower edges, an upright view and comparable scales in both directions. I checked [13 horizontal slices per face](widths.csv). At the central settings the median combined width is 2.75 heights against 2.56 on A, and 2.88 against 2.52 on B. The median excess stays positive for all 27 combinations of threshold and edge allowance per face. Some individual slices on A are ambiguous.
+
+That weighs against a simple join. **The scans do not settle physical identity.** Even M-1548 measures 2.23 and 2.12 heights in the two images against about 2.35 from the digital dimensions of 30.5 × 13 mm. The plates can distort the proportions enough to matter. Measurements of both fracture surfaces would be more decisive. I keep the two registrations separate and use neither fragment as a second intact example.
+
+## What the other face can predict at Harappa
+
+![H-1938 and H-206 show opposite catalogue orders for a group of strokes paired with 700.](../../figures/companions-order.svg)
+
+[Study 116](../116-strokes/) compared a four-sign tablet line with longer seal texts. Earlier Study 84 had already compared H-1937 with H-1938. Here the question is whether the first three signs alone predict the **arrangement** of a second field, allowing the ending of the first field to change.
+
+| First three signs | Objects, with the number of strokes in parentheses | Catalogue order of the short field |
+|---|---|---|
+| 740 690 435 | H-1797 (2), H-1842 (3), H-1938 (3), H-1937 (4) | Strokes then 700 in all four pairings |
+| 740 642 240 | H-1845 (4), [H-206](https://ignca.gov.in/Asi_data/76884.pdf#page=249) (3), [H-237](https://ignca.gov.in/Asi_data/76884.pdf#page=252) (3), [H-821 and H-822](https://archive.org/details/TheIndusScript.TextConcordanceAndTablesIravathanMahadevan/Corpus%20of%20Indus%20Seals%20and%20Inscriptions.%20Collections%20in%20Pakistan/page/n362/mode/1up) (3) | 700 then strokes in all four distinct pairings |
+
+Two observations make this worth testing again. **H-1842 breaks the usual fourth-sign rule but keeps the same short-field order.** And of 217 [other Harappa relief tablets](relief.csv) with two complete fields, only 35 have the strokes first, 120 have 700 first and 62 have neither short field. In Period 3 alone the comparison counts are 14, 55 and 29. Among all 142 three-sign openings just five have four or more distinct pairings. These two groups are the only ones of that size consistently paired with a short stroke and 700 field. The comparison group was selected after looking at the data.
+
+**A wider prediction test.** For each longer field I hid all its pairings. Among the remaining longer fields with the same opening I took the most frequent of three outcomes, strokes first, 700 first or neither. There were [186 distinct directed comparisons](order.csv). In 145 there was no other long design, and two more gave ties. The predictions worked for **31 of 39** with an answer, compared with 17 for always guessing 700 first on those 39. They covered only 30 different longer designs and 14 openings. All four correct strokes-first predictions came from 740 690 435. Removing both highlighted groups leaves 23 correct of 31 answers. Copies, workshops and the way researchers normalized the signs could explain some of the similarity.
+
+**The photographs matter.** In [Dales and Kenoyer, fig. 13.44f](https://www.harappa.com/sites/default/files/pdf/Harappa1986-90_13_Dales-Kenoyer-5_seasons_0.pdf#page=67), the H-1938 prism from houses next to a street on Mound E has three upright marks and three dotted rings on different faces. The short field has the strokes on the left as drawn. In the photographs of H-206 and H-237 the strokes switch sides even though the digital order is identical. The main field switches orientation too. H-1797 carries L/R in the CSV and R/L in the companion file, and the CSV gives its short field class VN. Dropping it leaves three strokes-first records, only two distinct longer designs. Use the drawings and the orientation of both faces before inferring a physical rule or the order of spoken words.
+
+**Test beyond Harappa.** The [M-455 photograph](https://ignca.gov.in/Asi_data/76884.pdf#page=147) and [Mackay’s description of E 1449](https://archive.org/details/mohenjodaroandtheinduscivilizationvol2jmarshalled1931_801_d/page/n47/mode/1up) give us a candidate from Trial Trench E at Mohenjo-daro, 10 ft down. It has the four-sign group. Mackay calls the opposite inscription illegible. A better view would let us test the prediction of upright strokes followed by 700 in the same catalogue convention. A clear different inscription would count against transfer. An unreadable face leaves the test open.
+
+## Does the group name an animal or a household?
+
+The [motif comparison](images.csv) shows the four signs on [M-816](https://archive.org/details/TheIndusScript.TextConcordanceAndTablesIravathanMahadevan/Corpus%20of%20Indus%20Seals%20and%20Inscriptions.%20Collections%20in%20Pakistan/page/n105/mode/1up) with a one-horned animal, on [M-1206](https://archive.org/details/TheIndusScript.TextConcordanceAndTablesIravathanMahadevan/Corpus%20of%20Indus%20Seals%20and%20Inscriptions.%20Collections%20in%20Pakistan/page/n181/mode/1up) with a gaur and on [M-1156](https://archive.org/details/TheIndusScript.TextConcordanceAndTablesIravathanMahadevan/Corpus%20of%20Indus%20Seals%20and%20Inscriptions.%20Collections%20in%20Pakistan/page/n166/mode/1up) with an elephant. On copper the four signs also **end** longer lines on [M-525](https://ignca.gov.in/Asi_data/76884.pdf#page=168) and [M-1475](https://archive.org/details/TheIndusScript.TextConcordanceAndTablesIravathanMahadevan/Corpus%20of%20Indus%20Seals%20and%20Inscriptions.%20Collections%20in%20Pakistan/page/n239/mode/1up) with bovids. We can rule out the simple claim that every object carrying the group depicts one particular animal. A workshop, class of transaction or title might occur with more than one animal.
+
+![M-595 and M-522 from House LVI, Room 3, have no sign in common.](../../figures/companions-room.svg)
+
+**One apparent copper parallel fails the identity check.** Digital key 2465 gives HR 4601a, with a note that the reading was reconstructed from Parpola’s C3. Key 3788 raises possible duplication. [CISI I](https://ignca.gov.in/Asi_data/76884.pdf#page=405) deletes M-595 from its first listing and points to volume II. The [corrigenda](https://ignca.gov.in/Asi_data/76884.pdf#page=411) explain the reuse of numbers. [CISI II](https://archive.org/details/TheIndusScript.TextConcordanceAndTablesIravathanMahadevan/Corpus%20of%20Indus%20Seals%20and%20Inscriptions.%20Collections%20in%20Pakistan/page/n469/mode/1up) explicitly assigns HR 4601a to [a steatite seal, M-595](https://archive.org/details/TheIndusScript.TextConcordanceAndTablesIravathanMahadevan/Corpus%20of%20Indus%20Seals%20and%20Inscriptions.%20Collections%20in%20Pakistan/page/n35/mode/1up). I exclude key 2465 from the text comparisons. It cannot place a C3 copper in that house.
+
+The [excavator’s account](https://archive.org/details/mohenjodaroandtheinduscivilizationvol1jmarshalled1931_84_N/page/n254/mode/1up) places a white square seal HR 4601 and a copper tablet HR 4615 in Room 3, with beads also recorded. The [tablet M-522](https://ignca.gov.in/Asi_data/76884.pdf#page=167) has an entirely different line. The suffix on the seal number varies by source. This is a room association with uncertain depositional history. The [possible shop](https://archive.org/details/mohenjodaroandtheinduscivilizationvol1jmarshalled1931_84_N/page/n253/mode/1up) concerns Rooms 6–8, elsewhere in House LVI. There is no basis here for assigning the inscription to a merchant, wealthy household, storehouse, ruler or royal estate.
+
+### How often do the signs agree in the same location?
+
+Of 189 [copper records](coppers.csv) from Mohenjo-daro, 38 have enough location information for an initial search. Fifteen have at least one seal at the same catalogue location, giving [30 pairs](pairs.csv) at 14 addresses. This broad screen includes streets and courts. The stricter comparison requires numbered rooms and blocks, matching houses where known and depths within one foot.
+
+| Sample | Tablets | Tablet–seal pairs | Tablets with two adjacent signs shared | Expected tablets with a match from other locations |
+|---|---:|---:|---:|---:|
+| Complete fields | 9 | 15 | 0 | 0.29 |
+| Including legible runs on fragments | 14 | 27 | 0 | 0.39 |
+| Complete fields, stricter location | 3 | 4 | 0 | 0.16 |
+
+With so few hits expected, **zero tells us little about household use**. The [comparison](controls.csv) draws as many seals as each tablet has locally from other recorded locations in the same section. Two of eight broad image comparisons agree. Both involve M-520 on First Street, separated from the seals by 5.6 and 7 ft in depth. Neither of the two stricter image comparisons agrees. Among 92 [pairs in different rooms of the same house](houses.csv), only three share two consecutive signs, none three. Their depths differ by 1.8, 3.5 and 11 ft.
+
+* **DK-C, Block 14.** The digital notes put M-594 north of Room 8 at 3 ft. [The finds list](https://indike.org/pramana/inp.archaeology.monograph.marshall-1931.v1.c18.s5.t3) places seal DK 1519 north of that room at 5 ft. It does not independently locate DK 1378 there. The [building description](https://indike.org/pramana/inp.archaeology.monograph.marshall-1931.v1.c18.s3.t12) documents changing masonry. This association cannot identify an owner.
+* **DK-C, Block 2.** Two of the four stricter matches in location concern tablet DK 1606. The [list](https://indike.org/pramana/inp.archaeology.monograph.marshall-1931.v1.c18.s5.t3) records its depth of 8 ft without explicitly giving Room 9. One nearby seal number differs between sources, 1618 versus 1638. [Rooms 8 and 9](https://indike.org/pramana/inp.archaeology.monograph.marshall-1931.v1.c18.s3.t1) had once been one chamber.
+* **VS-A, House I.** [Room 30](https://indike.org/pramana/inp.archaeology.monograph.marshall-1931.v1.c17.t1) gives a stronger location for [copper VS 3526](https://archive.org/details/mohenjodaroandtheinduscivilizationvol2jmarshalled1931_801_d/page/n53/mode/1up) and seals VS 3546 and 3553. Only the first seal has the same recorded depth. Different layers in the room limit the association.
+* **DK-G, Block 2.** [Mackay, p. 364](https://archive.org/details/in.gov.ignca.18225/page/n386/mode/1up) calls the findspot of M-605 Court 15 of House IV. The seal matched to location 15 is 7.5 ft deeper. Study 116 now gives the court designation and credits Study 87 for the earlier comparison with H-134.
+
+## Working interpretation
+
+For H-1938 I would retain **[recurring group] | [three upright marks with 700]**. The arrangement of the second field may belong to a family of inscriptions. Its count can still vary. For M-594 I would enter **740 690 435 [255?] [231?]** and keep the proposed reverse in a note. A test of meaning needs an independently observed referent, such as a sealed container with a known content or a repeated find association that distinguishes this family from the other one. Neither the shape of the fish nor a model’s ability to predict the next sign supplies that referent.
