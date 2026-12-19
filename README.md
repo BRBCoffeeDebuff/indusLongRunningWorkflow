@@ -56,6 +56,7 @@ The [baseline guide](docs/baseline.md) starts with one public transcription, 4,6
 | [103 · The rhinoceros and the rods](docs/studies/103-rods/) | A bracketed group accompanies a rhinoceros on five tablets. Its use in longer lines and a disputed sixth example limit the reading. |
 | [104 · The fork and the wedge](docs/studies/104-horn/) | A Dholavira photograph resolves a disputed stroke count. Three and four strokes alternate in five settings, including one shared by Harappa and Lothal. |
 | [105 · Two tablets, two mounds](docs/studies/105-provenance/) | The photographed field number and the trench description favor Mound D for H-174. Three and six strokes on proposed parallels remain uncertain. |
+| [106 · What do the tall strokes measure?](docs/studies/106-impressions/) | One tall stroke changes to two on seals from two cities. Three weighed discs share a stamp and fit one of four regional weight ranges. |
 
 ## Repository guide
 
@@ -64,6 +65,10 @@ The [baseline guide](docs/baseline.md) starts with one public transcription, 4,6
 - [docs/figures/](docs/figures/) contains schematic drawings. [docs/](docs/) also holds illustrated PDFs and two interactive viewers. The large source archives, historical working files and private copies of scans stay outside the repository.
 
 ## Current work on tablets and seals
+
+[Study 106](docs/studies/106-impressions/) checks a change from one tall stroke to two on H-129 and M-723. Two short marks stay in place. Could a stroke indicate a standard weight? Three Kanmer discs weigh 15.0, 15.0 and 15.7 g. They fit one regional range, but their dimensions predict mass nearly as well. The proposed three-stroke counterpart lacks a verified field number or weight.
+
+![One and two tall strokes between the same pairs of signs on H-129 and M-723.](docs/figures/tall-bars.svg)
 
 [Study 105](docs/studies/105-provenance/) corrects an earlier identification. The number 4309 is visible on H-173, the blurred cylinder beside the seven-stroke tablet H-174 in the catalogue. The excavation account puts H-174 on a different mound. A [source table](docs/studies/105-provenance/corrections.csv) keeps the conflicting records visible.
 
@@ -91,6 +96,7 @@ Can the signs labelled 176 and 178 be distinguished on the original surfaces? [T
 
 ## Downloads
 
+- [What do the tall strokes measure? · Three-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/impressions.pdf) · [Dholavira sealing register · CSV](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/studies/106-impressions/register.csv)
 - [Two tablets, two mounds · Three-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/provenance.pdf) · [Object corrections · CSV](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/studies/105-provenance/corrections.csv)
 - [The fork and the wedge · Three-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/horn.pdf) · [Seal comparisons · CSV](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/studies/104-horn/endings.csv)
 - [The rhinoceros and the rods · Three-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/rods.pdf) · [Compare seven records · CSV](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/studies/103-rods/crosswalk.csv)
