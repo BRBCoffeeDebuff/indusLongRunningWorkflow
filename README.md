@@ -64,6 +64,7 @@ The [baseline guide](docs/baseline.md) starts with one public transcription, 4,6
 | [111 · One inscription, three counts](docs/studies/111-layers/) | Repeated signs accompany two, three and four strokes in two local pairs. A comparison of both faces links an excavation illustration to a different candidate tablet. |
 | [112 · Where does the inscription end?](docs/studies/112-stand/) | Two Bhirrana seals share a fork and six strokes in different layouts. Adding a separate mark to nine seal texts gives one whole match on another seal and none on tablets. |
 | [113 · What could the three strokes count?](docs/studies/113-pieces/) | A three-sign group links tablets to seals with different animals. A possible gaming piece has the same three strokes and four original projections. |
+| [114 · Three tools and two wheels](docs/studies/114-metal/) | A short group connects two tablets and a seal. Measured tools and seals test proposals about bronze, weight and royal titles. |
 
 ## Repository guide
 
@@ -72,6 +73,10 @@ The [baseline guide](docs/baseline.md) starts with one public transcription, 4,6
 - [docs/figures/](docs/figures/) contains schematic drawings. [docs/](docs/) also holds illustrated PDFs and two interactive viewers. The large source archives, historical working files and private copies of scans stay outside the repository.
 
 ## Current work on tablets, seals and pottery
+
+[Study 114](docs/studies/114-metal/) connects a Harappa tablet to a small seal at Mohenjo-daro and a longer text at Lothal. The paired wheels also appear in a different inscription on tools. The other Mohenjo-daro seals with paired wheels are ordinary in size. The three proposed tool copies are on tin-rich implements, but only one gives a strong visual match.
+
+![The shared group on the tablets and the longer inscription on an axe and a seal.](docs/figures/metal-wheels.svg)
 
 [Study 113](docs/studies/113-pieces/) follows one three-sign inscription from Harappa tablets to seals at Lothal and Mohenjo-daro and a possible gaming piece at Kalibangan. The signs stay in order while the animal changes. The worn gaming piece adds a fourth site, but the three strokes do not match its original four projections.
 
@@ -127,6 +132,7 @@ Can the signs labelled 176 and 178 be distinguished on the original surfaces? [T
 
 ## Downloads
 
+- [Three tools and two wheels · Four-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/metal.pdf) · [Objects and inscriptions · CSV](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/studies/114-metal/witnesses.csv)
 - [What could the three strokes count? · Four-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/pieces.pdf) · [Kalibangan finds · CSV](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/studies/113-pieces/ledger.csv)
 - [Where does the inscription end? · Four-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/stand.pdf) · [Tablet comparisons · CSV](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/studies/112-stand/neighbours.csv)
 - [One inscription, three counts · Four-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/layers.pdf) · [Finds and excavation evidence · CSV](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/studies/111-layers/ledger.csv)

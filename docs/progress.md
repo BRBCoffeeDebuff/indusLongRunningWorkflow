@@ -18,6 +18,8 @@ The diagrams simplify the shapes. Numbers identify catalogue signs. Brown marks 
 
 ## Where the evidence got stronger
 
+**Do the wheels mean “king of kings”?** [Study 114](studies/114-metal/) finds no consistent association with large seals at Mohenjo-daro. The short inscription on H-176 also occurs on a 21.1 mm seal. The closest three tin percentages in a doorway deposit belong to implements with the same catalogue inscription, but two readings are in doubt. Using six strokes alone to predict the mass of a smaller axe underestimates its measured mass by 111 grams.
+
 **What can the strokes count?** [Study 113](studies/113-pieces/) finds the same three signs on Harappa tablets, a seal with an elephant and another with a one-horned animal. A possible fourth site depends on a worn Kalibangan piece. Three strokes on it disagree with the four original projections. Its two published find descriptions disagree on the deposit. A second test of the single stroke beside a chevron succeeded on 11 of 16 complete designs and only 4 of 12 additional ones.
 
 **Which marks belong in a transcription?** [Study 112](studies/112-stand/) tests the fork and arrow that sometimes stand by an animal’s muzzle. A pair of Bhirrana seals preserves the fork and a total of six strokes as the animal and layout change. Of nine attempts to include such marks in a line, one gives a whole match on another seal. None gives a full match on a tablet. The [paired layouts](figures/stand-count.svg) show how a claim about a numerical value can be tested separately from the name of what was counted.
