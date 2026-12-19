@@ -78,3 +78,17 @@ There was no closed load or direct attachment to test. The number of scorable ma
 As a check on how readily a match can arise, I also formed [hypothetical pairs](pairs.csv) across the whole Vats series, ignoring context. The F and G ranges supply 28 × 59 choices. **43%** fit three F. These choices reuse stones and are arithmetic possibilities only. Even the two entries 10631 and 10632 at 3 ft in [P10/4](https://archive.org/details/in.gov.ignca.18220/page/n152/mode/1up) would total 40.9 g. They have separate field numbers. No eligible three-stroke tablet in this search supplies a link.
 
 **What could move the reading forward?** An intact labelled packet with an independently measured net load could distinguish a three-unit weight from three individual objects. A three-mark packet containing five objects totalling 41.1 g and a four-mark packet containing two totalling 54.8 g would be especially informative. Secure attachment, original contents, scale and material loss all need assessment before scoring. In the meantime, compare visible numbers of pictured items with the strokes on the same object. Treat repeated moulds as one observation.
+
+### A check before counting pictured animals
+
+In the digital export the H-1771 to H-1773 design carries `Goat:4` beside a two-stroke field, and H-1768 has `Goat:6` and three strokes. Reading the suffix as an animal count would give a striking two-to-one pattern. We can check that assumption on photographs elsewhere in the same catalogue.
+
+| Seal face | Picture label | Visible animals per face |
+|---|---|---:|
+| [Banawali B-8](https://ignca.gov.in/Asi_data/76884.pdf#page=381) | `Goat:4` | 1 |
+| [B-9 and B-10](https://ignca.gov.in/Asi_data/76884.pdf#page=381) | `Goat:3` | 1 each |
+| [B-12](https://ignca.gov.in/Asi_data/76884.pdf#page=381) | `Goat:2` | 1 |
+| [Mohenjo-daro M-272](https://ignca.gov.in/Asi_data/76884.pdf#page=102) | `Goat:6` | 1 |
+| [M-273](https://ignca.gov.in/Asi_data/76884.pdf#page=102) | `Goat:2` | 1 |
+
+The paired photographs are views of a seal and its impression. Each face shows a single animal. **The suffix cannot be used as a count of animals.** The apparent ratio on the Harappa records is unsupported. The actual images of those tablets still need their own check. This is a useful warning for the tree comparison too. A catalogue picture label can guide a search, while the plate determines which motifs we can actually see.
