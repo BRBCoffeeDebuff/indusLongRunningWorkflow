@@ -1,0 +1,25 @@
+medium,quality,pair,fields,fields_with_first,hits,objects,unique_texts,keys
+POT,all,angles_box,289,6,2,2,1,194 1596
+POT,all,angles_wedge,289,6,1,1,1,195
+POT,all,peaks_box,289,1,0,0,0,
+POT,all,peaks_wedge,289,1,0,0,0,
+POT,fair_plus,angles_box,71,3,1,1,1,194
+POT,fair_plus,angles_wedge,71,3,1,1,1,195
+POT,fair_plus,peaks_box,71,0,0,0,0,
+POT,fair_plus,peaks_wedge,71,0,0,0,0,
+SEAL,all,angles_box,1539,0,0,0,0,
+SEAL,all,angles_wedge,1539,0,0,0,0,
+SEAL,all,peaks_box,1539,32,7,7,7,10 2460 2507 2802 3147 3987 5220
+SEAL,all,peaks_wedge,1539,32,7,7,7,2406 2586 2768 3332 3356 3612 3623
+SEAL,fair_plus,angles_box,1146,0,0,0,0,
+SEAL,fair_plus,angles_wedge,1146,0,0,0,0,
+SEAL,fair_plus,peaks_box,1146,21,3,3,3,3147 3987 5220
+SEAL,fair_plus,peaks_wedge,1146,21,6,6,6,2406 2586 2768 3332 3612 3623
+TAB,all,angles_box,1552,4,0,0,0,
+TAB,all,angles_wedge,1552,4,0,0,0,
+TAB,all,peaks_box,1552,7,0,0,0,
+TAB,all,peaks_wedge,1552,7,0,0,0,
+TAB,fair_plus,angles_box,984,3,0,0,0,
+TAB,fair_plus,angles_wedge,984,3,0,0,0,
+TAB,fair_plus,peaks_box,984,3,0,0,0,
+TAB,fair_plus,peaks_wedge,984,3,0,0,0,

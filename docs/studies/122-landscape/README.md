@@ -12,6 +12,8 @@
 
 [Study 125](../125-axe/) tests the proposed mountain name against seal find sites. The geographic evidence adds little once the comparison is restricted to seals that already carry peaks.
 
+[Study 126](../126-enclosure/) finds both seal parallels in one enclosure at Mohenjo-daro. It checks the physical orientation of the marks and distinguishes two groups of goblets at Harappa, only one explicitly placed near a well.
+
 ## What was in the background?
 
 ![Mound F at Harappa with a low belt of trees in the distance](photos/mf.jpg)

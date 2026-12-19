@@ -76,6 +76,7 @@ The [baseline guide](docs/baseline.md) starts with one public transcription, 4,6
 | [123 · Three peaks and a tree](docs/studies/123-tree/) | Why a tree on another face is easier to predict than a place name, and what the two inscriptions on a prism have in common. |
 | [124 · A square at the break](docs/studies/124-band/) | Test a restoration on H-1800, check the published comparisons and map two older tablets near the stamped goblets. |
 | [125 · The axe and the peaks](docs/studies/125-axe/) | Check a proposed mountain name against seven seals, a copper axe and the places where they were found. |
+| [126 · Two goblets and four seals](docs/studies/126-enclosure/) | Compare two designs found together at Harappa with a pair of seals from one enclosure at Mohenjo-daro. Check the well and the tablet in the next court. |
 
 ## Repository guide
 
@@ -84,6 +85,8 @@ The [baseline guide](docs/baseline.md) starts with one public transcription, 4,6
 - [docs/figures/](docs/figures/) contains schematic drawings. [docs/](docs/) also holds illustrated PDFs and two interactive viewers. The large source archives, historical working files and private copies of scans stay outside the repository.
 
 ## Current work on tablets, seals and pottery
+
+**[Study 126](docs/studies/126-enclosure/) traces both goblet designs to possible parallels in one enclosure.** At Mohenjo-daro two seals found in one enclosure have three peaks beside either a box or a striped triangle. Compare the [marks in their original orientations](docs/figures/enclosure-faces.svg). The seals add a baseline and stems to the angles on the Harappa goblets. Neither pairing is preserved in the tablet sample.
 
 **[Study 125](docs/studies/125-axe/) tests a proposed mountain name.** All seven seals with three peaks beside an upright striped triangle came from Mohenjo-daro. That concentration is common when we compare similar seals that already have peaks. A possible match on a copper axe at Chanhu-daro raises a different question. The excavator thought he saw two more signs than the catalogue line records. [Five comparisons](docs/figures/axe-five.svg) suggest a way to test the next mark.
 
@@ -179,6 +182,7 @@ Can the signs labelled 176 and 178 be distinguished on the original surfaces? [T
 
 ## Downloads
 
+- [Two goblets and four seals · Four-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/enclosure.pdf) · [Seal register · CSV](docs/studies/126-enclosure/seals.csv)
 - [The axe and the peaks · Four-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/axe.pdf) · [Object comparisons · CSV](docs/studies/125-axe/objects.csv)
 - [A square at the break · Five-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/band.pdf) · [Tablet measurements · CSV](docs/studies/124-band/spacing.csv)
 - [Three peaks and a tree · Four-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/tree.pdf) · [Linked objects · CSV](docs/studies/123-tree/links.csv)

@@ -530,6 +530,23 @@ For each [seal type and length](studies/125-axe/strata.csv) with k hits among n 
 
 [Trials](studies/125-axe/trials.csv) withhold each distinct five-sign line from that same pool once. Keep only trials with at least two other designs matching positions one to three (exact) or one and three (outer). Predict the fourth sign only if all matches agree. A dash means abstention. [Calibration](studies/125-axe/calibration.csv) shows exactly two neighbours and two or more, including the former. The actual 002 column in this summary counts fourth-position 002 only where the rule predicts something. Shared prefixes create dependence between trials. These rates cannot be read as confidence in a particular restoration.
 
+## Reproduce Study 126
+
+Run `python3 tools/enclosure.py data` with the [two pinned inputs](#reproduce-the-eleven-tables-for-studies-95-and-96). This checks eight tables byte for byte. Add `--write` to regenerate them. See the [decision record](studies/126-enclosure/plan.md), [manual sources](studies/126-enclosure/sources.csv) and [tests](../tools/test_enclosure.py). The drawings summarize published shapes and plans. The calculations use digital signs and addresses. They cannot confirm the drawings, readings or contexts.
+
+### Seal pairs
+
+* [Register](studies/126-enclosure/seals.csv) covers keys in both files with area DK, section starting G and first field type starting SEAL. Use the first CSV field for the opening and every CSV field for other occurrences. Read three-digit tokens within slash-delimited segments. Preserve unknown tokens as gaps. The final column gives the other export for comparison. Keep one row per key even with several fields. A key is a record and can represent a fragment.
+* A usable address requires a level, a block of digits with an optional capital letter, and a numeric room. Require equal section, block, house and room. An empty house matches another empty house. Repeat with a house required. Compare all such pairs, then omit section G. (S), 10, I, 10 after checking Mackay. Neither filter can guarantee comparable excavation units.
+* [Pairs](studies/126-enclosure/pairs.csv) counts unordered pairs and exact level differences up to and including 0.5 ft within the same address. A shared opening requires two identical known codes at the marked start of both first fields. The denominator includes missing starts as ineligible for a match. [Ties](studies/126-enclosure/ties.csv) lists all pairs with such an opening or with 460 or 463 on each object regardless of position or partner.
+* The northern comparison takes section G. (N), Late, I literally after stripping spaces from the period. A square is SEAL:S. The one-horned image is Bull1 with any subtype. Damage includes fragment, chipped, slightly chipped, partly damaged and general erosion. The rim requires +740 followed by a hyphen. Counting pairs sharing objects is descriptive. The filters respond to the observed pair.
+* [Echoes](studies/126-enclosure/echoes.csv) takes the Cartesian product of the northern Late I rectangular seals and Late II square seals regardless of usable address. Check for adjacent 032 002 on the first and any 503 on the second. The actual flag marks M-367 and M-859. The types here are from the digital catalogue. Mackay assigns no. 63 to F, unlike 54 and 66.
+
+### Fields and the separate tablet comparison
+
+* [Fields](studies/126-enclosure/fields.csv) uses complete single-line fields as defined in Study 95. Count adjacent pairs in catalogue order once per field, then per key and distinct line. Repeat with Fair, Good or Fine condition. [Broader search](studies/126-enclosure/broad.csv) includes partial and multiline tablet records. Test each of 697, 460 and 463 beside each of 510, 722 and 503 in either order. Never bridge field or line boundaries.
+* [Leaf](studies/126-enclosure/leaf.csv) lists every key with a recorded 382. [Contrasts](studies/126-enclosure/contrasts.csv) uses tablets with a separate exact field 700 followed by one of 031–036. Keep other full fields bounded by plus signs without unknowns, regardless of the condition or completeness flag. For each design that occurs with and without one added initial 400, list both sets of counts. Compare sets within each remainder. No assumption that bars are measures, or that adding one sign has the same effect in different texts, enters the matching.
+
 ## Adding a study
 
 Give each study its own numbered directory. Record what was already known at the time of the prediction. Include the objects and source pages, the count of independent designs, alternative readings, the control, failed predictions and what would change the conclusion. Link corrections to the earlier study so readers can follow the change.
