@@ -1,0 +1,27 @@
+key,label,field,section,block,house,room,phase,level_ft,material,grade,lines,cat_symbol,csv_symbol
+2246,M-457,DK12238,G. (N),18,,22,III,-8.5,Faience,Good,+740-630+,Crs,Xcrs
+2380,M-2026,DK8058,G. (S),8,I,8,III,-9.6,Faience,Poor,+090-740-240-235-590-645-104+,Cros,Cros
+2943,M-458,DK10249,,,,,,,,Poor,+740[,Crs,Crs
+2944,M-459,DK10100,,,,,,,,Good,+740-630+,Crs,Xcrs
+2945,M-460,DK10257,,,,,,,,Poor,+740-630+,Crs,Xcrs
+2946,M-461,DK10272,G. (N),18,,55,I,-5.0,Faience,Fair,+740-630+,Misc,Xcrs
+2947,M-462,DK6707,,,,,,,,Poor,+740[,Crs,Mult
+2948,M-463,DK11002,G. (N),18,,35,II,-6.2,Faience,Good,+740-630+,Xcrs,Xcrs
+2949,M-464,DK6815,,,,,,,,Poor,+090-740-240-235-590-645-104+,Cros,Cros
+2950,M-465,DK7830,,,,,,,,Poor,+090-740-240-235-590-645-104+,Cros,Cros
+2951,M-466,DK10892,,,,,,,,Poor,+090-740-240-235-590-645-104+,Cros,Cros
+2952,M-467,DK5136,,,,,,,,Poor,+090-740-240-235-590-645-104+,Cros,Cros
+3012,M-540,DK11029,,,,,,,,Poor,]000-000-740-000+,,-
+3383,M-991,DK11366,G. (N),18,,75,III,-8.3,Steatite,Good,+156-031-133+,Bull1:W,Bull1:W
+3502,M-1135,DK5462,G. (N),Fore Lane,,,II,-7.0,Steatite,Good,+740-061-002-400-703+,Rhin,Rhin
+3554,M-1204,DK3500,G. (N),23,II,8,II,-6.1,Steatite,Fair,+269-315-255[,Bull1:W,Bull1:W
+3698,M-1409,DK10834,,,,,,,,Fair,+740-630+,Crs,Xcrs
+3699,M-1410,DK7996,,,,,,,,Poor,+740-630+,,-
+3700,M-1411,DK12234,,,,,,,,Poor,+740-630+,,-
+3701,M-1412,DK5689,,,,,,,,Poor,+740-630+,Crs,Crs
+3702,M-1413,DK10275,,,,,,,,Poor,]740-630+,,-
+3703,M-1415,DK4806,,,,,,,,Fair,+090-740-240-235-590-645-104+,Cros,Cros
+3704,M-1416,DK7892,G. (S),7,II,29,II,-6.3,Faience,Good,+090-740-240-235-590-645-104+,Cros,Cros
+5128,M-1414,DK12335,,,,,,,,Poor,,Unknown,
+5241,,,,,,,,,Terracotta,Poor,+740+,Scene,Scene
+5242,,,,,,,,,Terracotta,Fair,+156+ | +382-382-382+,Swas,Swas

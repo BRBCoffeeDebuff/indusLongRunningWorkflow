@@ -1,0 +1,21 @@
+grade,figure,unit,total,two,three,four,other
+Fair+,151,combinations,8,0,3,5,0
+Fair+,151,keys,9,0,3,6,0
+Fair+,154,combinations,3,0,1,2,0
+Fair+,154,keys,4,0,2,2,0
+Fair+,156,combinations,5,2,1,2,0
+Fair+,156,keys,24,2,1,21,0
+Fair+,pooled,combinations,16,2,5,9,0
+Fair+,pooled,keys,37,2,6,29,0
+Fair+,without prism formula,combinations,13,2,4,7,0
+Fair+,without prism formula,keys,16,2,5,9,0
+all,151,combinations,9,0,4,5,0
+all,151,keys,10,0,4,6,0
+all,154,combinations,4,0,1,3,0
+all,154,keys,5,0,2,3,0
+all,156,combinations,10,2,3,5,0
+all,156,keys,32,2,3,27,0
+all,pooled,combinations,23,2,8,13,0
+all,pooled,keys,47,2,9,36,0
+all,without prism formula,combinations,20,2,7,11,0
+all,without prism formula,keys,25,2,8,15,0

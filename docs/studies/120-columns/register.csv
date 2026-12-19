@@ -1,0 +1,688 @@
+DK,section_block,used
+3285,S:9,True
+3329,S:7,True
+3335,S:8,True
+3344,S:8,True
+3353,S:7,True
+3356,S:7,True
+3361,S:7,True
+3370,S:5,True
+3373,S:9,True
+3379,S:9,True
+3399,S:7,True
+3416,S:4,True
+3421,S:4,True
+3422,S:4,True
+3423,S:Crooked Lane,True
+3431,S:9,True
+3432,S:5,True
+3447,S:9,True
+3463,S:Crooked Lane,True
+3472,S:7,True
+3473,S:1,True
+3477,S:Long Lane,True
+3500,N:23,True
+3522,S:Long Lane,True
+3530,S:9,True
+3540,S:7,True
+3557,S:7,True
+3589,S:7,True
+3599,S:3,True
+3606,S:3,True
+3615,S:7,True
+3617,S:7,True
+3627,S:3,True
+3631,S:9,True
+3642,S:7,True
+3649,S:6,True
+3650,S:7,True
+3687,S:9,True
+3692,S:7,True
+3693,S:7,True
+3697,S:2,True
+3719,S:6,True
+3734,S:6,True
+3743,S:3,True
+3755,S:3,True
+3790,S:3,True
+3811,S:9,True
+3817,S:6,True
+3818,S:3,True
+3850,S:6,True
+3876,S:6,True
+3879,S:6,True
+3882,S:6,True
+3889,S:Crooked Lane,True
+3930,S:5,True
+3937,S:9,True
+3949,S:3,True
+3957,S:7,True
+3962,S:6,True
+3980,S:5,True
+3987,S:3,True
+4028,S:7,True
+4052,S:7,True
+4073,S:5,True
+4085,S:9,True
+4137,S:3,True
+4143,S:6,True
+4151,S:3,True
+4155,S:3,True
+4161,S:6,True
+4178,S:Low Lane,True
+4180,S:7,True
+4181,S:7,True
+4182,S:4,True
+4206,S:Low Lane,True
+4209,S:6,True
+4266,S:2,True
+4271,S:2,True
+4294,S:2,True
+4301,S:2,True
+4313,S:2,True
+4321,S:2,True
+4337,S:2,True
+4346,S:2,True
+4364,S:2,True
+4379,S:Crooked Lane,True
+4408,S:1,True
+4458,S:Crooked Lane,True
+4471,S:Crooked Lane,True
+4479,S:9,True
+4524,S:7,True
+4532,S:1,True
+4546,S:1,True
+4547,S:9,True
+4562,S:Crooked Lane,True
+4590,S:1,True
+4603,S:1,True
+4604,S:1,True
+4648,S:Fore Lane,True
+4663,S:10,True
+4671,S:9,True
+4672,S:9,True
+4688,S:10,True
+4695,S:1,True
+4741,S:Fore Lane,True
+4747,S:12,True
+4773,S:10,True
+4794,S:Loop Lane,True
+4807,S:10,True
+4812,S:1,True
+4815,S:7,True
+4907,S:Loop Lane,True
+4951,S:4,True
+4967,S:4,True
+4975,S:11,True
+4979,S:3,True
+5042,S:9,True
+5081,S:7,True
+5082,S:9,True
+5095,S:Loop Lane,True
+5128,S:3,True
+5156,S:1,True
+5175,S:1,True
+5215,S:Loop Lane,True
+5223,S:1,True
+5227,S:Fore Lane,True
+5250,S:1,True
+5256,S:Loop Lane,True
+5307,S:1,True
+5325,S:2,True
+5331,S:2,True
+5332,S:Loop Lane,True
+5341,S:Loop Lane,True
+5368,S:Loop Lane,True
+5371,S:10,True
+5392,S:Loop Lane,True
+5393,S:4,True
+5413,S:1,True
+5418,S:Loop Lane,True
+5419,S:1,True
+5421,S:1/2,True
+5429,S:1,True
+5432,S:Loop Lane,True
+5439,S:10,True
+5444,S:1,True
+5446,S:Loop Lane,True
+5459,S:1,True
+5462,N:Fore Lane,True
+5470,S:1,True
+5471,S:10,True
+5476,S:12A,True
+5494,S:1,True
+5514,S:1,True
+5533,S:1,True
+5537,S:Loop Lane,True
+5539,S:12,True
+5554,S:Loop Lane,True
+5559,S:7,True
+5567,S:2,True
+5573,S:Loop Lane,True
+5575,S:12,True
+5577,S:10,True
+5580,S:11,True
+5582,S:12,True
+5601,S:12,True
+5605,S:1,True
+5619,S:10,True
+5632,S:10,True
+5636,S:1,True
+5639,S:10,True
+5640,S:12A,True
+5641,S:1,True
+5644,S:7,True
+5651,S:1,True
+5656,S:7,True
+5663,S:Long Lane,True
+5667,S:4,True
+5669,S:10,True
+5671,S:1,True
+5672,S:1,True
+5677,S:7,True
+5678,S:9,True
+5697,S:7,True
+5702,S:Long Lane,True
+5703,S:Long Lane,True
+5707,S:4,True
+5708,S:1,True
+5709,S:1,True
+5710,S:Short Lane,True
+5717,S:8,True
+5718,S:7,True
+5729,S:Fore Lane,True
+5742,S:12,True
+5748,S:9,True
+5749,S:12,True
+5770,S:1,True
+5778,S:1,True
+5785,S:7,True
+5787,S:1,True
+5791,S:9,True
+5820,S:Fore Lane,True
+5821,S:1,True
+5823,S:1,True
+5828,S:4,True
+5831,S:1A,True
+5837,S:9,True
+5847,S:7,True
+5848,S:1,True
+5849,S:1,True
+5852,S:4,True
+5859,S:1,True
+5875,S:1,True
+5890,S:Fore Lane,True
+5891,S:12,True
+5892,S:Crooked Lane,True
+5900,S:9,True
+5912,S:7,True
+5924,S:10,True
+5925,S:10,True
+5935,S:Fore Lane,True
+5941,S:10,True
+5967,S:12,True
+5969,S:Fore Lane,True
+5996,S:1,True
+6002,S:7,True
+6003,S:7,True
+6068,S:1,True
+6080,S:Long Lane betw. 10A/11,True
+6091,S:10,True
+6093,S:1,True
+6125,S:1,True
+6127,S:1,True
+6140,S:12,True
+6153,S:7,True
+6171,S:9,True
+6209,S:Long Lane betw. 10A/12,True
+6210,S:10,True
+6229,S:7,True
+6266,S:7,True
+6267,S:1,True
+6270,S:4,True
+6317,S:10,True
+6335,S:1,True
+6340,S:10,True
+6357,S:Long Lane betw. 10/12,True
+6360,S:10,True
+6377,S:10,True
+6380,S:9,True
+6381,S:4,True
+6385,S:1,True
+6389,S:10,True
+6390,S:9,True
+6393,S:7,True
+6417,S:Fore Lane,True
+6422,S:10,True
+6423,S:4,True
+6429,S:9,True
+6430,S:1,True
+6448,S:Fore Lane,True
+6498,S:10,True
+6500,S:10,True
+6530,S:12,True
+6531,S:10,True
+6550,S:12,True
+6596,S:10,True
+6599,S:1,True
+6624,S:9,True
+6625,S:Long Lane,True
+6627,S:Fore Lane,True
+6633,S:10,True
+6658,S:1,True
+6664,S:1,True
+6689,S:10,True
+6698,S:9A,True
+6700,S:Long Lane,True
+6704,S:3,True
+6713,S:Crooked Lane,True
+6751,S:4,True
+6753,S:Fore Lane,True
+6764,S:1,True
+6777,S:Fore Lane,True
+6791,S:7,True
+6792,S:7,True
+6795,S:9,True
+6798,S:10,True
+6827,S:11,True
+6837,S:12,True
+6838,S:Crooked Lane,True
+6842,S:Low Lane,True
+6844,S:Fore Lane,True
+6847,S:1,True
+6861,S:Long Lane,True
+6886,S:1,True
+6898,S:12,True
+6901,S:1,True
+6914,S:10,True
+6934,S:Loop Lane,True
+7033,S:3,True
+7039,S:Crooked Lane,True
+7040,S:Long Lane,True
+7048,S:4,True
+7050,S:Long Lane,True
+7052,S:1,True
+7061,S:Long Lane,True
+7062,S:10,True
+7066,S:10,True
+7077,S:10,True
+7103,S:Fore Lane,True
+7115,S:Fore Lane,True
+7116,S:10,True
+7135,S:10,True
+7136,S:10A,True
+7137,S:Crooked Lane,True
+7145,S:Short Lane,True
+7147,S:Long Lane,True
+7150,S:3,True
+7172,S:Long Lane,True
+7190,S:1,True
+7200,S:7,True
+7221,S:3,True
+7242,S:Crooked Lane,True
+7263,S:1,True
+7268,S:1,True
+7269,S:12A,True
+7280,S:9A,True
+7287,S:12,True
+7288,S:1,True
+7289,S:Long Lane,True
+7313,S:12A,True
+7321,S:Low Lane,True
+7333,S:Crooked Lane,True
+7342,S:10,True
+7349,S:Crooked Lane,True
+7366,S:7,True
+7372,S:2,True
+7374,S:3,True
+7386,S:7,True
+7402,S:3,True
+7406,S:Crooked Lane,True
+7414,S:3,True
+7415,S:Crooked Lane,True
+7447,S:2,True
+7448,S:2,True
+7462,S:5,True
+7464,S:Crooked Lane,True
+7465,S:Crooked Lane,True
+7469,S:9A,True
+7512,S:1,True
+7535,S:12A,True
+7538,S:5,True
+7569,S:9,True
+7570,S:7,True
+7571,S:7,True
+7594,S:3,True
+7597,S:9A,True
+7665,S:Long Lane,True
+7676,S:1,True
+7679,S:3,True
+7694,S:5,True
+7722,S:10,True
+7790,S:7,True
+7793,S:7,True
+7810,S:7,True
+7820,S:11,True
+7825,S:3,True
+7832,S:Long Lane,True
+7846,S:7,True
+7847,S:7,True
+7854,S:12A,True
+7855,S:12A,True
+7856,S:12A,True
+7857,S:12A,True
+7875,S:10,True
+7883,S:7,True
+7888,S:7,True
+7892,S:7,True
+7906,S:8,True
+7909,S:8,True
+7920,S:7,True
+7921,S:7,True
+7924,S:Low Lane,True
+7925,S:7,True
+7936,S:7,True
+7941,S:7,True
+7945,S:9,True
+7947,S:8,True
+7948,S:8,True
+7952,S:9,True
+7956,S:9,True
+7990,S:9,True
+7991,S:7,True
+7993,S:9,True
+7995,S:9,True
+7997,S:7,True
+8013,S:7,True
+8014,S:9,True
+8023,S:7,True
+8024,S:8,True
+8028,S:7,True
+8037,S:9,True
+8038,S:9,True
+8041,S:7,True
+8054,S:9,True
+8058,S:8,True
+8062,S:7,True
+8075,S:9,True
+8100,S:9,True
+8103,S:8,True
+8104,S:7,True
+8105,S:8,True
+8106,S:9,True
+8107,S:9,True
+8109,S:7,True
+8120,S:9,True
+8121,S:7,True
+8137,S:7,True
+8139,S:9,True
+8141,S:Long Lane,True
+8143,S:7,True
+8149,S:11,True
+8150,S:9,True
+8159,S:7,True
+8165,S:9A,True
+8186,S:9,True
+8202,S:7,True
+8203,S:9,True
+8204,S:7,True
+8209,S:7,True
+8218,S:7,True
+8222,S:9,True
+8223,S:7,True
+8224,S:9,True
+8227,S:9,True
+8231,S:9,True
+8242,S:7,True
+8248,S:7,True
+8249,S:9,True
+8250,S:7,True
+8252,S:7,True
+8253,S:7,True
+8254,S:9,True
+8265,S:9A,True
+8279,S:7,True
+8285,S:7,True
+8287,S:7,True
+8321,S:9,True
+8327,S:9,True
+8346,S:9,True
+8358,S:7,True
+8359,S:7,True
+8377,S:7,True
+8378,S:9,True
+8406,S:9A,True
+8422,S:Long Lane,True
+8450,S:1,True
+8463,S:7,True
+8472,S:1A,True
+8473,S:7,True
+8480,S:12,True
+8528,S:9,True
+8539,S:7,True
+8563,S:12,True
+8629,S:12,True
+8643,S:9,True
+8703,S:7,True
+8756,S:7,True
+8841,S:8,True
+8853,S:7,True
+8856,S:1,True
+8864,S:1,True
+8869,S:7,True
+8870,S:8,True
+8877,S:8,True
+8916,S:1,True
+8923,S:4,True
+8930,S:1,True
+8946,S:1,True
+8957,S:7,True
+8962,S:1,True
+8963,S:1,True
+8984,S:1,True
+8985,S:1,True
+9002,S:1,True
+9049,S:1,True
+9050,S:1,True
+9069,S:1,True
+9073,S:1,True
+9085,S:1,True
+9086,S:1,True
+9109,S:1,True
+9111,S:8,True
+9114,S:1,True
+9127,S:2,True
+9134,S:1,True
+9187,S:2,True
+9255,S:Crooked Lane,True
+9274,S:1,True
+9283,S:2,True
+9328,S:2,True
+9338,S:3,True
+9343,S:Crooked Lane,True
+9475,S:7,True
+9506,S:7,True
+9563,S:7,True
+9713,S:7,True
+10078,N:15,True
+10079,N:25,True
+10087,S:8A,True
+10091,N:26,True
+10101,N:25,True
+10107,N:22,True
+10149,N:22,True
+10157,N:18,True
+10208,N:15,True
+10222,N:16,True
+10231,N:18,True
+10237,N:15,True
+10271,N:22,True
+10273,S:Low Lane,True
+10281,S:4,True
+10302,S:9,True
+10334,S:6A,True
+10355,N:21,True
+10356,N:21,True
+10359,S:6A,True
+10400,S:9,True
+10471,N:16,True
+10508,N:19,True
+10511,S:8,True
+10551,N:26,True
+10559,N:14,True
+10566,S:9,True
+10567,S:9,True
+10609,S:9,True
+10753,S:8A,True
+10763,S:8A,True
+10829,S:8A,True
+10863,S:6A,True
+10889,N:18,True
+10893,S:8,True
+10895,N:17,True
+10905,N:22,True
+10906,N:22,True
+10914,N:21,True
+10915,N:21,True
+10916,S:8A,True
+10923,S:8,True
+10948,S:8,True
+10950,N:18,True
+10963,N:22,True
+10965,N:26,True
+10973,N:22,True
+10974,N:22,True
+11026,N:18,True
+11030,N:14,True
+11126,N:15,True
+11177,N:18,True
+11184,N:21,True
+11196,N:15,True
+11212,N:15,True
+11213,N:21,True
+11216,S:6A,True
+11245,N:18,True
+11249,N:18,True
+11264,N:21,True
+11275,N:13,True
+11284,N:18,True
+11286,N:18,True
+11298,S:9,True
+11329,N:15,True
+11340,N:13,True
+11349,N:16,True
+11358,N:25,True
+11359,N:18,True
+11366,N:18,True
+11373,N:West Street,True
+11374,N:West Street,True
+11375,N:15,True
+11378,N:25,True
+11395,N:West Street,True
+11429,N:16,True
+11433,N:14,True
+11439,N:13,True
+11491,N:16,True
+11502,N:18,True
+11550,N:17,True
+11557,N:16,True
+11583,N:16,True
+11607,N:23,True
+11625,N:16,True
+11635,N:16,True
+11649,N:16,True
+11690,N:16,True
+11713,N:17,True
+11714,N:13,True
+11729,N:23,True
+11746,N:18,True
+11794,N:13,True
+11824,N:16,True
+11845,N:23,True
+11846,N:14,True
+11860,N:27,True
+11862,N:23,True
+11868,N:18,True
+11870,N:21,True
+11877,S:8,True
+11908,N:17,True
+11926,N:23,True
+11938,N:22,True
+11961,N:17,True
+11997,N:18,True
+12018,S:8A,True
+12047,N:17,True
+12050,N:15,True
+12070,N:13,True
+12109,N:21,True
+12110,N:19,True
+12117,N:29,True
+12124,N:West Street,True
+12138,N:21,True
+12145,N:23,True
+12153,N:18,True
+12158,N:West,True
+12159,N:29,True
+12160,N:18,True
+12182,S:9,True
+12194,N:17,True
+12202,N:18,True
+12208,N:18,True
+12211,N:13,True
+12222,N:18,True
+12245,N:29,True
+12270,N:20,True
+12281,N:18,True
+12286,S:8,True
+12293,S:6A,True
+12294,N:West Street,True
+12318,N:18 | N:21,False
+12323,N:18,True
+12324,N:18,True
+12326,N:17,True
+12342,N:18 | S:5,False
+12344,N:20,True
+12356,N:21,True
+12370,N:18,True
+12418,N:19,True
+12449,S:8,True
+12486,S:8,True
+12498,S:9,True
+12502,S:8,True
+12504,N:23,True
+12516,S:9,True
+12523,N:20,True
+12551,N:29,True
+12576,S:12,True
+12583,S:Low Lane,True
+12586,S:6A,True
+12596,N:20,True
+12618,S:9,True
+12644,S:9,True
+12654,S:9,True
+12657,S:9,True
+12668,S:9,True
+12688,N:18,True
+12689,S:9,True
+12703,S:9A,True
+12732,S:9,True
+12763,S:9,True
+12775,S:9A,True
+12779,S:9,True
+12782,S:9,True
+12783,S:9,True
+12835,S:8,True
+12837,S:8,True
+12848,S:9,True
+12849,S:9,True
+12851,S:9,True
+12857,S:9A,True
+12877,S:9,True
+12878,S:9,True
+12897,S:9,True
+12903,S:9,True
+12963,N:20,True
+12965,S:9A,True
+12967,S:8A,True
+13023,N:18,True
+13036,N:20,True
