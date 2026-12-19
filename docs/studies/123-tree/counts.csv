@@ -1,0 +1,41 @@
+fair_plus,unit,subset,total,plant_only,any_plant,peak,peak_plant_only,peak_any_plant,peak_keys
+False,design,all,204,15,18,4,4,4,601 1220 1224 1630 1631
+False,design,contains_740,118,9,11,4,4,4,601 1220 1224 1630 1631
+False,design,cylindrical,25,8,8,1,1,1,1220
+False,design,max_four,65,9,10,3,3,3,1220 1224 1630 1631
+False,design,max_six,20,1,1,1,1,1,601
+False,design,named_motifs,68,15,16,4,4,4,601 1220 1224 1630 1631
+False,design,no_495,201,13,16,2,2,2,1224 1630 1631
+False,design,no_740_798,201,13,16,2,2,2,601 1220
+False,design,prism,25,3,3,1,1,1,601
+False,design,rectangular,112,4,5,2,2,2,1224 1630 1631
+False,record,all,338,27,27,5,5,5,601 1220 1224 1630 1631
+False,record,contains_740,198,15,15,5,5,5,601 1220 1224 1630 1631
+False,record,cylindrical,78,15,15,1,1,1,1220
+False,record,max_four,93,13,13,4,4,4,1220 1224 1630 1631
+False,record,max_six,31,1,1,1,1,1,601
+False,record,named_motifs,158,27,27,5,5,5,601 1220 1224 1630 1631
+False,record,no_495,335,25,25,3,3,3,1224 1630 1631
+False,record,no_740_798,334,24,24,2,2,2,601 1220
+False,record,prism,30,3,3,1,1,1,601
+False,record,rectangular,150,7,7,3,3,3,1224 1630 1631
+True,design,all,163,10,12,2,2,2,601 1220
+True,design,contains_740,96,7,8,2,2,2,601 1220
+True,design,cylindrical,19,5,5,1,1,1,1220
+True,design,max_four,47,4,4,1,1,1,1220
+True,design,max_six,13,1,1,1,1,1,601
+True,design,named_motifs,53,10,12,2,2,2,601 1220
+True,design,no_495,160,8,10,0,0,0,
+True,design,no_740_798,162,10,12,2,2,2,601 1220
+True,design,prism,21,3,3,1,1,1,601
+True,design,rectangular,85,2,3,0,0,0,
+True,record,all,227,12,12,2,2,2,601 1220
+True,record,contains_740,135,8,8,2,2,2,601 1220
+True,record,cylindrical,36,5,5,1,1,1,1220
+True,record,max_four,54,4,4,1,1,1,1220
+True,record,max_six,22,1,1,1,1,1,601
+True,record,named_motifs,88,12,12,2,2,2,601 1220
+True,record,no_495,224,10,10,0,0,0,
+True,record,no_740_798,226,12,12,2,2,2,601 1220
+True,record,prism,22,3,3,1,1,1,601
+True,record,rectangular,110,3,3,0,0,0,

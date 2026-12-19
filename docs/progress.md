@@ -18,6 +18,8 @@ The diagrams simplify the shapes. Numbers identify catalogue signs. Brown marks 
 
 ## Where the evidence got stronger
 
+**Can we predict the picture on another face?** In [Study 123](studies/123-tree/) four of 204 Harappa relief-tablet designs include the three peaks. All four have a plant label. Fourteen of the 18 designs with a plant label lack peaks. The two strongest examples with peaks share an adjacent sign too. A tree on a base is a prediction for H-1984 if another face survives. On the H-2021 prism, the line without peaks shares its entire three-sign ending with a triangular token from Room 3 on Mound E.
+
 **Do the goblet angles match the skyline?** [Study 122](studies/122-landscape/) compares photographs and modern elevation samples. The middle 90% of elevations within 10 km of Harappa span only eight metres. A line of trees marks an old riverbed. The peaks could still refer to distant hills. One goblet resembles a published proposal for “high mountains,” subject to orientation and sign classification. A leaf above three triangles on K-53 is a reason to test a base supporting vegetation.
 
 **Can two tablet faces help divide one seal?** [Study 121](studies/121-two-faces/) places the three signs 798 460 350 between the opening and ending of seal M-1085. They also end the second face of M-471. Its first face has those exact outer groups around a doubled figure. In the same position M-144 has just a marked fish. The fish and the trio also alternate at the end of a second group if the catalogue is right about H-1897. We can test those divisions on future finds. Neither sign group consistently predicts a particular animal on the seal. A separate comparison involving an ivory cube depends on a disputed stroke.

@@ -1,0 +1,133 @@
+fair_plus,merge_peaks,block,on_2021,after_double_keys,single_opening,result,keys,labels
+False,False,001 033,False,2890,-,none,,
+False,False,001 033 706,False,2890,-,none,,
+False,False,001 595,False,2227,138,continues,1465,H-477
+False,False,001 595 204,False,2227,-,none,,
+False,False,001 595 204 920,False,2227,-,none,,
+False,False,006 503,False,3116,-,none,,
+False,False,006 503 236,False,3116,-,none,,
+False,False,006 503 236 806,False,3116,-,none,,
+False,False,006 503 236 806 002,False,3116,-,none,,
+False,False,006 503 236 806 002 031,False,3116,-,none,,
+False,False,006 503 236 806 002 031 502,False,3116,-,none,,
+False,False,017 503,False,2558,740,end,2499,M-1813
+False,False,017 503 240,False,2558,-,none,,
+False,False,017 503 240 235,False,2558,-,none,,
+False,False,017 503 240 235 806,False,2558,-,none,,
+False,False,055 233,False,2893,-,none,,
+False,False,070 255,True,601,520,continues,510 2046 3118,H-1916 L-92 -
+False,False,070 255 832,True,601,520,continues,2046 3118,L-92 -
+False,False,070 255 832,True,601,520,end,510,H-1916
+False,False,175 002,False,594,520,continues,2707,M-181
+False,False,175 002 861,False,594,-,none,,
+False,False,440 220,False,3582,740,continues,3169,M-746
+False,False,440 220 032,False,3582,740,continues,3169,M-746
+False,False,440 220 032 798,False,3582,-,none,,
+False,False,460 510,False,3987,156,end,10,Ad-5
+False,False,460 510,False,3987,740,continues,2507 2802 3147,M-1730 M-281 M-723
+False,False,460 510,False,3987,740,end,2460,M-1820
+False,False,463 495,True,601,-,none,,
+False,False,463 495 240,True,601,-,none,,
+False,False,463 495 240 415,True,601,-,none,,
+False,False,482 240,False,1023 1230 1231 1232 1637,740,continues,729 937 1695 1696 1697 2801 3970 3971,H-2010 H-2011 H-806 H-807 H-808 M-280 H-1130 H-1131
+False,False,615 503,False,2275 2308 2458 2520 3023 3024 3025 3026 3027 3028 3029 3030 3031 3032 3033 3034 3035 3036 3037 3760 3761 3762 3763 3764 3765 3766 3767 3768 4025,154,end,1198,H-157
+False,False,615 503,False,2275 2308 2458 2520 3023 3024 3025 3026 3027 3028 3029 3030 3031 3032 3033 3034 3035 3036 3037 3760 3761 3762 3763 3764 3765 3766 3767 3768 4025,740,end,2320 2522 2992 2993,M-1803 - M-516 M-517
+False,True,001 033,False,2890,-,none,,
+False,True,001 033 706,False,2890,-,none,,
+False,True,001 595,False,2227,138,continues,1465,H-477
+False,True,001 595 204,False,2227,-,none,,
+False,True,001 595 204 920,False,2227,-,none,,
+False,True,006 503,False,3116,-,none,,
+False,True,006 503 236,False,3116,-,none,,
+False,True,006 503 236 806,False,3116,-,none,,
+False,True,006 503 236 806 002,False,3116,-,none,,
+False,True,006 503 236 806 002 031,False,3116,-,none,,
+False,True,006 503 236 806 002 031 502,False,3116,-,none,,
+False,True,017 503,False,2558,740,end,2499,M-1813
+False,True,017 503 240,False,2558,-,none,,
+False,True,017 503 240 235,False,2558,-,none,,
+False,True,017 503 240 235 806,False,2558,-,none,,
+False,True,055 233,False,2893,-,none,,
+False,True,070 255,True,601,520,continues,510 2046 3118,H-1916 L-92 -
+False,True,070 255 832,True,601,520,continues,2046 3118,L-92 -
+False,True,070 255 832,True,601,520,end,510,H-1916
+False,True,175 002,False,594,520,continues,2707,M-181
+False,True,175 002 861,False,594,-,none,,
+False,True,440 220,False,3582,740,continues,3169,M-746
+False,True,440 220 032,False,3582,740,continues,3169,M-746
+False,True,440 220 032 798,False,3582,-,none,,
+False,True,460 495,True,601,520,continues,3222,M-809
+False,True,460 495,True,601,520,end,131,-
+False,True,460 495 240,True,601,-,none,,
+False,True,460 495 240 415,True,601,-,none,,
+False,True,460 510,False,3987,156,end,10,Ad-5
+False,True,460 510,False,3987,520,end,5220,-
+False,True,460 510,False,3987,740,continues,2507 2802 3147,M-1730 M-281 M-723
+False,True,460 510,False,3987,740,end,2460,M-1820
+False,True,482 240,False,1023 1230 1231 1232 1637,740,continues,729 937 1695 1696 1697 2801 3970 3971,H-2010 H-2011 H-806 H-807 H-808 M-280 H-1130 H-1131
+False,True,615 503,False,2275 2308 2458 2520 3023 3024 3025 3026 3027 3028 3029 3030 3031 3032 3033 3034 3035 3036 3037 3760 3761 3762 3763 3764 3765 3766 3767 3768 4025,154,end,1198,H-157
+False,True,615 503,False,2275 2308 2458 2520 3023 3024 3025 3026 3027 3028 3029 3030 3031 3032 3033 3034 3035 3036 3037 3760 3761 3762 3763 3764 3765 3766 3767 3768 4025,740,end,2320 2522 2992 2993,M-1803 - M-516 M-517
+True,False,001 033,False,2890,-,none,,
+True,False,001 033 706,False,2890,-,none,,
+True,False,001 595,False,2227,138,continues,1465,H-477
+True,False,001 595 204,False,2227,-,none,,
+True,False,001 595 204 920,False,2227,-,none,,
+True,False,006 503,False,3116,-,none,,
+True,False,006 503 236,False,3116,-,none,,
+True,False,006 503 236 806,False,3116,-,none,,
+True,False,006 503 236 806 002,False,3116,-,none,,
+True,False,006 503 236 806 002 031,False,3116,-,none,,
+True,False,006 503 236 806 002 031 502,False,3116,-,none,,
+True,False,017 503,False,2558,740,end,2499,M-1813
+True,False,017 503 240,False,2558,-,none,,
+True,False,017 503 240 235,False,2558,-,none,,
+True,False,017 503 240 235 806,False,2558,-,none,,
+True,False,055 233,False,2893,-,none,,
+True,False,070 255,True,601,520,continues,510 3118,H-1916 -
+True,False,070 255 832,True,601,520,continues,3118,-
+True,False,070 255 832,True,601,520,end,510,H-1916
+True,False,175 002,False,594,520,continues,2707,M-181
+True,False,175 002 861,False,594,-,none,,
+True,False,440 220,False,3582,-,none,,
+True,False,440 220 032,False,3582,-,none,,
+True,False,440 220 032 798,False,3582,-,none,,
+True,False,460 510,False,3987,740,continues,3147,M-723
+True,False,463 495,True,601,-,none,,
+True,False,463 495 240,True,601,-,none,,
+True,False,463 495 240 415,True,601,-,none,,
+True,False,482 240,False,1023,740,continues,729 1695 2801,H-2010 H-806 M-280
+True,False,615 503,False,2275 2308 2520 3024 3025 3026 3027 3028 3029 3030 3031 3032 3033 3034 3035 3036 4025,154,end,1198,H-157
+True,False,615 503,False,2275 2308 2520 3024 3025 3026 3027 3028 3029 3030 3031 3032 3033 3034 3035 3036 4025,740,end,2320 2992 2993,M-1803 M-516 M-517
+True,True,001 033,False,2890,-,none,,
+True,True,001 033 706,False,2890,-,none,,
+True,True,001 595,False,2227,138,continues,1465,H-477
+True,True,001 595 204,False,2227,-,none,,
+True,True,001 595 204 920,False,2227,-,none,,
+True,True,006 503,False,3116,-,none,,
+True,True,006 503 236,False,3116,-,none,,
+True,True,006 503 236 806,False,3116,-,none,,
+True,True,006 503 236 806 002,False,3116,-,none,,
+True,True,006 503 236 806 002 031,False,3116,-,none,,
+True,True,006 503 236 806 002 031 502,False,3116,-,none,,
+True,True,017 503,False,2558,740,end,2499,M-1813
+True,True,017 503 240,False,2558,-,none,,
+True,True,017 503 240 235,False,2558,-,none,,
+True,True,017 503 240 235 806,False,2558,-,none,,
+True,True,055 233,False,2893,-,none,,
+True,True,070 255,True,601,520,continues,510 3118,H-1916 -
+True,True,070 255 832,True,601,520,continues,3118,-
+True,True,070 255 832,True,601,520,end,510,H-1916
+True,True,175 002,False,594,520,continues,2707,M-181
+True,True,175 002 861,False,594,-,none,,
+True,True,440 220,False,3582,-,none,,
+True,True,440 220 032,False,3582,-,none,,
+True,True,440 220 032 798,False,3582,-,none,,
+True,True,460 495,True,601,520,continues,3222,M-809
+True,True,460 495,True,601,520,end,131,-
+True,True,460 495 240,True,601,-,none,,
+True,True,460 495 240 415,True,601,-,none,,
+True,True,460 510,False,3987,520,end,5220,-
+True,True,460 510,False,3987,740,continues,3147,M-723
+True,True,482 240,False,1023,740,continues,729 1695 2801,H-2010 H-806 M-280
+True,True,615 503,False,2275 2308 2520 3024 3025 3026 3027 3028 3029 3030 3031 3032 3033 3034 3035 3036 4025,154,end,1198,H-157
+True,True,615 503,False,2275 2308 2520 3024 3025 3026 3027 3028 3029 3030 3031 3032 3033 3034 3035 3036 4025,740,end,2320 2992 2993,M-1803 M-516 M-517

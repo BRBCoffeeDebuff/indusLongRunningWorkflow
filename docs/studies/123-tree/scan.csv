@@ -1,0 +1,714 @@
+fair_plus,merge_peaks,code,designs,plant_only,motif_count,motifs
+False,False,001,4,0,3,Goat:4 | Mult | None
+False,False,002,25,3,11,Bull1 | Bull1:I | Bull1:U | Bull2 | Bult | Gaur | Gavi | Mult | None | Phyt | Scene
+False,False,003,7,0,4,Bult | Mult | None | Zebu
+False,False,004,7,2,3,Mult | None | Phyt
+False,False,005,2,0,2,Anth | None
+False,False,013,2,0,1,None
+False,False,015,1,1,1,Phyt
+False,False,016,2,0,2,Gavi | None
+False,False,017,1,0,1,Gavi
+False,False,018,2,0,1,None
+False,False,031,10,2,6,Bult | Gavi | Goat:4 | None | Phyt | Scene
+False,False,032,19,1,8,Bult | Fish | Gavi | Mult | None | Phyt | Scene | Zebu
+False,False,033,20,0,3,Gavi | None | Scene
+False,False,035,2,0,2,Bult | None
+False,False,048,3,0,1,None
+False,False,049,1,0,1,Gaur
+False,False,055,2,0,2,Bult | None
+False,False,060,10,0,6,Anth | Bird | Elep | None | Scene | T-A-T
+False,False,061,3,0,3,Bull2 | None | Scene
+False,False,062,1,0,1,None
+False,False,067,1,0,1,Bult
+False,False,070,2,1,2,None | Phyt
+False,False,072,2,0,3,Mult | Othr | Phyt
+False,False,090,5,1,5,Bird | Gavi | Mult | None | Phyt
+False,False,091,1,0,1,None
+False,False,097,1,0,1,None
+False,False,100,15,1,7,Bult | Gaur | Gavi | Mult | None | Phyt | Scene
+False,False,101,1,0,1,None
+False,False,102,1,0,1,None
+False,False,104,2,0,1,None
+False,False,118,2,0,1,None
+False,False,125,1,0,1,None
+False,False,126,1,0,1,None
+False,False,137,2,0,2,Gavi | Mult
+False,False,139,1,0,1,None
+False,False,140,2,0,3,Bull2 | Goat:4 | None
+False,False,141,1,0,1,Bult
+False,False,142,4,0,2,Bult | None
+False,False,151,8,0,2,None | Scene
+False,False,152,1,0,1,None
+False,False,153,1,0,1,None
+False,False,154,6,0,3,Fish | Mult | None
+False,False,156,3,0,1,None
+False,False,158,7,3,4,Mult | None | Othr | Phyt
+False,False,165,1,1,1,Phyt
+False,False,167,1,0,1,Anth
+False,False,171,2,0,1,None
+False,False,175,4,1,3,None | Phyt | Scene
+False,False,176,19,0,7,Bull | Bull1 | Gavi | Mult | None | Scene | Zebu
+False,False,177,2,0,2,Bult | None
+False,False,195,1,0,1,Xhch
+False,False,200,1,0,1,None
+False,False,201,1,0,1,None
+False,False,202,1,1,1,Phyt
+False,False,204,2,0,1,None
+False,False,219,3,0,3,None | Othr | Phyt
+False,False,220,17,2,7,Bull1 | Bult | Fish | Gavi | None | Phyt | Zebu
+False,False,221,1,0,1,None
+False,False,222,1,0,1,None
+False,False,226,1,0,1,None
+False,False,231,2,0,3,Bull | Bult | Zebu
+False,False,232,1,0,1,None
+False,False,233,8,1,4,Gaur | None | Phyt | Pipal
+False,False,235,10,0,6,Bull1 | Bull1:S | Gavi | Mult | None | Phyt
+False,False,236,2,0,2,Bult | None
+False,False,240,23,2,9,Bull1 | Bull1:I | Bull1:U | Bull2 | Gaur | Gavi | None | Phyt | Zebu
+False,False,255,10,1,5,Bird | Bult | Gavi | None | Phyt
+False,False,257,1,0,1,None
+False,False,268,1,1,1,Phyt
+False,False,272,1,0,1,Bird
+False,False,297,1,0,1,None
+False,False,298,1,0,1,None
+False,False,317,2,0,2,Bird | None
+False,False,318,1,0,1,Gavi
+False,False,320,1,0,1,None
+False,False,330,1,0,1,Scene
+False,False,335,12,0,3,Bult | None | Scene
+False,False,336,4,0,2,Bull1 | None
+False,False,337,2,0,1,None
+False,False,347,1,0,1,Mult
+False,False,350,1,0,1,None
+False,False,352,2,0,2,Gavi | None
+False,False,353,1,0,1,None
+False,False,354,1,1,1,Phyt
+False,False,365,1,0,1,None
+False,False,368,7,0,5,Anth | Bull1:S | Fish | None | Scene
+False,False,371,1,0,1,None
+False,False,380,1,0,1,None
+False,False,382,3,0,2,Mult | None
+False,False,384,2,0,2,Bult | None
+False,False,388,4,0,2,Fish | None
+False,False,390,13,1,6,Bull1:S | Elep | Mult | None | Phyt | Scene
+False,False,400,83,4,14,Anth | Bull | Bull2 | Bult | Fish | Gaur | Gavi | Mult | None | Othr | Phyt | Pipal | Scene | Xhch
+False,False,405,5,1,6,Bull1 | Bull1:I | Bull1:U | Bult | None | Phyt
+False,False,407,4,1,4,Gavi | Mult | None | Phyt
+False,False,408,1,0,1,Gavi
+False,False,413,15,0,2,Bult | None
+False,False,415,15,2,5,Bull1 | Gavi | None | Phyt | Zebu
+False,False,416,1,0,1,None
+False,False,435,6,0,2,Bult | None
+False,False,436,2,0,2,Gavi | None
+False,False,440,5,0,3,Fish | Gavi | None
+False,False,455,2,0,1,None
+False,False,460,1,1,1,Phyt
+False,False,463,3,3,1,Phyt
+False,False,465,1,1,1,Phyt
+False,False,467,2,1,2,Mult | Phyt
+False,False,470,2,0,2,None | Othr
+False,False,472,1,0,1,None
+False,False,475,1,1,1,Phyt
+False,False,480,1,1,1,Phyt
+False,False,482,3,0,3,Bull1 | None | Scene
+False,False,484,1,0,1,None
+False,False,490,1,0,1,None
+False,False,491,3,0,2,Gavi | None
+False,False,494,1,0,1,None
+False,False,495,3,2,2,None | Phyt
+False,False,500,1,0,1,None
+False,False,501,1,0,3,Bull1 | Bull1:I | Bull1:U
+False,False,503,2,0,1,Gavi
+False,False,511,2,0,2,Bull1 | Bult
+False,False,515,1,0,1,None
+False,False,516,1,0,1,None
+False,False,519,2,0,1,None
+False,False,520,16,0,10,Bull1 | Bull1:I | Bull1:U | Gaur | Gavi | None | Othr | Phyt | Pipal | Zebu
+False,False,525,6,0,1,None
+False,False,526,3,0,2,None | T-A-T
+False,False,527,1,0,1,Xhch
+False,False,530,1,0,1,None
+False,False,540,1,0,1,None
+False,False,550,13,0,6,Bird | Elep | Mult | None | T-A-T | Zebu
+False,False,554,2,0,1,None
+False,False,561,1,0,1,None
+False,False,575,10,0,1,None
+False,False,590,13,1,7,Bull1:S | Elep | Gavi | Mult | None | Phyt | Scene
+False,False,601,1,0,1,Gavi
+False,False,603,1,0,1,None
+False,False,605,1,0,1,Gavi
+False,False,615,1,0,1,None
+False,False,617,6,0,4,Fish | Mult | None | Zebu
+False,False,621,1,0,1,None
+False,False,630,2,0,2,Bull1 | None
+False,False,636,1,0,1,None
+False,False,637,1,0,1,Bird
+False,False,642,3,0,1,None
+False,False,679,1,0,2,Fish | None
+False,False,690,10,0,4,Bult | Fish | Gavi | None
+False,False,692,6,0,2,None | Scene
+False,False,700,19,0,5,Gavi | Mult | None | Scene | Zebu
+False,False,705,13,0,5,Anth | Bird | Fish | Gavi | None
+False,False,706,1,0,1,Scene
+False,False,711,9,0,1,None
+False,False,712,1,0,1,Gavi
+False,False,716,1,0,1,None
+False,False,717,3,0,3,Anth | Fish | None
+False,False,736,1,0,2,Mult | None
+False,False,740,118,9,17,Anth | Bird | Bull | Bull1 | Bull1:S | Bull2 | Bult | Elep | Fish | Gaur | Gavi | Goat:4 | Mult | None | Phyt | Scene | Zebu
+False,False,741,11,0,4,Anth | Mult | None | Scene
+False,False,752,3,2,2,None | Phyt
+False,False,760,5,1,5,Gavi | Mult | None | Phyt | Scene
+False,False,775,1,0,1,None
+False,False,790,4,0,2,Mult | None
+False,False,791,1,0,1,Gavi
+False,False,792,1,0,1,None
+False,False,798,8,2,4,Bull | None | Phyt | Zebu
+False,False,803,6,0,3,Gavi | None | Zebu
+False,False,804,1,0,1,None
+False,False,806,9,3,5,Bull1:S | Mult | None | Othr | Phyt
+False,False,807,1,0,1,None
+False,False,817,12,0,6,Bull2 | Fish | Gavi | Mult | None | Scene
+False,False,820,10,0,4,Gavi | Mult | None | T-A-T
+False,False,824,5,0,2,Bult | None
+False,False,827,1,0,1,Bull1
+False,False,829,1,0,1,None
+False,False,831,1,0,1,None
+False,False,832,3,1,2,None | Phyt
+False,False,840,7,0,6,Fish | Gavi | Mult | None | Phyt | Scene
+False,False,850,2,1,2,None | Phyt
+False,False,851,3,0,1,None
+False,False,861,10,3,6,Bull1 | Bult | Gaur | Gavi | None | Phyt
+False,False,892,11,1,4,Bult | Fish | None | Phyt
+False,False,896,1,0,1,None
+False,False,898,1,0,1,None
+False,False,900,1,1,1,Phyt
+False,False,904,4,0,3,Bull2 | Mult | None
+False,False,920,7,1,4,Anth | Gavi | None | Phyt
+False,False,921,1,0,1,None
+False,False,923,1,0,1,None
+False,False,924,1,0,1,None
+False,True,001,4,0,3,Goat:4 | Mult | None
+False,True,002,25,3,11,Bull1 | Bull1:I | Bull1:U | Bull2 | Bult | Gaur | Gavi | Mult | None | Phyt | Scene
+False,True,003,7,0,4,Bult | Mult | None | Zebu
+False,True,004,7,2,3,Mult | None | Phyt
+False,True,005,2,0,2,Anth | None
+False,True,013,2,0,1,None
+False,True,015,1,1,1,Phyt
+False,True,016,2,0,2,Gavi | None
+False,True,017,1,0,1,Gavi
+False,True,018,2,0,1,None
+False,True,031,10,2,6,Bult | Gavi | Goat:4 | None | Phyt | Scene
+False,True,032,19,1,8,Bult | Fish | Gavi | Mult | None | Phyt | Scene | Zebu
+False,True,033,20,0,3,Gavi | None | Scene
+False,True,035,2,0,2,Bult | None
+False,True,048,3,0,1,None
+False,True,049,1,0,1,Gaur
+False,True,055,2,0,2,Bult | None
+False,True,060,10,0,6,Anth | Bird | Elep | None | Scene | T-A-T
+False,True,061,3,0,3,Bull2 | None | Scene
+False,True,062,1,0,1,None
+False,True,067,1,0,1,Bult
+False,True,070,2,1,2,None | Phyt
+False,True,072,2,0,3,Mult | Othr | Phyt
+False,True,090,5,1,5,Bird | Gavi | Mult | None | Phyt
+False,True,091,1,0,1,None
+False,True,097,1,0,1,None
+False,True,100,15,1,7,Bult | Gaur | Gavi | Mult | None | Phyt | Scene
+False,True,101,1,0,1,None
+False,True,102,1,0,1,None
+False,True,104,2,0,1,None
+False,True,118,2,0,1,None
+False,True,125,1,0,1,None
+False,True,126,1,0,1,None
+False,True,137,2,0,2,Gavi | Mult
+False,True,139,1,0,1,None
+False,True,140,2,0,3,Bull2 | Goat:4 | None
+False,True,141,1,0,1,Bult
+False,True,142,4,0,2,Bult | None
+False,True,151,8,0,2,None | Scene
+False,True,152,1,0,1,None
+False,True,153,1,0,1,None
+False,True,154,6,0,3,Fish | Mult | None
+False,True,156,3,0,1,None
+False,True,158,7,3,4,Mult | None | Othr | Phyt
+False,True,165,1,1,1,Phyt
+False,True,167,1,0,1,Anth
+False,True,171,2,0,1,None
+False,True,175,4,1,3,None | Phyt | Scene
+False,True,176,19,0,7,Bull | Bull1 | Gavi | Mult | None | Scene | Zebu
+False,True,177,2,0,2,Bult | None
+False,True,195,1,0,1,Xhch
+False,True,200,1,0,1,None
+False,True,201,1,0,1,None
+False,True,202,1,1,1,Phyt
+False,True,204,2,0,1,None
+False,True,219,3,0,3,None | Othr | Phyt
+False,True,220,17,2,7,Bull1 | Bult | Fish | Gavi | None | Phyt | Zebu
+False,True,221,1,0,1,None
+False,True,222,1,0,1,None
+False,True,226,1,0,1,None
+False,True,231,2,0,3,Bull | Bult | Zebu
+False,True,232,1,0,1,None
+False,True,233,8,1,4,Gaur | None | Phyt | Pipal
+False,True,235,10,0,6,Bull1 | Bull1:S | Gavi | Mult | None | Phyt
+False,True,236,2,0,2,Bult | None
+False,True,240,23,2,9,Bull1 | Bull1:I | Bull1:U | Bull2 | Gaur | Gavi | None | Phyt | Zebu
+False,True,255,10,1,5,Bird | Bult | Gavi | None | Phyt
+False,True,257,1,0,1,None
+False,True,268,1,1,1,Phyt
+False,True,272,1,0,1,Bird
+False,True,297,1,0,1,None
+False,True,298,1,0,1,None
+False,True,317,2,0,2,Bird | None
+False,True,318,1,0,1,Gavi
+False,True,320,1,0,1,None
+False,True,330,1,0,1,Scene
+False,True,335,12,0,3,Bult | None | Scene
+False,True,336,4,0,2,Bull1 | None
+False,True,337,2,0,1,None
+False,True,347,1,0,1,Mult
+False,True,350,1,0,1,None
+False,True,352,2,0,2,Gavi | None
+False,True,353,1,0,1,None
+False,True,354,1,1,1,Phyt
+False,True,365,1,0,1,None
+False,True,368,7,0,5,Anth | Bull1:S | Fish | None | Scene
+False,True,371,1,0,1,None
+False,True,380,1,0,1,None
+False,True,382,3,0,2,Mult | None
+False,True,384,2,0,2,Bult | None
+False,True,388,4,0,2,Fish | None
+False,True,390,13,1,6,Bull1:S | Elep | Mult | None | Phyt | Scene
+False,True,400,83,4,14,Anth | Bull | Bull2 | Bult | Fish | Gaur | Gavi | Mult | None | Othr | Phyt | Pipal | Scene | Xhch
+False,True,405,5,1,6,Bull1 | Bull1:I | Bull1:U | Bult | None | Phyt
+False,True,407,4,1,4,Gavi | Mult | None | Phyt
+False,True,408,1,0,1,Gavi
+False,True,413,15,0,2,Bult | None
+False,True,415,15,2,5,Bull1 | Gavi | None | Phyt | Zebu
+False,True,416,1,0,1,None
+False,True,435,6,0,2,Bult | None
+False,True,436,2,0,2,Gavi | None
+False,True,440,5,0,3,Fish | Gavi | None
+False,True,455,2,0,1,None
+False,True,460+463,4,4,1,Phyt
+False,True,465,1,1,1,Phyt
+False,True,467,2,1,2,Mult | Phyt
+False,True,470,2,0,2,None | Othr
+False,True,472,1,0,1,None
+False,True,475,1,1,1,Phyt
+False,True,480,1,1,1,Phyt
+False,True,482,3,0,3,Bull1 | None | Scene
+False,True,484,1,0,1,None
+False,True,490,1,0,1,None
+False,True,491,3,0,2,Gavi | None
+False,True,494,1,0,1,None
+False,True,495,3,2,2,None | Phyt
+False,True,500,1,0,1,None
+False,True,501,1,0,3,Bull1 | Bull1:I | Bull1:U
+False,True,503,2,0,1,Gavi
+False,True,511,2,0,2,Bull1 | Bult
+False,True,515,1,0,1,None
+False,True,516,1,0,1,None
+False,True,519,2,0,1,None
+False,True,520,16,0,10,Bull1 | Bull1:I | Bull1:U | Gaur | Gavi | None | Othr | Phyt | Pipal | Zebu
+False,True,525,6,0,1,None
+False,True,526,3,0,2,None | T-A-T
+False,True,527,1,0,1,Xhch
+False,True,530,1,0,1,None
+False,True,540,1,0,1,None
+False,True,550,13,0,6,Bird | Elep | Mult | None | T-A-T | Zebu
+False,True,554,2,0,1,None
+False,True,561,1,0,1,None
+False,True,575,10,0,1,None
+False,True,590,13,1,7,Bull1:S | Elep | Gavi | Mult | None | Phyt | Scene
+False,True,601,1,0,1,Gavi
+False,True,603,1,0,1,None
+False,True,605,1,0,1,Gavi
+False,True,615,1,0,1,None
+False,True,617,6,0,4,Fish | Mult | None | Zebu
+False,True,621,1,0,1,None
+False,True,630,2,0,2,Bull1 | None
+False,True,636,1,0,1,None
+False,True,637,1,0,1,Bird
+False,True,642,3,0,1,None
+False,True,679,1,0,2,Fish | None
+False,True,690,10,0,4,Bult | Fish | Gavi | None
+False,True,692,6,0,2,None | Scene
+False,True,700,19,0,5,Gavi | Mult | None | Scene | Zebu
+False,True,705,13,0,5,Anth | Bird | Fish | Gavi | None
+False,True,706,1,0,1,Scene
+False,True,711,9,0,1,None
+False,True,712,1,0,1,Gavi
+False,True,716,1,0,1,None
+False,True,717,3,0,3,Anth | Fish | None
+False,True,736,1,0,2,Mult | None
+False,True,740,118,9,17,Anth | Bird | Bull | Bull1 | Bull1:S | Bull2 | Bult | Elep | Fish | Gaur | Gavi | Goat:4 | Mult | None | Phyt | Scene | Zebu
+False,True,741,11,0,4,Anth | Mult | None | Scene
+False,True,752,3,2,2,None | Phyt
+False,True,760,5,1,5,Gavi | Mult | None | Phyt | Scene
+False,True,775,1,0,1,None
+False,True,790,4,0,2,Mult | None
+False,True,791,1,0,1,Gavi
+False,True,792,1,0,1,None
+False,True,798,8,2,4,Bull | None | Phyt | Zebu
+False,True,803,6,0,3,Gavi | None | Zebu
+False,True,804,1,0,1,None
+False,True,806,9,3,5,Bull1:S | Mult | None | Othr | Phyt
+False,True,807,1,0,1,None
+False,True,817,12,0,6,Bull2 | Fish | Gavi | Mult | None | Scene
+False,True,820,10,0,4,Gavi | Mult | None | T-A-T
+False,True,824,5,0,2,Bult | None
+False,True,827,1,0,1,Bull1
+False,True,829,1,0,1,None
+False,True,831,1,0,1,None
+False,True,832,3,1,2,None | Phyt
+False,True,840,7,0,6,Fish | Gavi | Mult | None | Phyt | Scene
+False,True,850,2,1,2,None | Phyt
+False,True,851,3,0,1,None
+False,True,861,10,3,6,Bull1 | Bult | Gaur | Gavi | None | Phyt
+False,True,892,11,1,4,Bult | Fish | None | Phyt
+False,True,896,1,0,1,None
+False,True,898,1,0,1,None
+False,True,900,1,1,1,Phyt
+False,True,904,4,0,3,Bull2 | Mult | None
+False,True,920,7,1,4,Anth | Gavi | None | Phyt
+False,True,921,1,0,1,None
+False,True,923,1,0,1,None
+False,True,924,1,0,1,None
+True,False,001,4,0,3,Goat:4 | Mult | None
+True,False,002,18,2,10,Bull1 | Bull1:I | Bull1:U | Bull2 | Bult | Gaur | Gavi | None | Phyt | Scene
+True,False,003,6,0,3,Mult | None | Zebu
+True,False,004,5,1,2,None | Phyt
+True,False,005,2,0,2,Anth | None
+True,False,013,2,0,1,None
+True,False,016,1,0,1,None
+True,False,017,1,0,1,Gavi
+True,False,018,2,0,1,None
+True,False,031,8,1,6,Bult | Gavi | Goat:4 | None | Phyt | Scene
+True,False,032,18,1,7,Bult | Gavi | Mult | None | Phyt | Scene | Zebu
+True,False,033,14,0,2,None | Scene
+True,False,035,2,0,2,Bult | None
+True,False,048,2,0,1,None
+True,False,049,1,0,1,Gaur
+True,False,055,1,0,1,Bult
+True,False,060,8,0,4,Anth | Elep | None | Scene
+True,False,061,3,0,3,Bull2 | None | Scene
+True,False,062,1,0,1,None
+True,False,067,1,0,1,Bult
+True,False,070,2,1,2,None | Phyt
+True,False,072,2,0,3,Mult | Othr | Phyt
+True,False,090,4,1,4,Gavi | Mult | None | Phyt
+True,False,091,1,0,1,None
+True,False,097,1,0,1,None
+True,False,100,11,1,7,Bult | Gaur | Gavi | Mult | None | Phyt | Scene
+True,False,104,2,0,1,None
+True,False,118,2,0,1,None
+True,False,125,1,0,1,None
+True,False,126,1,0,1,None
+True,False,139,1,0,1,None
+True,False,140,2,0,2,Bull2 | Goat:4
+True,False,141,1,0,1,Bult
+True,False,142,4,0,2,Bult | None
+True,False,151,7,0,2,None | Scene
+True,False,152,1,0,1,None
+True,False,153,1,0,1,None
+True,False,154,4,0,3,Fish | Mult | None
+True,False,156,2,0,1,None
+True,False,158,5,1,4,Mult | None | Othr | Phyt
+True,False,167,1,0,1,Anth
+True,False,171,2,0,1,None
+True,False,175,4,1,3,None | Phyt | Scene
+True,False,176,15,0,5,Bull1 | Gavi | Mult | None | Scene
+True,False,177,2,0,2,Bult | None
+True,False,195,1,0,1,Xhch
+True,False,200,1,0,1,None
+True,False,201,1,0,1,None
+True,False,202,1,1,1,Phyt
+True,False,204,1,0,1,None
+True,False,219,2,0,3,None | Othr | Phyt
+True,False,220,15,2,7,Bull1 | Bult | Fish | Gavi | None | Phyt | Zebu
+True,False,221,1,0,1,None
+True,False,222,1,0,1,None
+True,False,231,1,0,1,Bult
+True,False,232,1,0,1,None
+True,False,233,8,1,4,Gaur | None | Phyt | Pipal
+True,False,235,9,1,6,Bull1 | Bull1:S | Gavi | Mult | None | Phyt
+True,False,236,2,0,2,Bult | None
+True,False,240,20,2,9,Bull1 | Bull1:I | Bull1:U | Bull2 | Gaur | Gavi | None | Phyt | Zebu
+True,False,255,6,1,4,Bult | Gavi | None | Phyt
+True,False,257,1,0,1,None
+True,False,268,1,1,1,Phyt
+True,False,297,1,0,1,None
+True,False,317,1,0,1,None
+True,False,318,1,0,1,Gavi
+True,False,320,1,0,1,None
+True,False,335,8,0,2,None | Scene
+True,False,336,3,0,2,Bull1 | None
+True,False,337,2,0,1,None
+True,False,347,1,0,1,Mult
+True,False,352,2,0,2,Gavi | None
+True,False,353,1,0,1,None
+True,False,365,1,0,1,None
+True,False,368,5,0,3,Anth | Bull1:S | None
+True,False,371,1,0,1,None
+True,False,380,1,0,1,None
+True,False,382,1,0,1,None
+True,False,384,2,0,2,Bult | None
+True,False,388,1,0,1,None
+True,False,390,11,2,4,Bull1:S | Elep | None | Phyt
+True,False,400,68,3,13,Anth | Bull2 | Bult | Fish | Gaur | Gavi | Mult | None | Othr | Phyt | Pipal | Scene | Xhch
+True,False,405,5,1,5,Bull1:I | Bull1:U | Bult | None | Phyt
+True,False,407,3,0,3,Gavi | Mult | None
+True,False,408,1,0,1,Gavi
+True,False,413,12,0,2,Bult | None
+True,False,415,11,2,4,Gavi | None | Phyt | Zebu
+True,False,416,1,0,1,None
+True,False,435,4,0,2,Bult | None
+True,False,436,2,0,2,Gavi | None
+True,False,440,3,0,3,Fish | Gavi | None
+True,False,455,2,0,1,None
+True,False,463,2,2,1,Phyt
+True,False,465,1,1,1,Phyt
+True,False,467,1,0,1,Mult
+True,False,470,1,0,1,Othr
+True,False,472,1,0,1,None
+True,False,482,2,0,3,Bull1 | None | Scene
+True,False,484,1,0,1,None
+True,False,490,1,0,1,None
+True,False,491,3,0,2,Gavi | None
+True,False,494,1,0,1,None
+True,False,495,3,2,2,None | Phyt
+True,False,500,1,0,1,None
+True,False,501,1,0,2,Bull1:I | Bull1:U
+True,False,503,1,0,1,Gavi
+True,False,511,2,0,2,Bull1 | Bult
+True,False,515,1,0,1,None
+True,False,516,1,0,1,None
+True,False,519,2,0,1,None
+True,False,520,14,0,9,Bull1:I | Bull1:U | Gaur | Gavi | None | Othr | Phyt | Pipal | Zebu
+True,False,525,4,0,1,None
+True,False,526,2,0,1,None
+True,False,527,1,0,1,Xhch
+True,False,530,1,0,1,None
+True,False,550,9,0,4,Elep | Mult | None | Zebu
+True,False,554,2,0,1,None
+True,False,561,1,0,1,None
+True,False,575,7,0,1,None
+True,False,590,11,2,6,Bull1:S | Elep | Gavi | Mult | None | Phyt
+True,False,601,1,0,1,Gavi
+True,False,603,1,0,1,None
+True,False,605,1,0,1,Gavi
+True,False,615,1,0,1,None
+True,False,617,5,0,4,Fish | Mult | None | Zebu
+True,False,621,1,0,1,None
+True,False,630,2,0,2,Bull1 | None
+True,False,636,1,0,1,None
+True,False,642,3,0,1,None
+True,False,679,1,0,1,None
+True,False,690,9,0,3,Bult | Gavi | None
+True,False,692,6,0,2,None | Scene
+True,False,700,17,0,5,Gavi | Mult | None | Scene | Zebu
+True,False,705,8,0,3,Anth | Gavi | None
+True,False,706,1,0,1,Scene
+True,False,711,6,0,1,None
+True,False,712,1,0,1,Gavi
+True,False,716,1,0,1,None
+True,False,717,2,0,2,Anth | None
+True,False,736,1,0,1,Mult
+True,False,740,96,7,14,Anth | Bull1 | Bull1:S | Bull2 | Bult | Elep | Fish | Gaur | Gavi | Goat:4 | Mult | None | Phyt | Scene
+True,False,741,8,0,3,Anth | Mult | None
+True,False,752,2,2,1,Phyt
+True,False,760,4,1,4,Gavi | None | Phyt | Scene
+True,False,775,1,0,1,None
+True,False,790,4,0,2,Mult | None
+True,False,791,1,0,1,Gavi
+True,False,798,5,0,1,None
+True,False,803,6,0,3,Gavi | None | Zebu
+True,False,806,6,1,5,Bull1:S | Mult | None | Othr | Phyt
+True,False,807,1,0,1,None
+True,False,817,10,0,4,Bull2 | Gavi | None | Scene
+True,False,820,5,0,1,None
+True,False,824,5,0,2,Bult | None
+True,False,827,1,0,1,Bull1
+True,False,829,1,0,1,None
+True,False,831,1,0,1,None
+True,False,832,2,1,2,None | Phyt
+True,False,840,7,0,5,Gavi | Mult | None | Phyt | Scene
+True,False,850,2,1,2,None | Phyt
+True,False,851,2,0,1,None
+True,False,861,8,2,6,Bull1 | Bult | Gaur | Gavi | None | Phyt
+True,False,892,10,1,4,Bult | Fish | None | Phyt
+True,False,896,1,0,1,None
+True,False,904,4,0,3,Bull2 | Mult | None
+True,False,920,7,1,4,Anth | Gavi | None | Phyt
+True,False,923,1,0,1,None
+True,False,924,1,0,1,None
+True,True,001,4,0,3,Goat:4 | Mult | None
+True,True,002,18,2,10,Bull1 | Bull1:I | Bull1:U | Bull2 | Bult | Gaur | Gavi | None | Phyt | Scene
+True,True,003,6,0,3,Mult | None | Zebu
+True,True,004,5,1,2,None | Phyt
+True,True,005,2,0,2,Anth | None
+True,True,013,2,0,1,None
+True,True,016,1,0,1,None
+True,True,017,1,0,1,Gavi
+True,True,018,2,0,1,None
+True,True,031,8,1,6,Bult | Gavi | Goat:4 | None | Phyt | Scene
+True,True,032,18,1,7,Bult | Gavi | Mult | None | Phyt | Scene | Zebu
+True,True,033,14,0,2,None | Scene
+True,True,035,2,0,2,Bult | None
+True,True,048,2,0,1,None
+True,True,049,1,0,1,Gaur
+True,True,055,1,0,1,Bult
+True,True,060,8,0,4,Anth | Elep | None | Scene
+True,True,061,3,0,3,Bull2 | None | Scene
+True,True,062,1,0,1,None
+True,True,067,1,0,1,Bult
+True,True,070,2,1,2,None | Phyt
+True,True,072,2,0,3,Mult | Othr | Phyt
+True,True,090,4,1,4,Gavi | Mult | None | Phyt
+True,True,091,1,0,1,None
+True,True,097,1,0,1,None
+True,True,100,11,1,7,Bult | Gaur | Gavi | Mult | None | Phyt | Scene
+True,True,104,2,0,1,None
+True,True,118,2,0,1,None
+True,True,125,1,0,1,None
+True,True,126,1,0,1,None
+True,True,139,1,0,1,None
+True,True,140,2,0,2,Bull2 | Goat:4
+True,True,141,1,0,1,Bult
+True,True,142,4,0,2,Bult | None
+True,True,151,7,0,2,None | Scene
+True,True,152,1,0,1,None
+True,True,153,1,0,1,None
+True,True,154,4,0,3,Fish | Mult | None
+True,True,156,2,0,1,None
+True,True,158,5,1,4,Mult | None | Othr | Phyt
+True,True,167,1,0,1,Anth
+True,True,171,2,0,1,None
+True,True,175,4,1,3,None | Phyt | Scene
+True,True,176,15,0,5,Bull1 | Gavi | Mult | None | Scene
+True,True,177,2,0,2,Bult | None
+True,True,195,1,0,1,Xhch
+True,True,200,1,0,1,None
+True,True,201,1,0,1,None
+True,True,202,1,1,1,Phyt
+True,True,204,1,0,1,None
+True,True,219,2,0,3,None | Othr | Phyt
+True,True,220,15,2,7,Bull1 | Bult | Fish | Gavi | None | Phyt | Zebu
+True,True,221,1,0,1,None
+True,True,222,1,0,1,None
+True,True,231,1,0,1,Bult
+True,True,232,1,0,1,None
+True,True,233,8,1,4,Gaur | None | Phyt | Pipal
+True,True,235,9,1,6,Bull1 | Bull1:S | Gavi | Mult | None | Phyt
+True,True,236,2,0,2,Bult | None
+True,True,240,20,2,9,Bull1 | Bull1:I | Bull1:U | Bull2 | Gaur | Gavi | None | Phyt | Zebu
+True,True,255,6,1,4,Bult | Gavi | None | Phyt
+True,True,257,1,0,1,None
+True,True,268,1,1,1,Phyt
+True,True,297,1,0,1,None
+True,True,317,1,0,1,None
+True,True,318,1,0,1,Gavi
+True,True,320,1,0,1,None
+True,True,335,8,0,2,None | Scene
+True,True,336,3,0,2,Bull1 | None
+True,True,337,2,0,1,None
+True,True,347,1,0,1,Mult
+True,True,352,2,0,2,Gavi | None
+True,True,353,1,0,1,None
+True,True,365,1,0,1,None
+True,True,368,5,0,3,Anth | Bull1:S | None
+True,True,371,1,0,1,None
+True,True,380,1,0,1,None
+True,True,382,1,0,1,None
+True,True,384,2,0,2,Bult | None
+True,True,388,1,0,1,None
+True,True,390,11,2,4,Bull1:S | Elep | None | Phyt
+True,True,400,68,3,13,Anth | Bull2 | Bult | Fish | Gaur | Gavi | Mult | None | Othr | Phyt | Pipal | Scene | Xhch
+True,True,405,5,1,5,Bull1:I | Bull1:U | Bult | None | Phyt
+True,True,407,3,0,3,Gavi | Mult | None
+True,True,408,1,0,1,Gavi
+True,True,413,12,0,2,Bult | None
+True,True,415,11,2,4,Gavi | None | Phyt | Zebu
+True,True,416,1,0,1,None
+True,True,435,4,0,2,Bult | None
+True,True,436,2,0,2,Gavi | None
+True,True,440,3,0,3,Fish | Gavi | None
+True,True,455,2,0,1,None
+True,True,460+463,2,2,1,Phyt
+True,True,465,1,1,1,Phyt
+True,True,467,1,0,1,Mult
+True,True,470,1,0,1,Othr
+True,True,472,1,0,1,None
+True,True,482,2,0,3,Bull1 | None | Scene
+True,True,484,1,0,1,None
+True,True,490,1,0,1,None
+True,True,491,3,0,2,Gavi | None
+True,True,494,1,0,1,None
+True,True,495,3,2,2,None | Phyt
+True,True,500,1,0,1,None
+True,True,501,1,0,2,Bull1:I | Bull1:U
+True,True,503,1,0,1,Gavi
+True,True,511,2,0,2,Bull1 | Bult
+True,True,515,1,0,1,None
+True,True,516,1,0,1,None
+True,True,519,2,0,1,None
+True,True,520,14,0,9,Bull1:I | Bull1:U | Gaur | Gavi | None | Othr | Phyt | Pipal | Zebu
+True,True,525,4,0,1,None
+True,True,526,2,0,1,None
+True,True,527,1,0,1,Xhch
+True,True,530,1,0,1,None
+True,True,550,9,0,4,Elep | Mult | None | Zebu
+True,True,554,2,0,1,None
+True,True,561,1,0,1,None
+True,True,575,7,0,1,None
+True,True,590,11,2,6,Bull1:S | Elep | Gavi | Mult | None | Phyt
+True,True,601,1,0,1,Gavi
+True,True,603,1,0,1,None
+True,True,605,1,0,1,Gavi
+True,True,615,1,0,1,None
+True,True,617,5,0,4,Fish | Mult | None | Zebu
+True,True,621,1,0,1,None
+True,True,630,2,0,2,Bull1 | None
+True,True,636,1,0,1,None
+True,True,642,3,0,1,None
+True,True,679,1,0,1,None
+True,True,690,9,0,3,Bult | Gavi | None
+True,True,692,6,0,2,None | Scene
+True,True,700,17,0,5,Gavi | Mult | None | Scene | Zebu
+True,True,705,8,0,3,Anth | Gavi | None
+True,True,706,1,0,1,Scene
+True,True,711,6,0,1,None
+True,True,712,1,0,1,Gavi
+True,True,716,1,0,1,None
+True,True,717,2,0,2,Anth | None
+True,True,736,1,0,1,Mult
+True,True,740,96,7,14,Anth | Bull1 | Bull1:S | Bull2 | Bult | Elep | Fish | Gaur | Gavi | Goat:4 | Mult | None | Phyt | Scene
+True,True,741,8,0,3,Anth | Mult | None
+True,True,752,2,2,1,Phyt
+True,True,760,4,1,4,Gavi | None | Phyt | Scene
+True,True,775,1,0,1,None
+True,True,790,4,0,2,Mult | None
+True,True,791,1,0,1,Gavi
+True,True,798,5,0,1,None
+True,True,803,6,0,3,Gavi | None | Zebu
+True,True,806,6,1,5,Bull1:S | Mult | None | Othr | Phyt
+True,True,807,1,0,1,None
+True,True,817,10,0,4,Bull2 | Gavi | None | Scene
+True,True,820,5,0,1,None
+True,True,824,5,0,2,Bult | None
+True,True,827,1,0,1,Bull1
+True,True,829,1,0,1,None
+True,True,831,1,0,1,None
+True,True,832,2,1,2,None | Phyt
+True,True,840,7,0,5,Gavi | Mult | None | Phyt | Scene
+True,True,850,2,1,2,None | Phyt
+True,True,851,2,0,1,None
+True,True,861,8,2,6,Bull1 | Bult | Gaur | Gavi | None | Phyt
+True,True,892,10,1,4,Bult | Fish | None | Phyt
+True,True,896,1,0,1,None
+True,True,904,4,0,3,Bull2 | Mult | None
+True,True,920,7,1,4,Anth | Gavi | None | Phyt
+True,True,923,1,0,1,None
+True,True,924,1,0,1,None

@@ -1,0 +1,15 @@
+from_key,from_label,relationship,to_key,to_label,basis,sources,limit
+601,H-2021,tree and 463 495,1220,H-187,plates and digital sequence,f17 i210 m136 striped,Last triangle classified differently
+601,H-2021,tree without peaks on comparator,594,H-2022,drawings of three sides,f17,Vegetation varies
+1220,H-187,tree without peaks on comparator,1221,H-188,photographs and excavation report,i210 v30 v31,Location south of building
+1224,H-191,same mould,1053,H-731,Vats nos. 6 and 7,v180 i371 c443 c321,End missing
+1224,H-191,same mould,1632,H-730,Vats footnote 2,v181 i371 c443 c320,End worn
+1224,H-191,same four digital signs,1631,H-729,plates and early concordance,i211 c320 m107 plate v331,Unsure if same mould
+1631,H-729,possible conflict for 11244,1225,H-192,registers disagree on field number,c443 i371 v125,Do not merge by field alone
+1631,H-729,similar opening,1630,H-728,two digital peak types,c320 bent,Last sign differs
+1224,H-191,possible complete match to beginning,1492,H-515,loop in early concordance,m107 m102 c286,Only three signs match exactly in digital version
+601,H-2021,070 255 832 at end,510,H-1916,different first signs,f17 dk70 dk69,Other faces differ
+601,H-2021,peaks and striped triangle after opening,3222,M-809,requires pooling 460 and 463,f17 c70,Ends differ
+601,H-2021,peaks and striped triangle after opening,131,Dholavira key 131,digital comparison only,f17,Field 349 not independently verified
+3987,M-1773,peaks and box after opening,5220,Bhirrana key 5220,requires pooling 460 and 463,m89 b3 b14 b15,Surface find at Bhirrana
+5220,Bhirrana key 5220,box with three angular forms,194,H-1082,visual analogy only,b3 b14 b15 v71 pl102,Open angles lack shared baseline

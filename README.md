@@ -73,6 +73,7 @@ The [baseline guide](docs/baseline.md) starts with one public transcription, 4,6
 | [120 · A probable reading for M-540](docs/studies/120-columns/) | Two signs and a patterned panel on a worn tablet. The carrier figure and the findspots of three copies test two possible meanings. |
 | [121 · Two faces of M-471](docs/studies/121-two-faces/) | A seal combines signs from both faces of a tablet. Where the marked fish can stand, and why a disputed sign on an ivory cube matters. |
 | [122 · The view from Harappa](docs/studies/122-landscape/) | Compare the goblet stamps with trees, river channels, mountain slopes and a pipal leaf on a Kalibangan seal. |
+| [123 · Three peaks and a tree](docs/studies/123-tree/) | Why a tree on another face is easier to predict than a place name, and what the two inscriptions on a prism have in common. |
 
 ## Repository guide
 
@@ -81,6 +82,8 @@ The [baseline guide](docs/baseline.md) starts with one public transcription, 4,6
 - [docs/figures/](docs/figures/) contains schematic drawings. [docs/](docs/) also holds illustrated PDFs and two interactive viewers. The large source archives, historical working files and private copies of scans stay outside the repository.
 
 ## Current work on tablets, seals and pottery
+
+**[Study 123](docs/studies/123-tree/) follows the peaks onto Harappa tablets.** All four distinct relief-tablet designs with three triangles carry a plant label. The two better-preserved examples both include a striped triangle too. On H-2021 we can compare two written faces and a tree. One three-sign ending occurs on another tablet with four strokes on the back.
 
 **[Study 122](docs/studies/122-landscape/) compares the goblet stamps with the landscape.** Early and recent views of Mound F show the old Ravi channel traced by trees. The three sharp angles fit the local horizon poorly. A published “high mountains” proposal fits one goblet if we accept the editor’s reading order and identification of the open angles with closed peaks. The other goblet carries a different second sign. [View the photos and marks together](docs/landscape.pdf).
 
@@ -170,6 +173,7 @@ Can the signs labelled 176 and 178 be distinguished on the original surfaces? [T
 
 ## Downloads
 
+- [Three peaks and a tree · Four-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/tree.pdf) · [Linked objects · CSV](docs/studies/123-tree/links.csv)
 - [The view from Harappa · Four-page photo comparison](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/landscape.pdf) · [Original photos and sources](docs/studies/122-landscape/sources.csv)
 - [Two faces of M-471 · Four-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/two-faces.pdf) · [Matching inscriptions · CSV](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/studies/121-two-faces/alternatives.csv)
 - [A probable reading for M-540 · Four-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/columns.pdf) · [Tablet measurements · CSV](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/studies/120-columns/layout.csv)

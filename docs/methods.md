@@ -464,6 +464,22 @@ Read signed big-endian 16-bit heights on Mapzen Skadi one-arc-second grids. For 
 
 Use the complete fields of Study 95. The [register](studies/122-landscape/marks.csv) gives every occurrence of 460–463 and 697 plus 615 before a tested partner. Keep site and object keys. Look for consecutive codes in the catalogue direction. Count distinct full lines and distinct keys separately for each pair of interest, using all grades and then Fair or better. Keep 460 and 463 together for finding pairs, but keep their full strings distinct when collapsing copies. The open goblet angles in 697, the leaf in 462 and opposed sets in 461 are excluded from the [comparison counts](studies/122-landscape/contrasts.csv). The proposal, prior comparisons in Studies 119 and 121 and the photographs were known when the tests were selected. We did not search for three peaks in arbitrary crops of mountain skylines.
 
+## Reproduce Study 123
+
+Run `python3 tools/tree.py data` on the [two pinned files](#reproduce-the-eleven-tables-for-studies-95-and-96). It verifies five calculated tables byte for byte. Use `--write` to regenerate. The [links](studies/123-tree/links.csv) and [source register](studies/123-tree/sources.csv) are hand-checked evidence. Source IDs separated by spaces refer to the latter. Some edges are explicit doubts or analogies.
+
+### Plant labels and repeated designs
+
+Use all Harappa TAB:B keys with at least one complete uninterrupted line of three signs or longer from Study 95. Ignore shorter fields for defining a design. Count a set of qualifying lines once regardless of order, duplicate fields, number of copies, material, shape or motif. Keep sign forms distinct. The [register](studies/123-tree/objects.csv) includes all local relief tablets, comparison objects and search matches. Its peak_any flag includes broken fields. Use only eligible_lines for the local design counts. Of 341 eligible keys exclude three with missing motif (dash), retaining None as an explicit catalogue category. Phyt is a narrow label in inscriptions.csv. It is not a fresh botanical determination. Do not take the absence of the code as proof of absent vegetation.
+
+[Counts](studies/123-tree/counts.csv) distinguishes unanimous Phyt from any Phyt. A non-plant copy breaks unanimity. The named-motif subset excludes designs with any None label. The shape subsets filter records before grouping, so their counts can overlap. max_four and max_six refer to longest retained line. no_740_798 removes a design if any such line starts that way. no_495 excludes a design if that code occurs anywhere in the retained lines. Filter by grade before grouping for the second pass. [Sign scan](studies/123-tree/scan.csv) counts designs containing each sign and the union of their motif labels. Pool 460 and 463 for detection only in the merged scan. The two hits for 752 at Fair or better exclude H-1793, which has no recorded motif. The [exploratory plan](studies/123-tree/plan.md) describes prior knowledge. Copies and variants are related even after grouping.
+
+### Exchanging openings
+
+Use complete uninterrupted lines across all sites and media, regardless of motif. For [openings](studies/123-tree/openings.csv) take every block starting at the third sign of a line beginning 740 752, of length two through the remaining length. Exclude every key supplying that block after the pair, including other faces. Find lines with the same block starting at the second sign and distinguish exact ends from longer lines. A dash in labels may mean the object has no CISI identifier. Check keys. A row with result none has no matching line.
+
+[Alternatives](studies/123-tree/alternatives.csv) compares every two-sign beginning with every single sign allowing distinct keys, requiring an end on the single-sign side. full counts blocks ending on both sides. extra_only lists blocks with no such full match. The table omits pairs with no hit. In both searches the merged pass replaces 463 with 460 throughout, including in openings. Neither pass introduces open angles or guesses a direction for them. The results concern the catalogue order.
+
 ## Adding a study
 
 Give each study its own numbered directory. Record what was already known at the time of the prediction. Include the objects and source pages, the count of independent designs, alternative readings, the control, failed predictions and what would change the conclusion. Link corrections to the earlier study so readers can follow the change.
