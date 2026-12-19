@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Compare the Harappa plates · Study 99</title>
+<style>
+*{box-sizing:border-box}body{max-width:940px;margin:auto;padding:24px;font:16px/1.48 system-ui,sans-serif;background:#faf8f1;color:#143b39}
+h1{font:normal clamp(28px,5vw,45px)/1.1 Georgia,serif;margin:16px 0}header{color:#904322;font-size:13px;letter-spacing:.1em;border-bottom:1px solid;padding-bottom:8px}button,select{font:inherit;color:#143b39;border-radius:4px;background:white;border:1px solid #6a8985;padding:.45em .6em}button{cursor:pointer}button:hover,button[aria-pressed=true],#load{color:white;background:#165653}button:disabled{opacity:.7}a{color:#10605a;text-underline-offset:3px}p{margin:.8em 0}.row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.box{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:15px 0}.frame{position:relative;overflow:hidden;background:#ebe7da;aspect-ratio:1.85;border:1px solid #ccbfa9;display:grid;place-items:center}
+img{position:absolute;max-width:none;transform-origin:center center}figure{margin:0}figcaption{font-size:14px;margin:4px 0}.frame span{padding:.65em;color:#685440;font-size:14px}
+aside{padding:14px 17px;background:#f1ede0;border-left:3px solid #9c4f2b;margin:18px 0}
+input{accent-color:#176865}input[type=range]{width:100%}#over{max-width:500px;margin:22px auto 8px}details{margin-top:1em}summary{cursor:pointer;font-weight:600}details svg{width:100%;margin-top:12px}footer{border-top:1px solid #8d9d92;margin-top:28px;padding:14px 0;font-size:14px}.notes{font-size:14px}
+@media(max-width:540px){body{padding:13px}.box{gap:7px}button,select{font-size:15px}.frame span{font-size:11px}}
+</style>
+<header>INDUS　/　STUDY 99　·　HARAPPA</header>
+<h1>Is this the same tablet?</h1>
+<p>Vats lists two illustrations under field number 2355. Compare each with H-959, then try H-311, a similar tablet from the same square. The middle sign and the spacing of the strokes are useful landmarks.</p>
+<div class="row"><button id="load">Load archive photographs</button><span id="status" role="status">Requires an internet connection to archive.org.</span></div>
+<details id="diagram"><summary>View the four tablets in a catalogue diagram</summary>
+__SCHEMATIC__
+<p class="notes">These normalized shapes illustrate the two readings. Use the photographs for the comparison below. The bottom row shows the catalogue forms for two nearby finds whose fine detail remains unverified.</p></details>
+<aside><div class="row"><button id="a" aria-pressed="true">A · Design</button><button id="b" aria-pressed="false">B · Strokes</button><label><input type="checkbox" id="flip" checked> Reflect second view</label></div>
+<p id="hint" class="notes"></p><div class="row"><button id="reset">Original pair</button><button id="match">Best reflection</button><button id="alt">Try H-311</button></div></aside>
+<div class="box">
+<figure><label>First <select id="first"></select></label><p></p><div id="left" class="frame"></div><figcaption id="src1"></figcaption></figure>
+<figure><label>Second <select id="second"></select></label><p></p><div id="right" class="frame"></div><figcaption id="src2"></figcaption></figure>
+</div>
+<figure id="over"><div id="mix" class="frame"></div>
+<label>Overlay <input id="slider" type="range" min="0" max="100" value="50"></label>
+<div class="row" style="justify-content:space-between"><span>First only</span><span>Second only</span></div></figure>
+<p id="score"></p>
+<p class="notes">The overlay fits each crop to the same frame. It does not preserve physical size. The score measures similarity inside the tablet, allowing small shifts, rotations and scale changes. Those adjustments apply only to the score. A high score can occur on distinct objects that share a design.</p>
+<footer><a href="https://github.com/BRBCoffeeDebuff/indusLongRunningWorkflow/tree/main/docs/studies/099-size">Study, sources and measurements</a> · If a scan fails, use the source link below the image. The full plate opens in a new tab. An <a href="https://github.com/BRBCoffeeDebuff/indusLongRunningWorkflow/blob/main/docs/methods.md#compare-the-photographs">offline build</a> is also available.</footer>
+<script>
+const data=__DATA__, el=id=>document.getElementById(id), first=el('first'), second=el('second'), flip=el('flip')
+let active='A', enabled=false, serial=0
+const names=[...new Set(data.windows.map(r=>r.plate))]
+for(const select of [first,second])for(const name of names)select.add(new Option(name.replace(/^V/,'Vats '),name))
+first.value='V405';second.value='V542'
+function draw(prefer=false){
+  const run=++serial, ids=[first.value,second.value]
+  const [lo,hi]=ids.slice().sort()
+  const score=data.alignment.find(r=>r.first===lo&&r.second===hi&&r.side===active)
+  if(prefer)flip.checked=score?.best_alignment==='reflected'
+  el('a').setAttribute('aria-pressed',active==='A');el('b').setAttribute('aria-pressed',active==='B')
+  el('hint').textContent=active==='A'?'Vats 405 and 542 align better when one sign face is reflected. Toggle the reflection to compare.':'The stroke faces align better as printed. Compare the gap before the three uprights.'
+  el('score').textContent=score?'Interior similarity for the selected orientation is '+Number(flip.checked?score.reflected:score.direct).toFixed(3)+'. The other orientation scores '+Number(flip.checked?score.direct:score.reflected).toFixed(3)+'.':'Both menus show the same catalogue view.'
+  for(const id of ['mix','left','right'])el(id).replaceChildren()
+  if(!enabled)for(const id of ['mix','left','right'])el(id).innerHTML='<span>Photographs off</span>'
+  else el('status').textContent='Loading images…'
+  let done=0, failures=0
+  ids.forEach((name,i)=>{
+    const r=data.windows.find(x=>x.plate===name&&x.side===active),src=data.scans.find(s=>s.scan===r.scan)
+    const a=document.createElement('a');a.href=src.url;a.target='_blank';a.rel='noopener noreferrer';a.textContent=src.volume+' · '+src.printed_page+' · '+name+' '+active
+    el('src'+(i+1)).replaceChildren(a)
+    if(!enabled)return
+    const frame=el(i?'right':'left'),img=new Image()
+    function finish(ok){
+      if(run!==serial)return
+      if(ok){
+        const scaleX=100/(r.x1-r.x0),scaleY=100/(r.y1-r.y0)
+        Object.assign(img.style,{width:img.naturalWidth*scaleX+'%',height:img.naturalHeight*scaleY+'%',left:(i&&flip.checked?100-(img.naturalWidth-r.x0)*scaleX:-r.x0*scaleX)+'%',top:-r.y0*scaleY+'%',transform:i&&flip.checked?'scaleX(-1)':'none'})
+        frame.append(img)
+        const copy=img.cloneNode();copy.style.zIndex=i+1;copy.id='over'+i
+        if(i)copy.style.opacity=el('slider').value/100
+        el('mix').append(copy)
+      }else{frame.innerHTML='<span>Scan unavailable</span>';failures++}
+      if(++done===2){
+        el('status').textContent=failures?'Check the source links below.':'Both views loaded.'
+        if(failures){el('diagram').open=true;el('mix').innerHTML='<span>Both views required</span>'}
+      }
+    }
+    img.alt=name+' face '+active;img.referrerPolicy='no-referrer'
+    img.onload=()=>finish(true);img.onerror=()=>finish(false);img.src=src.image||src.url
+  })
+}
+el('load').onclick=()=>{enabled=true;draw()}
+el('a').onclick=()=>{active='A';draw(true)}
+el('b').onclick=()=>{active='B';draw(true)}
+el('reset').onclick=()=>{first.value='V405';second.value='V542';draw(true)}
+el('alt').onclick=()=>{first.value='H-311';second.value='V542';draw(true)}
+el('match').onclick=()=>draw(true)
+flip.onchange=()=>draw()
+first.onchange=second.onchange=()=>draw(true)
+el('slider').oninput=()=>{if(el('over1'))el('over1').style.opacity=el('slider').value/100}
+if(data.scans[0].image){enabled=true;el('load').hidden=true}
+draw(true)
+</script></html>

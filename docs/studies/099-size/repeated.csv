@@ -1,0 +1,13 @@
+test,type,train,target,partitions,cases,baseline,correct,fallback,shape_wins
+all,TAB:I,E,F,1,44,16,15,4,
+all,TAB:I,F,E,1,21,2,6,0,
+all,TAB:I,four_folds,fifth,500,80,24.078,30.088,2.78,484
+all,TAB:B,E,F,1,39,2,2,9,
+all,TAB:B,F,E,1,51,21,15,8,
+all,TAB:B,four_folds,fifth,500,135,61.0,49.622,12.16,0
+no_series,TAB:I,E,F,1,35,13,12,2,
+no_series,TAB:I,F,E,1,21,2,6,1,
+no_series,TAB:I,four_folds,fifth,500,71,19.366,28.218,2.66,500
+no_series,TAB:B,E,F,1,38,2,2,8,
+no_series,TAB:B,F,E,1,51,21,15,8,
+no_series,TAB:B,four_folds,fifth,500,134,60.0,48.994,10.9,0

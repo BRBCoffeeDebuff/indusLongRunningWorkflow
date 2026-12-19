@@ -1,0 +1,5 @@
+test,all_designs,paired_keys,companions,combinations,varied,shared,matched
+original,2157,289,191,218,25,9,3
+omit_260,2157,288,191,218,25,9,3
+omit_both,2157,287,191,218,25,9,3
+merge_and_omit_260,2156,288,190,217,25,9,3

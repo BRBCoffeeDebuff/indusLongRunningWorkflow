@@ -1,0 +1,32 @@
+source,relation,target,basis,status
+F:2355,reported_at,Harappa:F:I:VI:M10/20:15ft3in,Vats I p.109,reported
+key:1836,catalogue_label,H-959,dimensions.csv,recorded
+key:1836,field,F:2355,dimensions.csv,recorded
+key:1836,design,design:400 740 178,dimensions.csv,recorded
+key:1836,opposite_field,design:700 033,"pairs.csv, study 98",recorded
+key:1836,parallel,M77:4405,sources.csv,cross-reference
+F:2356,reported_at,Harappa:F:I:VI:M10/20:15ft3in,Vats I p.109,reported
+key:1333,catalogue_label,H-311,dimensions.csv,recorded
+key:1333,field,F:2356,dimensions.csv,recorded
+key:1333,design,design:400 740 178,dimensions.csv,recorded
+key:1333,opposite_field,design:700 033,"pairs.csv, study 98",recorded
+key:1333,parallel,M77:5421,sources.csv,cross-reference
+F:2357,reported_at,Harappa:F:I:VI:M10/20:15ft3in,Vats I p.109,reported
+key:4077,catalogue_label,H-1303,dimensions.csv,recorded
+key:4077,field,F:2357,dimensions.csv,recorded
+key:4077,design,design:400 740 176,dimensions.csv,recorded
+key:4077,opposite_field,design:700 033,"pairs.csv, study 98",recorded
+key:4077,parallel,M77:5422,sources.csv,cross-reference
+F:2366,reported_at,Harappa:F:I:VI:M10/20:15ft3in,Vats I p.109,reported
+key:4073,catalogue_label,H-1302,dimensions.csv,recorded
+key:4073,field,F:2366,dimensions.csv,recorded
+key:4073,design,design:400 740 176,dimensions.csv,recorded
+key:4073,opposite_field,design:700 033,"pairs.csv, study 98",recorded
+key:4073,parallel,M77:5423,sources.csv,cross-reference
+Vats:405,field,F:2355,Vats I p.347,reported
+Vats:542,field,F:2355,Vats I p.350,reported
+key:260,design,design:400 740 176,dimensions.csv,alternative reading
+key:260,illustration,Vats:542,second export id_no,recorded
+key:1836,illustration,Vats:405,second export id_no,recorded
+Vats:405,likely_same_object,Vats:542,alignment.csv and Vats I register,probable
+sign:178,possible_variant,sign:176,M77:4405 and 5421–5423,unresolved

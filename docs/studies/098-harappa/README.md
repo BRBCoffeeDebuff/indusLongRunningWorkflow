@@ -86,3 +86,5 @@ This finding concerns **short strokes beside the fork**. Study 65 considered tal
 A productive next test would be to predict a **separately recorded physical feature** using the strokes on tablets of the same type and period. A consistent association with independently measured quantities could distinguish a numerical reading from a category. A fresh image of H96-2792 would test the narrower proposal immediately.
 
 [Overview](../../../README.md) · [Methods](../../methods.md) · [Comparison with other accounts](../093-discs/accounts.csv)
+
+[Study 99](../099-size/) tests the predicted link with size. It also finds two probable records of Harappa 2355 among the 289 keys. [Removing either the extra record or both entries](../099-size/editions.csv) preserves the cross-mound result.

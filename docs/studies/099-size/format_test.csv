@@ -1,0 +1,9 @@
+test,type,combinations,designs,baseline,correct,gains,losses,fallback
+all,TAB:I,80,64,26,38,33,21,2
+all,TAB:B,135,120,61,56,11,16,10
+format_audit,TAB:I,80,64,26,38,33,21,2
+format_audit,TAB:B,135,120,61,56,11,16,10
+no_series,TAB:I,71,62,1,35,34,0,2
+no_series,TAB:B,134,119,60,55,11,16,9
+fair,TAB:I,60,49,4,23,21,2,1
+fair,TAB:B,118,106,53,50,30,33,10
