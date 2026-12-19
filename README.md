@@ -81,6 +81,7 @@ The [baseline guide](docs/baseline.md) starts with one public transcription, 4,6
 | [128 · Six marks on a goblet](docs/studies/128-fish/) | Compare a stamp on Mound E with fish signs on tablets. When can we predict the number of strokes on the other face? |
 | [129 · Three tablets from one room](docs/studies/129-icons/) | Two surviving endings on J250 point to H-300. Does a shared line name a fish when we control for inscription length? |
 | [130 · Four pots of fish?](docs/studies/130-pots/) | A caption points to the wrong tablet. Check the photographs, the four incised pieces, and their distance from the stamped goblets. |
+| [131 · Turning the Harappa tablets](docs/studies/131-prisms/) | Follow the diamond as a tablet turns. Test whether the cuts count recovered pieces and see how the pattern changes outside a deposit of sixteen. |
 
 ## Repository guide
 
@@ -89,6 +90,8 @@ The [baseline guide](docs/baseline.md) starts with one public transcription, 4,6
 - [docs/figures/](docs/figures/) contains schematic drawings. [docs/](docs/) also holds illustrated PDFs and two interactive viewers. The large source archives, historical working files and private copies of scans stay outside the repository.
 
 ## Current work on tablets, seals and pottery
+
+**[Study 131](docs/studies/131-prisms/) follows the marks as a prism turns.** On sixteen tablets from Harappa the carrying figure and diamond each have three strokes. The open outline has four even when it changes position. [Compare the three layouts](docs/figures/prisms-turn.svg) and the [photographed tablets](https://www.harappa.com/slide/sixteen-three-sided-tablets).
 
 **[Study 130](docs/studies/130-pots/) traces a proposed reading of “four pots of fish” to H-912.** [Two excavation photographs](docs/studies/130-pots/#where-the-four-tablets-were-found) show the area northwest of the stamped goblets. The fish and vessel change places. The count stays at the edge. One excavation group accounts for nearly all the repetitions.
 
@@ -194,6 +197,7 @@ Can the signs labelled 176 and 178 be distinguished on the original surfaces? [T
 
 ## Downloads
 
+- [Turning the Harappa tablets · Four-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/prisms.pdf) · [Prism register · CSV](docs/studies/131-prisms/layout.csv)
 - [Four pots of fish? · Four-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/pots.pdf) · [Excavation register · CSV](docs/studies/130-pots/finds.csv)
 - [Three tablets from one room · Four-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/icons.pdf) · [Twelve catalogue comparisons · CSV](docs/studies/129-icons/links.csv)
 - [Six marks on a goblet · Four-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/fish.pdf) · [Tablet fields · CSV](docs/studies/128-fish/fish.csv)

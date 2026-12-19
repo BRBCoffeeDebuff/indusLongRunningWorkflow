@@ -18,6 +18,8 @@ The diagrams simplify the shapes. Numbers identify catalogue signs. Brown marks 
 
 ## Where the evidence got stronger
 
+**Which marks stay together when a tablet turns?** [Study 131](studies/131-prisms/) tracks the small inner cell of the diamond. On 14 legible faces the three cuts stay on the same side once the cell is at the top. The other eight drawings are unclear. In the deposit of sixteen, all three engraving groups put four beside the open outline despite containing five, seven and four pieces. A count of recovered objects fails. A payment or unit remains unverified.
+
 **Can we read “four pots of fish”?** [Study 130](studies/130-pots/) matches the cited photograph to H-912. The printed H-902 belongs to another excavation area. A fish, a vessel and four marks are recognizable. We cannot identify the contents or establish an offering. The only separate Harappa find with the same repetition of fish across unequal fields could have a picture above a bull. On the fish-shaped J329, three four-sign comparisons support overlapping loops in the disputed third position, each with a different ending.
 
 **Does a picture supply the word for a sign?** [Study 129](studies/129-icons/) links a carved fish, a fish-shaped tablet and a broken rectangle to the same room in Area J. One line recurs on incised and relief fish forms. Such a rare match occurs in 0.23% of assignments keeping tablet type fixed, rising to one third after matching both inscription lengths. I would leave the word open. Both surviving endings of J250 match H-300, a worn rectangular tablet from a dump on Mound F. A surviving original edge could rule out that extension.

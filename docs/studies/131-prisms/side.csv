@@ -1,0 +1,5 @@
+scope,feature,left_raw,right_raw,left_normalized,right_normalized,unknown
+clump,diamond,7,8,0,9,7
+clump,vessel,8,6,0,14,2
+series,diamond,11,10,0,14,8
+series,vessel,11,7,0,17,5

@@ -1,0 +1,146 @@
+fields,key,cisi,form,section,complete,counts,four,section_match,normalized_rows
+2,229,H-1312,oval,rectangular,1,2,0,0,032 001 904 031 740 | 032 700
+2,255,H-1319,notched oval,rectangular,1,2,0,0,032 700 | 400 678
+2,257,H-1309,rectangular-round,rectangular,1,2,0,0,032 700 | 156 176 741 060 920
+2,260,-,oval,rectangular,1,3,0,0,033 700 | 176 740 400
+2,264,H-1287,rectangular,rectangular,1,3,0,0,032 140 156 400 | 033 700
+2,265,H-1273,rectangular,rectangular,1,4,1,1,034 700 | 176 740 400
+2,268,H-1188,rectangular,rectangular,0,3,0,0,
+2,274,-,prism,triangular,1,4,1,0,034 700 | 154 435 255
+2,282,H-1330,circular,rectangular,1,2,0,0,032 700 | 220 520
+2,308,-,fish,rectangular,0,3,0,0,
+2,397,H-2141,rectangular,rectangular,1,4,1,1,034 700 | 231 176 740 565
+2,418,H-2140,rectangular,rectangular,1,4,1,1,034 700 | 231 176 740 565
+2,425,H-2125,rectangular,rectangular,1,3,0,0,033 700 | 067 143 740
+2,476,H-2094,rectangular,rectangular,1,4,1,1,002 861 416 | 034 700
+2,488,H-2097,rectangular,rectangular,1,4,1,1,002 861 416 | 034 700
+2,490,H-2184,rectangular-round,rectangular,1,2,0,0,015 032 740 400 | 032 700
+2,544,H-2115,rectangular,rectangular,1,3,0,0,028 032 740 400 | 033 700
+2,549,H-2208,prism,triangular,1,4,1,0,027 032 740 400 | 034 700
+2,578,H-2197,circular,rectangular,1,3,0,0,033 700 | 231 390 100 740 090 400
+2,596,H-2139,rectangular,rectangular,1,2,0,0,032 700 | 235 705 033 176 740
+2,621,-,rectangular,rectangular,1,4,1,1,002 861 416 | 034 700
+2,638,H-2209,prism,triangular,1,3,0,1,025 032 740 400 | 033 700
+2,642,H-2105,rectangular,rectangular,1,4,1,1,034 700 | 137
+2,643,H-2198,circular,rectangular,1,2,0,0,032 255 740 | 032 700
+2,659,H-2204,prism,triangular,1,4,1,0,027 032 740 400 | 034 700
+2,674,H-2129,rectangular,rectangular,0,2,0,0,
+2,732,H-2131,rectangular,rectangular,1,3,0,0,033 700 | 368 900
+2,740,-,rectangular,rectangular,1,4,1,1,034 700 | 090 740 792
+2,749,H-2183,rectangular-round,rectangular,1,2,0,0,032 700 | 400 740 575 017 798
+2,753,H-2201,prism,triangular,1,2,0,0,032 700 | 240 176 740 400
+2,762,H-2098,rectangular,rectangular,0,4,1,1,
+2,801,H-2173,oval,rectangular,1,2,0,0,032 700 | 400 740 817 491
+2,812,H-2155,rectangular,rectangular,1,4,1,1,034 700 | 236 400
+2,814,H-2134,rectangular,rectangular,1,4,1,1,001 480 388 032 | 034 700
+2,815,H-2154,rectangular,rectangular,1,4,1,1,034 700 | 226 400
+2,823,H-2130,rectangular,rectangular,1,4,1,1,034 700 | 365 900
+2,827,H-2145,rectangular,rectangular,1,4,1,1,034 700 | 074 220 415
+2,829,H-2211,prism,triangular,1,2,0,0,032 700 | 700 840 032 741
+2,834,H-2185,rectangular-round,rectangular,1,2,0,0,032 700 | 400 158 690
+2,841,H-2146,rectangular,rectangular,1,2,0,0,032 700 | 415 220 520
+2,862,H-2070,rectangular,rectangular,1,4,1,1,034 700 | 276 817 740 400
+2,866,H-2133,rectangular,rectangular,1,4,1,1,031 480 388 032 | 034 700
+2,871,H-2206,prism,triangular,1,4,1,0,025 032 740 | 034 700
+2,1018,H-2102,rectangular,rectangular,1,4,1,1,034 700 | 137 413
+2,1052,-,rectangular,rectangular,1,4,1,1,034 700 | 400 740 817 491
+2,1058,H-1308,rectangular,rectangular,1,3,0,0,033 700 | 240 636 690 740
+2,1061,H-1294,rectangular,rectangular,1,2,0,0,032 700 | 233 550 527
+2,1318,H-296,rectangular,rectangular,1,3,0,0,033 700 | 400 740 575 017 920
+2,1325,H-303,rectangular,rectangular,1,3,0,0,027 032 740 400 | 033 700
+2,1329,H-307,rectangular,rectangular,1,4,1,1,034 700 | 368 900
+2,1330,H-308,rectangular,rectangular,1,4,1,1,034 700 | 176 740 400
+2,1333,H-311,rectangular-rounded,rectangular,1,3,0,0,033 700 | 178 740 400
+2,1334,H-312,elliptical,rectangular,1,4,1,1,034 700 | 176 740 400
+2,1335,H-313,oval,rectangular,1,4,1,1,034 700 | 176 740 400
+2,1336,H-314,oval,rectangular,1,4,1,1,034 700 | 176 740 400
+2,1337,H-315,oval,rectangular,1,2,0,0,032 700 | 176 740 400
+2,1338,H-316,oval,rectangular,1,3,0,0,033 700 | 176 740 400
+2,1339,H-317,oval,rectangular,1,4,1,1,034 700 | 176 740 400
+2,1341,H-319,oval,rectangular,1,4,1,1,034 700 | 415 220 520
+2,1342,H-320,oval,rectangular,0,4,1,1,
+2,1343,H-321,rectangular-round,rectangular,1,2,0,0,032 700 | 240 630 690 740
+2,1345,H-323,rectangular-round,rectangular,1,3,0,0,033 700 | 240 100 740
+2,1346,H-324,rectangular-round,rectangular,1,4,1,1,031 384 156 400 | 034 700
+2,1348,H-326,notched oval,rectangular,1,3,0,0,013 840 740 | 033 700
+2,1361,H-340,triangular,rectangular,0,2,0,0,
+2,1362,H-341,triangular,rectangular,1,2,0,0,032 700 | 176 336 740 400
+2,1363,H-343,circular,rectangular,1,3,0,0,033 700 | 740 861 877
+2,1364,H-344,circular,rectangular,1,3,0,0,033 700 | 220 550 526
+2,1365,H-345,circular,rectangular,1,3,0,0,033 700 | 090 740 362
+2,1369,H-350,prism,triangular,1,4,1,0,034 700 | 240 642 690 740
+2,1370,H-351,prism,triangular,1,4,1,0,013 060 032 740 400 | 034 700
+2,1372,H-353,prism,triangular,1,3,0,1,033 700 | 176 740 400
+2,1375,H-356,prism,triangular,1,3,0,1,033 700 | 176 740 400
+2,1376,H-357,prism,triangular,1,3,0,1,033 700 | 176 740 400
+2,1378,H-359,prism,triangular,1,2,0,0,032 700 | 220 550 526
+2,1380,H-361,prism,triangular,0,2,0,0,
+2,1381,H-362,prism,triangular,1,2,0,0,032 700 | 740 760 797
+2,1773,H-891,rectangular,rectangular,0,3,0,0,
+2,1774,H-892,rectangular,rectangular,1,4,1,1,034 700 | 176 336 740 400
+2,1775,H-893,rectangular,rectangular,1,4,1,1,034 700 | 337 740 400
+2,1782,H-900,rectangular,rectangular,1,3,0,0,033 700 | 400 740 817 491
+2,1792,H-910,rectangular,rectangular,1,4,1,1,002 861 416 | 034 700
+2,1794,H-914,rectangular,rectangular,0,3,0,0,
+2,1796,H-916,rectangular,rectangular,1,3,0,0,033 700 | 059 032 740 400
+2,1805,H-925,rectangular,rectangular,1,3,0,0,013 840 740 | 033 700
+2,1806,H-926,rectangular,rectangular,0,2,0,0,
+2,1807,H-927,rectangular,rectangular,1,3,0,0,033 700 | 368 900
+2,1808,H-928,rectangular,rectangular,1,3,0,0,033 700 | 368 900
+2,1809,H-929,rectangular,rectangular,1,3,0,0,033 700 | 368 900
+2,1810,H-930,rectangular,rectangular,1,2,0,0,004 900 740 | 032 700
+2,1811,H-931,rectangular,rectangular,0,3,0,0,
+2,1814,H-934,rectangular,rectangular,1,3,0,0,033 700 | 176 740 400
+2,1815,H-935,rectangular,rectangular,1,3,0,0,033 700 | 176 740 400
+2,1816,H-936,rectangular,rectangular,1,4,1,1,034 700 | 176 740 400
+2,1818,H-938,rectangular,rectangular,1,4,1,1,034 700 | 415 220 520
+2,1819,H-939,rectangular,rectangular,1,4,1,1,034 700 | 415 220 520
+2,1822,H-942,rectangular,rectangular,1,3,0,0,016 220 520 | 033 700
+2,1823,H-943,rectangular,rectangular,1,2,0,0,032 700 | 400 158 592
+2,1824,H-944,rectangular,rectangular,1,2,0,0,032 700 | 400 158 592
+2,1825,H-945,rectangular,rectangular,1,4,1,1,034 700 | 234 400
+2,1826,H-946,rectangular,rectangular,1,4,1,1,034 700 | 234 400
+2,1827,H-947,rectangular,rectangular,1,4,1,1,034 700 | 236 400
+2,1828,H-948,rectangular,rectangular,1,3,0,0,033 700 | 229 151 400
+2,1829,H-949,rectangular,rectangular,1,3,0,0,033 700 | 151 229
+2,1830,H-950,rectangular,rectangular,1,3,0,0,032 220 455 710 | 033 700
+2,1831,H-951,rectangular,rectangular,1,3,0,0,033 700 | 388 134 368 590
+2,1832,H-952,rectangular,rectangular,1,4,1,1,034 700 | 564 740
+2,1836,H-959,oval,rectangular,1,3,0,0,033 700 | 178 740 400
+2,1837,H-960,oval,rectangular,1,4,1,1,034 700 | 176 740 400
+2,1838,H-961,rectangular-rounded,rectangular,0,3,0,0,
+2,1839,H-962,oval,rectangular,1,2,0,0,032 700 | 176 740 400
+2,1840,H-963,circular,rectangular,0,2,0,0,
+2,1842,H-965,rectangular-round,rectangular,1,2,0,0,032 700 | 240 636 690 740
+2,1852,H-975,prism,triangular,1,2,0,0,032 700 | 382 760 740
+2,1853,H-976,prism,triangular,1,3,0,1,033 700 | 137 400
+2,1855,H-978,prism,triangular,1,3,0,1,033 700 | 176 740 400
+2,1856,H-979,prism,triangular,1,3,0,1,033 700 | 176 740 400
+2,1859,H-983,prism,triangular,1,4,1,0,034 700 | 240 637 740 400
+2,1861,H-985,prism,triangular,1,4,1,0,034 700 | 156 435 255
+2,3932,H-2137,rectangular,rectangular,1,4,1,1,034 700 | 176 100 740
+2,4059,H-1198,rectangular,rectangular,1,3,0,0,033 700 | 740 061 001 031 820
+2,4066,H-1270,rectangular,rectangular,0,3,0,0,
+2,4068,H-1281,rectangular,rectangular,0,2,0,0,
+2,4069,H-1284,rectangular,rectangular,1,4,1,1,034 700 | 415 220 520
+2,4072,H-1320,notched oval,rectangular,1,2,0,0,032 700 | 400 678
+2,4073,H-1302,oval,rectangular,1,3,0,0,033 700 | 176 740 400
+2,4077,H-1303,oval,rectangular,1,3,0,0,033 700 | 176 740 400
+2,4081,H-1313,elliptical,rectangular,0,2,0,0,
+2,4085,H-1344,prism,triangular,1,3,0,1,033 700 | 176 740 400
+2,4086,H-1345,prism,triangular,1,3,0,1,033 700 | 176 740 400
+2,4087,H-1346,prism,triangular,1,3,0,1,033 700 | 176 740 400
+2,4088,H-1347,prism,triangular,1,3,0,1,033 700 | 176 740 400
+2,4089,H-1348,prism,triangular,0,3,0,1,
+2,5470,H-1304,oval,rectangular,1,3,0,0,033 700 | 176 740 400
+3,222,H-1354,rectangular,squarish,1,4,1,1,034 700 | 415 578 032 824 | 740 714 840 799
+3,407,H-2213,prism,triangular,1,3,0,1,033 700 | 415 578 032 824 | 740 760 840 799
+3,470,H-2215,prism,triangular,0,3,0,1,
+3,484,H-2246,rectangular,rectangular,1,4,1,1,034 700 | 415 578 032 824 | 740 760 840 799
+3,672,H-2214,prism,triangular,1,3,0,1,033 700 | 415 578 032 876 | 740 760 840 799
+3,679,H-2217,prism,triangular,1,2,0,0,032 700 | 032 854 400 | 257 360
+3,1374,H-355,prism,triangular,1,3 3,0,1,033 700 | 033 700 | 176 740 400
+3,1377,H-358,prism,triangular,0,4,1,0,
+3,1382,H-363,rectangular,squarish,1,4,1,1,034 700 | 263 741 565 | 692 892
+3,1862,H-986,prism,triangular,0,3,0,1,
+3,1863,H-987,prism,triangular,1,3,0,1,033 700 | 176 740 400 | 690 365 817

@@ -34,6 +34,8 @@ Two plausible groupings change the interpretation.
 
 The [two drawings numbered 4448](https://archive.org/details/TheIndusScript.TextConcordanceAndTablesIravathanMahadevan/The%20Indus%20Script.%20Text%2C%20Concordance%20and%20Tables%20-Iravathan%20Mahadevan/page/n123/mode/1up) and [4452](https://archive.org/details/TheIndusScript.TextConcordanceAndTablesIravathanMahadevan/The%20Indus%20Script.%20Text%2C%20Concordance%20and%20Tables%20-Iravathan%20Mahadevan/page/n124/mode/1up) show the same five signs opposite different three-sign orders. The digital edition distinguishes a fork with extra marks, 767, from 760. **This editorial decision determines whether we have an exact comparison.** Across complete two-field Harappa tablets I held one line unchanged and looked for the same signs rearranged on the other. [Nine comparisons](swaps.csv) qualify. Eight reverse a two-sign line. The ninth exchanges the inner forks on the five-sign field while keeping `220 700 004` fixed. Accept 760 for the 767 in H-1192 alone, and we gain a tenth comparison, now exchanging fish and vessel while keeping `400 740 760 220 416` fixed. Either version retains four at the edge. The data cannot distinguish a difference in meaning from a convention of layout.
 
+[Study 131](../131-prisms/#does-the-number-count-recovered-pieces) tests whether four could count the pieces recovered together. A second group of four has three strokes apiece.
+
 ## Where the four tablets were found
 
 | Northern Trench IV, from the southeast | The findspot, from the east |

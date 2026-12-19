@@ -1,0 +1,23 @@
+fig,cisi,group,location,middle,bearer,vessel_count,diamond_normalized,vessel_normalized
+2,H-2221,1,clump,D,156,4,?,R
+3,H-2222,1,clump,U,156,4,R,R
+4,H-2220,1,clump,U,156,4,R,R
+5,H-2227,1,clump,D,156,4,R,R
+6,H-2229,1,scattered,U,156,4,R,?
+7,H-2225,1,clump,U,156,4,?,R
+8,H-2224,2,clump,U,156,4,R,R
+9,H-2235,2,near clump,D,156,4,R,?
+10,H-2219,2,clump,U,156,4,R,R
+11,H-2218,2,clump,U,156,4,R,R
+12,H-2228,2,clump,D,156,4,R,R
+13,H-2226,2,clump,D,156,4,R,R
+14,H-2223,2,clump,U,156,4,?,R
+15,H-2236,2,clump,U,156,4,R,R
+16,H-2239,2,near clump,U,156,4,R,R
+17,H-2237,3,scattered,D,154,4,R,R
+18,H-2238,3,scattered,D,156,3,R,?
+19,H-2230,3,clump,D,156,4,?,?
+20,H-2233,3,scattered,D,156,4,?,R
+21,H-2231,3,clump,U,156,4,?,R
+22,H-2234,3,clump,?,156,4,?,?
+23,H-2232,3,clump,D,156,4,?,R
