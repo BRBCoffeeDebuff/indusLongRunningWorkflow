@@ -61,6 +61,7 @@ The [baseline guide](docs/baseline.md) starts with one public transcription, 4,6
 | [108 · Two pairs of seals](docs/studies/108-five/) | Two pairs share locally rare signs at closely matched findspots in Mohenjo-daro. The same test found no matches in 11 pairs elsewhere in the city. |
 | [109 · Six cells or eight?](docs/studies/109-grids/) | H-1951 differs from seal H-49 in the number of grid cells as well as the oval. The oval failed to predict the reverse scene on two other designs. |
 | [110 · The two grids and the room at Harappa](docs/studies/110-panels/) | Paired grids agree on 14 of 15 seals. A copper tablet breaks the pattern. Two fish prisms and a disc from one room share a two-stroke field. |
+| [111 · One inscription, three counts](docs/studies/111-layers/) | Repeated signs accompany two, three and four strokes in two local pairs. A comparison of both faces links an excavation illustration to a different candidate tablet. |
 
 ## Repository guide
 
@@ -69,6 +70,10 @@ The [baseline guide](docs/baseline.md) starts with one public transcription, 4,6
 - [docs/figures/](docs/figures/) contains schematic drawings. [docs/](docs/) also holds illustrated PDFs and two interactive viewers. The large source archives, historical working files and private copies of scans stay outside the repository.
 
 ## Current work on tablets, seals and pottery
+
+[Study 111](docs/studies/111-layers/) follows the same three signs across four small steatite tablets at Harappa. Two ovals from the same square at the same depth differ between two and four strokes. A second pair differs between three and four. A house and a workshop dump each have more than one count. The evidence favors a field that can vary alongside a repeated designation. Its economic or social meaning remains unknown.
+
+![The same three signs recur on two rectangles in M10/20 and two ovals in M11/16.](docs/figures/layers-pairs.svg)
 
 [Study 110](docs/studies/110-panels/) links three faience pieces to one room at Harappa. They all show two strokes beside an open sign. Only two show a fish. The other readable pieces on the excavator’s list of scattered finds for the same trench and stratum show three strokes. The objects also differ in shape, and the room finds came from different depths. We can now test whether the same field follows an object type or a find group across other excavations.
 
@@ -114,6 +119,7 @@ Can the signs labelled 176 and 178 be distinguished on the original surfaces? [T
 
 ## Downloads
 
+- [One inscription, three counts · Four-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/layers.pdf) · [Finds and excavation evidence · CSV](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/studies/111-layers/ledger.csv)
 - [The two grids and the room at Harappa · Three-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/panels.pdf) · [Excavation register · CSV](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/studies/110-panels/rooms.csv)
 - [Six cells or eight? · Three-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/grids.pdf) · [Objects and findspots · CSV](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/studies/109-grids/objects.csv)
 - [Two pairs of seals · Three-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/five.pdf) · [Seal pairs by findspot · CSV](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/studies/108-five/pairs.csv)

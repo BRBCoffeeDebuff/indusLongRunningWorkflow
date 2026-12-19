@@ -100,3 +100,5 @@ At Lothal in Gujarat, [Frenez groups six impressions under Unicorn 3](https://fi
 **Working interpretation.** H-849 and H-850 share a designation, a two-stroke field and a fish image. A disc from the same room shares the two-stroke field without the fish or the same designation. The fish image alone cannot tell us what the strokes count. A grade, quantity, series or entitlement remains possible. The evidence supports a reusable field more strongly than a particular noun.
 
 **Next test.** Compare independently recorded find groups containing both circular and rectangular pieces. Match the opposite inscription and material before comparing strokes, keep fragments visible and check whether local differences recur on another excavation list. A physical unit needs sealed contents or another independently measurable total. The most useful new images would be oblique views of both grids on H-229, H-849 and H-850 and an unretouched photograph of DK 4235.
+
+**[Follow-up in Study 111](../111-layers/)** A house on Mound E and a workshop dump each contain designs with both three and four strokes. The comparison also tests the layer labels against the excavation report.

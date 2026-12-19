@@ -1,0 +1,65 @@
+basis,medium,subset,level,n,one,two,three,four,six,share_two
+catalogue,relief,all,I,3,0,1,2,0,0,0.3333
+catalogue,relief,all,II,7,0,5,2,0,0,0.7143
+catalogue,relief,all,III,3,0,0,2,1,0,0.0
+catalogue,relief,all,IV,7,0,1,6,0,0,0.1429
+catalogue,relief,all,V,12,0,10,2,0,0,0.8333
+catalogue,relief,all,VI,10,0,3,4,3,0,0.3
+catalogue,relief,all,VII,0,0,0,0,0,0,
+catalogue,relief,all,VIII,0,0,0,0,0,0,
+catalogue,relief,all,other,11,0,5,6,0,0,0.4545
+catalogue,relief,distinct pairs,IV,5,0,1,4,0,0,0.2
+catalogue,relief,complete objects and graded,IV,5,0,1,4,0,0,0.2
+catalogue,relief,rectangular,IV,3,0,0,3,0,0,0.0
+catalogue,relief,Trench I,IV,1,0,0,1,0,0,0.0
+catalogue,relief,distinct pairs,V,10,0,8,2,0,0,0.8
+catalogue,relief,complete objects and graded,V,8,0,6,2,0,0,0.75
+catalogue,relief,rectangular,V,4,0,4,0,0,0,1.0
+catalogue,relief,Trench I,V,8,0,6,2,0,0,0.75
+catalogue,incised,all,I,0,0,0,0,0,0,
+catalogue,incised,all,II,5,0,2,2,1,0,0.4
+catalogue,incised,all,III,0,0,0,0,0,0,
+catalogue,incised,all,IV,12,0,3,6,3,0,0.25
+catalogue,incised,all,V,20,0,3,10,7,0,0.15
+catalogue,incised,all,VI,20,0,3,9,8,0,0.15
+catalogue,incised,all,VII,1,0,0,0,1,0,0.0
+catalogue,incised,all,VIII,0,0,0,0,0,0,
+catalogue,incised,all,other,21,0,4,11,6,0,0.1905
+catalogue,incised,distinct pairs,IV,8,0,3,4,1,0,0.375
+catalogue,incised,complete objects and graded,IV,7,0,2,3,2,0,0.2857
+catalogue,incised,rectangular,IV,6,0,0,5,1,0,0.0
+catalogue,incised,Trench I,IV,3,0,2,1,0,0,0.6667
+catalogue,incised,distinct pairs,V,10,0,2,4,4,0,0.2
+catalogue,incised,complete objects and graded,V,10,0,0,6,4,0,0.0
+catalogue,incised,rectangular,V,12,0,2,5,5,0,0.1667
+catalogue,incised,Trench I,V,17,0,2,9,6,0,0.1176
+report,relief,all,IV,6,0,1,5,0,0,0.1667
+report,relief,distinct pairs,IV,5,0,1,4,0,0,0.2
+report,relief,without tentative dump,IV,6,0,1,5,0,0,0.1667
+report,relief,faience,IV,3,0,0,3,0,0,0.0
+report,relief,faience rectangle,IV,1,0,0,1,0,0,0.0
+report,relief,faience disc,IV,2,0,0,2,0,0,0.0
+report,relief,Trench I south,IV,1,0,0,1,0,0,0.0
+report,relief,outside Trench I,IV,5,0,1,4,0,0,0.2
+report,relief,East extension,IV,0,0,0,0,0,0,
+report,relief,South extension,IV,0,0,0,0,0,0,
+report,relief,Trench I,IV,1,0,0,1,0,0,0.0
+report,relief,Trench IV,IV,1,0,0,1,0,0,0.0
+report,relief,Trench V,IV,2,0,0,2,0,0,0.0
+report,relief,Trench VI,IV,1,0,0,1,0,0,0.0
+report,relief,West extension,IV,1,0,1,0,0,0,1.0
+report,relief,all,V,11,0,9,2,0,0,0.8182
+report,relief,distinct pairs,V,9,0,7,2,0,0,0.7778
+report,relief,without tentative dump,V,9,0,7,2,0,0,0.7778
+report,relief,faience,V,11,0,9,2,0,0,0.8182
+report,relief,faience rectangle,V,5,0,5,0,0,0,1.0
+report,relief,faience disc,V,1,0,0,1,0,0,0.0
+report,relief,Trench I south,V,6,0,5,1,0,0,0.8333
+report,relief,outside Trench I,V,3,0,3,0,0,0,1.0
+report,relief,East extension,V,0,0,0,0,0,0,
+report,relief,South extension,V,2,0,2,0,0,0,1.0
+report,relief,Trench I,V,8,0,6,2,0,0,0.75
+report,relief,Trench IV,V,1,0,1,0,0,0,1.0
+report,relief,Trench V,V,0,0,0,0,0,0,
+report,relief,Trench VI,V,0,0,0,0,0,0,
+report,relief,West extension,V,0,0,0,0,0,0,

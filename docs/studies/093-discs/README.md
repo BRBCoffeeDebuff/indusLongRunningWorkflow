@@ -184,3 +184,5 @@ I would prioritize **the complete three-sign inscription on M-935**. Its occurre
 This is exploratory work. The initial plan, failed prediction and later order test are preserved separately. I had seen the disc order and several parallels before testing it. The validation measures recovery of edited transcriptions. No blind reader or independent bilingual text has verified a translation.
 
 The [evidence tables](evidence.md) preserve supporting results from this study. The [recount instructions](../../methods.md) cover the disc comparison and the follow-up sign test.
+
+**[Follow-up in Study 111](../111-layers/)** For a closer findspot comparison, two ovals carry 400 740 176 at the same recorded depth in one square, with two and four strokes on their reverse faces.
