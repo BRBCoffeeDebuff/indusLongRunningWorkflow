@@ -1,0 +1,5 @@
+sample,designs,hits,matched,observed,expected
+all,4,3,4,3,0.3529
+fair_intact,2,2,2,2,0.4444
+outside_examples,2,1,2,1,0.0000
+outside_fair,0,0,0,0,0.0000

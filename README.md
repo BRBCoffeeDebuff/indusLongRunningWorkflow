@@ -51,6 +51,7 @@ The [baseline guide](docs/baseline.md) starts with one public transcription, 4,6
 | [98 · A chipped tablet at Harappa](docs/studies/098-harappa/) | Of 47 correct restorations in a test, 43 had an exact earlier copy. The two-stroke proposal for H-2098 remains unverified. |
 | [99 · Four tablets from one square](docs/studies/099-size/) | A probable duplicate carries two sign codes. A simple relationship between mark count and object size breaks down. [Photo references](docs/studies/099-size/photographs.md) narrow the search for the other views. |
 | [100 · What does resemblance predict?](docs/studies/100-comparison/) | A single comparison of 637 signs with Linear B and Sumerian references recovered zero and two of eight stroke counts respectively. No translation passed this check. |
+| [101 · One inscription, three different companions](docs/studies/101-cross/) | A four-sign field accompanies two different stroke counts and a cross beside a roofed figure. Two editions of H-304 give different matches. |
 
 ## Repository guide
 
@@ -60,12 +61,17 @@ The [baseline guide](docs/baseline.md) starts with one public transcription, 4,6
 
 ## Current work on the tablets
 
+[Study 101](docs/studies/101-cross/) compares three tablets with the same four recorded signs. The first two came from one trench. Their other faces differ even though both pieces are flat. The third, a prism, has a fish on an additional face. The [new prediction for H-2110](docs/studies/101-cross/#a-prediction-for-h-2110) concerns a damaged position after the first two signs.
+
+![H-303, H-917 and H-2204 share four signs and have different writing on another face.](docs/figures/three-tablets.svg)
+
 ![Four tablets in Harappa square M 10/20 with the same count and different recorded outlines on a single figure.](docs/figures/mound-f.svg)
 
 Can the signs labelled 176 and 178 be distinguished on the original surfaces? [Three catalogue entries lead to the same two historical negatives](docs/studies/099-size/photographs.md). A second open question is whether the chipped edge of [H-2098, field H96-2792](docs/studies/098-harappa/) preserves the predicted two strokes. Both checks can change how many independent examples support a proposed reading.
 
 ## Downloads
 
+- [Three Harappa tablets and the disputed reading of H-304 · Three-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/cross.pdf)
 - [One shape comparison with Linear B and Sumerian · One-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/comparison.pdf) · [All 637 sign matches · CSV](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/studies/100-comparison/matches.csv)
 - [Four tablets from one square · Two-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/mound-f.pdf)
 - [Compare original photographs · ZIP](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/plate-viewer.zip) — Extract the HTML, open it and select **Load archive photographs**. The diagram works offline. The photographs require Internet Archive access. [Offline option](docs/methods.md#compare-the-photographs)

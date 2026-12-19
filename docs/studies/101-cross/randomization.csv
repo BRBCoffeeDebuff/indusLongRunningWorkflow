@@ -1,0 +1,7 @@
+scope,pooling,keys,strata,active_keys,possible_edges,observed,expected,draws,mean,at_least_observed
+all,free,505,1,505,1409,1,1.396432,20000,1.394000,15264
+all,lengths,505,27,317,8,1,0.095253,20000,0.096250,1872
+all,context,505,185,3,1,1,0.200000,20000,0.200300,4006
+harappa_incised,free,188,1,188,13,1,0.034667,20000,0.035100,693
+harappa_incised,lengths,188,15,41,2,1,0.226316,20000,0.229700,4489
+harappa_incised,context,188,40,3,1,1,0.200000,20000,0.200300,4006

@@ -1,0 +1,9 @@
+sample,pair,other,labels,shape,length,hit,control_hits,controls
+all,690 681,740 032 059,H-304,rectangular,3,1,0,26
+all,690 687,740 636 240,H-919,rectangular,3,0,0,26
+all,690 681,400 740 032 014,H-2108,rectangular,4,1,3,17
+all,690 687,400 740 032 027,H-917,rectangular,4,1,3,17
+fair_intact,690 681,400 740 032 014,H-2108,rectangular,4,1,2,9
+fair_intact,690 687,400 740 032 027,H-917,rectangular,4,1,2,9
+outside_examples,690 681,740 032 059,H-304,rectangular,3,1,0,26
+outside_examples,690 687,740 636 240,H-919,rectangular,3,0,0,26

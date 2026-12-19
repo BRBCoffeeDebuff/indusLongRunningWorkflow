@@ -1,0 +1,10 @@
+scope,rule,keys,designs,eligible_designs,directed_cuts,paired_exchanges,separate_designs
+all,exact,505,389,344,1463,0,1
+all,small_mark,505,389,344,1463,1,
+all,broad,505,385,340,1450,1,
+harappa_incised,exact,188,131,128,411,0,1
+harappa_incised,small_mark,188,131,128,411,1,
+harappa_incised,broad,188,127,124,399,1,
+fair_intact,exact,120,85,84,287,0,0
+fair_intact,small_mark,120,85,84,287,0,
+fair_intact,broad,120,83,82,281,0,
