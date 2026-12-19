@@ -78,6 +78,7 @@ The [baseline guide](docs/baseline.md) starts with one public transcription, 4,6
 | [125 · The axe and the peaks](docs/studies/125-axe/) | Check a proposed mountain name against seven seals, a copper axe and the places where they were found. |
 | [126 · Two goblets and four seals](docs/studies/126-enclosure/) | Compare two designs found together at Harappa with a pair of seals from one enclosure at Mohenjo-daro. Check the well and the tablet in the next court. |
 | [127 · Four strokes beside a tree](docs/studies/127-leaf/) | Test “four pots” against seal inscriptions, two faces of a Harappa tablet and an ivory rod. Can a leaf-shaped sign predict a tree? |
+| [128 · Six marks on a goblet](docs/studies/128-fish/) | Compare a stamp on Mound E with fish signs on tablets. When can we predict the number of strokes on the other face? |
 
 ## Repository guide
 
@@ -86,6 +87,8 @@ The [baseline guide](docs/baseline.md) starts with one public transcription, 4,6
 - [docs/figures/](docs/figures/) contains schematic drawings. [docs/](docs/) also holds illustrated PDFs and two interactive viewers. The large source archives, historical working files and private copies of scans stay outside the repository.
 
 ## Current work on tablets, seals and pottery
+
+**[Study 128](docs/studies/128-fish/) follows a possible fish sign from a goblet to two-sided tablets.** [Six strokes or two by a fish](docs/figures/fish-pairs.svg) can accompany three marks by a vessel on the other field. Seven records meet the original conditions and all have three. Three distinct designs survive checks for damage and copies. Admitting the reverse order adds a worn tablet with four. This gives us a prediction to test on a new tablet.
 
 **[Study 127](docs/studies/127-leaf/) tests a proposed reading of a tablet with a kneeling figure at a tree.** Cover the vessel and four strokes on M-478 and the rest of the line appears on seal M-830. [Another seal pair and an ivory rod](docs/figures/leaf-seals.svg) support the same division. A Harappa tablet appears to carry both parts on separate faces, subject to a stroke-height difference and a photograph check. “Four pots offered” goes beyond what we can verify.
 
@@ -185,6 +188,7 @@ Can the signs labelled 176 and 178 be distinguished on the original surfaces? [T
 
 ## Downloads
 
+- [Six marks on a goblet · Four-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/fish.pdf) · [Tablet fields · CSV](docs/studies/128-fish/fish.csv)
 - [Four strokes beside a tree · Four-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/leaf.pdf) · [Object register · CSV](docs/studies/127-leaf/objects.csv)
 - [Two goblets and four seals · Four-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/enclosure.pdf) · [Seal register · CSV](docs/studies/126-enclosure/seals.csv)
 - [The axe and the peaks · Four-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/axe.pdf) · [Object comparisons · CSV](docs/studies/125-axe/objects.csv)

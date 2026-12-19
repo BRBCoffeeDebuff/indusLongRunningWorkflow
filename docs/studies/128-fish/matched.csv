@@ -1,0 +1,16 @@
+quality,type,strokes,group,pairs,one,two,three,four,five,six
+all,TAB:B,after,fish,2,0,0,2,0,0,0
+all,TAB:B,after,other,34,0,14,14,4,0,2
+all,TAB:B,before,fish,1,0,0,1,0,0,0
+all,TAB:B,before,other,10,0,5,4,1,0,0
+all,TAB:C,after,fish,1,0,0,1,0,0,0
+all,TAB:I,after,other,38,2,10,15,11,0,0
+all,TAB:I,before,fish,2,0,0,2,0,0,0
+all,TAB:I,before,other,1,0,0,0,1,0,0
+fair_plus,TAB:B,after,other,27,0,9,13,4,0,1
+fair_plus,TAB:B,before,fish,1,0,0,1,0,0,0
+fair_plus,TAB:B,before,other,10,0,5,4,1,0,0
+fair_plus,TAB:C,after,fish,1,0,0,1,0,0,0
+fair_plus,TAB:I,after,other,25,1,7,10,7,0,0
+fair_plus,TAB:I,before,fish,1,0,0,1,0,0,0
+fair_plus,TAB:I,before,other,1,0,0,0,1,0,0

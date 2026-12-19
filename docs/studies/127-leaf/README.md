@@ -63,6 +63,8 @@ Every digital record with both 097 and 700 belongs to the four designs above. Un
 
 A newly published tablet ending in 097 and another count would undermine a fixed four. It could strengthen the case for a variable quantity. To distinguish quantity from a rank, series or class, we need an independent count of actual contents or objects. Even a successful reading of four would leave open the choice between pots, portions, other measures and a non-commodity use.
 
+[Study 128](../128-fish/#return-to-the-tree-tablet) checks stroke height against four drawings on one plate. It also tests the two remainders of H-1862 against 199 two-field designs.
+
 ## How the tree search led here
 
 [Landscape photographs](../122-landscape/) · [Peaks with a tree](../123-tree/) · [Two goblets and four seals](../126-enclosure/) · [All tablet records](pictures.csv) · [Matched comparisons](outcomes.csv)

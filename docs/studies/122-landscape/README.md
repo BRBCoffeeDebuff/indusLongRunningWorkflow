@@ -14,6 +14,8 @@
 
 [Study 126](../126-enclosure/) finds both seal parallels in one enclosure at Mohenjo-daro. It checks the physical orientation of the marks and distinguishes two groups of goblets at Harappa, only one explicitly placed near a well.
 
+[Study 128](../128-fish/) follows a possible leaf on a different goblet from Mound E. The sloping impression is especially useful for checking sign order against tablets.
+
 ## What was in the background?
 
 ![Mound F at Harappa with a low belt of trees in the distance](photos/mf.jpg)

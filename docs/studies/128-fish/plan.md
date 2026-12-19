@@ -1,0 +1,9 @@
+# How the questions arose
+
+I started with the report references for H95-2411 and H95-2422 and the height of the four strokes. I have seen the drawing of H90-1597 alongside three rectangular controls from one room. Compare the lengths of the middle axes of the four strokes and the height from mid-mouth to base on each piece. The drawings are proxies for the marks. Check the reported relationship of H-1862 to H-1863 in the older working papers (Study 79) using the current files. Test incomplete surfaces and coincident losses at both edges.
+
+The register for H95-2672 led to an identifier conflict. A wider audit found another for H-1734. The excavation report connects its two identifiers to a pointed goblet. Check the five stamped vessels illustrated together, identify plausible records by accession and lot separately, then compare the six short marks with other stamps and full tablet fields. Keep alternate records of the same stamp together.
+
+I saw the other tablet counts before setting any comparison. I knew of H-942 and H-789 from earlier work. In the stored order, look for a plain fish 220 followed by a group of strokes, paired with vessel 700 beside strokes on a separate field. For comparability use either simple short or tall strokes 1 to 6 plus the double row of six in question (016). Test equality, proportionality and a constant three. Consider both orders. Compare the other tablets with a fish, then repeat for all signs under the same rules. Count copies, damaged lines, extra signs and alternate directions explicitly. These are exploratory comparisons and cannot supply significance levels or an independent prediction.
+
+Check whether the new goblet could share a three-sign group with a tablet, separately testing a reversal, a change of the pointed sign and a rearrangement. Do not assume that a vessel picture names a pot, that a fish sign names fish or a constellation, or that a repeated number is a quantity.
