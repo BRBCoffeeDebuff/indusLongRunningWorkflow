@@ -89,13 +89,13 @@ This index preserves the original chronology. The first six phases developed the
 75. Two animals, one shared sign
 76. Two tablets, one reversed line
 77. The mark on Jar E
-78. The comb and the capped cross
+78. The comb and the capped cross [Revisited in Study 118](studies/118-comb/)
 79. The fork and the short stroke
 80. What did the rim marks count?
 
 ## Changing counts and recurring groups before the discs
 
-81. What changes when a sign is added?
+81. What changes when a sign is added? [Revisited in Study 118](studies/118-comb/)
 82. What stays the same when the count changes?
 83. One tablet, three seals
 84. Two tablet inscriptions on one seal. [Revisited in Study 116](studies/116-strokes/)

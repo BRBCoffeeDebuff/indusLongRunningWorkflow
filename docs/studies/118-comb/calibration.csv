@@ -1,0 +1,5 @@
+minimum_length,require_disjoint,designs,positions,calls,called_designs,frames,correct,left_correct,left_blank,right_correct,right_blank
+3,0,1192,3875,182,158,88,141,67,5,80,13
+3,1,1192,3875,78,71,48,57,27,1,33,7
+8,0,126,878,52,40,37,37,17,1,17,2
+8,1,126,878,26,21,21,16,8,0,8,0
