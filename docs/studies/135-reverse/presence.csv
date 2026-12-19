@@ -1,0 +1,1695 @@
+type,length,quality,definition,changed,line,keys,objects,other,actual,known,witnesses,call,simple_rule
+TAB:B,3,all,tall,end,032 032 700,628 876,H-1899 H-1879,520 033 033,no,032 032,0,none,no
+TAB:B,3,all,tall,end,032 257 840,1663,H-771,700 034,yes,032 257,0,none,yes
+TAB:B,3,all,tall,end,032 700 601,771,H-1930,408 817 920 002 861,no,032 700,0,none,no
+TAB:B,3,all,tall,end,032 850 031,594,H-2022,740 752 175 002 861,no,032 850,0,none,yes
+TAB:B,3,all,tall,end,032 920 491,414,H-1915,700 033,yes,032 920,0,none,yes
+TAB:B,3,all,tall,end,104 002 820,1269,H-244,034,no,104 002,0,none,yes
+TAB:B,3,all,tall,end,137 002 820,1607,H-702,700 033,yes,137 002,0,none,yes
+TAB:B,3,all,tall,end,139 002 820,1717,H-829,700 032 390,no,139 002,0,none,yes
+TAB:B,3,all,tall,end,151 740 222,506 508 509,H-1867 H-1869 H-1868,700 034,yes,151 740,1,yes,yes
+TAB:B,3,all,tall,end,151 740 235,784,H-1871,700 034,yes,151 740,1,yes,yes
+TAB:B,3,all,tall,end,151 840 416,1662,H-770,700 033,yes,151 840,0,none,yes
+TAB:B,3,all,tall,end,158 003 494,922,H-1902,700 032,yes,158 003,0,none,yes
+TAB:B,3,all,tall,end,200 705 380,395 1759,H-1994 H-876,700 033,yes,200 705,0,none,yes
+TAB:B,3,all,tall,end,317 272 637,788,H-1840,090 740 255 705 060 550,no,317 272,0,none,yes
+TAB:B,3,all,tall,end,390 004 104,1668,H-777,032 700,yes,390 004,1,yes,yes
+TAB:B,3,all,tall,end,390 004 817,1669,H-778,700 032,yes,390 004,1,yes,yes
+TAB:B,3,all,tall,end,400 151 097,627,H-1917,700 004,no,400 151,1,yes,yes
+TAB:B,3,all,tall,end,400 151 142,869,H-1995,700 033,yes,400 151,1,no,yes
+TAB:B,3,all,tall,end,400 153 118,557,H-1855,032 700,yes,400 153,0,none,yes
+TAB:B,3,all,tall,end,400 154 690,780,H-1844,700 034,yes,400 154,1,yes,yes
+TAB:B,3,all,tall,end,400 154 896,1683 1684,H-792 H-793,033 700,yes,400 154,1,yes,yes
+TAB:B,3,all,tall,end,400 156 118,1243,H-212,032 700,yes,400 156,0,none,yes
+TAB:B,3,all,tall,end,400 226 032,317,H-1321,700 032,yes,400 226,0,none,yes
+TAB:B,3,all,tall,end,400 232 235,1685,H-794,032 700,yes,400 232,0,none,yes
+TAB:B,3,all,tall,end,400 236 220,751 927 3969,H-1872 H-1941 H-1124,700 032 | 700 033,yes,400 236,1,yes,yes
+TAB:B,3,all,tall,end,400 236 233,560,H-1873,700 033,yes,400 236,1,yes,yes
+TAB:B,3,all,tall,end,400 368 741,419,H-1898,700 033,yes,400 368,0,none,yes
+TAB:B,3,all,tall,end,400 525 554,624,H-1817,700 034,yes,400 525,0,none,yes
+TAB:B,3,all,tall,end,400 617 829,386,H-1853,700 032,yes,400 617,0,none,yes
+TAB:B,3,all,tall,end,400 740 141,556,H-1939,824 892 413,no,400 740,5,mixed,yes
+TAB:B,3,all,tall,end,400 740 176,463,H-1827,700 032 690 368 817,no,400 740,5,mixed,yes
+TAB:B,3,all,tall,end,400 740 176,1260,H-233,700 033,yes,400 740,5,mixed,yes
+TAB:B,3,all,tall,end,400 740 382,273,H-1102,700 032,yes,400 740,5,mixed,yes
+TAB:B,3,all,tall,end,400 740 388,654,H-1863,368 091,no,400 740,5,mixed,yes
+TAB:B,3,all,tall,end,400 740 455,297,H-874,520 233 240,no,400 740,5,mixed,yes
+TAB:B,3,all,tall,end,400 740 717,427,H-1854,700 034,yes,400 740,5,mixed,yes
+TAB:B,3,all,tall,end,400 775 516,396 468,H-1877 H-1876,034 700,yes,400 775,0,none,yes
+TAB:B,3,all,tall,end,400 892 831,249 863,H-1133 H-1896,700 032 | 700 033,yes,400 892,0,none,yes
+TAB:B,3,all,tall,end,415 035 171,1250 1692,H-219 H-801,700 033 | 700 036,yes,415 035,0,none,yes
+TAB:B,3,all,tall,end,511 032 142,765,H-1936,700 032,yes,511 032,0,none,yes
+TAB:B,3,all,tall,end,520 033 033,628 876,H-1899 H-1879,032 032 700,no,520 033,0,none,yes
+TAB:B,3,all,tall,end,520 033 033,831,H-1880,034 700,yes,520 033,0,none,yes
+TAB:B,3,all,tall,end,520 072 219,1257 1704,H-230 H-815,700 032,yes,520 072,0,none,yes
+TAB:B,3,all,tall,end,520 220 415,913 1677,H-1992 H-786,520 220 415 | 824 892 413,no,520 220,0,none,yes
+TAB:B,3,all,tall,end,520 233 240,297,H-874,400 740 455,no,520 233,0,none,yes
+TAB:B,3,all,tall,end,525 550 220,313,H-1123,700 032,yes,525 550,0,none,yes
+TAB:B,3,all,tall,end,526 550 233,945,H-2142,700 033,yes,526 550,0,none,yes
+TAB:B,3,all,tall,end,550 003 435,373,H-1924,033 700,yes,550 003,0,none,yes
+TAB:B,3,all,tall,end,617 798 003,1758,H-875,400 740 840 013,no,617 798,0,none,yes
+TAB:B,3,all,tall,end,690 368 817,1262 3976 4935,H-236 H-1140 H-1141,740 032 840 679,no,690 368,0,none,yes
+TAB:B,3,all,tall,end,700 032 220,485,H-1953,520 220 415 240 803,no,700 032,1,no,no
+TAB:B,3,all,tall,end,700 032 390,1717,H-829,139 002 820,no,700 032,1,no,no
+TAB:B,3,all,tall,end,740 032 840,535 1215 1715,H-1977 H-182 H-825,368 817 | 740 032 840,no,740 032,0,none,yes
+TAB:B,3,all,tall,end,740 100 415,459,H-1991,824 892 413,no,740 100,0,none,yes
+TAB:B,3,all,tall,end,740 176 220,467,H-1825,700 034,yes,740 176,0,none,yes
+TAB:B,3,all,tall,end,740 177 231,1739,H-853,034 700,yes,740 177,0,none,yes
+TAB:B,3,all,tall,end,740 336 018,1707,H-818,700 033,yes,740 336,1,yes,yes
+TAB:B,3,all,tall,end,740 336 176,1249,H-218,700 033,yes,740 336,1,yes,yes
+TAB:B,3,all,tall,end,740 337 484,1247 1248,H-216 H-217,700 032 | 700 033,yes,740 337,0,none,yes
+TAB:B,3,all,tall,end,740 384 031,422,H-1943,700 034,yes,740 384,0,none,yes
+TAB:B,3,all,tall,end,740 388 031,559,H-1834,298 350 892 590,no,740 388,0,none,yes
+TAB:B,3,all,tall,end,740 717 790,1656 1657,H-764 H-765,697,no,740 717,0,none,yes
+TAB:B,3,all,tall,end,740 790 032,930,H-1883,700 033,yes,740 790,0,none,yes
+TAB:B,3,all,tall,end,740 817 491,453,H-1909,700 032,yes,740 817,0,none,yes
+TAB:B,3,all,tall,end,740 904 240,316 1672,- H-781,033 700,yes,740 904,0,none,yes
+TAB:B,3,all,tall,end,740 923 235,675,H-1903,033 700,yes,740 923,0,none,yes
+TAB:B,3,all,tall,end,804 740 219,225,-,700 033,yes,804 740,0,none,yes
+TAB:B,3,all,tall,end,824 892 413,459 556 1677 1678,H-1991 H-1939 H-786 H-787,400 740 141 | 400 740 176 700 033 | 520 220 415 | 740 100 415,no,824 892,0,none,yes
+TAB:B,3,all,tall,start,032 032 700,628 876,H-1899 H-1879,520 033 033,no,032 700,0,none,no
+TAB:B,3,all,tall,start,032 257 840,1663,H-771,700 034,yes,257 840,0,none,yes
+TAB:B,3,all,tall,start,032 700 601,771,H-1930,408 817 920 002 861,no,700 601,0,none,no
+TAB:B,3,all,tall,start,032 850 031,594,H-2022,740 752 175 002 861,no,850 031,0,none,yes
+TAB:B,3,all,tall,start,032 920 491,414,H-1915,700 033,yes,920 491,0,none,yes
+TAB:B,3,all,tall,start,104 002 820,1269,H-244,034,no,002 820,2,mixed,yes
+TAB:B,3,all,tall,start,137 002 820,1607,H-702,700 033,yes,002 820,2,no,yes
+TAB:B,3,all,tall,start,139 002 820,1717,H-829,700 032 390,no,002 820,2,mixed,yes
+TAB:B,3,all,tall,start,151 740 222,506 508 509,H-1867 H-1869 H-1868,700 034,yes,740 222,0,none,yes
+TAB:B,3,all,tall,start,151 740 235,784,H-1871,700 034,yes,740 235,0,none,yes
+TAB:B,3,all,tall,start,151 840 416,1662,H-770,700 033,yes,840 416,0,none,yes
+TAB:B,3,all,tall,start,158 003 494,922,H-1902,700 032,yes,003 494,0,none,yes
+TAB:B,3,all,tall,start,200 705 380,395 1759,H-1994 H-876,700 033,yes,705 380,0,none,yes
+TAB:B,3,all,tall,start,317 272 637,788,H-1840,090 740 255 705 060 550,no,272 637,0,none,yes
+TAB:B,3,all,tall,start,390 004 104,1668,H-777,032 700,yes,004 104,0,none,yes
+TAB:B,3,all,tall,start,390 004 817,1669,H-778,700 032,yes,004 817,0,none,yes
+TAB:B,3,all,tall,start,400 151 097,627,H-1917,700 004,no,151 097,0,none,yes
+TAB:B,3,all,tall,start,400 151 142,869,H-1995,700 033,yes,151 142,0,none,yes
+TAB:B,3,all,tall,start,400 153 118,557,H-1855,032 700,yes,153 118,0,none,yes
+TAB:B,3,all,tall,start,400 154 690,780,H-1844,700 034,yes,154 690,0,none,yes
+TAB:B,3,all,tall,start,400 154 896,1683 1684,H-792 H-793,033 700,yes,154 896,0,none,yes
+TAB:B,3,all,tall,start,400 156 118,1243,H-212,032 700,yes,156 118,0,none,yes
+TAB:B,3,all,tall,start,400 226 032,317,H-1321,700 032,yes,226 032,0,none,yes
+TAB:B,3,all,tall,start,400 232 235,1685,H-794,032 700,yes,232 235,0,none,yes
+TAB:B,3,all,tall,start,400 236 220,751 927 3969,H-1872 H-1941 H-1124,700 032 | 700 033,yes,236 220,0,none,yes
+TAB:B,3,all,tall,start,400 236 233,560,H-1873,700 033,yes,236 233,0,none,yes
+TAB:B,3,all,tall,start,400 368 741,419,H-1898,700 033,yes,368 741,0,none,yes
+TAB:B,3,all,tall,start,400 525 554,624,H-1817,700 034,yes,525 554,0,none,yes
+TAB:B,3,all,tall,start,400 617 829,386,H-1853,700 032,yes,617 829,0,none,yes
+TAB:B,3,all,tall,start,400 740 141,556,H-1939,824 892 413,no,740 141,0,none,yes
+TAB:B,3,all,tall,start,400 740 176,463,H-1827,700 032 690 368 817,no,740 176,0,none,yes
+TAB:B,3,all,tall,start,400 740 176,1260,H-233,700 033,yes,740 176,0,none,yes
+TAB:B,3,all,tall,start,400 740 382,273,H-1102,700 032,yes,740 382,0,none,yes
+TAB:B,3,all,tall,start,400 740 388,654,H-1863,368 091,no,740 388,0,none,yes
+TAB:B,3,all,tall,start,400 740 455,297,H-874,520 233 240,no,740 455,0,none,yes
+TAB:B,3,all,tall,start,400 740 717,427,H-1854,700 034,yes,740 717,0,none,yes
+TAB:B,3,all,tall,start,400 775 516,396 468,H-1877 H-1876,034 700,yes,775 516,0,none,yes
+TAB:B,3,all,tall,start,400 892 831,249 863,H-1133 H-1896,700 032 | 700 033,yes,892 831,0,none,yes
+TAB:B,3,all,tall,start,415 035 171,1250 1692,H-219 H-801,700 033 | 700 036,yes,035 171,0,none,yes
+TAB:B,3,all,tall,start,511 032 142,765,H-1936,700 032,yes,032 142,0,none,yes
+TAB:B,3,all,tall,start,520 033 033,628 876,H-1899 H-1879,032 032 700,no,033 033,0,none,yes
+TAB:B,3,all,tall,start,520 033 033,831,H-1880,034 700,yes,033 033,0,none,yes
+TAB:B,3,all,tall,start,520 072 219,1257 1704,H-230 H-815,700 032,yes,072 219,0,none,yes
+TAB:B,3,all,tall,start,520 220 415,913 1677,H-1992 H-786,520 220 415 | 824 892 413,no,220 415,0,none,yes
+TAB:B,3,all,tall,start,520 233 240,297,H-874,400 740 455,no,233 240,0,none,yes
+TAB:B,3,all,tall,start,525 550 220,313,H-1123,700 032,yes,550 220,0,none,yes
+TAB:B,3,all,tall,start,526 550 233,945,H-2142,700 033,yes,550 233,0,none,yes
+TAB:B,3,all,tall,start,550 003 435,373,H-1924,033 700,yes,003 435,0,none,yes
+TAB:B,3,all,tall,start,617 798 003,1758,H-875,400 740 840 013,no,798 003,0,none,yes
+TAB:B,3,all,tall,start,690 368 817,1262 3976 4935,H-236 H-1140 H-1141,740 032 840 679,no,368 817,0,none,yes
+TAB:B,3,all,tall,start,700 032 220,485,H-1953,520 220 415 240 803,no,032 220,0,none,no
+TAB:B,3,all,tall,start,700 032 390,1717,H-829,139 002 820,no,032 390,0,none,no
+TAB:B,3,all,tall,start,740 032 840,535 1215 1715,H-1977 H-182 H-825,368 817 | 740 032 840,no,032 840,0,none,yes
+TAB:B,3,all,tall,start,740 100 415,459,H-1991,824 892 413,no,100 415,0,none,yes
+TAB:B,3,all,tall,start,740 176 220,467,H-1825,700 034,yes,176 220,0,none,yes
+TAB:B,3,all,tall,start,740 177 231,1739,H-853,034 700,yes,177 231,0,none,yes
+TAB:B,3,all,tall,start,740 336 018,1707,H-818,700 033,yes,336 018,0,none,yes
+TAB:B,3,all,tall,start,740 336 176,1249,H-218,700 033,yes,336 176,0,none,yes
+TAB:B,3,all,tall,start,740 337 484,1247 1248,H-216 H-217,700 032 | 700 033,yes,337 484,0,none,yes
+TAB:B,3,all,tall,start,740 384 031,422,H-1943,700 034,yes,384 031,0,none,yes
+TAB:B,3,all,tall,start,740 388 031,559,H-1834,298 350 892 590,no,388 031,0,none,yes
+TAB:B,3,all,tall,start,740 717 790,1656 1657,H-764 H-765,697,no,717 790,0,none,yes
+TAB:B,3,all,tall,start,740 790 032,930,H-1883,700 033,yes,790 032,0,none,yes
+TAB:B,3,all,tall,start,740 817 491,453,H-1909,700 032,yes,817 491,0,none,yes
+TAB:B,3,all,tall,start,740 904 240,316 1672,- H-781,033 700,yes,904 240,0,none,yes
+TAB:B,3,all,tall,start,740 923 235,675,H-1903,033 700,yes,923 235,0,none,yes
+TAB:B,3,all,tall,start,804 740 219,225,-,700 033,yes,740 219,0,none,yes
+TAB:B,3,all,tall,start,824 892 413,459 556 1677 1678,H-1991 H-1939 H-786 H-787,400 740 141 | 400 740 176 700 033 | 520 220 415 | 740 100 415,no,892 413,0,none,yes
+TAB:B,3,all,tall,middle,032 032 700,628 876,H-1899 H-1879,520 033 033,no,032 700,0,none,no
+TAB:B,3,all,tall,middle,032 257 840,1663,H-771,700 034,yes,032 840,0,none,yes
+TAB:B,3,all,tall,middle,032 700 601,771,H-1930,408 817 920 002 861,no,032 601,0,none,no
+TAB:B,3,all,tall,middle,032 850 031,594,H-2022,740 752 175 002 861,no,032 031,0,none,yes
+TAB:B,3,all,tall,middle,032 920 491,414,H-1915,700 033,yes,032 491,0,none,yes
+TAB:B,3,all,tall,middle,104 002 820,1269,H-244,034,no,104 820,0,none,yes
+TAB:B,3,all,tall,middle,137 002 820,1607,H-702,700 033,yes,137 820,0,none,yes
+TAB:B,3,all,tall,middle,139 002 820,1717,H-829,700 032 390,no,139 820,0,none,yes
+TAB:B,3,all,tall,middle,151 740 222,506 508 509,H-1867 H-1869 H-1868,700 034,yes,151 222,0,none,yes
+TAB:B,3,all,tall,middle,151 740 235,784,H-1871,700 034,yes,151 235,0,none,yes
+TAB:B,3,all,tall,middle,151 840 416,1662,H-770,700 033,yes,151 416,0,none,yes
+TAB:B,3,all,tall,middle,158 003 494,922,H-1902,700 032,yes,158 494,0,none,yes
+TAB:B,3,all,tall,middle,200 705 380,395 1759,H-1994 H-876,700 033,yes,200 380,0,none,yes
+TAB:B,3,all,tall,middle,317 272 637,788,H-1840,090 740 255 705 060 550,no,317 637,0,none,yes
+TAB:B,3,all,tall,middle,390 004 104,1668,H-777,032 700,yes,390 104,0,none,yes
+TAB:B,3,all,tall,middle,390 004 817,1669,H-778,700 032,yes,390 817,0,none,yes
+TAB:B,3,all,tall,middle,400 151 097,627,H-1917,700 004,no,400 097,0,none,yes
+TAB:B,3,all,tall,middle,400 151 142,869,H-1995,700 033,yes,400 142,0,none,yes
+TAB:B,3,all,tall,middle,400 153 118,557,H-1855,032 700,yes,400 118,1,yes,yes
+TAB:B,3,all,tall,middle,400 154 690,780,H-1844,700 034,yes,400 690,0,none,yes
+TAB:B,3,all,tall,middle,400 154 896,1683 1684,H-792 H-793,033 700,yes,400 896,0,none,yes
+TAB:B,3,all,tall,middle,400 156 118,1243,H-212,032 700,yes,400 118,1,yes,yes
+TAB:B,3,all,tall,middle,400 226 032,317,H-1321,700 032,yes,400 032,0,none,yes
+TAB:B,3,all,tall,middle,400 232 235,1685,H-794,032 700,yes,400 235,0,none,yes
+TAB:B,3,all,tall,middle,400 236 220,751 927 3969,H-1872 H-1941 H-1124,700 032 | 700 033,yes,400 220,0,none,yes
+TAB:B,3,all,tall,middle,400 236 233,560,H-1873,700 033,yes,400 233,0,none,yes
+TAB:B,3,all,tall,middle,400 368 741,419,H-1898,700 033,yes,400 741,0,none,yes
+TAB:B,3,all,tall,middle,400 525 554,624,H-1817,700 034,yes,400 554,0,none,yes
+TAB:B,3,all,tall,middle,400 617 829,386,H-1853,700 032,yes,400 829,0,none,yes
+TAB:B,3,all,tall,middle,400 740 141,556,H-1939,824 892 413,no,400 141,0,none,yes
+TAB:B,3,all,tall,middle,400 740 176,463,H-1827,700 032 690 368 817,no,400 176,0,none,yes
+TAB:B,3,all,tall,middle,400 740 176,1260,H-233,700 033,yes,400 176,0,none,yes
+TAB:B,3,all,tall,middle,400 740 382,273,H-1102,700 032,yes,400 382,0,none,yes
+TAB:B,3,all,tall,middle,400 740 388,654,H-1863,368 091,no,400 388,0,none,yes
+TAB:B,3,all,tall,middle,400 740 455,297,H-874,520 233 240,no,400 455,0,none,yes
+TAB:B,3,all,tall,middle,400 740 717,427,H-1854,700 034,yes,400 717,0,none,yes
+TAB:B,3,all,tall,middle,400 775 516,396 468,H-1877 H-1876,034 700,yes,400 516,0,none,yes
+TAB:B,3,all,tall,middle,400 892 831,249 863,H-1133 H-1896,700 032 | 700 033,yes,400 831,0,none,yes
+TAB:B,3,all,tall,middle,415 035 171,1250 1692,H-219 H-801,700 033 | 700 036,yes,415 171,0,none,yes
+TAB:B,3,all,tall,middle,511 032 142,765,H-1936,700 032,yes,511 142,0,none,yes
+TAB:B,3,all,tall,middle,520 033 033,628 876,H-1899 H-1879,032 032 700,no,520 033,0,none,yes
+TAB:B,3,all,tall,middle,520 033 033,831,H-1880,034 700,yes,520 033,0,none,yes
+TAB:B,3,all,tall,middle,520 072 219,1257 1704,H-230 H-815,700 032,yes,520 219,0,none,yes
+TAB:B,3,all,tall,middle,520 220 415,913 1677,H-1992 H-786,520 220 415 | 824 892 413,no,520 415,0,none,yes
+TAB:B,3,all,tall,middle,520 233 240,297,H-874,400 740 455,no,520 240,0,none,yes
+TAB:B,3,all,tall,middle,525 550 220,313,H-1123,700 032,yes,525 220,0,none,yes
+TAB:B,3,all,tall,middle,526 550 233,945,H-2142,700 033,yes,526 233,0,none,yes
+TAB:B,3,all,tall,middle,550 003 435,373,H-1924,033 700,yes,550 435,0,none,yes
+TAB:B,3,all,tall,middle,617 798 003,1758,H-875,400 740 840 013,no,617 003,0,none,yes
+TAB:B,3,all,tall,middle,690 368 817,1262 3976 4935,H-236 H-1140 H-1141,740 032 840 679,no,690 817,0,none,yes
+TAB:B,3,all,tall,middle,700 032 220,485,H-1953,520 220 415 240 803,no,700 220,0,none,no
+TAB:B,3,all,tall,middle,700 032 390,1717,H-829,139 002 820,no,700 390,0,none,no
+TAB:B,3,all,tall,middle,740 032 840,535 1215 1715,H-1977 H-182 H-825,368 817 | 740 032 840,no,740 840,0,none,yes
+TAB:B,3,all,tall,middle,740 100 415,459,H-1991,824 892 413,no,740 415,0,none,yes
+TAB:B,3,all,tall,middle,740 176 220,467,H-1825,700 034,yes,740 220,0,none,yes
+TAB:B,3,all,tall,middle,740 177 231,1739,H-853,034 700,yes,740 231,0,none,yes
+TAB:B,3,all,tall,middle,740 336 018,1707,H-818,700 033,yes,740 018,0,none,yes
+TAB:B,3,all,tall,middle,740 336 176,1249,H-218,700 033,yes,740 176,0,none,yes
+TAB:B,3,all,tall,middle,740 337 484,1247 1248,H-216 H-217,700 032 | 700 033,yes,740 484,0,none,yes
+TAB:B,3,all,tall,middle,740 384 031,422,H-1943,700 034,yes,740 031,1,no,yes
+TAB:B,3,all,tall,middle,740 388 031,559,H-1834,298 350 892 590,no,740 031,1,yes,yes
+TAB:B,3,all,tall,middle,740 717 790,1656 1657,H-764 H-765,697,no,740 790,0,none,yes
+TAB:B,3,all,tall,middle,740 790 032,930,H-1883,700 033,yes,740 032,0,none,yes
+TAB:B,3,all,tall,middle,740 817 491,453,H-1909,700 032,yes,740 491,0,none,yes
+TAB:B,3,all,tall,middle,740 904 240,316 1672,- H-781,033 700,yes,740 240,0,none,yes
+TAB:B,3,all,tall,middle,740 923 235,675,H-1903,033 700,yes,740 235,0,none,yes
+TAB:B,3,all,tall,middle,804 740 219,225,-,700 033,yes,804 219,0,none,yes
+TAB:B,3,all,tall,middle,824 892 413,459 556 1677 1678,H-1991 H-1939 H-786 H-787,400 740 141 | 400 740 176 700 033 | 520 220 415 | 740 100 415,no,824 413,0,none,yes
+TAB:B,3,all,either,end,032 032 700,628 876,H-1899 H-1879,520 033 033,no,032 032,0,none,no
+TAB:B,3,all,either,end,032 257 840,1663,H-771,700 034,yes,032 257,0,none,yes
+TAB:B,3,all,either,end,032 700 601,771,H-1930,408 817 920 002 861,no,032 700,0,none,no
+TAB:B,3,all,either,end,032 850 031,594,H-2022,740 752 175 002 861,no,032 850,0,none,yes
+TAB:B,3,all,either,end,032 920 491,414,H-1915,700 033,yes,032 920,0,none,yes
+TAB:B,3,all,either,end,104 002 820,1269,H-244,034,no,104 002,0,none,yes
+TAB:B,3,all,either,end,137 002 820,1607,H-702,700 033,yes,137 002,0,none,yes
+TAB:B,3,all,either,end,139 002 820,1717,H-829,700 032 390,no,139 002,0,none,yes
+TAB:B,3,all,either,end,151 740 222,506 508 509,H-1867 H-1869 H-1868,700 034,yes,151 740,1,yes,yes
+TAB:B,3,all,either,end,151 740 235,784,H-1871,700 034,yes,151 740,1,yes,yes
+TAB:B,3,all,either,end,151 840 416,1662,H-770,700 033,yes,151 840,0,none,yes
+TAB:B,3,all,either,end,158 003 494,922,H-1902,700 032,yes,158 003,0,none,yes
+TAB:B,3,all,either,end,200 705 380,395 1759,H-1994 H-876,700 033,yes,200 705,0,none,yes
+TAB:B,3,all,either,end,317 272 637,788,H-1840,090 740 255 705 060 550,no,317 272,0,none,yes
+TAB:B,3,all,either,end,390 004 104,1668,H-777,032 700,yes,390 004,1,yes,yes
+TAB:B,3,all,either,end,390 004 817,1669,H-778,700 032,yes,390 004,1,yes,yes
+TAB:B,3,all,either,end,400 151 097,627,H-1917,700 004,yes,400 151,1,yes,yes
+TAB:B,3,all,either,end,400 151 142,869,H-1995,700 033,yes,400 151,1,yes,yes
+TAB:B,3,all,either,end,400 153 118,557,H-1855,032 700,yes,400 153,0,none,yes
+TAB:B,3,all,either,end,400 154 690,780,H-1844,700 034,yes,400 154,1,yes,yes
+TAB:B,3,all,either,end,400 154 896,1683 1684,H-792 H-793,033 700,yes,400 154,1,yes,yes
+TAB:B,3,all,either,end,400 156 118,1243,H-212,032 700,yes,400 156,0,none,yes
+TAB:B,3,all,either,end,400 226 032,317,H-1321,700 032,yes,400 226,0,none,yes
+TAB:B,3,all,either,end,400 232 235,1685,H-794,032 700,yes,400 232,0,none,yes
+TAB:B,3,all,either,end,400 236 220,751 927 3969,H-1872 H-1941 H-1124,700 032 | 700 033,yes,400 236,1,yes,yes
+TAB:B,3,all,either,end,400 236 233,560,H-1873,700 033,yes,400 236,1,yes,yes
+TAB:B,3,all,either,end,400 368 741,419,H-1898,700 033,yes,400 368,0,none,yes
+TAB:B,3,all,either,end,400 525 554,624,H-1817,700 034,yes,400 525,0,none,yes
+TAB:B,3,all,either,end,400 617 829,386,H-1853,700 032,yes,400 617,0,none,yes
+TAB:B,3,all,either,end,400 740 141,556,H-1939,824 892 413,no,400 740,5,mixed,yes
+TAB:B,3,all,either,end,400 740 176,463,H-1827,700 032 690 368 817,no,400 740,5,mixed,yes
+TAB:B,3,all,either,end,400 740 176,1260,H-233,700 033,yes,400 740,5,mixed,yes
+TAB:B,3,all,either,end,400 740 382,273,H-1102,700 032,yes,400 740,5,mixed,yes
+TAB:B,3,all,either,end,400 740 388,654,H-1863,368 091,no,400 740,5,mixed,yes
+TAB:B,3,all,either,end,400 740 455,297,H-874,520 233 240,no,400 740,5,mixed,yes
+TAB:B,3,all,either,end,400 740 717,427,H-1854,700 034,yes,400 740,5,mixed,yes
+TAB:B,3,all,either,end,400 775 516,396 468,H-1877 H-1876,034 700,yes,400 775,0,none,yes
+TAB:B,3,all,either,end,400 892 831,249 863,H-1133 H-1896,700 032 | 700 033,yes,400 892,0,none,yes
+TAB:B,3,all,either,end,415 035 171,1250 1692,H-219 H-801,700 033 | 700 036,yes,415 035,0,none,yes
+TAB:B,3,all,either,end,511 032 142,765,H-1936,700 032,yes,511 032,0,none,yes
+TAB:B,3,all,either,end,520 033 033,628 876,H-1899 H-1879,032 032 700,no,520 033,0,none,yes
+TAB:B,3,all,either,end,520 033 033,831,H-1880,034 700,yes,520 033,0,none,yes
+TAB:B,3,all,either,end,520 072 219,1257 1704,H-230 H-815,700 032,yes,520 072,0,none,yes
+TAB:B,3,all,either,end,520 220 415,913 1677,H-1992 H-786,520 220 415 | 824 892 413,no,520 220,0,none,yes
+TAB:B,3,all,either,end,520 233 240,297,H-874,400 740 455,no,520 233,0,none,yes
+TAB:B,3,all,either,end,525 550 220,313,H-1123,700 032,yes,525 550,0,none,yes
+TAB:B,3,all,either,end,526 550 233,945,H-2142,700 033,yes,526 550,0,none,yes
+TAB:B,3,all,either,end,550 003 435,373,H-1924,033 700,yes,550 003,0,none,yes
+TAB:B,3,all,either,end,617 798 003,1758,H-875,400 740 840 013,no,617 798,0,none,yes
+TAB:B,3,all,either,end,690 368 817,1262 3976 4935,H-236 H-1140 H-1141,740 032 840 679,no,690 368,0,none,yes
+TAB:B,3,all,either,end,700 032 220,485,H-1953,520 220 415 240 803,no,700 032,1,no,no
+TAB:B,3,all,either,end,700 032 390,1717,H-829,139 002 820,no,700 032,1,no,no
+TAB:B,3,all,either,end,740 032 840,535 1215 1715,H-1977 H-182 H-825,368 817 | 740 032 840,no,740 032,0,none,yes
+TAB:B,3,all,either,end,740 100 415,459,H-1991,824 892 413,no,740 100,0,none,yes
+TAB:B,3,all,either,end,740 176 220,467,H-1825,700 034,yes,740 176,0,none,yes
+TAB:B,3,all,either,end,740 177 231,1739,H-853,034 700,yes,740 177,0,none,yes
+TAB:B,3,all,either,end,740 336 018,1707,H-818,700 033,yes,740 336,1,yes,yes
+TAB:B,3,all,either,end,740 336 176,1249,H-218,700 033,yes,740 336,1,yes,yes
+TAB:B,3,all,either,end,740 337 484,1247 1248,H-216 H-217,700 032 | 700 033,yes,740 337,0,none,yes
+TAB:B,3,all,either,end,740 384 031,422,H-1943,700 034,yes,740 384,0,none,yes
+TAB:B,3,all,either,end,740 388 031,559,H-1834,298 350 892 590,no,740 388,0,none,yes
+TAB:B,3,all,either,end,740 717 790,1656 1657,H-764 H-765,697,no,740 717,0,none,yes
+TAB:B,3,all,either,end,740 790 032,930,H-1883,700 033,yes,740 790,0,none,yes
+TAB:B,3,all,either,end,740 817 491,453,H-1909,700 032,yes,740 817,0,none,yes
+TAB:B,3,all,either,end,740 904 240,316 1672,- H-781,033 700,yes,740 904,0,none,yes
+TAB:B,3,all,either,end,740 923 235,675,H-1903,033 700,yes,740 923,0,none,yes
+TAB:B,3,all,either,end,804 740 219,225,-,700 033,yes,804 740,0,none,yes
+TAB:B,3,all,either,end,824 892 413,459 556 1677 1678,H-1991 H-1939 H-786 H-787,400 740 141 | 400 740 176 700 033 | 520 220 415 | 740 100 415,no,824 892,0,none,yes
+TAB:B,3,all,either,start,032 032 700,628 876,H-1899 H-1879,520 033 033,no,032 700,0,none,no
+TAB:B,3,all,either,start,032 257 840,1663,H-771,700 034,yes,257 840,0,none,yes
+TAB:B,3,all,either,start,032 700 601,771,H-1930,408 817 920 002 861,no,700 601,0,none,no
+TAB:B,3,all,either,start,032 850 031,594,H-2022,740 752 175 002 861,no,850 031,0,none,yes
+TAB:B,3,all,either,start,032 920 491,414,H-1915,700 033,yes,920 491,0,none,yes
+TAB:B,3,all,either,start,104 002 820,1269,H-244,034,no,002 820,2,mixed,yes
+TAB:B,3,all,either,start,137 002 820,1607,H-702,700 033,yes,002 820,2,no,yes
+TAB:B,3,all,either,start,139 002 820,1717,H-829,700 032 390,no,002 820,2,mixed,yes
+TAB:B,3,all,either,start,151 740 222,506 508 509,H-1867 H-1869 H-1868,700 034,yes,740 222,0,none,yes
+TAB:B,3,all,either,start,151 740 235,784,H-1871,700 034,yes,740 235,0,none,yes
+TAB:B,3,all,either,start,151 840 416,1662,H-770,700 033,yes,840 416,0,none,yes
+TAB:B,3,all,either,start,158 003 494,922,H-1902,700 032,yes,003 494,0,none,yes
+TAB:B,3,all,either,start,200 705 380,395 1759,H-1994 H-876,700 033,yes,705 380,0,none,yes
+TAB:B,3,all,either,start,317 272 637,788,H-1840,090 740 255 705 060 550,no,272 637,0,none,yes
+TAB:B,3,all,either,start,390 004 104,1668,H-777,032 700,yes,004 104,0,none,yes
+TAB:B,3,all,either,start,390 004 817,1669,H-778,700 032,yes,004 817,0,none,yes
+TAB:B,3,all,either,start,400 151 097,627,H-1917,700 004,yes,151 097,0,none,yes
+TAB:B,3,all,either,start,400 151 142,869,H-1995,700 033,yes,151 142,0,none,yes
+TAB:B,3,all,either,start,400 153 118,557,H-1855,032 700,yes,153 118,0,none,yes
+TAB:B,3,all,either,start,400 154 690,780,H-1844,700 034,yes,154 690,0,none,yes
+TAB:B,3,all,either,start,400 154 896,1683 1684,H-792 H-793,033 700,yes,154 896,0,none,yes
+TAB:B,3,all,either,start,400 156 118,1243,H-212,032 700,yes,156 118,0,none,yes
+TAB:B,3,all,either,start,400 226 032,317,H-1321,700 032,yes,226 032,0,none,yes
+TAB:B,3,all,either,start,400 232 235,1685,H-794,032 700,yes,232 235,0,none,yes
+TAB:B,3,all,either,start,400 236 220,751 927 3969,H-1872 H-1941 H-1124,700 032 | 700 033,yes,236 220,0,none,yes
+TAB:B,3,all,either,start,400 236 233,560,H-1873,700 033,yes,236 233,0,none,yes
+TAB:B,3,all,either,start,400 368 741,419,H-1898,700 033,yes,368 741,0,none,yes
+TAB:B,3,all,either,start,400 525 554,624,H-1817,700 034,yes,525 554,0,none,yes
+TAB:B,3,all,either,start,400 617 829,386,H-1853,700 032,yes,617 829,0,none,yes
+TAB:B,3,all,either,start,400 740 141,556,H-1939,824 892 413,no,740 141,0,none,yes
+TAB:B,3,all,either,start,400 740 176,463,H-1827,700 032 690 368 817,no,740 176,0,none,yes
+TAB:B,3,all,either,start,400 740 176,1260,H-233,700 033,yes,740 176,0,none,yes
+TAB:B,3,all,either,start,400 740 382,273,H-1102,700 032,yes,740 382,0,none,yes
+TAB:B,3,all,either,start,400 740 388,654,H-1863,368 091,no,740 388,0,none,yes
+TAB:B,3,all,either,start,400 740 455,297,H-874,520 233 240,no,740 455,0,none,yes
+TAB:B,3,all,either,start,400 740 717,427,H-1854,700 034,yes,740 717,0,none,yes
+TAB:B,3,all,either,start,400 775 516,396 468,H-1877 H-1876,034 700,yes,775 516,0,none,yes
+TAB:B,3,all,either,start,400 892 831,249 863,H-1133 H-1896,700 032 | 700 033,yes,892 831,0,none,yes
+TAB:B,3,all,either,start,415 035 171,1250 1692,H-219 H-801,700 033 | 700 036,yes,035 171,0,none,yes
+TAB:B,3,all,either,start,511 032 142,765,H-1936,700 032,yes,032 142,0,none,yes
+TAB:B,3,all,either,start,520 033 033,628 876,H-1899 H-1879,032 032 700,no,033 033,0,none,yes
+TAB:B,3,all,either,start,520 033 033,831,H-1880,034 700,yes,033 033,0,none,yes
+TAB:B,3,all,either,start,520 072 219,1257 1704,H-230 H-815,700 032,yes,072 219,0,none,yes
+TAB:B,3,all,either,start,520 220 415,913 1677,H-1992 H-786,520 220 415 | 824 892 413,no,220 415,0,none,yes
+TAB:B,3,all,either,start,520 233 240,297,H-874,400 740 455,no,233 240,0,none,yes
+TAB:B,3,all,either,start,525 550 220,313,H-1123,700 032,yes,550 220,0,none,yes
+TAB:B,3,all,either,start,526 550 233,945,H-2142,700 033,yes,550 233,0,none,yes
+TAB:B,3,all,either,start,550 003 435,373,H-1924,033 700,yes,003 435,0,none,yes
+TAB:B,3,all,either,start,617 798 003,1758,H-875,400 740 840 013,no,798 003,0,none,yes
+TAB:B,3,all,either,start,690 368 817,1262 3976 4935,H-236 H-1140 H-1141,740 032 840 679,no,368 817,0,none,yes
+TAB:B,3,all,either,start,700 032 220,485,H-1953,520 220 415 240 803,no,032 220,0,none,no
+TAB:B,3,all,either,start,700 032 390,1717,H-829,139 002 820,no,032 390,0,none,no
+TAB:B,3,all,either,start,740 032 840,535 1215 1715,H-1977 H-182 H-825,368 817 | 740 032 840,no,032 840,0,none,yes
+TAB:B,3,all,either,start,740 100 415,459,H-1991,824 892 413,no,100 415,0,none,yes
+TAB:B,3,all,either,start,740 176 220,467,H-1825,700 034,yes,176 220,0,none,yes
+TAB:B,3,all,either,start,740 177 231,1739,H-853,034 700,yes,177 231,0,none,yes
+TAB:B,3,all,either,start,740 336 018,1707,H-818,700 033,yes,336 018,0,none,yes
+TAB:B,3,all,either,start,740 336 176,1249,H-218,700 033,yes,336 176,0,none,yes
+TAB:B,3,all,either,start,740 337 484,1247 1248,H-216 H-217,700 032 | 700 033,yes,337 484,0,none,yes
+TAB:B,3,all,either,start,740 384 031,422,H-1943,700 034,yes,384 031,0,none,yes
+TAB:B,3,all,either,start,740 388 031,559,H-1834,298 350 892 590,no,388 031,0,none,yes
+TAB:B,3,all,either,start,740 717 790,1656 1657,H-764 H-765,697,no,717 790,0,none,yes
+TAB:B,3,all,either,start,740 790 032,930,H-1883,700 033,yes,790 032,0,none,yes
+TAB:B,3,all,either,start,740 817 491,453,H-1909,700 032,yes,817 491,0,none,yes
+TAB:B,3,all,either,start,740 904 240,316 1672,- H-781,033 700,yes,904 240,0,none,yes
+TAB:B,3,all,either,start,740 923 235,675,H-1903,033 700,yes,923 235,0,none,yes
+TAB:B,3,all,either,start,804 740 219,225,-,700 033,yes,740 219,0,none,yes
+TAB:B,3,all,either,start,824 892 413,459 556 1677 1678,H-1991 H-1939 H-786 H-787,400 740 141 | 400 740 176 700 033 | 520 220 415 | 740 100 415,no,892 413,0,none,yes
+TAB:B,3,all,either,middle,032 032 700,628 876,H-1899 H-1879,520 033 033,no,032 700,0,none,no
+TAB:B,3,all,either,middle,032 257 840,1663,H-771,700 034,yes,032 840,0,none,yes
+TAB:B,3,all,either,middle,032 700 601,771,H-1930,408 817 920 002 861,no,032 601,0,none,no
+TAB:B,3,all,either,middle,032 850 031,594,H-2022,740 752 175 002 861,no,032 031,0,none,yes
+TAB:B,3,all,either,middle,032 920 491,414,H-1915,700 033,yes,032 491,0,none,yes
+TAB:B,3,all,either,middle,104 002 820,1269,H-244,034,no,104 820,0,none,yes
+TAB:B,3,all,either,middle,137 002 820,1607,H-702,700 033,yes,137 820,0,none,yes
+TAB:B,3,all,either,middle,139 002 820,1717,H-829,700 032 390,no,139 820,0,none,yes
+TAB:B,3,all,either,middle,151 740 222,506 508 509,H-1867 H-1869 H-1868,700 034,yes,151 222,0,none,yes
+TAB:B,3,all,either,middle,151 740 235,784,H-1871,700 034,yes,151 235,0,none,yes
+TAB:B,3,all,either,middle,151 840 416,1662,H-770,700 033,yes,151 416,0,none,yes
+TAB:B,3,all,either,middle,158 003 494,922,H-1902,700 032,yes,158 494,0,none,yes
+TAB:B,3,all,either,middle,200 705 380,395 1759,H-1994 H-876,700 033,yes,200 380,0,none,yes
+TAB:B,3,all,either,middle,317 272 637,788,H-1840,090 740 255 705 060 550,no,317 637,0,none,yes
+TAB:B,3,all,either,middle,390 004 104,1668,H-777,032 700,yes,390 104,0,none,yes
+TAB:B,3,all,either,middle,390 004 817,1669,H-778,700 032,yes,390 817,0,none,yes
+TAB:B,3,all,either,middle,400 151 097,627,H-1917,700 004,yes,400 097,0,none,yes
+TAB:B,3,all,either,middle,400 151 142,869,H-1995,700 033,yes,400 142,0,none,yes
+TAB:B,3,all,either,middle,400 153 118,557,H-1855,032 700,yes,400 118,1,yes,yes
+TAB:B,3,all,either,middle,400 154 690,780,H-1844,700 034,yes,400 690,0,none,yes
+TAB:B,3,all,either,middle,400 154 896,1683 1684,H-792 H-793,033 700,yes,400 896,0,none,yes
+TAB:B,3,all,either,middle,400 156 118,1243,H-212,032 700,yes,400 118,1,yes,yes
+TAB:B,3,all,either,middle,400 226 032,317,H-1321,700 032,yes,400 032,0,none,yes
+TAB:B,3,all,either,middle,400 232 235,1685,H-794,032 700,yes,400 235,0,none,yes
+TAB:B,3,all,either,middle,400 236 220,751 927 3969,H-1872 H-1941 H-1124,700 032 | 700 033,yes,400 220,0,none,yes
+TAB:B,3,all,either,middle,400 236 233,560,H-1873,700 033,yes,400 233,0,none,yes
+TAB:B,3,all,either,middle,400 368 741,419,H-1898,700 033,yes,400 741,0,none,yes
+TAB:B,3,all,either,middle,400 525 554,624,H-1817,700 034,yes,400 554,0,none,yes
+TAB:B,3,all,either,middle,400 617 829,386,H-1853,700 032,yes,400 829,0,none,yes
+TAB:B,3,all,either,middle,400 740 141,556,H-1939,824 892 413,no,400 141,0,none,yes
+TAB:B,3,all,either,middle,400 740 176,463,H-1827,700 032 690 368 817,no,400 176,0,none,yes
+TAB:B,3,all,either,middle,400 740 176,1260,H-233,700 033,yes,400 176,0,none,yes
+TAB:B,3,all,either,middle,400 740 382,273,H-1102,700 032,yes,400 382,0,none,yes
+TAB:B,3,all,either,middle,400 740 388,654,H-1863,368 091,no,400 388,0,none,yes
+TAB:B,3,all,either,middle,400 740 455,297,H-874,520 233 240,no,400 455,0,none,yes
+TAB:B,3,all,either,middle,400 740 717,427,H-1854,700 034,yes,400 717,0,none,yes
+TAB:B,3,all,either,middle,400 775 516,396 468,H-1877 H-1876,034 700,yes,400 516,0,none,yes
+TAB:B,3,all,either,middle,400 892 831,249 863,H-1133 H-1896,700 032 | 700 033,yes,400 831,0,none,yes
+TAB:B,3,all,either,middle,415 035 171,1250 1692,H-219 H-801,700 033 | 700 036,yes,415 171,0,none,yes
+TAB:B,3,all,either,middle,511 032 142,765,H-1936,700 032,yes,511 142,0,none,yes
+TAB:B,3,all,either,middle,520 033 033,628 876,H-1899 H-1879,032 032 700,no,520 033,0,none,yes
+TAB:B,3,all,either,middle,520 033 033,831,H-1880,034 700,yes,520 033,0,none,yes
+TAB:B,3,all,either,middle,520 072 219,1257 1704,H-230 H-815,700 032,yes,520 219,0,none,yes
+TAB:B,3,all,either,middle,520 220 415,913 1677,H-1992 H-786,520 220 415 | 824 892 413,no,520 415,0,none,yes
+TAB:B,3,all,either,middle,520 233 240,297,H-874,400 740 455,no,520 240,0,none,yes
+TAB:B,3,all,either,middle,525 550 220,313,H-1123,700 032,yes,525 220,0,none,yes
+TAB:B,3,all,either,middle,526 550 233,945,H-2142,700 033,yes,526 233,0,none,yes
+TAB:B,3,all,either,middle,550 003 435,373,H-1924,033 700,yes,550 435,0,none,yes
+TAB:B,3,all,either,middle,617 798 003,1758,H-875,400 740 840 013,no,617 003,0,none,yes
+TAB:B,3,all,either,middle,690 368 817,1262 3976 4935,H-236 H-1140 H-1141,740 032 840 679,no,690 817,0,none,yes
+TAB:B,3,all,either,middle,700 032 220,485,H-1953,520 220 415 240 803,no,700 220,0,none,no
+TAB:B,3,all,either,middle,700 032 390,1717,H-829,139 002 820,no,700 390,0,none,no
+TAB:B,3,all,either,middle,740 032 840,535 1215 1715,H-1977 H-182 H-825,368 817 | 740 032 840,no,740 840,0,none,yes
+TAB:B,3,all,either,middle,740 100 415,459,H-1991,824 892 413,no,740 415,0,none,yes
+TAB:B,3,all,either,middle,740 176 220,467,H-1825,700 034,yes,740 220,0,none,yes
+TAB:B,3,all,either,middle,740 177 231,1739,H-853,034 700,yes,740 231,0,none,yes
+TAB:B,3,all,either,middle,740 336 018,1707,H-818,700 033,yes,740 018,0,none,yes
+TAB:B,3,all,either,middle,740 336 176,1249,H-218,700 033,yes,740 176,0,none,yes
+TAB:B,3,all,either,middle,740 337 484,1247 1248,H-216 H-217,700 032 | 700 033,yes,740 484,0,none,yes
+TAB:B,3,all,either,middle,740 384 031,422,H-1943,700 034,yes,740 031,1,no,yes
+TAB:B,3,all,either,middle,740 388 031,559,H-1834,298 350 892 590,no,740 031,1,yes,yes
+TAB:B,3,all,either,middle,740 717 790,1656 1657,H-764 H-765,697,no,740 790,0,none,yes
+TAB:B,3,all,either,middle,740 790 032,930,H-1883,700 033,yes,740 032,0,none,yes
+TAB:B,3,all,either,middle,740 817 491,453,H-1909,700 032,yes,740 491,0,none,yes
+TAB:B,3,all,either,middle,740 904 240,316 1672,- H-781,033 700,yes,740 240,0,none,yes
+TAB:B,3,all,either,middle,740 923 235,675,H-1903,033 700,yes,740 235,0,none,yes
+TAB:B,3,all,either,middle,804 740 219,225,-,700 033,yes,804 219,0,none,yes
+TAB:B,3,all,either,middle,824 892 413,459 556 1677 1678,H-1991 H-1939 H-786 H-787,400 740 141 | 400 740 176 700 033 | 520 220 415 | 740 100 415,no,824 413,0,none,yes
+TAB:B,3,fair,tall,end,032 032 700,628 876,H-1899 H-1879,520 033 033,no,032 032,0,none,no
+TAB:B,3,fair,tall,end,032 257 840,1663,H-771,700 034,yes,032 257,0,none,yes
+TAB:B,3,fair,tall,end,032 700 601,771,H-1930,408 817 920 002 861,no,032 700,0,none,no
+TAB:B,3,fair,tall,end,032 850 031,594,H-2022,740 752 175 002 861,no,032 850,0,none,yes
+TAB:B,3,fair,tall,end,032 920 491,414,H-1915,700 033,yes,032 920,0,none,yes
+TAB:B,3,fair,tall,end,104 002 820,1269,H-244,034,no,104 002,0,none,yes
+TAB:B,3,fair,tall,end,139 002 820,1717,H-829,700 032 390,no,139 002,0,none,yes
+TAB:B,3,fair,tall,end,151 740 222,506 508 509,H-1867 H-1869 H-1868,700 034,yes,151 740,1,yes,yes
+TAB:B,3,fair,tall,end,151 740 235,784,H-1871,700 034,yes,151 740,1,yes,yes
+TAB:B,3,fair,tall,end,151 840 416,1662,H-770,700 033,yes,151 840,0,none,yes
+TAB:B,3,fair,tall,end,158 003 494,922,H-1902,700 032,yes,158 003,0,none,yes
+TAB:B,3,fair,tall,end,200 705 380,395 1759,H-1994 H-876,700 033,yes,200 705,0,none,yes
+TAB:B,3,fair,tall,end,390 004 104,1668,H-777,032 700,yes,390 004,1,yes,yes
+TAB:B,3,fair,tall,end,390 004 817,1669,H-778,700 032,yes,390 004,1,yes,yes
+TAB:B,3,fair,tall,end,400 151 097,627,H-1917,700 004,no,400 151,1,yes,yes
+TAB:B,3,fair,tall,end,400 151 142,869,H-1995,700 033,yes,400 151,1,no,yes
+TAB:B,3,fair,tall,end,400 153 118,557,H-1855,032 700,yes,400 153,0,none,yes
+TAB:B,3,fair,tall,end,400 154 690,780,H-1844,700 034,yes,400 154,1,yes,yes
+TAB:B,3,fair,tall,end,400 154 896,1683 1684,H-792 H-793,033 700,yes,400 154,1,yes,yes
+TAB:B,3,fair,tall,end,400 156 118,1243,H-212,032 700,yes,400 156,0,none,yes
+TAB:B,3,fair,tall,end,400 232 235,1685,H-794,032 700,yes,400 232,0,none,yes
+TAB:B,3,fair,tall,end,400 236 220,751 927 3969,H-1872 H-1941 H-1124,700 032 | 700 033,yes,400 236,1,yes,yes
+TAB:B,3,fair,tall,end,400 236 233,560,H-1873,700 033,yes,400 236,1,yes,yes
+TAB:B,3,fair,tall,end,400 525 554,624,H-1817,700 034,yes,400 525,0,none,yes
+TAB:B,3,fair,tall,end,400 617 829,386,H-1853,700 032,yes,400 617,0,none,yes
+TAB:B,3,fair,tall,end,400 740 141,556,H-1939,824 892 413,no,400 740,3,mixed,yes
+TAB:B,3,fair,tall,end,400 740 176,463,H-1827,700 032 690 368 817,no,400 740,3,mixed,yes
+TAB:B,3,fair,tall,end,400 740 176,1260,H-233,700 033,yes,400 740,3,mixed,yes
+TAB:B,3,fair,tall,end,400 740 455,297,H-874,520 233 240,no,400 740,3,mixed,yes
+TAB:B,3,fair,tall,end,400 740 717,427,H-1854,700 034,yes,400 740,3,mixed,yes
+TAB:B,3,fair,tall,end,400 775 516,396 468,H-1877 H-1876,034 700,yes,400 775,0,none,yes
+TAB:B,3,fair,tall,end,400 892 831,249 863,H-1133 H-1896,700 032 | 700 033,yes,400 892,0,none,yes
+TAB:B,3,fair,tall,end,415 035 171,1250,H-219,700 033,yes,415 035,0,none,yes
+TAB:B,3,fair,tall,end,511 032 142,765,H-1936,700 032,yes,511 032,0,none,yes
+TAB:B,3,fair,tall,end,520 033 033,628 876,H-1899 H-1879,032 032 700,no,520 033,0,none,yes
+TAB:B,3,fair,tall,end,520 033 033,831,H-1880,034 700,yes,520 033,0,none,yes
+TAB:B,3,fair,tall,end,520 072 219,1257 1704,H-230 H-815,700 032,yes,520 072,0,none,yes
+TAB:B,3,fair,tall,end,520 220 415,1677,H-786,824 892 413,no,520 220,0,none,yes
+TAB:B,3,fair,tall,end,520 233 240,297,H-874,400 740 455,no,520 233,0,none,yes
+TAB:B,3,fair,tall,end,525 550 220,313,H-1123,700 032,yes,525 550,0,none,yes
+TAB:B,3,fair,tall,end,526 550 233,945,H-2142,700 033,yes,526 550,0,none,yes
+TAB:B,3,fair,tall,end,550 003 435,373,H-1924,033 700,yes,550 003,0,none,yes
+TAB:B,3,fair,tall,end,617 798 003,1758,H-875,400 740 840 013,no,617 798,0,none,yes
+TAB:B,3,fair,tall,end,690 368 817,1262,H-236,740 032 840 679,no,690 368,0,none,yes
+TAB:B,3,fair,tall,end,700 032 220,485,H-1953,520 220 415 240 803,no,700 032,1,no,no
+TAB:B,3,fair,tall,end,700 032 390,1717,H-829,139 002 820,no,700 032,1,no,no
+TAB:B,3,fair,tall,end,740 032 840,535 1215,H-1977 H-182,740 032 840,no,740 032,0,none,yes
+TAB:B,3,fair,tall,end,740 100 415,459,H-1991,824 892 413,no,740 100,0,none,yes
+TAB:B,3,fair,tall,end,740 176 220,467,H-1825,700 034,yes,740 176,0,none,yes
+TAB:B,3,fair,tall,end,740 177 231,1739,H-853,034 700,yes,740 177,0,none,yes
+TAB:B,3,fair,tall,end,740 336 018,1707,H-818,700 033,yes,740 336,0,none,yes
+TAB:B,3,fair,tall,end,740 337 484,1247 1248,H-216 H-217,700 032 | 700 033,yes,740 337,0,none,yes
+TAB:B,3,fair,tall,end,740 384 031,422,H-1943,700 034,yes,740 384,0,none,yes
+TAB:B,3,fair,tall,end,740 717 790,1656 1657,H-764 H-765,697,no,740 717,0,none,yes
+TAB:B,3,fair,tall,end,740 790 032,930,H-1883,700 033,yes,740 790,0,none,yes
+TAB:B,3,fair,tall,end,740 817 491,453,H-1909,700 032,yes,740 817,0,none,yes
+TAB:B,3,fair,tall,end,740 904 240,316 1672,- H-781,033 700,yes,740 904,0,none,yes
+TAB:B,3,fair,tall,end,740 923 235,675,H-1903,033 700,yes,740 923,0,none,yes
+TAB:B,3,fair,tall,end,824 892 413,459 556 1677 1678,H-1991 H-1939 H-786 H-787,400 740 141 | 400 740 176 700 033 | 520 220 415 | 740 100 415,no,824 892,0,none,yes
+TAB:B,3,fair,tall,start,032 032 700,628 876,H-1899 H-1879,520 033 033,no,032 700,0,none,no
+TAB:B,3,fair,tall,start,032 257 840,1663,H-771,700 034,yes,257 840,0,none,yes
+TAB:B,3,fair,tall,start,032 700 601,771,H-1930,408 817 920 002 861,no,700 601,0,none,no
+TAB:B,3,fair,tall,start,032 850 031,594,H-2022,740 752 175 002 861,no,850 031,0,none,yes
+TAB:B,3,fair,tall,start,032 920 491,414,H-1915,700 033,yes,920 491,0,none,yes
+TAB:B,3,fair,tall,start,104 002 820,1269,H-244,034,no,002 820,1,no,yes
+TAB:B,3,fair,tall,start,139 002 820,1717,H-829,700 032 390,no,002 820,1,no,yes
+TAB:B,3,fair,tall,start,151 740 222,506 508 509,H-1867 H-1869 H-1868,700 034,yes,740 222,0,none,yes
+TAB:B,3,fair,tall,start,151 740 235,784,H-1871,700 034,yes,740 235,0,none,yes
+TAB:B,3,fair,tall,start,151 840 416,1662,H-770,700 033,yes,840 416,0,none,yes
+TAB:B,3,fair,tall,start,158 003 494,922,H-1902,700 032,yes,003 494,0,none,yes
+TAB:B,3,fair,tall,start,200 705 380,395 1759,H-1994 H-876,700 033,yes,705 380,0,none,yes
+TAB:B,3,fair,tall,start,390 004 104,1668,H-777,032 700,yes,004 104,0,none,yes
+TAB:B,3,fair,tall,start,390 004 817,1669,H-778,700 032,yes,004 817,0,none,yes
+TAB:B,3,fair,tall,start,400 151 097,627,H-1917,700 004,no,151 097,0,none,yes
+TAB:B,3,fair,tall,start,400 151 142,869,H-1995,700 033,yes,151 142,0,none,yes
+TAB:B,3,fair,tall,start,400 153 118,557,H-1855,032 700,yes,153 118,0,none,yes
+TAB:B,3,fair,tall,start,400 154 690,780,H-1844,700 034,yes,154 690,0,none,yes
+TAB:B,3,fair,tall,start,400 154 896,1683 1684,H-792 H-793,033 700,yes,154 896,0,none,yes
+TAB:B,3,fair,tall,start,400 156 118,1243,H-212,032 700,yes,156 118,0,none,yes
+TAB:B,3,fair,tall,start,400 232 235,1685,H-794,032 700,yes,232 235,0,none,yes
+TAB:B,3,fair,tall,start,400 236 220,751 927 3969,H-1872 H-1941 H-1124,700 032 | 700 033,yes,236 220,0,none,yes
+TAB:B,3,fair,tall,start,400 236 233,560,H-1873,700 033,yes,236 233,0,none,yes
+TAB:B,3,fair,tall,start,400 525 554,624,H-1817,700 034,yes,525 554,0,none,yes
+TAB:B,3,fair,tall,start,400 617 829,386,H-1853,700 032,yes,617 829,0,none,yes
+TAB:B,3,fair,tall,start,400 740 141,556,H-1939,824 892 413,no,740 141,0,none,yes
+TAB:B,3,fair,tall,start,400 740 176,463,H-1827,700 032 690 368 817,no,740 176,0,none,yes
+TAB:B,3,fair,tall,start,400 740 176,1260,H-233,700 033,yes,740 176,0,none,yes
+TAB:B,3,fair,tall,start,400 740 455,297,H-874,520 233 240,no,740 455,0,none,yes
+TAB:B,3,fair,tall,start,400 740 717,427,H-1854,700 034,yes,740 717,0,none,yes
+TAB:B,3,fair,tall,start,400 775 516,396 468,H-1877 H-1876,034 700,yes,775 516,0,none,yes
+TAB:B,3,fair,tall,start,400 892 831,249 863,H-1133 H-1896,700 032 | 700 033,yes,892 831,0,none,yes
+TAB:B,3,fair,tall,start,415 035 171,1250,H-219,700 033,yes,035 171,0,none,yes
+TAB:B,3,fair,tall,start,511 032 142,765,H-1936,700 032,yes,032 142,0,none,yes
+TAB:B,3,fair,tall,start,520 033 033,628 876,H-1899 H-1879,032 032 700,no,033 033,0,none,yes
+TAB:B,3,fair,tall,start,520 033 033,831,H-1880,034 700,yes,033 033,0,none,yes
+TAB:B,3,fair,tall,start,520 072 219,1257 1704,H-230 H-815,700 032,yes,072 219,0,none,yes
+TAB:B,3,fair,tall,start,520 220 415,1677,H-786,824 892 413,no,220 415,0,none,yes
+TAB:B,3,fair,tall,start,520 233 240,297,H-874,400 740 455,no,233 240,0,none,yes
+TAB:B,3,fair,tall,start,525 550 220,313,H-1123,700 032,yes,550 220,0,none,yes
+TAB:B,3,fair,tall,start,526 550 233,945,H-2142,700 033,yes,550 233,0,none,yes
+TAB:B,3,fair,tall,start,550 003 435,373,H-1924,033 700,yes,003 435,0,none,yes
+TAB:B,3,fair,tall,start,617 798 003,1758,H-875,400 740 840 013,no,798 003,0,none,yes
+TAB:B,3,fair,tall,start,690 368 817,1262,H-236,740 032 840 679,no,368 817,0,none,yes
+TAB:B,3,fair,tall,start,700 032 220,485,H-1953,520 220 415 240 803,no,032 220,0,none,no
+TAB:B,3,fair,tall,start,700 032 390,1717,H-829,139 002 820,no,032 390,0,none,no
+TAB:B,3,fair,tall,start,740 032 840,535 1215,H-1977 H-182,740 032 840,no,032 840,0,none,yes
+TAB:B,3,fair,tall,start,740 100 415,459,H-1991,824 892 413,no,100 415,0,none,yes
+TAB:B,3,fair,tall,start,740 176 220,467,H-1825,700 034,yes,176 220,0,none,yes
+TAB:B,3,fair,tall,start,740 177 231,1739,H-853,034 700,yes,177 231,0,none,yes
+TAB:B,3,fair,tall,start,740 336 018,1707,H-818,700 033,yes,336 018,0,none,yes
+TAB:B,3,fair,tall,start,740 337 484,1247 1248,H-216 H-217,700 032 | 700 033,yes,337 484,0,none,yes
+TAB:B,3,fair,tall,start,740 384 031,422,H-1943,700 034,yes,384 031,0,none,yes
+TAB:B,3,fair,tall,start,740 717 790,1656 1657,H-764 H-765,697,no,717 790,0,none,yes
+TAB:B,3,fair,tall,start,740 790 032,930,H-1883,700 033,yes,790 032,0,none,yes
+TAB:B,3,fair,tall,start,740 817 491,453,H-1909,700 032,yes,817 491,0,none,yes
+TAB:B,3,fair,tall,start,740 904 240,316 1672,- H-781,033 700,yes,904 240,0,none,yes
+TAB:B,3,fair,tall,start,740 923 235,675,H-1903,033 700,yes,923 235,0,none,yes
+TAB:B,3,fair,tall,start,824 892 413,459 556 1677 1678,H-1991 H-1939 H-786 H-787,400 740 141 | 400 740 176 700 033 | 520 220 415 | 740 100 415,no,892 413,0,none,yes
+TAB:B,3,fair,tall,middle,032 032 700,628 876,H-1899 H-1879,520 033 033,no,032 700,0,none,no
+TAB:B,3,fair,tall,middle,032 257 840,1663,H-771,700 034,yes,032 840,0,none,yes
+TAB:B,3,fair,tall,middle,032 700 601,771,H-1930,408 817 920 002 861,no,032 601,0,none,no
+TAB:B,3,fair,tall,middle,032 850 031,594,H-2022,740 752 175 002 861,no,032 031,0,none,yes
+TAB:B,3,fair,tall,middle,032 920 491,414,H-1915,700 033,yes,032 491,0,none,yes
+TAB:B,3,fair,tall,middle,104 002 820,1269,H-244,034,no,104 820,0,none,yes
+TAB:B,3,fair,tall,middle,139 002 820,1717,H-829,700 032 390,no,139 820,0,none,yes
+TAB:B,3,fair,tall,middle,151 740 222,506 508 509,H-1867 H-1869 H-1868,700 034,yes,151 222,0,none,yes
+TAB:B,3,fair,tall,middle,151 740 235,784,H-1871,700 034,yes,151 235,0,none,yes
+TAB:B,3,fair,tall,middle,151 840 416,1662,H-770,700 033,yes,151 416,0,none,yes
+TAB:B,3,fair,tall,middle,158 003 494,922,H-1902,700 032,yes,158 494,0,none,yes
+TAB:B,3,fair,tall,middle,200 705 380,395 1759,H-1994 H-876,700 033,yes,200 380,0,none,yes
+TAB:B,3,fair,tall,middle,390 004 104,1668,H-777,032 700,yes,390 104,0,none,yes
+TAB:B,3,fair,tall,middle,390 004 817,1669,H-778,700 032,yes,390 817,0,none,yes
+TAB:B,3,fair,tall,middle,400 151 097,627,H-1917,700 004,no,400 097,0,none,yes
+TAB:B,3,fair,tall,middle,400 151 142,869,H-1995,700 033,yes,400 142,0,none,yes
+TAB:B,3,fair,tall,middle,400 153 118,557,H-1855,032 700,yes,400 118,1,yes,yes
+TAB:B,3,fair,tall,middle,400 154 690,780,H-1844,700 034,yes,400 690,0,none,yes
+TAB:B,3,fair,tall,middle,400 154 896,1683 1684,H-792 H-793,033 700,yes,400 896,0,none,yes
+TAB:B,3,fair,tall,middle,400 156 118,1243,H-212,032 700,yes,400 118,1,yes,yes
+TAB:B,3,fair,tall,middle,400 232 235,1685,H-794,032 700,yes,400 235,0,none,yes
+TAB:B,3,fair,tall,middle,400 236 220,751 927 3969,H-1872 H-1941 H-1124,700 032 | 700 033,yes,400 220,0,none,yes
+TAB:B,3,fair,tall,middle,400 236 233,560,H-1873,700 033,yes,400 233,0,none,yes
+TAB:B,3,fair,tall,middle,400 525 554,624,H-1817,700 034,yes,400 554,0,none,yes
+TAB:B,3,fair,tall,middle,400 617 829,386,H-1853,700 032,yes,400 829,0,none,yes
+TAB:B,3,fair,tall,middle,400 740 141,556,H-1939,824 892 413,no,400 141,0,none,yes
+TAB:B,3,fair,tall,middle,400 740 176,463,H-1827,700 032 690 368 817,no,400 176,0,none,yes
+TAB:B,3,fair,tall,middle,400 740 176,1260,H-233,700 033,yes,400 176,0,none,yes
+TAB:B,3,fair,tall,middle,400 740 455,297,H-874,520 233 240,no,400 455,0,none,yes
+TAB:B,3,fair,tall,middle,400 740 717,427,H-1854,700 034,yes,400 717,0,none,yes
+TAB:B,3,fair,tall,middle,400 775 516,396 468,H-1877 H-1876,034 700,yes,400 516,0,none,yes
+TAB:B,3,fair,tall,middle,400 892 831,249 863,H-1133 H-1896,700 032 | 700 033,yes,400 831,0,none,yes
+TAB:B,3,fair,tall,middle,415 035 171,1250,H-219,700 033,yes,415 171,0,none,yes
+TAB:B,3,fair,tall,middle,511 032 142,765,H-1936,700 032,yes,511 142,0,none,yes
+TAB:B,3,fair,tall,middle,520 033 033,628 876,H-1899 H-1879,032 032 700,no,520 033,0,none,yes
+TAB:B,3,fair,tall,middle,520 033 033,831,H-1880,034 700,yes,520 033,0,none,yes
+TAB:B,3,fair,tall,middle,520 072 219,1257 1704,H-230 H-815,700 032,yes,520 219,0,none,yes
+TAB:B,3,fair,tall,middle,520 220 415,1677,H-786,824 892 413,no,520 415,0,none,yes
+TAB:B,3,fair,tall,middle,520 233 240,297,H-874,400 740 455,no,520 240,0,none,yes
+TAB:B,3,fair,tall,middle,525 550 220,313,H-1123,700 032,yes,525 220,0,none,yes
+TAB:B,3,fair,tall,middle,526 550 233,945,H-2142,700 033,yes,526 233,0,none,yes
+TAB:B,3,fair,tall,middle,550 003 435,373,H-1924,033 700,yes,550 435,0,none,yes
+TAB:B,3,fair,tall,middle,617 798 003,1758,H-875,400 740 840 013,no,617 003,0,none,yes
+TAB:B,3,fair,tall,middle,690 368 817,1262,H-236,740 032 840 679,no,690 817,0,none,yes
+TAB:B,3,fair,tall,middle,700 032 220,485,H-1953,520 220 415 240 803,no,700 220,0,none,no
+TAB:B,3,fair,tall,middle,700 032 390,1717,H-829,139 002 820,no,700 390,0,none,no
+TAB:B,3,fair,tall,middle,740 032 840,535 1215,H-1977 H-182,740 032 840,no,740 840,0,none,yes
+TAB:B,3,fair,tall,middle,740 100 415,459,H-1991,824 892 413,no,740 415,0,none,yes
+TAB:B,3,fair,tall,middle,740 176 220,467,H-1825,700 034,yes,740 220,0,none,yes
+TAB:B,3,fair,tall,middle,740 177 231,1739,H-853,034 700,yes,740 231,0,none,yes
+TAB:B,3,fair,tall,middle,740 336 018,1707,H-818,700 033,yes,740 018,0,none,yes
+TAB:B,3,fair,tall,middle,740 337 484,1247 1248,H-216 H-217,700 032 | 700 033,yes,740 484,0,none,yes
+TAB:B,3,fair,tall,middle,740 384 031,422,H-1943,700 034,yes,740 031,0,none,yes
+TAB:B,3,fair,tall,middle,740 717 790,1656 1657,H-764 H-765,697,no,740 790,0,none,yes
+TAB:B,3,fair,tall,middle,740 790 032,930,H-1883,700 033,yes,740 032,0,none,yes
+TAB:B,3,fair,tall,middle,740 817 491,453,H-1909,700 032,yes,740 491,0,none,yes
+TAB:B,3,fair,tall,middle,740 904 240,316 1672,- H-781,033 700,yes,740 240,0,none,yes
+TAB:B,3,fair,tall,middle,740 923 235,675,H-1903,033 700,yes,740 235,0,none,yes
+TAB:B,3,fair,tall,middle,824 892 413,459 556 1677 1678,H-1991 H-1939 H-786 H-787,400 740 141 | 400 740 176 700 033 | 520 220 415 | 740 100 415,no,824 413,0,none,yes
+TAB:B,3,fair,either,end,032 032 700,628 876,H-1899 H-1879,520 033 033,no,032 032,0,none,no
+TAB:B,3,fair,either,end,032 257 840,1663,H-771,700 034,yes,032 257,0,none,yes
+TAB:B,3,fair,either,end,032 700 601,771,H-1930,408 817 920 002 861,no,032 700,0,none,no
+TAB:B,3,fair,either,end,032 850 031,594,H-2022,740 752 175 002 861,no,032 850,0,none,yes
+TAB:B,3,fair,either,end,032 920 491,414,H-1915,700 033,yes,032 920,0,none,yes
+TAB:B,3,fair,either,end,104 002 820,1269,H-244,034,no,104 002,0,none,yes
+TAB:B,3,fair,either,end,139 002 820,1717,H-829,700 032 390,no,139 002,0,none,yes
+TAB:B,3,fair,either,end,151 740 222,506 508 509,H-1867 H-1869 H-1868,700 034,yes,151 740,1,yes,yes
+TAB:B,3,fair,either,end,151 740 235,784,H-1871,700 034,yes,151 740,1,yes,yes
+TAB:B,3,fair,either,end,151 840 416,1662,H-770,700 033,yes,151 840,0,none,yes
+TAB:B,3,fair,either,end,158 003 494,922,H-1902,700 032,yes,158 003,0,none,yes
+TAB:B,3,fair,either,end,200 705 380,395 1759,H-1994 H-876,700 033,yes,200 705,0,none,yes
+TAB:B,3,fair,either,end,390 004 104,1668,H-777,032 700,yes,390 004,1,yes,yes
+TAB:B,3,fair,either,end,390 004 817,1669,H-778,700 032,yes,390 004,1,yes,yes
+TAB:B,3,fair,either,end,400 151 097,627,H-1917,700 004,yes,400 151,1,yes,yes
+TAB:B,3,fair,either,end,400 151 142,869,H-1995,700 033,yes,400 151,1,yes,yes
+TAB:B,3,fair,either,end,400 153 118,557,H-1855,032 700,yes,400 153,0,none,yes
+TAB:B,3,fair,either,end,400 154 690,780,H-1844,700 034,yes,400 154,1,yes,yes
+TAB:B,3,fair,either,end,400 154 896,1683 1684,H-792 H-793,033 700,yes,400 154,1,yes,yes
+TAB:B,3,fair,either,end,400 156 118,1243,H-212,032 700,yes,400 156,0,none,yes
+TAB:B,3,fair,either,end,400 232 235,1685,H-794,032 700,yes,400 232,0,none,yes
+TAB:B,3,fair,either,end,400 236 220,751 927 3969,H-1872 H-1941 H-1124,700 032 | 700 033,yes,400 236,1,yes,yes
+TAB:B,3,fair,either,end,400 236 233,560,H-1873,700 033,yes,400 236,1,yes,yes
+TAB:B,3,fair,either,end,400 525 554,624,H-1817,700 034,yes,400 525,0,none,yes
+TAB:B,3,fair,either,end,400 617 829,386,H-1853,700 032,yes,400 617,0,none,yes
+TAB:B,3,fair,either,end,400 740 141,556,H-1939,824 892 413,no,400 740,3,mixed,yes
+TAB:B,3,fair,either,end,400 740 176,463,H-1827,700 032 690 368 817,no,400 740,3,mixed,yes
+TAB:B,3,fair,either,end,400 740 176,1260,H-233,700 033,yes,400 740,3,mixed,yes
+TAB:B,3,fair,either,end,400 740 455,297,H-874,520 233 240,no,400 740,3,mixed,yes
+TAB:B,3,fair,either,end,400 740 717,427,H-1854,700 034,yes,400 740,3,mixed,yes
+TAB:B,3,fair,either,end,400 775 516,396 468,H-1877 H-1876,034 700,yes,400 775,0,none,yes
+TAB:B,3,fair,either,end,400 892 831,249 863,H-1133 H-1896,700 032 | 700 033,yes,400 892,0,none,yes
+TAB:B,3,fair,either,end,415 035 171,1250,H-219,700 033,yes,415 035,0,none,yes
+TAB:B,3,fair,either,end,511 032 142,765,H-1936,700 032,yes,511 032,0,none,yes
+TAB:B,3,fair,either,end,520 033 033,628 876,H-1899 H-1879,032 032 700,no,520 033,0,none,yes
+TAB:B,3,fair,either,end,520 033 033,831,H-1880,034 700,yes,520 033,0,none,yes
+TAB:B,3,fair,either,end,520 072 219,1257 1704,H-230 H-815,700 032,yes,520 072,0,none,yes
+TAB:B,3,fair,either,end,520 220 415,1677,H-786,824 892 413,no,520 220,0,none,yes
+TAB:B,3,fair,either,end,520 233 240,297,H-874,400 740 455,no,520 233,0,none,yes
+TAB:B,3,fair,either,end,525 550 220,313,H-1123,700 032,yes,525 550,0,none,yes
+TAB:B,3,fair,either,end,526 550 233,945,H-2142,700 033,yes,526 550,0,none,yes
+TAB:B,3,fair,either,end,550 003 435,373,H-1924,033 700,yes,550 003,0,none,yes
+TAB:B,3,fair,either,end,617 798 003,1758,H-875,400 740 840 013,no,617 798,0,none,yes
+TAB:B,3,fair,either,end,690 368 817,1262,H-236,740 032 840 679,no,690 368,0,none,yes
+TAB:B,3,fair,either,end,700 032 220,485,H-1953,520 220 415 240 803,no,700 032,1,no,no
+TAB:B,3,fair,either,end,700 032 390,1717,H-829,139 002 820,no,700 032,1,no,no
+TAB:B,3,fair,either,end,740 032 840,535 1215,H-1977 H-182,740 032 840,no,740 032,0,none,yes
+TAB:B,3,fair,either,end,740 100 415,459,H-1991,824 892 413,no,740 100,0,none,yes
+TAB:B,3,fair,either,end,740 176 220,467,H-1825,700 034,yes,740 176,0,none,yes
+TAB:B,3,fair,either,end,740 177 231,1739,H-853,034 700,yes,740 177,0,none,yes
+TAB:B,3,fair,either,end,740 336 018,1707,H-818,700 033,yes,740 336,0,none,yes
+TAB:B,3,fair,either,end,740 337 484,1247 1248,H-216 H-217,700 032 | 700 033,yes,740 337,0,none,yes
+TAB:B,3,fair,either,end,740 384 031,422,H-1943,700 034,yes,740 384,0,none,yes
+TAB:B,3,fair,either,end,740 717 790,1656 1657,H-764 H-765,697,no,740 717,0,none,yes
+TAB:B,3,fair,either,end,740 790 032,930,H-1883,700 033,yes,740 790,0,none,yes
+TAB:B,3,fair,either,end,740 817 491,453,H-1909,700 032,yes,740 817,0,none,yes
+TAB:B,3,fair,either,end,740 904 240,316 1672,- H-781,033 700,yes,740 904,0,none,yes
+TAB:B,3,fair,either,end,740 923 235,675,H-1903,033 700,yes,740 923,0,none,yes
+TAB:B,3,fair,either,end,824 892 413,459 556 1677 1678,H-1991 H-1939 H-786 H-787,400 740 141 | 400 740 176 700 033 | 520 220 415 | 740 100 415,no,824 892,0,none,yes
+TAB:B,3,fair,either,start,032 032 700,628 876,H-1899 H-1879,520 033 033,no,032 700,0,none,no
+TAB:B,3,fair,either,start,032 257 840,1663,H-771,700 034,yes,257 840,0,none,yes
+TAB:B,3,fair,either,start,032 700 601,771,H-1930,408 817 920 002 861,no,700 601,0,none,no
+TAB:B,3,fair,either,start,032 850 031,594,H-2022,740 752 175 002 861,no,850 031,0,none,yes
+TAB:B,3,fair,either,start,032 920 491,414,H-1915,700 033,yes,920 491,0,none,yes
+TAB:B,3,fair,either,start,104 002 820,1269,H-244,034,no,002 820,1,no,yes
+TAB:B,3,fair,either,start,139 002 820,1717,H-829,700 032 390,no,002 820,1,no,yes
+TAB:B,3,fair,either,start,151 740 222,506 508 509,H-1867 H-1869 H-1868,700 034,yes,740 222,0,none,yes
+TAB:B,3,fair,either,start,151 740 235,784,H-1871,700 034,yes,740 235,0,none,yes
+TAB:B,3,fair,either,start,151 840 416,1662,H-770,700 033,yes,840 416,0,none,yes
+TAB:B,3,fair,either,start,158 003 494,922,H-1902,700 032,yes,003 494,0,none,yes
+TAB:B,3,fair,either,start,200 705 380,395 1759,H-1994 H-876,700 033,yes,705 380,0,none,yes
+TAB:B,3,fair,either,start,390 004 104,1668,H-777,032 700,yes,004 104,0,none,yes
+TAB:B,3,fair,either,start,390 004 817,1669,H-778,700 032,yes,004 817,0,none,yes
+TAB:B,3,fair,either,start,400 151 097,627,H-1917,700 004,yes,151 097,0,none,yes
+TAB:B,3,fair,either,start,400 151 142,869,H-1995,700 033,yes,151 142,0,none,yes
+TAB:B,3,fair,either,start,400 153 118,557,H-1855,032 700,yes,153 118,0,none,yes
+TAB:B,3,fair,either,start,400 154 690,780,H-1844,700 034,yes,154 690,0,none,yes
+TAB:B,3,fair,either,start,400 154 896,1683 1684,H-792 H-793,033 700,yes,154 896,0,none,yes
+TAB:B,3,fair,either,start,400 156 118,1243,H-212,032 700,yes,156 118,0,none,yes
+TAB:B,3,fair,either,start,400 232 235,1685,H-794,032 700,yes,232 235,0,none,yes
+TAB:B,3,fair,either,start,400 236 220,751 927 3969,H-1872 H-1941 H-1124,700 032 | 700 033,yes,236 220,0,none,yes
+TAB:B,3,fair,either,start,400 236 233,560,H-1873,700 033,yes,236 233,0,none,yes
+TAB:B,3,fair,either,start,400 525 554,624,H-1817,700 034,yes,525 554,0,none,yes
+TAB:B,3,fair,either,start,400 617 829,386,H-1853,700 032,yes,617 829,0,none,yes
+TAB:B,3,fair,either,start,400 740 141,556,H-1939,824 892 413,no,740 141,0,none,yes
+TAB:B,3,fair,either,start,400 740 176,463,H-1827,700 032 690 368 817,no,740 176,0,none,yes
+TAB:B,3,fair,either,start,400 740 176,1260,H-233,700 033,yes,740 176,0,none,yes
+TAB:B,3,fair,either,start,400 740 455,297,H-874,520 233 240,no,740 455,0,none,yes
+TAB:B,3,fair,either,start,400 740 717,427,H-1854,700 034,yes,740 717,0,none,yes
+TAB:B,3,fair,either,start,400 775 516,396 468,H-1877 H-1876,034 700,yes,775 516,0,none,yes
+TAB:B,3,fair,either,start,400 892 831,249 863,H-1133 H-1896,700 032 | 700 033,yes,892 831,0,none,yes
+TAB:B,3,fair,either,start,415 035 171,1250,H-219,700 033,yes,035 171,0,none,yes
+TAB:B,3,fair,either,start,511 032 142,765,H-1936,700 032,yes,032 142,0,none,yes
+TAB:B,3,fair,either,start,520 033 033,628 876,H-1899 H-1879,032 032 700,no,033 033,0,none,yes
+TAB:B,3,fair,either,start,520 033 033,831,H-1880,034 700,yes,033 033,0,none,yes
+TAB:B,3,fair,either,start,520 072 219,1257 1704,H-230 H-815,700 032,yes,072 219,0,none,yes
+TAB:B,3,fair,either,start,520 220 415,1677,H-786,824 892 413,no,220 415,0,none,yes
+TAB:B,3,fair,either,start,520 233 240,297,H-874,400 740 455,no,233 240,0,none,yes
+TAB:B,3,fair,either,start,525 550 220,313,H-1123,700 032,yes,550 220,0,none,yes
+TAB:B,3,fair,either,start,526 550 233,945,H-2142,700 033,yes,550 233,0,none,yes
+TAB:B,3,fair,either,start,550 003 435,373,H-1924,033 700,yes,003 435,0,none,yes
+TAB:B,3,fair,either,start,617 798 003,1758,H-875,400 740 840 013,no,798 003,0,none,yes
+TAB:B,3,fair,either,start,690 368 817,1262,H-236,740 032 840 679,no,368 817,0,none,yes
+TAB:B,3,fair,either,start,700 032 220,485,H-1953,520 220 415 240 803,no,032 220,0,none,no
+TAB:B,3,fair,either,start,700 032 390,1717,H-829,139 002 820,no,032 390,0,none,no
+TAB:B,3,fair,either,start,740 032 840,535 1215,H-1977 H-182,740 032 840,no,032 840,0,none,yes
+TAB:B,3,fair,either,start,740 100 415,459,H-1991,824 892 413,no,100 415,0,none,yes
+TAB:B,3,fair,either,start,740 176 220,467,H-1825,700 034,yes,176 220,0,none,yes
+TAB:B,3,fair,either,start,740 177 231,1739,H-853,034 700,yes,177 231,0,none,yes
+TAB:B,3,fair,either,start,740 336 018,1707,H-818,700 033,yes,336 018,0,none,yes
+TAB:B,3,fair,either,start,740 337 484,1247 1248,H-216 H-217,700 032 | 700 033,yes,337 484,0,none,yes
+TAB:B,3,fair,either,start,740 384 031,422,H-1943,700 034,yes,384 031,0,none,yes
+TAB:B,3,fair,either,start,740 717 790,1656 1657,H-764 H-765,697,no,717 790,0,none,yes
+TAB:B,3,fair,either,start,740 790 032,930,H-1883,700 033,yes,790 032,0,none,yes
+TAB:B,3,fair,either,start,740 817 491,453,H-1909,700 032,yes,817 491,0,none,yes
+TAB:B,3,fair,either,start,740 904 240,316 1672,- H-781,033 700,yes,904 240,0,none,yes
+TAB:B,3,fair,either,start,740 923 235,675,H-1903,033 700,yes,923 235,0,none,yes
+TAB:B,3,fair,either,start,824 892 413,459 556 1677 1678,H-1991 H-1939 H-786 H-787,400 740 141 | 400 740 176 700 033 | 520 220 415 | 740 100 415,no,892 413,0,none,yes
+TAB:B,3,fair,either,middle,032 032 700,628 876,H-1899 H-1879,520 033 033,no,032 700,0,none,no
+TAB:B,3,fair,either,middle,032 257 840,1663,H-771,700 034,yes,032 840,0,none,yes
+TAB:B,3,fair,either,middle,032 700 601,771,H-1930,408 817 920 002 861,no,032 601,0,none,no
+TAB:B,3,fair,either,middle,032 850 031,594,H-2022,740 752 175 002 861,no,032 031,0,none,yes
+TAB:B,3,fair,either,middle,032 920 491,414,H-1915,700 033,yes,032 491,0,none,yes
+TAB:B,3,fair,either,middle,104 002 820,1269,H-244,034,no,104 820,0,none,yes
+TAB:B,3,fair,either,middle,139 002 820,1717,H-829,700 032 390,no,139 820,0,none,yes
+TAB:B,3,fair,either,middle,151 740 222,506 508 509,H-1867 H-1869 H-1868,700 034,yes,151 222,0,none,yes
+TAB:B,3,fair,either,middle,151 740 235,784,H-1871,700 034,yes,151 235,0,none,yes
+TAB:B,3,fair,either,middle,151 840 416,1662,H-770,700 033,yes,151 416,0,none,yes
+TAB:B,3,fair,either,middle,158 003 494,922,H-1902,700 032,yes,158 494,0,none,yes
+TAB:B,3,fair,either,middle,200 705 380,395 1759,H-1994 H-876,700 033,yes,200 380,0,none,yes
+TAB:B,3,fair,either,middle,390 004 104,1668,H-777,032 700,yes,390 104,0,none,yes
+TAB:B,3,fair,either,middle,390 004 817,1669,H-778,700 032,yes,390 817,0,none,yes
+TAB:B,3,fair,either,middle,400 151 097,627,H-1917,700 004,yes,400 097,0,none,yes
+TAB:B,3,fair,either,middle,400 151 142,869,H-1995,700 033,yes,400 142,0,none,yes
+TAB:B,3,fair,either,middle,400 153 118,557,H-1855,032 700,yes,400 118,1,yes,yes
+TAB:B,3,fair,either,middle,400 154 690,780,H-1844,700 034,yes,400 690,0,none,yes
+TAB:B,3,fair,either,middle,400 154 896,1683 1684,H-792 H-793,033 700,yes,400 896,0,none,yes
+TAB:B,3,fair,either,middle,400 156 118,1243,H-212,032 700,yes,400 118,1,yes,yes
+TAB:B,3,fair,either,middle,400 232 235,1685,H-794,032 700,yes,400 235,0,none,yes
+TAB:B,3,fair,either,middle,400 236 220,751 927 3969,H-1872 H-1941 H-1124,700 032 | 700 033,yes,400 220,0,none,yes
+TAB:B,3,fair,either,middle,400 236 233,560,H-1873,700 033,yes,400 233,0,none,yes
+TAB:B,3,fair,either,middle,400 525 554,624,H-1817,700 034,yes,400 554,0,none,yes
+TAB:B,3,fair,either,middle,400 617 829,386,H-1853,700 032,yes,400 829,0,none,yes
+TAB:B,3,fair,either,middle,400 740 141,556,H-1939,824 892 413,no,400 141,0,none,yes
+TAB:B,3,fair,either,middle,400 740 176,463,H-1827,700 032 690 368 817,no,400 176,0,none,yes
+TAB:B,3,fair,either,middle,400 740 176,1260,H-233,700 033,yes,400 176,0,none,yes
+TAB:B,3,fair,either,middle,400 740 455,297,H-874,520 233 240,no,400 455,0,none,yes
+TAB:B,3,fair,either,middle,400 740 717,427,H-1854,700 034,yes,400 717,0,none,yes
+TAB:B,3,fair,either,middle,400 775 516,396 468,H-1877 H-1876,034 700,yes,400 516,0,none,yes
+TAB:B,3,fair,either,middle,400 892 831,249 863,H-1133 H-1896,700 032 | 700 033,yes,400 831,0,none,yes
+TAB:B,3,fair,either,middle,415 035 171,1250,H-219,700 033,yes,415 171,0,none,yes
+TAB:B,3,fair,either,middle,511 032 142,765,H-1936,700 032,yes,511 142,0,none,yes
+TAB:B,3,fair,either,middle,520 033 033,628 876,H-1899 H-1879,032 032 700,no,520 033,0,none,yes
+TAB:B,3,fair,either,middle,520 033 033,831,H-1880,034 700,yes,520 033,0,none,yes
+TAB:B,3,fair,either,middle,520 072 219,1257 1704,H-230 H-815,700 032,yes,520 219,0,none,yes
+TAB:B,3,fair,either,middle,520 220 415,1677,H-786,824 892 413,no,520 415,0,none,yes
+TAB:B,3,fair,either,middle,520 233 240,297,H-874,400 740 455,no,520 240,0,none,yes
+TAB:B,3,fair,either,middle,525 550 220,313,H-1123,700 032,yes,525 220,0,none,yes
+TAB:B,3,fair,either,middle,526 550 233,945,H-2142,700 033,yes,526 233,0,none,yes
+TAB:B,3,fair,either,middle,550 003 435,373,H-1924,033 700,yes,550 435,0,none,yes
+TAB:B,3,fair,either,middle,617 798 003,1758,H-875,400 740 840 013,no,617 003,0,none,yes
+TAB:B,3,fair,either,middle,690 368 817,1262,H-236,740 032 840 679,no,690 817,0,none,yes
+TAB:B,3,fair,either,middle,700 032 220,485,H-1953,520 220 415 240 803,no,700 220,0,none,no
+TAB:B,3,fair,either,middle,700 032 390,1717,H-829,139 002 820,no,700 390,0,none,no
+TAB:B,3,fair,either,middle,740 032 840,535 1215,H-1977 H-182,740 032 840,no,740 840,0,none,yes
+TAB:B,3,fair,either,middle,740 100 415,459,H-1991,824 892 413,no,740 415,0,none,yes
+TAB:B,3,fair,either,middle,740 176 220,467,H-1825,700 034,yes,740 220,0,none,yes
+TAB:B,3,fair,either,middle,740 177 231,1739,H-853,034 700,yes,740 231,0,none,yes
+TAB:B,3,fair,either,middle,740 336 018,1707,H-818,700 033,yes,740 018,0,none,yes
+TAB:B,3,fair,either,middle,740 337 484,1247 1248,H-216 H-217,700 032 | 700 033,yes,740 484,0,none,yes
+TAB:B,3,fair,either,middle,740 384 031,422,H-1943,700 034,yes,740 031,0,none,yes
+TAB:B,3,fair,either,middle,740 717 790,1656 1657,H-764 H-765,697,no,740 790,0,none,yes
+TAB:B,3,fair,either,middle,740 790 032,930,H-1883,700 033,yes,740 032,0,none,yes
+TAB:B,3,fair,either,middle,740 817 491,453,H-1909,700 032,yes,740 491,0,none,yes
+TAB:B,3,fair,either,middle,740 904 240,316 1672,- H-781,033 700,yes,740 240,0,none,yes
+TAB:B,3,fair,either,middle,740 923 235,675,H-1903,033 700,yes,740 235,0,none,yes
+TAB:B,3,fair,either,middle,824 892 413,459 556 1677 1678,H-1991 H-1939 H-786 H-787,400 740 141 | 400 740 176 700 033 | 520 220 415 | 740 100 415,no,824 413,0,none,yes
+TAB:B,4,all,tall,end,032 820 100 415,1690,H-799,700 033,yes,032 820 100,0,none,yes
+TAB:B,4,all,tall,end,090 740 240 235,902 904,H-2020 H-2019,690 590 032 220,no,090 740 240,0,none,yes
+TAB:B,4,all,tall,end,298 350 892 590,559,H-1834,740 388 031,no,298 350 892,0,none,yes
+TAB:B,4,all,tall,end,400 154 440 220,1653,H-761,400 156 435 255,no,400 154 440,0,none,yes
+TAB:B,4,all,tall,end,400 156 435 255,1653,H-761,400 154 440 220,no,400 156 435,0,none,yes
+TAB:B,4,all,tall,end,400 520 220 016,1680,H-789,033 700,yes,400 520 220,0,none,yes
+TAB:B,4,all,tall,end,400 520 400 352,917 1244,H-1933 H-213,700 032 | 700 033,yes,400 520 400,1,yes,yes
+TAB:B,4,all,tall,end,400 520 400 353,1245,H-214,700 032,yes,400 520 400,1,yes,yes
+TAB:B,4,all,tall,end,400 740 032 840,567,H-1923,700 032,yes,400 740 032,0,none,yes
+TAB:B,4,all,tall,end,400 740 061 140,382 921,H-1894 H-1929,700 033 | 700 034,yes,400 740 061,0,none,yes
+TAB:B,4,all,tall,end,400 740 067 100,458,H-1940,700 033,yes,400 740 067,0,none,yes
+TAB:B,4,all,tall,end,400 740 100 240,406 1276,H-1895 H-251,700 032 | 700 034,yes,400 740 100,0,none,yes
+TAB:B,4,all,tall,end,400 740 152 240,806,H-2189,824 700,no,400 740 152,0,none,yes
+TAB:B,4,all,tall,end,400 740 176 519,550,H-1822,700 033,yes,400 740 176,1,yes,yes
+TAB:B,4,all,tall,end,400 740 176 791,548,H-1931,700 032,yes,400 740 176,1,yes,yes
+TAB:B,4,all,tall,end,400 740 177 519,1259,H-232,700 032,yes,400 740 177,0,none,yes
+TAB:B,4,all,tall,end,400 740 335 003,1740,H-854,700 032,yes,400 740 335,0,none,yes
+TAB:B,4,all,tall,end,400 740 336 018,1706,H-817,032 700,yes,400 740 336,0,none,yes
+TAB:B,4,all,tall,end,400 740 384 033,1681,H-790,700 033,yes,400 740 384,0,none,yes
+TAB:B,4,all,tall,end,400 740 390 590,1705,H-816,033 700,yes,400 740 390,0,none,yes
+TAB:B,4,all,tall,end,400 740 760 382,480,H-1850,700 034,yes,400 740 760,0,none,yes
+TAB:B,4,all,tall,end,400 740 840 013,1758,H-875,617 798 003,no,400 740 840,0,none,yes
+TAB:B,4,all,tall,end,400 740 892 617,1256 1735 1736,H-229 H-849 H-850,032 700 | 700 033,yes,400 740 892,0,none,yes
+TAB:B,4,all,tall,end,400 740 898 617,1242,H-211,033 700,yes,400 740 898,0,none,yes
+TAB:B,4,all,tall,end,400 740 904 240,410,H-1897,033 700,yes,400 740 904,0,none,yes
+TAB:B,4,all,tall,end,400 807 740 219,1270,H-245,700 033,yes,400 807 740,0,none,yes
+TAB:B,4,all,tall,end,400 820 100 415,1703,H-814,700 032,yes,400 820 100,0,none,yes
+TAB:B,4,all,tall,end,405 035 002 861,409,H-1942,032 700,yes,405 035 002,0,none,yes
+TAB:B,4,all,tall,end,415 700 033 171,375,H-1881,700 036,yes,415 700 033,0,none,no
+TAB:B,4,all,tall,end,520 070 255 832,510,H-1916,700 004,no,520 070 255,0,none,yes
+TAB:B,4,all,tall,end,526 554 002 820,682 1719,H-1146 H-833,700 032,yes,526 554 002,0,none,yes
+TAB:B,4,all,tall,end,690 590 032 220,902 904,H-2020 H-2019,090 740 240 235,no,690 590 032,0,none,yes
+TAB:B,4,all,tall,end,700 033 368 091,499,H-1862,700 033 400 740 388,no,700 033 368,0,none,no
+TAB:B,4,all,tall,end,740 031 001 140,371 383 400,H-1771 H-1773 H-1772,700 032,yes,740 031 001,0,none,yes
+TAB:B,4,all,tall,end,740 032 840 679,1262 3976 4935,H-236 H-1140 H-1141,690 368 817,no,740 032 840,0,none,yes
+TAB:B,4,all,tall,end,740 048 741 850,1236,H-205,700 033 711 335 575 413,no,740 048 741,1,no,yes
+TAB:B,4,all,tall,end,740 048 741 851,300 742,- H-1810,033 711 335 575 413 | 700 033 711 335 575 413,no,740 048 741,1,no,yes
+TAB:B,4,all,tall,end,740 100 176 101,1241,H-210,698,no,740 100 176,0,none,yes
+TAB:B,4,all,tall,end,740 176 220 235,729 937 1695 1696 1697 3970 3971,H-2010 H-2011 H-806 H-807 H-808 H-1130 H-1131,740 482 240 002 861,no,740 176 220,0,none,yes
+TAB:B,4,all,tall,end,740 337 692 490,1691,H-800,700 033,yes,740 337 692,0,none,yes
+TAB:B,4,all,tall,end,740 390 590 235,1741,H-857,700 033,yes,740 390 590,1,yes,yes
+TAB:B,4,all,tall,end,740 390 590 240,1057 1633,H-733 H-734,700 033,yes,740 390 590,1,yes,yes
+TAB:B,4,all,tall,end,740 400 142 061,1671,H-780,700 034,yes,740 400 142,0,none,yes
+TAB:B,4,all,tall,end,740 540 204 255,652,H-1841,700 032,yes,740 540 204,0,none,yes
+TAB:B,4,all,tall,end,740 690 435 255,516 938,H-1938 H-1937,033 700 | 034 700,yes,740 690 435,0,none,yes
+TAB:B,4,all,tall,end,740 752 482 240,1023 1637,H-1793 H-743,700 745,no,740 752 482,0,none,yes
+TAB:B,4,all,either,end,032 820 100 415,1690,H-799,700 033,yes,032 820 100,0,none,yes
+TAB:B,4,all,either,end,090 740 240 235,902 904,H-2020 H-2019,690 590 032 220,no,090 740 240,0,none,yes
+TAB:B,4,all,either,end,298 350 892 590,559,H-1834,740 388 031,no,298 350 892,0,none,yes
+TAB:B,4,all,either,end,400 154 440 220,1653,H-761,400 156 435 255,no,400 154 440,0,none,yes
+TAB:B,4,all,either,end,400 156 435 255,1653,H-761,400 154 440 220,no,400 156 435,0,none,yes
+TAB:B,4,all,either,end,400 520 220 016,1680,H-789,033 700,yes,400 520 220,0,none,yes
+TAB:B,4,all,either,end,400 520 400 352,917 1244,H-1933 H-213,700 032 | 700 033,yes,400 520 400,1,yes,yes
+TAB:B,4,all,either,end,400 520 400 353,1245,H-214,700 032,yes,400 520 400,1,yes,yes
+TAB:B,4,all,either,end,400 740 032 840,567,H-1923,700 032,yes,400 740 032,0,none,yes
+TAB:B,4,all,either,end,400 740 061 140,382 921,H-1894 H-1929,700 033 | 700 034,yes,400 740 061,0,none,yes
+TAB:B,4,all,either,end,400 740 067 100,458,H-1940,700 033,yes,400 740 067,0,none,yes
+TAB:B,4,all,either,end,400 740 100 240,406 1276,H-1895 H-251,700 032 | 700 034,yes,400 740 100,0,none,yes
+TAB:B,4,all,either,end,400 740 152 240,806,H-2189,824 700,no,400 740 152,0,none,yes
+TAB:B,4,all,either,end,400 740 176 519,550,H-1822,700 033,yes,400 740 176,1,yes,yes
+TAB:B,4,all,either,end,400 740 176 791,548,H-1931,700 032,yes,400 740 176,1,yes,yes
+TAB:B,4,all,either,end,400 740 177 519,1259,H-232,700 032,yes,400 740 177,0,none,yes
+TAB:B,4,all,either,end,400 740 335 003,1740,H-854,700 032,yes,400 740 335,0,none,yes
+TAB:B,4,all,either,end,400 740 336 018,1706,H-817,032 700,yes,400 740 336,0,none,yes
+TAB:B,4,all,either,end,400 740 384 033,1681,H-790,700 033,yes,400 740 384,0,none,yes
+TAB:B,4,all,either,end,400 740 390 590,1705,H-816,033 700,yes,400 740 390,0,none,yes
+TAB:B,4,all,either,end,400 740 760 382,480,H-1850,700 034,yes,400 740 760,0,none,yes
+TAB:B,4,all,either,end,400 740 840 013,1758,H-875,617 798 003,no,400 740 840,0,none,yes
+TAB:B,4,all,either,end,400 740 892 617,1256 1735 1736,H-229 H-849 H-850,032 700 | 700 033,yes,400 740 892,0,none,yes
+TAB:B,4,all,either,end,400 740 898 617,1242,H-211,033 700,yes,400 740 898,0,none,yes
+TAB:B,4,all,either,end,400 740 904 240,410,H-1897,033 700,yes,400 740 904,0,none,yes
+TAB:B,4,all,either,end,400 807 740 219,1270,H-245,700 033,yes,400 807 740,0,none,yes
+TAB:B,4,all,either,end,400 820 100 415,1703,H-814,700 032,yes,400 820 100,0,none,yes
+TAB:B,4,all,either,end,405 035 002 861,409,H-1942,032 700,yes,405 035 002,0,none,yes
+TAB:B,4,all,either,end,415 700 033 171,375,H-1881,700 036,yes,415 700 033,0,none,no
+TAB:B,4,all,either,end,520 070 255 832,510,H-1916,700 004,yes,520 070 255,0,none,yes
+TAB:B,4,all,either,end,526 554 002 820,682 1719,H-1146 H-833,700 032,yes,526 554 002,0,none,yes
+TAB:B,4,all,either,end,690 590 032 220,902 904,H-2020 H-2019,090 740 240 235,no,690 590 032,0,none,yes
+TAB:B,4,all,either,end,700 033 368 091,499,H-1862,700 033 400 740 388,no,700 033 368,0,none,no
+TAB:B,4,all,either,end,740 031 001 140,371 383 400,H-1771 H-1773 H-1772,700 032,yes,740 031 001,0,none,yes
+TAB:B,4,all,either,end,740 032 840 679,1262 3976 4935,H-236 H-1140 H-1141,690 368 817,no,740 032 840,0,none,yes
+TAB:B,4,all,either,end,740 048 741 850,1236,H-205,700 033 711 335 575 413,no,740 048 741,1,no,yes
+TAB:B,4,all,either,end,740 048 741 851,300 742,- H-1810,033 711 335 575 413 | 700 033 711 335 575 413,no,740 048 741,1,no,yes
+TAB:B,4,all,either,end,740 100 176 101,1241,H-210,698,no,740 100 176,0,none,yes
+TAB:B,4,all,either,end,740 176 220 235,729 937 1695 1696 1697 3970 3971,H-2010 H-2011 H-806 H-807 H-808 H-1130 H-1131,740 482 240 002 861,no,740 176 220,0,none,yes
+TAB:B,4,all,either,end,740 337 692 490,1691,H-800,700 033,yes,740 337 692,0,none,yes
+TAB:B,4,all,either,end,740 390 590 235,1741,H-857,700 033,yes,740 390 590,1,yes,yes
+TAB:B,4,all,either,end,740 390 590 240,1057 1633,H-733 H-734,700 033,yes,740 390 590,1,yes,yes
+TAB:B,4,all,either,end,740 400 142 061,1671,H-780,700 034,yes,740 400 142,0,none,yes
+TAB:B,4,all,either,end,740 540 204 255,652,H-1841,700 032,yes,740 540 204,0,none,yes
+TAB:B,4,all,either,end,740 690 435 255,516 938,H-1938 H-1937,033 700 | 034 700,yes,740 690 435,0,none,yes
+TAB:B,4,all,either,end,740 752 482 240,1023 1637,H-1793 H-743,700 745,no,740 752 482,0,none,yes
+TAB:B,4,fair,tall,end,032 820 100 415,1690,H-799,700 033,yes,032 820 100,0,none,yes
+TAB:B,4,fair,tall,end,090 740 240 235,904,H-2019,690 590 032 220,no,090 740 240,0,none,yes
+TAB:B,4,fair,tall,end,400 520 220 016,1680,H-789,033 700,yes,400 520 220,0,none,yes
+TAB:B,4,fair,tall,end,400 520 400 352,917 1244,H-1933 H-213,700 032 | 700 033,yes,400 520 400,1,yes,yes
+TAB:B,4,fair,tall,end,400 520 400 353,1245,H-214,700 032,yes,400 520 400,1,yes,yes
+TAB:B,4,fair,tall,end,400 740 032 840,567,H-1923,700 032,yes,400 740 032,0,none,yes
+TAB:B,4,fair,tall,end,400 740 061 140,921,H-1929,700 033,yes,400 740 061,0,none,yes
+TAB:B,4,fair,tall,end,400 740 067 100,458,H-1940,700 033,yes,400 740 067,0,none,yes
+TAB:B,4,fair,tall,end,400 740 100 240,406 1276,H-1895 H-251,700 032 | 700 034,yes,400 740 100,0,none,yes
+TAB:B,4,fair,tall,end,400 740 152 240,806,H-2189,824 700,no,400 740 152,0,none,yes
+TAB:B,4,fair,tall,end,400 740 176 519,550,H-1822,700 033,yes,400 740 176,1,yes,yes
+TAB:B,4,fair,tall,end,400 740 176 791,548,H-1931,700 032,yes,400 740 176,1,yes,yes
+TAB:B,4,fair,tall,end,400 740 177 519,1259,H-232,700 032,yes,400 740 177,0,none,yes
+TAB:B,4,fair,tall,end,400 740 336 018,1706,H-817,032 700,yes,400 740 336,0,none,yes
+TAB:B,4,fair,tall,end,400 740 384 033,1681,H-790,700 033,yes,400 740 384,0,none,yes
+TAB:B,4,fair,tall,end,400 740 390 590,1705,H-816,033 700,yes,400 740 390,0,none,yes
+TAB:B,4,fair,tall,end,400 740 760 382,480,H-1850,700 034,yes,400 740 760,0,none,yes
+TAB:B,4,fair,tall,end,400 740 840 013,1758,H-875,617 798 003,no,400 740 840,0,none,yes
+TAB:B,4,fair,tall,end,400 740 892 617,1256 1735,H-229 H-849,032 700 | 700 033,yes,400 740 892,0,none,yes
+TAB:B,4,fair,tall,end,400 740 904 240,410,H-1897,033 700,yes,400 740 904,0,none,yes
+TAB:B,4,fair,tall,end,400 807 740 219,1270,H-245,700 033,yes,400 807 740,0,none,yes
+TAB:B,4,fair,tall,end,405 035 002 861,409,H-1942,032 700,yes,405 035 002,0,none,yes
+TAB:B,4,fair,tall,end,415 700 033 171,375,H-1881,700 036,yes,415 700 033,0,none,no
+TAB:B,4,fair,tall,end,520 070 255 832,510,H-1916,700 004,no,520 070 255,0,none,yes
+TAB:B,4,fair,tall,end,526 554 002 820,682 1719,H-1146 H-833,700 032,yes,526 554 002,0,none,yes
+TAB:B,4,fair,tall,end,690 590 032 220,904,H-2019,090 740 240 235,no,690 590 032,0,none,yes
+TAB:B,4,fair,tall,end,700 033 368 091,499,H-1862,700 033 400 740 388,no,700 033 368,0,none,no
+TAB:B,4,fair,tall,end,740 031 001 140,371 400,H-1771 H-1772,700 032,yes,740 031 001,0,none,yes
+TAB:B,4,fair,tall,end,740 032 840 679,1262,H-236,690 368 817,no,740 032 840,0,none,yes
+TAB:B,4,fair,tall,end,740 048 741 850,1236,H-205,700 033 711 335 575 413,no,740 048 741,1,no,yes
+TAB:B,4,fair,tall,end,740 048 741 851,742,H-1810,033 711 335 575 413,no,740 048 741,1,no,yes
+TAB:B,4,fair,tall,end,740 176 220 235,729 1695,H-2010 H-806,740 482 240 002 861,no,740 176 220,0,none,yes
+TAB:B,4,fair,tall,end,740 337 692 490,1691,H-800,700 033,yes,740 337 692,0,none,yes
+TAB:B,4,fair,tall,end,740 400 142 061,1671,H-780,700 034,yes,740 400 142,0,none,yes
+TAB:B,4,fair,tall,end,740 690 435 255,516 938,H-1938 H-1937,033 700 | 034 700,yes,740 690 435,0,none,yes
+TAB:B,4,fair,tall,end,740 752 482 240,1023,H-1793,700 745,no,740 752 482,0,none,yes
+TAB:B,4,fair,either,end,032 820 100 415,1690,H-799,700 033,yes,032 820 100,0,none,yes
+TAB:B,4,fair,either,end,090 740 240 235,904,H-2019,690 590 032 220,no,090 740 240,0,none,yes
+TAB:B,4,fair,either,end,400 520 220 016,1680,H-789,033 700,yes,400 520 220,0,none,yes
+TAB:B,4,fair,either,end,400 520 400 352,917 1244,H-1933 H-213,700 032 | 700 033,yes,400 520 400,1,yes,yes
+TAB:B,4,fair,either,end,400 520 400 353,1245,H-214,700 032,yes,400 520 400,1,yes,yes
+TAB:B,4,fair,either,end,400 740 032 840,567,H-1923,700 032,yes,400 740 032,0,none,yes
+TAB:B,4,fair,either,end,400 740 061 140,921,H-1929,700 033,yes,400 740 061,0,none,yes
+TAB:B,4,fair,either,end,400 740 067 100,458,H-1940,700 033,yes,400 740 067,0,none,yes
+TAB:B,4,fair,either,end,400 740 100 240,406 1276,H-1895 H-251,700 032 | 700 034,yes,400 740 100,0,none,yes
+TAB:B,4,fair,either,end,400 740 152 240,806,H-2189,824 700,no,400 740 152,0,none,yes
+TAB:B,4,fair,either,end,400 740 176 519,550,H-1822,700 033,yes,400 740 176,1,yes,yes
+TAB:B,4,fair,either,end,400 740 176 791,548,H-1931,700 032,yes,400 740 176,1,yes,yes
+TAB:B,4,fair,either,end,400 740 177 519,1259,H-232,700 032,yes,400 740 177,0,none,yes
+TAB:B,4,fair,either,end,400 740 336 018,1706,H-817,032 700,yes,400 740 336,0,none,yes
+TAB:B,4,fair,either,end,400 740 384 033,1681,H-790,700 033,yes,400 740 384,0,none,yes
+TAB:B,4,fair,either,end,400 740 390 590,1705,H-816,033 700,yes,400 740 390,0,none,yes
+TAB:B,4,fair,either,end,400 740 760 382,480,H-1850,700 034,yes,400 740 760,0,none,yes
+TAB:B,4,fair,either,end,400 740 840 013,1758,H-875,617 798 003,no,400 740 840,0,none,yes
+TAB:B,4,fair,either,end,400 740 892 617,1256 1735,H-229 H-849,032 700 | 700 033,yes,400 740 892,0,none,yes
+TAB:B,4,fair,either,end,400 740 904 240,410,H-1897,033 700,yes,400 740 904,0,none,yes
+TAB:B,4,fair,either,end,400 807 740 219,1270,H-245,700 033,yes,400 807 740,0,none,yes
+TAB:B,4,fair,either,end,405 035 002 861,409,H-1942,032 700,yes,405 035 002,0,none,yes
+TAB:B,4,fair,either,end,415 700 033 171,375,H-1881,700 036,yes,415 700 033,0,none,no
+TAB:B,4,fair,either,end,520 070 255 832,510,H-1916,700 004,yes,520 070 255,0,none,yes
+TAB:B,4,fair,either,end,526 554 002 820,682 1719,H-1146 H-833,700 032,yes,526 554 002,0,none,yes
+TAB:B,4,fair,either,end,690 590 032 220,904,H-2019,090 740 240 235,no,690 590 032,0,none,yes
+TAB:B,4,fair,either,end,700 033 368 091,499,H-1862,700 033 400 740 388,no,700 033 368,0,none,no
+TAB:B,4,fair,either,end,740 031 001 140,371 400,H-1771 H-1772,700 032,yes,740 031 001,0,none,yes
+TAB:B,4,fair,either,end,740 032 840 679,1262,H-236,690 368 817,no,740 032 840,0,none,yes
+TAB:B,4,fair,either,end,740 048 741 850,1236,H-205,700 033 711 335 575 413,no,740 048 741,1,no,yes
+TAB:B,4,fair,either,end,740 048 741 851,742,H-1810,033 711 335 575 413,no,740 048 741,1,no,yes
+TAB:B,4,fair,either,end,740 176 220 235,729 1695,H-2010 H-806,740 482 240 002 861,no,740 176 220,0,none,yes
+TAB:B,4,fair,either,end,740 337 692 490,1691,H-800,700 033,yes,740 337 692,0,none,yes
+TAB:B,4,fair,either,end,740 400 142 061,1671,H-780,700 034,yes,740 400 142,0,none,yes
+TAB:B,4,fair,either,end,740 690 435 255,516 938,H-1938 H-1937,033 700 | 034 700,yes,740 690 435,0,none,yes
+TAB:B,4,fair,either,end,740 752 482 240,1023,H-1793,700 745,no,740 752 482,0,none,yes
+TAB:B,5,all,tall,end,033 711 335 575 413,742,H-1810,740 048 741 851,no,033 711 335 575,0,none,yes
+TAB:B,5,all,tall,end,400 090 740 400 090,554,H-1906,700 032,yes,400 090 740 400,0,none,yes
+TAB:B,5,all,tall,end,400 740 100 031 705,1732,H-846,700 033,yes,400 740 100 031,0,none,yes
+TAB:B,5,all,tall,end,400 740 176 700 033,1678,H-787,824 892 413,no,400 740 176 700,0,none,no
+TAB:B,5,all,tall,end,400 740 220 415 798,1659,H-767,700 033,yes,400 740 220 415,0,none,yes
+TAB:B,5,all,tall,end,400 740 335 482 175,1021,H-1774,700 032,yes,400 740 335 482,0,none,yes
+TAB:B,5,all,tall,end,400 740 388 717 705,923,H-1945,032 700,yes,400 740 388 717,0,none,yes
+TAB:B,5,all,tall,end,400 740 690 436 255,1720,H-834,700 033,yes,400 740 690 436,0,none,yes
+TAB:B,5,all,tall,end,408 817 920 002 861,771,H-1930,032 700 601,no,408 817 920 002,0,none,yes
+TAB:B,5,all,tall,end,520 220 240 002 820,1258,H-231,700 033,yes,520 220 240 002,0,none,yes
+TAB:B,5,all,tall,end,520 220 415 240 803,485,H-1953,700 032 220,no,520 220 415 240,0,none,yes
+TAB:B,5,all,tall,end,700 032 690 368 817,463,H-1827,400 740 176,no,700 032 690 368,0,none,no
+TAB:B,5,all,tall,end,700 033 400 740 388,499,H-1862,700 033 368 091,no,700 033 400 740,0,none,no
+TAB:B,5,all,tall,end,740 100 175 630 705,593,H-1839,700 033,yes,740 100 175 630,0,none,yes
+TAB:B,5,all,tall,end,740 142 062 002 817,599,H-1864,032 700,yes,740 142 062 002,0,none,yes
+TAB:B,5,all,tall,end,740 176 031 060 201,646,H-1824,700 034,yes,740 176 031 060,0,none,yes
+TAB:B,5,all,tall,end,740 482 240 002 861,729 937 1695 1696 1697 3970 3971,H-2010 H-2011 H-806 H-807 H-808 H-1130 H-1131,740 176 220 235,no,740 482 240 002,0,none,yes
+TAB:B,5,all,tall,end,740 603 240 060 692,198 686,H-1138 H-1846,700 034,yes,740 603 240 060,0,none,yes
+TAB:B,5,all,tall,end,740 615 495 002 817,1724,H-838,700 033,yes,740 615 495 002,0,none,yes
+TAB:B,5,all,tall,end,740 636 240 060 692,1712,H-823,700 034,yes,740 636 240 060,0,none,yes
+TAB:B,5,all,tall,end,740 642 240 001 692,1710 1711,H-821 H-822,700 033,yes,740 642 240 001,0,none,yes
+TAB:B,5,all,tall,end,740 642 240 060 692,424 1263,H-1845 H-237,700 033 | 700 034,yes,740 642 240 060,0,none,yes
+TAB:B,5,all,tall,end,740 690 435 255 055,570,H-1797,032 700,yes,740 690 435 255,0,none,yes
+TAB:B,5,all,tall,end,740 752 070 255 832,601,H-2021,740 752 463 495 240 415,no,740 752 070 255,0,none,yes
+TAB:B,5,all,tall,end,740 752 175 002 861,594,H-2022,032 850 031,no,740 752 175 002,0,none,yes
+TAB:B,5,all,tall,end,740 760 268 233 220,1738,H-852,700 032,yes,740 760 268 233,0,none,yes
+TAB:B,5,all,tall,end,740 904 240 002 817,280 1602 3959,- H-697 H-1100,700 032,yes,740 904 240 002,0,none,yes
+TAB:B,5,all,tall,end,851 740 705 924 156,581 687 689,H-1990 H-1989 H-1988,700 033 711 335 575 413,no,851 740 705 924,0,none,yes
+TAB:B,5,all,either,end,033 711 335 575 413,742,H-1810,740 048 741 851,no,033 711 335 575,0,none,yes
+TAB:B,5,all,either,end,400 090 740 400 090,554,H-1906,700 032,yes,400 090 740 400,0,none,yes
+TAB:B,5,all,either,end,400 740 100 031 705,1732,H-846,700 033,yes,400 740 100 031,0,none,yes
+TAB:B,5,all,either,end,400 740 176 700 033,1678,H-787,824 892 413,no,400 740 176 700,0,none,no
+TAB:B,5,all,either,end,400 740 220 415 798,1659,H-767,700 033,yes,400 740 220 415,0,none,yes
+TAB:B,5,all,either,end,400 740 335 482 175,1021,H-1774,700 032,yes,400 740 335 482,0,none,yes
+TAB:B,5,all,either,end,400 740 388 717 705,923,H-1945,032 700,yes,400 740 388 717,0,none,yes
+TAB:B,5,all,either,end,400 740 690 436 255,1720,H-834,700 033,yes,400 740 690 436,0,none,yes
+TAB:B,5,all,either,end,408 817 920 002 861,771,H-1930,032 700 601,no,408 817 920 002,0,none,yes
+TAB:B,5,all,either,end,520 220 240 002 820,1258,H-231,700 033,yes,520 220 240 002,0,none,yes
+TAB:B,5,all,either,end,520 220 415 240 803,485,H-1953,700 032 220,no,520 220 415 240,0,none,yes
+TAB:B,5,all,either,end,700 032 690 368 817,463,H-1827,400 740 176,no,700 032 690 368,0,none,no
+TAB:B,5,all,either,end,700 033 400 740 388,499,H-1862,700 033 368 091,no,700 033 400 740,0,none,no
+TAB:B,5,all,either,end,740 100 175 630 705,593,H-1839,700 033,yes,740 100 175 630,0,none,yes
+TAB:B,5,all,either,end,740 142 062 002 817,599,H-1864,032 700,yes,740 142 062 002,0,none,yes
+TAB:B,5,all,either,end,740 176 031 060 201,646,H-1824,700 034,yes,740 176 031 060,0,none,yes
+TAB:B,5,all,either,end,740 482 240 002 861,729 937 1695 1696 1697 3970 3971,H-2010 H-2011 H-806 H-807 H-808 H-1130 H-1131,740 176 220 235,no,740 482 240 002,0,none,yes
+TAB:B,5,all,either,end,740 603 240 060 692,198 686,H-1138 H-1846,700 034,yes,740 603 240 060,0,none,yes
+TAB:B,5,all,either,end,740 615 495 002 817,1724,H-838,700 033,yes,740 615 495 002,0,none,yes
+TAB:B,5,all,either,end,740 636 240 060 692,1712,H-823,700 034,yes,740 636 240 060,0,none,yes
+TAB:B,5,all,either,end,740 642 240 001 692,1710 1711,H-821 H-822,700 033,yes,740 642 240 001,0,none,yes
+TAB:B,5,all,either,end,740 642 240 060 692,424 1263,H-1845 H-237,700 033 | 700 034,yes,740 642 240 060,0,none,yes
+TAB:B,5,all,either,end,740 690 435 255 055,570,H-1797,032 700,yes,740 690 435 255,0,none,yes
+TAB:B,5,all,either,end,740 752 070 255 832,601,H-2021,740 752 463 495 240 415,no,740 752 070 255,0,none,yes
+TAB:B,5,all,either,end,740 752 175 002 861,594,H-2022,032 850 031,no,740 752 175 002,0,none,yes
+TAB:B,5,all,either,end,740 760 268 233 220,1738,H-852,700 032,yes,740 760 268 233,0,none,yes
+TAB:B,5,all,either,end,740 904 240 002 817,280 1602 3959,- H-697 H-1100,700 032,yes,740 904 240 002,0,none,yes
+TAB:B,5,all,either,end,851 740 705 924 156,581 687 689,H-1990 H-1989 H-1988,700 033 711 335 575 413,no,851 740 705 924,0,none,yes
+TAB:B,5,fair,tall,end,033 711 335 575 413,742,H-1810,740 048 741 851,no,033 711 335 575,0,none,yes
+TAB:B,5,fair,tall,end,400 090 740 400 090,554,H-1906,700 032,yes,400 090 740 400,0,none,yes
+TAB:B,5,fair,tall,end,400 740 100 031 705,1732,H-846,700 033,yes,400 740 100 031,0,none,yes
+TAB:B,5,fair,tall,end,400 740 176 700 033,1678,H-787,824 892 413,no,400 740 176 700,0,none,no
+TAB:B,5,fair,tall,end,400 740 220 415 798,1659,H-767,700 033,yes,400 740 220 415,0,none,yes
+TAB:B,5,fair,tall,end,400 740 335 482 175,1021,H-1774,700 032,yes,400 740 335 482,0,none,yes
+TAB:B,5,fair,tall,end,400 740 690 436 255,1720,H-834,700 033,yes,400 740 690 436,0,none,yes
+TAB:B,5,fair,tall,end,408 817 920 002 861,771,H-1930,032 700 601,no,408 817 920 002,0,none,yes
+TAB:B,5,fair,tall,end,520 220 240 002 820,1258,H-231,700 033,yes,520 220 240 002,0,none,yes
+TAB:B,5,fair,tall,end,520 220 415 240 803,485,H-1953,700 032 220,no,520 220 415 240,0,none,yes
+TAB:B,5,fair,tall,end,700 032 690 368 817,463,H-1827,400 740 176,no,700 032 690 368,0,none,no
+TAB:B,5,fair,tall,end,700 033 400 740 388,499,H-1862,700 033 368 091,no,700 033 400 740,0,none,no
+TAB:B,5,fair,tall,end,740 100 175 630 705,593,H-1839,700 033,yes,740 100 175 630,0,none,yes
+TAB:B,5,fair,tall,end,740 142 062 002 817,599,H-1864,032 700,yes,740 142 062 002,0,none,yes
+TAB:B,5,fair,tall,end,740 176 031 060 201,646,H-1824,700 034,yes,740 176 031 060,0,none,yes
+TAB:B,5,fair,tall,end,740 482 240 002 861,729 1695,H-2010 H-806,740 176 220 235,no,740 482 240 002,0,none,yes
+TAB:B,5,fair,tall,end,740 603 240 060 692,198 686,H-1138 H-1846,700 034,yes,740 603 240 060,0,none,yes
+TAB:B,5,fair,tall,end,740 615 495 002 817,1724,H-838,700 033,yes,740 615 495 002,0,none,yes
+TAB:B,5,fair,tall,end,740 636 240 060 692,1712,H-823,700 034,yes,740 636 240 060,0,none,yes
+TAB:B,5,fair,tall,end,740 642 240 001 692,1710 1711,H-821 H-822,700 033,yes,740 642 240 001,0,none,yes
+TAB:B,5,fair,tall,end,740 642 240 060 692,424 1263,H-1845 H-237,700 033 | 700 034,yes,740 642 240 060,0,none,yes
+TAB:B,5,fair,tall,end,740 690 435 255 055,570,H-1797,032 700,yes,740 690 435 255,0,none,yes
+TAB:B,5,fair,tall,end,740 752 070 255 832,601,H-2021,740 752 463 495 240 415,no,740 752 070 255,0,none,yes
+TAB:B,5,fair,tall,end,740 752 175 002 861,594,H-2022,032 850 031,no,740 752 175 002,0,none,yes
+TAB:B,5,fair,tall,end,740 760 268 233 220,1738,H-852,700 032,yes,740 760 268 233,0,none,yes
+TAB:B,5,fair,tall,end,740 904 240 002 817,280 1602 3959,- H-697 H-1100,700 032,yes,740 904 240 002,0,none,yes
+TAB:B,5,fair,tall,end,851 740 705 924 156,581 687 689,H-1990 H-1989 H-1988,700 033 711 335 575 413,no,851 740 705 924,0,none,yes
+TAB:B,5,fair,either,end,033 711 335 575 413,742,H-1810,740 048 741 851,no,033 711 335 575,0,none,yes
+TAB:B,5,fair,either,end,400 090 740 400 090,554,H-1906,700 032,yes,400 090 740 400,0,none,yes
+TAB:B,5,fair,either,end,400 740 100 031 705,1732,H-846,700 033,yes,400 740 100 031,0,none,yes
+TAB:B,5,fair,either,end,400 740 176 700 033,1678,H-787,824 892 413,no,400 740 176 700,0,none,no
+TAB:B,5,fair,either,end,400 740 220 415 798,1659,H-767,700 033,yes,400 740 220 415,0,none,yes
+TAB:B,5,fair,either,end,400 740 335 482 175,1021,H-1774,700 032,yes,400 740 335 482,0,none,yes
+TAB:B,5,fair,either,end,400 740 690 436 255,1720,H-834,700 033,yes,400 740 690 436,0,none,yes
+TAB:B,5,fair,either,end,408 817 920 002 861,771,H-1930,032 700 601,no,408 817 920 002,0,none,yes
+TAB:B,5,fair,either,end,520 220 240 002 820,1258,H-231,700 033,yes,520 220 240 002,0,none,yes
+TAB:B,5,fair,either,end,520 220 415 240 803,485,H-1953,700 032 220,no,520 220 415 240,0,none,yes
+TAB:B,5,fair,either,end,700 032 690 368 817,463,H-1827,400 740 176,no,700 032 690 368,0,none,no
+TAB:B,5,fair,either,end,700 033 400 740 388,499,H-1862,700 033 368 091,no,700 033 400 740,0,none,no
+TAB:B,5,fair,either,end,740 100 175 630 705,593,H-1839,700 033,yes,740 100 175 630,0,none,yes
+TAB:B,5,fair,either,end,740 142 062 002 817,599,H-1864,032 700,yes,740 142 062 002,0,none,yes
+TAB:B,5,fair,either,end,740 176 031 060 201,646,H-1824,700 034,yes,740 176 031 060,0,none,yes
+TAB:B,5,fair,either,end,740 482 240 002 861,729 1695,H-2010 H-806,740 176 220 235,no,740 482 240 002,0,none,yes
+TAB:B,5,fair,either,end,740 603 240 060 692,198 686,H-1138 H-1846,700 034,yes,740 603 240 060,0,none,yes
+TAB:B,5,fair,either,end,740 615 495 002 817,1724,H-838,700 033,yes,740 615 495 002,0,none,yes
+TAB:B,5,fair,either,end,740 636 240 060 692,1712,H-823,700 034,yes,740 636 240 060,0,none,yes
+TAB:B,5,fair,either,end,740 642 240 001 692,1710 1711,H-821 H-822,700 033,yes,740 642 240 001,0,none,yes
+TAB:B,5,fair,either,end,740 642 240 060 692,424 1263,H-1845 H-237,700 033 | 700 034,yes,740 642 240 060,0,none,yes
+TAB:B,5,fair,either,end,740 690 435 255 055,570,H-1797,032 700,yes,740 690 435 255,0,none,yes
+TAB:B,5,fair,either,end,740 752 070 255 832,601,H-2021,740 752 463 495 240 415,no,740 752 070 255,0,none,yes
+TAB:B,5,fair,either,end,740 752 175 002 861,594,H-2022,032 850 031,no,740 752 175 002,0,none,yes
+TAB:B,5,fair,either,end,740 760 268 233 220,1738,H-852,700 032,yes,740 760 268 233,0,none,yes
+TAB:B,5,fair,either,end,740 904 240 002 817,280 1602 3959,- H-697 H-1100,700 032,yes,740 904 240 002,0,none,yes
+TAB:B,5,fair,either,end,851 740 705 924 156,581 687 689,H-1990 H-1989 H-1988,700 033 711 335 575 413,no,851 740 705 924,0,none,yes
+TAB:I,3,all,tall,end,002 861 416,476 488 518 621 665 1792,H-2094 H-2097 H-2095 - H-2096 H-910,034 700 | 700 034,yes,002 861,0,none,yes
+TAB:I,3,all,tall,end,003 861 031,1327,H-305,740 255 061,no,003 861,0,none,yes
+TAB:I,3,all,tall,end,074 220 415,827,H-2145,700 034,yes,074 220,0,none,yes
+TAB:I,3,all,tall,end,090 740 327,838,H-2190,861 003,no,090 740,2,yes,yes
+TAB:I,3,all,tall,end,090 740 362,1365,H-345,700 033,yes,090 740,2,mixed,yes
+TAB:I,3,all,tall,end,090 740 792,740 752,- H-2143,700 034,yes,090 740,2,mixed,yes
+TAB:I,3,all,tall,end,154 435 255,274,-,700 034,yes,154 435,0,none,yes
+TAB:I,3,all,tall,end,156 435 255,1861,H-985,700 034,yes,156 435,0,none,yes
+TAB:I,3,all,tall,end,220 700 004,1324 1793 4056,H-302 H-912 H-1191,400 740 760 220 416 | 400 760 740 220 416,no,220 700,0,none,no
+TAB:I,3,all,tall,end,400 151 229,1828,H-948,700 033,yes,400 151,0,none,yes
+TAB:I,3,all,tall,end,400 158 592,1823 1824,H-943 H-944,700 032,yes,400 158,1,yes,yes
+TAB:I,3,all,tall,end,400 158 690,834,H-2185,700 032,yes,400 158,1,yes,yes
+TAB:I,3,all,tall,end,400 740 176,260 265 1330 1331 1334 1335 1336 1337 1338 1339 1372 1375 1376 1813 1814 1815 1816 1837 1839 1855 1856 4073 4077 4085 4086 4087 4088 5470,- H-1273 H-308 H-309 H-312 H-313 H-314 H-315 H-316 H-317 H-353 H-356 H-357 H-933 H-934 H-935 H-936 H-960 H-962 H-978 H-979 H-1302 H-1303 H-1344 H-1345 H-1346 H-1347 H-1304,034 700 | 700 032 | 700 033 | 700 034,yes,400 740,3,mixed,yes
+TAB:I,3,all,tall,end,400 740 178,1333 1836,H-311 H-959,700 033,yes,400 740,3,mixed,yes
+TAB:I,3,all,tall,end,400 740 337,1775,H-893,700 034,yes,400 740,3,mixed,yes
+TAB:I,3,all,tall,end,400 740 681,843,H-2109,690 032 025,no,400 740,3,yes,yes
+TAB:I,3,all,tall,end,416 590 033,310 786,H-911 H-2099,033 255 | 255 033,no,416 590,0,none,yes
+TAB:I,3,all,tall,end,520 220 016,1822,H-942,033 700,yes,520 220,1,mixed,yes
+TAB:I,3,all,tall,end,520 220 415,481 816 848 1366 1820 1821,H-2148 H-2240 H-2149 H-346 H-940 H-941,110 | 590 032 645 003 | 700 090 | 869 575,no,520 220,1,yes,yes
+TAB:I,3,all,tall,end,520 220 415,841 1341 1818 1819 4069,H-2146 H-319 H-938 H-939 H-1284,034 700 | 700 032 | 700 034,yes,520 220,1,yes,yes
+TAB:I,3,all,tall,end,526 550 220,1364 1378,H-344 H-359,032 700 | 700 033,yes,526 550,1,yes,yes
+TAB:I,3,all,tall,end,526 550 233,1845,H-968,700 032,yes,526 550,1,yes,yes
+TAB:I,3,all,tall,end,526 555 235,472,H-2084,824 892 413,no,526 555,0,none,yes
+TAB:I,3,all,tall,end,527 550 233,1061,H-1294,700 032,yes,527 550,0,none,yes
+TAB:I,3,all,tall,end,690 032 025,843,H-2109,400 740 681,no,690 032,0,none,yes
+TAB:I,3,all,tall,end,690 368 817,405 1322,H-2192 H-300,400 740 776 495 | 740 630 240 031 032 171,no,690 368,0,none,yes
+TAB:I,3,all,tall,end,700 031 033,630,H-2207,400 740 032 027,no,700 031,0,none,no
+TAB:I,3,all,tall,end,700 220 004,311,H-1192,400 740 767 220 416,no,700 220,0,none,no
+TAB:I,3,all,tall,end,740 032 025,871,H-2206,700 034,yes,740 032,2,mixed,yes
+TAB:I,3,all,tall,end,740 032 059,1326,H-304,690 681,no,740 032,2,yes,yes
+TAB:I,3,all,tall,end,740 032 840,1328,H-306,700 033,yes,740 032,2,mixed,yes
+TAB:I,3,all,tall,end,740 100 176,3932,H-2137,700 034,yes,740 100,1,yes,yes
+TAB:I,3,all,tall,end,740 100 240,1345,H-323,033 700,yes,740 100,1,yes,yes
+TAB:I,3,all,tall,end,740 143 067,425,H-2125,700 033,yes,740 143,0,none,yes
+TAB:I,3,all,tall,end,740 255 032,643,H-2198,700 032,yes,740 255,1,no,yes
+TAB:I,3,all,tall,end,740 255 061,840 1327 1801,H-2123 H-305 H-921,003 861 031 | 861 003,no,740 255,1,yes,yes
+TAB:I,3,all,tall,end,740 636 240,1799,H-919,690 687,no,740 636,0,none,yes
+TAB:I,3,all,tall,end,740 760 240,1785,H-903,700 034 690 368 817,no,740 760,2,yes,yes
+TAB:I,3,all,tall,end,740 760 382,1852,H-975,700 032,yes,740 760,2,mixed,yes
+TAB:I,3,all,tall,end,740 760 797,1381,H-362,700 032,yes,740 760,2,mixed,yes
+TAB:I,3,all,tall,end,740 797 688,830,H-2104,400 137,no,740 797,0,none,yes
+TAB:I,3,all,tall,end,740 840 013,1348 1804 1805,H-326 H-924 H-925,700 033,yes,740 840,0,none,yes
+TAB:I,3,all,tall,end,740 861 877,1363,H-343,700 033,yes,740 861,0,none,yes
+TAB:I,3,all,tall,end,740 900 004,1810,H-930,700 032,yes,740 900,0,none,yes
+TAB:I,3,all,tall,end,824 892 413,295 472 1323 1787 1788 1864,H-1187 H-2084 H-301 H-905 H-906 H-988,151 229 | 400 740 636 240 031 032 171 | 526 555 235 | 740 924,no,824 892,0,none,yes
+TAB:I,3,all,tall,end,868 705 590,234 532 647 1778 1781,- H-2069 H-2062 H-896 H-899,400 156 435 255 | 400 520 231 240 | 700 034 400 525 550,no,868 705,0,none,yes
+TAB:I,3,all,tall,end,868 706 590,390 671 1321 1779 4052,H-2063 H-2066 H-299 H-1181 H-897,400 156 435 255,no,868 706,0,none,yes
+TAB:I,3,all,tall,end,869 060 820,681,H-2090,400 740 892 617,no,869 060,0,none,yes
+TAB:I,3,all,tall,start,002 861 416,476 488 518 621 665 1792,H-2094 H-2097 H-2095 - H-2096 H-910,034 700 | 700 034,yes,861 416,0,none,yes
+TAB:I,3,all,tall,start,003 861 031,1327,H-305,740 255 061,no,861 031,0,none,yes
+TAB:I,3,all,tall,start,074 220 415,827,H-2145,700 034,yes,220 415,1,mixed,yes
+TAB:I,3,all,tall,start,090 740 327,838,H-2190,861 003,no,740 327,0,none,yes
+TAB:I,3,all,tall,start,090 740 362,1365,H-345,700 033,yes,740 362,0,none,yes
+TAB:I,3,all,tall,start,090 740 792,740 752,- H-2143,700 034,yes,740 792,0,none,yes
+TAB:I,3,all,tall,start,154 435 255,274,-,700 034,yes,435 255,1,yes,yes
+TAB:I,3,all,tall,start,156 435 255,1861,H-985,700 034,yes,435 255,1,yes,yes
+TAB:I,3,all,tall,start,220 700 004,1324 1793 4056,H-302 H-912 H-1191,400 740 760 220 416 | 400 760 740 220 416,no,700 004,0,none,no
+TAB:I,3,all,tall,start,400 151 229,1828,H-948,700 033,yes,151 229,0,none,yes
+TAB:I,3,all,tall,start,400 158 592,1823 1824,H-943 H-944,700 032,yes,158 592,0,none,yes
+TAB:I,3,all,tall,start,400 158 690,834,H-2185,700 032,yes,158 690,0,none,yes
+TAB:I,3,all,tall,start,400 740 176,260 265 1330 1331 1334 1335 1336 1337 1338 1339 1372 1375 1376 1813 1814 1815 1816 1837 1839 1855 1856 4073 4077 4085 4086 4087 4088 5470,- H-1273 H-308 H-309 H-312 H-313 H-314 H-315 H-316 H-317 H-353 H-356 H-357 H-933 H-934 H-935 H-936 H-960 H-962 H-978 H-979 H-1302 H-1303 H-1344 H-1345 H-1346 H-1347 H-1304,034 700 | 700 032 | 700 033 | 700 034,yes,740 176,0,none,yes
+TAB:I,3,all,tall,start,400 740 178,1333 1836,H-311 H-959,700 033,yes,740 178,0,none,yes
+TAB:I,3,all,tall,start,400 740 337,1775,H-893,700 034,yes,740 337,0,none,yes
+TAB:I,3,all,tall,start,400 740 681,843,H-2109,690 032 025,no,740 681,0,none,yes
+TAB:I,3,all,tall,start,416 590 033,310 786,H-911 H-2099,033 255 | 255 033,no,590 033,0,none,yes
+TAB:I,3,all,tall,start,520 220 016,1822,H-942,033 700,yes,220 016,0,none,yes
+TAB:I,3,all,tall,start,520 220 415,481 816 848 1366 1820 1821,H-2148 H-2240 H-2149 H-346 H-940 H-941,110 | 590 032 645 003 | 700 090 | 869 575,no,220 415,1,yes,yes
+TAB:I,3,all,tall,start,520 220 415,841 1341 1818 1819 4069,H-2146 H-319 H-938 H-939 H-1284,034 700 | 700 032 | 700 034,yes,220 415,1,yes,yes
+TAB:I,3,all,tall,start,526 550 220,1364 1378,H-344 H-359,032 700 | 700 033,yes,550 220,0,none,yes
+TAB:I,3,all,tall,start,526 550 233,1845,H-968,700 032,yes,550 233,1,yes,yes
+TAB:I,3,all,tall,start,526 555 235,472,H-2084,824 892 413,no,555 235,0,none,yes
+TAB:I,3,all,tall,start,527 550 233,1061,H-1294,700 032,yes,550 233,1,yes,yes
+TAB:I,3,all,tall,start,690 032 025,843,H-2109,400 740 681,no,032 025,1,yes,yes
+TAB:I,3,all,tall,start,690 368 817,405 1322,H-2192 H-300,400 740 776 495 | 740 630 240 031 032 171,no,368 817,0,none,yes
+TAB:I,3,all,tall,start,700 031 033,630,H-2207,400 740 032 027,no,031 033,0,none,no
+TAB:I,3,all,tall,start,700 220 004,311,H-1192,400 740 767 220 416,no,220 004,0,none,no
+TAB:I,3,all,tall,start,740 032 025,871,H-2206,700 034,yes,032 025,1,no,yes
+TAB:I,3,all,tall,start,740 032 059,1326,H-304,690 681,no,032 059,0,none,yes
+TAB:I,3,all,tall,start,740 032 840,1328,H-306,700 033,yes,032 840,0,none,yes
+TAB:I,3,all,tall,start,740 100 176,3932,H-2137,700 034,yes,100 176,0,none,yes
+TAB:I,3,all,tall,start,740 100 240,1345,H-323,033 700,yes,100 240,0,none,yes
+TAB:I,3,all,tall,start,740 143 067,425,H-2125,700 033,yes,143 067,0,none,yes
+TAB:I,3,all,tall,start,740 255 032,643,H-2198,700 032,yes,255 032,0,none,yes
+TAB:I,3,all,tall,start,740 255 061,840 1327 1801,H-2123 H-305 H-921,003 861 031 | 861 003,no,255 061,0,none,yes
+TAB:I,3,all,tall,start,740 636 240,1799,H-919,690 687,no,636 240,0,none,yes
+TAB:I,3,all,tall,start,740 760 240,1785,H-903,700 034 690 368 817,no,760 240,0,none,yes
+TAB:I,3,all,tall,start,740 760 382,1852,H-975,700 032,yes,760 382,0,none,yes
+TAB:I,3,all,tall,start,740 760 797,1381,H-362,700 032,yes,760 797,0,none,yes
+TAB:I,3,all,tall,start,740 797 688,830,H-2104,400 137,no,797 688,0,none,yes
+TAB:I,3,all,tall,start,740 840 013,1348 1804 1805,H-326 H-924 H-925,700 033,yes,840 013,0,none,yes
+TAB:I,3,all,tall,start,740 861 877,1363,H-343,700 033,yes,861 877,0,none,yes
+TAB:I,3,all,tall,start,740 900 004,1810,H-930,700 032,yes,900 004,0,none,yes
+TAB:I,3,all,tall,start,824 892 413,295 472 1323 1787 1788 1864,H-1187 H-2084 H-301 H-905 H-906 H-988,151 229 | 400 740 636 240 031 032 171 | 526 555 235 | 740 924,no,892 413,0,none,yes
+TAB:I,3,all,tall,start,868 705 590,234 532 647 1778 1781,- H-2069 H-2062 H-896 H-899,400 156 435 255 | 400 520 231 240 | 700 034 400 525 550,no,705 590,0,none,yes
+TAB:I,3,all,tall,start,868 706 590,390 671 1321 1779 4052,H-2063 H-2066 H-299 H-1181 H-897,400 156 435 255,no,706 590,0,none,yes
+TAB:I,3,all,tall,start,869 060 820,681,H-2090,400 740 892 617,no,060 820,0,none,yes
+TAB:I,3,all,tall,middle,002 861 416,476 488 518 621 665 1792,H-2094 H-2097 H-2095 - H-2096 H-910,034 700 | 700 034,yes,002 416,0,none,yes
+TAB:I,3,all,tall,middle,003 861 031,1327,H-305,740 255 061,no,003 031,0,none,yes
+TAB:I,3,all,tall,middle,074 220 415,827,H-2145,700 034,yes,074 415,0,none,yes
+TAB:I,3,all,tall,middle,090 740 327,838,H-2190,861 003,no,090 327,0,none,yes
+TAB:I,3,all,tall,middle,090 740 362,1365,H-345,700 033,yes,090 362,0,none,yes
+TAB:I,3,all,tall,middle,090 740 792,740 752,- H-2143,700 034,yes,090 792,0,none,yes
+TAB:I,3,all,tall,middle,154 435 255,274,-,700 034,yes,154 255,0,none,yes
+TAB:I,3,all,tall,middle,156 435 255,1861,H-985,700 034,yes,156 255,0,none,yes
+TAB:I,3,all,tall,middle,220 700 004,1324 1793 4056,H-302 H-912 H-1191,400 740 760 220 416 | 400 760 740 220 416,no,220 004,0,none,no
+TAB:I,3,all,tall,middle,400 151 229,1828,H-948,700 033,yes,400 229,0,none,yes
+TAB:I,3,all,tall,middle,400 158 592,1823 1824,H-943 H-944,700 032,yes,400 592,0,none,yes
+TAB:I,3,all,tall,middle,400 158 690,834,H-2185,700 032,yes,400 690,0,none,yes
+TAB:I,3,all,tall,middle,400 740 176,260 265 1330 1331 1334 1335 1336 1337 1338 1339 1372 1375 1376 1813 1814 1815 1816 1837 1839 1855 1856 4073 4077 4085 4086 4087 4088 5470,- H-1273 H-308 H-309 H-312 H-313 H-314 H-315 H-316 H-317 H-353 H-356 H-357 H-933 H-934 H-935 H-936 H-960 H-962 H-978 H-979 H-1302 H-1303 H-1344 H-1345 H-1346 H-1347 H-1304,034 700 | 700 032 | 700 033 | 700 034,yes,400 176,0,none,yes
+TAB:I,3,all,tall,middle,400 740 178,1333 1836,H-311 H-959,700 033,yes,400 178,0,none,yes
+TAB:I,3,all,tall,middle,400 740 337,1775,H-893,700 034,yes,400 337,0,none,yes
+TAB:I,3,all,tall,middle,400 740 681,843,H-2109,690 032 025,no,400 681,0,none,yes
+TAB:I,3,all,tall,middle,416 590 033,310 786,H-911 H-2099,033 255 | 255 033,no,416 033,0,none,yes
+TAB:I,3,all,tall,middle,520 220 016,1822,H-942,033 700,yes,520 016,0,none,yes
+TAB:I,3,all,tall,middle,520 220 415,481 816 848 1366 1820 1821,H-2148 H-2240 H-2149 H-346 H-940 H-941,110 | 590 032 645 003 | 700 090 | 869 575,no,520 415,0,none,yes
+TAB:I,3,all,tall,middle,520 220 415,841 1341 1818 1819 4069,H-2146 H-319 H-938 H-939 H-1284,034 700 | 700 032 | 700 034,yes,520 415,0,none,yes
+TAB:I,3,all,tall,middle,526 550 220,1364 1378,H-344 H-359,032 700 | 700 033,yes,526 220,0,none,yes
+TAB:I,3,all,tall,middle,526 550 233,1845,H-968,700 032,yes,526 233,0,none,yes
+TAB:I,3,all,tall,middle,526 555 235,472,H-2084,824 892 413,no,526 235,0,none,yes
+TAB:I,3,all,tall,middle,527 550 233,1061,H-1294,700 032,yes,527 233,0,none,yes
+TAB:I,3,all,tall,middle,690 032 025,843,H-2109,400 740 681,no,690 025,0,none,yes
+TAB:I,3,all,tall,middle,690 368 817,405 1322,H-2192 H-300,400 740 776 495 | 740 630 240 031 032 171,no,690 817,0,none,yes
+TAB:I,3,all,tall,middle,700 031 033,630,H-2207,400 740 032 027,no,700 033,0,none,no
+TAB:I,3,all,tall,middle,700 220 004,311,H-1192,400 740 767 220 416,no,700 004,0,none,no
+TAB:I,3,all,tall,middle,740 032 025,871,H-2206,700 034,yes,740 025,0,none,yes
+TAB:I,3,all,tall,middle,740 032 059,1326,H-304,690 681,no,740 059,0,none,yes
+TAB:I,3,all,tall,middle,740 032 840,1328,H-306,700 033,yes,740 840,0,none,yes
+TAB:I,3,all,tall,middle,740 100 176,3932,H-2137,700 034,yes,740 176,0,none,yes
+TAB:I,3,all,tall,middle,740 100 240,1345,H-323,033 700,yes,740 240,2,no,yes
+TAB:I,3,all,tall,middle,740 143 067,425,H-2125,700 033,yes,740 067,0,none,yes
+TAB:I,3,all,tall,middle,740 255 032,643,H-2198,700 032,yes,740 032,0,none,yes
+TAB:I,3,all,tall,middle,740 255 061,840 1327 1801,H-2123 H-305 H-921,003 861 031 | 861 003,no,740 061,0,none,yes
+TAB:I,3,all,tall,middle,740 636 240,1799,H-919,690 687,no,740 240,2,mixed,yes
+TAB:I,3,all,tall,middle,740 760 240,1785,H-903,700 034 690 368 817,no,740 240,2,mixed,yes
+TAB:I,3,all,tall,middle,740 760 382,1852,H-975,700 032,yes,740 382,0,none,yes
+TAB:I,3,all,tall,middle,740 760 797,1381,H-362,700 032,yes,740 797,0,none,yes
+TAB:I,3,all,tall,middle,740 797 688,830,H-2104,400 137,no,740 688,0,none,yes
+TAB:I,3,all,tall,middle,740 840 013,1348 1804 1805,H-326 H-924 H-925,700 033,yes,740 013,0,none,yes
+TAB:I,3,all,tall,middle,740 861 877,1363,H-343,700 033,yes,740 877,0,none,yes
+TAB:I,3,all,tall,middle,740 900 004,1810,H-930,700 032,yes,740 004,0,none,yes
+TAB:I,3,all,tall,middle,824 892 413,295 472 1323 1787 1788 1864,H-1187 H-2084 H-301 H-905 H-906 H-988,151 229 | 400 740 636 240 031 032 171 | 526 555 235 | 740 924,no,824 413,0,none,yes
+TAB:I,3,all,tall,middle,868 705 590,234 532 647 1778 1781,- H-2069 H-2062 H-896 H-899,400 156 435 255 | 400 520 231 240 | 700 034 400 525 550,no,868 590,1,no,yes
+TAB:I,3,all,tall,middle,868 706 590,390 671 1321 1779 4052,H-2063 H-2066 H-299 H-1181 H-897,400 156 435 255,no,868 590,1,no,yes
+TAB:I,3,all,tall,middle,869 060 820,681,H-2090,400 740 892 617,no,869 820,0,none,yes
+TAB:I,3,all,either,end,002 861 416,476 488 518 621 665 1792,H-2094 H-2097 H-2095 - H-2096 H-910,034 700 | 700 034,yes,002 861,0,none,yes
+TAB:I,3,all,either,end,003 861 031,1327,H-305,740 255 061,no,003 861,0,none,yes
+TAB:I,3,all,either,end,074 220 415,827,H-2145,700 034,yes,074 220,0,none,yes
+TAB:I,3,all,either,end,090 740 327,838,H-2190,861 003,no,090 740,2,yes,yes
+TAB:I,3,all,either,end,090 740 362,1365,H-345,700 033,yes,090 740,2,mixed,yes
+TAB:I,3,all,either,end,090 740 792,740 752,- H-2143,700 034,yes,090 740,2,mixed,yes
+TAB:I,3,all,either,end,154 435 255,274,-,700 034,yes,154 435,0,none,yes
+TAB:I,3,all,either,end,156 435 255,1861,H-985,700 034,yes,156 435,0,none,yes
+TAB:I,3,all,either,end,220 700 004,1324 1793 4056,H-302 H-912 H-1191,400 740 760 220 416 | 400 760 740 220 416,no,220 700,0,none,no
+TAB:I,3,all,either,end,400 151 229,1828,H-948,700 033,yes,400 151,0,none,yes
+TAB:I,3,all,either,end,400 158 592,1823 1824,H-943 H-944,700 032,yes,400 158,1,yes,yes
+TAB:I,3,all,either,end,400 158 690,834,H-2185,700 032,yes,400 158,1,yes,yes
+TAB:I,3,all,either,end,400 740 176,260 265 1330 1331 1334 1335 1336 1337 1338 1339 1372 1375 1376 1813 1814 1815 1816 1837 1839 1855 1856 4073 4077 4085 4086 4087 4088 5470,- H-1273 H-308 H-309 H-312 H-313 H-314 H-315 H-316 H-317 H-353 H-356 H-357 H-933 H-934 H-935 H-936 H-960 H-962 H-978 H-979 H-1302 H-1303 H-1344 H-1345 H-1346 H-1347 H-1304,034 700 | 700 032 | 700 033 | 700 034,yes,400 740,3,mixed,yes
+TAB:I,3,all,either,end,400 740 178,1333 1836,H-311 H-959,700 033,yes,400 740,3,mixed,yes
+TAB:I,3,all,either,end,400 740 337,1775,H-893,700 034,yes,400 740,3,mixed,yes
+TAB:I,3,all,either,end,400 740 681,843,H-2109,690 032 025,no,400 740,3,yes,yes
+TAB:I,3,all,either,end,416 590 033,310 786,H-911 H-2099,033 255 | 255 033,no,416 590,0,none,yes
+TAB:I,3,all,either,end,520 220 016,1822,H-942,033 700,yes,520 220,1,mixed,yes
+TAB:I,3,all,either,end,520 220 415,481 816 848 1366 1820 1821,H-2148 H-2240 H-2149 H-346 H-940 H-941,110 | 590 032 645 003 | 700 090 | 869 575,no,520 220,1,yes,yes
+TAB:I,3,all,either,end,520 220 415,841 1341 1818 1819 4069,H-2146 H-319 H-938 H-939 H-1284,034 700 | 700 032 | 700 034,yes,520 220,1,yes,yes
+TAB:I,3,all,either,end,526 550 220,1364 1378,H-344 H-359,032 700 | 700 033,yes,526 550,1,yes,yes
+TAB:I,3,all,either,end,526 550 233,1845,H-968,700 032,yes,526 550,1,yes,yes
+TAB:I,3,all,either,end,526 555 235,472,H-2084,824 892 413,no,526 555,0,none,yes
+TAB:I,3,all,either,end,527 550 233,1061,H-1294,700 032,yes,527 550,0,none,yes
+TAB:I,3,all,either,end,690 032 025,843,H-2109,400 740 681,no,690 032,0,none,yes
+TAB:I,3,all,either,end,690 368 817,405 1322,H-2192 H-300,400 740 776 495 | 740 630 240 031 032 171,no,690 368,0,none,yes
+TAB:I,3,all,either,end,700 031 033,630,H-2207,400 740 032 027,no,700 031,0,none,no
+TAB:I,3,all,either,end,700 220 004,311,H-1192,400 740 767 220 416,no,700 220,0,none,no
+TAB:I,3,all,either,end,740 032 025,871,H-2206,700 034,yes,740 032,2,mixed,yes
+TAB:I,3,all,either,end,740 032 059,1326,H-304,690 681,no,740 032,2,yes,yes
+TAB:I,3,all,either,end,740 032 840,1328,H-306,700 033,yes,740 032,2,mixed,yes
+TAB:I,3,all,either,end,740 100 176,3932,H-2137,700 034,yes,740 100,1,yes,yes
+TAB:I,3,all,either,end,740 100 240,1345,H-323,033 700,yes,740 100,1,yes,yes
+TAB:I,3,all,either,end,740 143 067,425,H-2125,700 033,yes,740 143,0,none,yes
+TAB:I,3,all,either,end,740 255 032,643,H-2198,700 032,yes,740 255,1,no,yes
+TAB:I,3,all,either,end,740 255 061,840 1327 1801,H-2123 H-305 H-921,003 861 031 | 861 003,no,740 255,1,yes,yes
+TAB:I,3,all,either,end,740 636 240,1799,H-919,690 687,no,740 636,0,none,yes
+TAB:I,3,all,either,end,740 760 240,1785,H-903,700 034 690 368 817,no,740 760,2,yes,yes
+TAB:I,3,all,either,end,740 760 382,1852,H-975,700 032,yes,740 760,2,mixed,yes
+TAB:I,3,all,either,end,740 760 797,1381,H-362,700 032,yes,740 760,2,mixed,yes
+TAB:I,3,all,either,end,740 797 688,830,H-2104,400 137,no,740 797,0,none,yes
+TAB:I,3,all,either,end,740 840 013,1348 1804 1805,H-326 H-924 H-925,700 033,yes,740 840,0,none,yes
+TAB:I,3,all,either,end,740 861 877,1363,H-343,700 033,yes,740 861,0,none,yes
+TAB:I,3,all,either,end,740 900 004,1810,H-930,700 032,yes,740 900,0,none,yes
+TAB:I,3,all,either,end,824 892 413,295 472 1323 1787 1788 1864,H-1187 H-2084 H-301 H-905 H-906 H-988,151 229 | 400 740 636 240 031 032 171 | 526 555 235 | 740 924,no,824 892,0,none,yes
+TAB:I,3,all,either,end,868 705 590,234 532 647 1778 1781,- H-2069 H-2062 H-896 H-899,400 156 435 255 | 400 520 231 240 | 700 034 400 525 550,no,868 705,0,none,yes
+TAB:I,3,all,either,end,868 706 590,390 671 1321 1779 4052,H-2063 H-2066 H-299 H-1181 H-897,400 156 435 255,no,868 706,0,none,yes
+TAB:I,3,all,either,end,869 060 820,681,H-2090,400 740 892 617,no,869 060,0,none,yes
+TAB:I,3,all,either,start,002 861 416,476 488 518 621 665 1792,H-2094 H-2097 H-2095 - H-2096 H-910,034 700 | 700 034,yes,861 416,0,none,yes
+TAB:I,3,all,either,start,003 861 031,1327,H-305,740 255 061,no,861 031,0,none,yes
+TAB:I,3,all,either,start,074 220 415,827,H-2145,700 034,yes,220 415,1,mixed,yes
+TAB:I,3,all,either,start,090 740 327,838,H-2190,861 003,no,740 327,0,none,yes
+TAB:I,3,all,either,start,090 740 362,1365,H-345,700 033,yes,740 362,0,none,yes
+TAB:I,3,all,either,start,090 740 792,740 752,- H-2143,700 034,yes,740 792,0,none,yes
+TAB:I,3,all,either,start,154 435 255,274,-,700 034,yes,435 255,1,yes,yes
+TAB:I,3,all,either,start,156 435 255,1861,H-985,700 034,yes,435 255,1,yes,yes
+TAB:I,3,all,either,start,220 700 004,1324 1793 4056,H-302 H-912 H-1191,400 740 760 220 416 | 400 760 740 220 416,no,700 004,0,none,no
+TAB:I,3,all,either,start,400 151 229,1828,H-948,700 033,yes,151 229,0,none,yes
+TAB:I,3,all,either,start,400 158 592,1823 1824,H-943 H-944,700 032,yes,158 592,0,none,yes
+TAB:I,3,all,either,start,400 158 690,834,H-2185,700 032,yes,158 690,0,none,yes
+TAB:I,3,all,either,start,400 740 176,260 265 1330 1331 1334 1335 1336 1337 1338 1339 1372 1375 1376 1813 1814 1815 1816 1837 1839 1855 1856 4073 4077 4085 4086 4087 4088 5470,- H-1273 H-308 H-309 H-312 H-313 H-314 H-315 H-316 H-317 H-353 H-356 H-357 H-933 H-934 H-935 H-936 H-960 H-962 H-978 H-979 H-1302 H-1303 H-1344 H-1345 H-1346 H-1347 H-1304,034 700 | 700 032 | 700 033 | 700 034,yes,740 176,0,none,yes
+TAB:I,3,all,either,start,400 740 178,1333 1836,H-311 H-959,700 033,yes,740 178,0,none,yes
+TAB:I,3,all,either,start,400 740 337,1775,H-893,700 034,yes,740 337,0,none,yes
+TAB:I,3,all,either,start,400 740 681,843,H-2109,690 032 025,no,740 681,0,none,yes
+TAB:I,3,all,either,start,416 590 033,310 786,H-911 H-2099,033 255 | 255 033,no,590 033,0,none,yes
+TAB:I,3,all,either,start,520 220 016,1822,H-942,033 700,yes,220 016,0,none,yes
+TAB:I,3,all,either,start,520 220 415,481 816 848 1366 1820 1821,H-2148 H-2240 H-2149 H-346 H-940 H-941,110 | 590 032 645 003 | 700 090 | 869 575,no,220 415,1,yes,yes
+TAB:I,3,all,either,start,520 220 415,841 1341 1818 1819 4069,H-2146 H-319 H-938 H-939 H-1284,034 700 | 700 032 | 700 034,yes,220 415,1,yes,yes
+TAB:I,3,all,either,start,526 550 220,1364 1378,H-344 H-359,032 700 | 700 033,yes,550 220,0,none,yes
+TAB:I,3,all,either,start,526 550 233,1845,H-968,700 032,yes,550 233,1,yes,yes
+TAB:I,3,all,either,start,526 555 235,472,H-2084,824 892 413,no,555 235,0,none,yes
+TAB:I,3,all,either,start,527 550 233,1061,H-1294,700 032,yes,550 233,1,yes,yes
+TAB:I,3,all,either,start,690 032 025,843,H-2109,400 740 681,no,032 025,1,yes,yes
+TAB:I,3,all,either,start,690 368 817,405 1322,H-2192 H-300,400 740 776 495 | 740 630 240 031 032 171,no,368 817,0,none,yes
+TAB:I,3,all,either,start,700 031 033,630,H-2207,400 740 032 027,no,031 033,0,none,no
+TAB:I,3,all,either,start,700 220 004,311,H-1192,400 740 767 220 416,no,220 004,0,none,no
+TAB:I,3,all,either,start,740 032 025,871,H-2206,700 034,yes,032 025,1,no,yes
+TAB:I,3,all,either,start,740 032 059,1326,H-304,690 681,no,032 059,0,none,yes
+TAB:I,3,all,either,start,740 032 840,1328,H-306,700 033,yes,032 840,0,none,yes
+TAB:I,3,all,either,start,740 100 176,3932,H-2137,700 034,yes,100 176,0,none,yes
+TAB:I,3,all,either,start,740 100 240,1345,H-323,033 700,yes,100 240,0,none,yes
+TAB:I,3,all,either,start,740 143 067,425,H-2125,700 033,yes,143 067,0,none,yes
+TAB:I,3,all,either,start,740 255 032,643,H-2198,700 032,yes,255 032,0,none,yes
+TAB:I,3,all,either,start,740 255 061,840 1327 1801,H-2123 H-305 H-921,003 861 031 | 861 003,no,255 061,0,none,yes
+TAB:I,3,all,either,start,740 636 240,1799,H-919,690 687,no,636 240,0,none,yes
+TAB:I,3,all,either,start,740 760 240,1785,H-903,700 034 690 368 817,no,760 240,0,none,yes
+TAB:I,3,all,either,start,740 760 382,1852,H-975,700 032,yes,760 382,0,none,yes
+TAB:I,3,all,either,start,740 760 797,1381,H-362,700 032,yes,760 797,0,none,yes
+TAB:I,3,all,either,start,740 797 688,830,H-2104,400 137,no,797 688,0,none,yes
+TAB:I,3,all,either,start,740 840 013,1348 1804 1805,H-326 H-924 H-925,700 033,yes,840 013,0,none,yes
+TAB:I,3,all,either,start,740 861 877,1363,H-343,700 033,yes,861 877,0,none,yes
+TAB:I,3,all,either,start,740 900 004,1810,H-930,700 032,yes,900 004,0,none,yes
+TAB:I,3,all,either,start,824 892 413,295 472 1323 1787 1788 1864,H-1187 H-2084 H-301 H-905 H-906 H-988,151 229 | 400 740 636 240 031 032 171 | 526 555 235 | 740 924,no,892 413,0,none,yes
+TAB:I,3,all,either,start,868 705 590,234 532 647 1778 1781,- H-2069 H-2062 H-896 H-899,400 156 435 255 | 400 520 231 240 | 700 034 400 525 550,no,705 590,0,none,yes
+TAB:I,3,all,either,start,868 706 590,390 671 1321 1779 4052,H-2063 H-2066 H-299 H-1181 H-897,400 156 435 255,no,706 590,0,none,yes
+TAB:I,3,all,either,start,869 060 820,681,H-2090,400 740 892 617,no,060 820,0,none,yes
+TAB:I,3,all,either,middle,002 861 416,476 488 518 621 665 1792,H-2094 H-2097 H-2095 - H-2096 H-910,034 700 | 700 034,yes,002 416,0,none,yes
+TAB:I,3,all,either,middle,003 861 031,1327,H-305,740 255 061,no,003 031,0,none,yes
+TAB:I,3,all,either,middle,074 220 415,827,H-2145,700 034,yes,074 415,0,none,yes
+TAB:I,3,all,either,middle,090 740 327,838,H-2190,861 003,no,090 327,0,none,yes
+TAB:I,3,all,either,middle,090 740 362,1365,H-345,700 033,yes,090 362,0,none,yes
+TAB:I,3,all,either,middle,090 740 792,740 752,- H-2143,700 034,yes,090 792,0,none,yes
+TAB:I,3,all,either,middle,154 435 255,274,-,700 034,yes,154 255,0,none,yes
+TAB:I,3,all,either,middle,156 435 255,1861,H-985,700 034,yes,156 255,0,none,yes
+TAB:I,3,all,either,middle,220 700 004,1324 1793 4056,H-302 H-912 H-1191,400 740 760 220 416 | 400 760 740 220 416,no,220 004,0,none,no
+TAB:I,3,all,either,middle,400 151 229,1828,H-948,700 033,yes,400 229,0,none,yes
+TAB:I,3,all,either,middle,400 158 592,1823 1824,H-943 H-944,700 032,yes,400 592,0,none,yes
+TAB:I,3,all,either,middle,400 158 690,834,H-2185,700 032,yes,400 690,0,none,yes
+TAB:I,3,all,either,middle,400 740 176,260 265 1330 1331 1334 1335 1336 1337 1338 1339 1372 1375 1376 1813 1814 1815 1816 1837 1839 1855 1856 4073 4077 4085 4086 4087 4088 5470,- H-1273 H-308 H-309 H-312 H-313 H-314 H-315 H-316 H-317 H-353 H-356 H-357 H-933 H-934 H-935 H-936 H-960 H-962 H-978 H-979 H-1302 H-1303 H-1344 H-1345 H-1346 H-1347 H-1304,034 700 | 700 032 | 700 033 | 700 034,yes,400 176,0,none,yes
+TAB:I,3,all,either,middle,400 740 178,1333 1836,H-311 H-959,700 033,yes,400 178,0,none,yes
+TAB:I,3,all,either,middle,400 740 337,1775,H-893,700 034,yes,400 337,0,none,yes
+TAB:I,3,all,either,middle,400 740 681,843,H-2109,690 032 025,no,400 681,0,none,yes
+TAB:I,3,all,either,middle,416 590 033,310 786,H-911 H-2099,033 255 | 255 033,no,416 033,0,none,yes
+TAB:I,3,all,either,middle,520 220 016,1822,H-942,033 700,yes,520 016,0,none,yes
+TAB:I,3,all,either,middle,520 220 415,481 816 848 1366 1820 1821,H-2148 H-2240 H-2149 H-346 H-940 H-941,110 | 590 032 645 003 | 700 090 | 869 575,no,520 415,0,none,yes
+TAB:I,3,all,either,middle,520 220 415,841 1341 1818 1819 4069,H-2146 H-319 H-938 H-939 H-1284,034 700 | 700 032 | 700 034,yes,520 415,0,none,yes
+TAB:I,3,all,either,middle,526 550 220,1364 1378,H-344 H-359,032 700 | 700 033,yes,526 220,0,none,yes
+TAB:I,3,all,either,middle,526 550 233,1845,H-968,700 032,yes,526 233,0,none,yes
+TAB:I,3,all,either,middle,526 555 235,472,H-2084,824 892 413,no,526 235,0,none,yes
+TAB:I,3,all,either,middle,527 550 233,1061,H-1294,700 032,yes,527 233,0,none,yes
+TAB:I,3,all,either,middle,690 032 025,843,H-2109,400 740 681,no,690 025,0,none,yes
+TAB:I,3,all,either,middle,690 368 817,405 1322,H-2192 H-300,400 740 776 495 | 740 630 240 031 032 171,no,690 817,0,none,yes
+TAB:I,3,all,either,middle,700 031 033,630,H-2207,400 740 032 027,no,700 033,0,none,no
+TAB:I,3,all,either,middle,700 220 004,311,H-1192,400 740 767 220 416,no,700 004,0,none,no
+TAB:I,3,all,either,middle,740 032 025,871,H-2206,700 034,yes,740 025,0,none,yes
+TAB:I,3,all,either,middle,740 032 059,1326,H-304,690 681,no,740 059,0,none,yes
+TAB:I,3,all,either,middle,740 032 840,1328,H-306,700 033,yes,740 840,0,none,yes
+TAB:I,3,all,either,middle,740 100 176,3932,H-2137,700 034,yes,740 176,0,none,yes
+TAB:I,3,all,either,middle,740 100 240,1345,H-323,033 700,yes,740 240,2,no,yes
+TAB:I,3,all,either,middle,740 143 067,425,H-2125,700 033,yes,740 067,0,none,yes
+TAB:I,3,all,either,middle,740 255 032,643,H-2198,700 032,yes,740 032,0,none,yes
+TAB:I,3,all,either,middle,740 255 061,840 1327 1801,H-2123 H-305 H-921,003 861 031 | 861 003,no,740 061,0,none,yes
+TAB:I,3,all,either,middle,740 636 240,1799,H-919,690 687,no,740 240,2,mixed,yes
+TAB:I,3,all,either,middle,740 760 240,1785,H-903,700 034 690 368 817,no,740 240,2,mixed,yes
+TAB:I,3,all,either,middle,740 760 382,1852,H-975,700 032,yes,740 382,0,none,yes
+TAB:I,3,all,either,middle,740 760 797,1381,H-362,700 032,yes,740 797,0,none,yes
+TAB:I,3,all,either,middle,740 797 688,830,H-2104,400 137,no,740 688,0,none,yes
+TAB:I,3,all,either,middle,740 840 013,1348 1804 1805,H-326 H-924 H-925,700 033,yes,740 013,0,none,yes
+TAB:I,3,all,either,middle,740 861 877,1363,H-343,700 033,yes,740 877,0,none,yes
+TAB:I,3,all,either,middle,740 900 004,1810,H-930,700 032,yes,740 004,0,none,yes
+TAB:I,3,all,either,middle,824 892 413,295 472 1323 1787 1788 1864,H-1187 H-2084 H-301 H-905 H-906 H-988,151 229 | 400 740 636 240 031 032 171 | 526 555 235 | 740 924,no,824 413,0,none,yes
+TAB:I,3,all,either,middle,868 705 590,234 532 647 1778 1781,- H-2069 H-2062 H-896 H-899,400 156 435 255 | 400 520 231 240 | 700 034 400 525 550,no,868 590,1,no,yes
+TAB:I,3,all,either,middle,868 706 590,390 671 1321 1779 4052,H-2063 H-2066 H-299 H-1181 H-897,400 156 435 255,no,868 590,1,no,yes
+TAB:I,3,all,either,middle,869 060 820,681,H-2090,400 740 892 617,no,869 820,0,none,yes
+TAB:I,3,fair,tall,end,002 861 416,476 488 518 621 665,H-2094 H-2097 H-2095 - H-2096,034 700 | 700 034,yes,002 861,0,none,yes
+TAB:I,3,fair,tall,end,074 220 415,827,H-2145,700 034,yes,074 220,0,none,yes
+TAB:I,3,fair,tall,end,090 740 327,838,H-2190,861 003,no,090 740,2,yes,yes
+TAB:I,3,fair,tall,end,090 740 362,1365,H-345,700 033,yes,090 740,2,mixed,yes
+TAB:I,3,fair,tall,end,090 740 792,740 752,- H-2143,700 034,yes,090 740,2,mixed,yes
+TAB:I,3,fair,tall,end,220 700 004,1324 1793 4056,H-302 H-912 H-1191,400 740 760 220 416 | 400 760 740 220 416,no,220 700,0,none,no
+TAB:I,3,fair,tall,end,400 151 229,1828,H-948,700 033,yes,400 151,0,none,yes
+TAB:I,3,fair,tall,end,400 158 690,834,H-2185,700 032,yes,400 158,0,none,yes
+TAB:I,3,fair,tall,end,400 740 176,260 265 1330 1331 1334 1335 1336 1337 1338 1339 1372 1375 1813 1814 1837 1839 1855 1856 4073 4077 4085 4087 4088,- H-1273 H-308 H-309 H-312 H-313 H-314 H-315 H-316 H-317 H-353 H-356 H-933 H-934 H-960 H-962 H-978 H-979 H-1302 H-1303 H-1344 H-1346 H-1347,034 700 | 700 032 | 700 033 | 700 034,yes,400 740,2,yes,yes
+TAB:I,3,fair,tall,end,400 740 178,1333 1836,H-311 H-959,700 033,yes,400 740,2,yes,yes
+TAB:I,3,fair,tall,end,400 740 337,1775,H-893,700 034,yes,400 740,2,yes,yes
+TAB:I,3,fair,tall,end,520 220 016,1822,H-942,033 700,yes,520 220,1,mixed,yes
+TAB:I,3,fair,tall,end,520 220 415,481 816 848 1366 1820,H-2148 H-2240 H-2149 H-346 H-940,110 | 590 032 645 003 | 700 090 | 869 575,no,520 220,1,yes,yes
+TAB:I,3,fair,tall,end,520 220 415,841 1341 1818 4069,H-2146 H-319 H-938 H-1284,034 700 | 700 032 | 700 034,yes,520 220,1,yes,yes
+TAB:I,3,fair,tall,end,526 550 233,1845,H-968,700 032,yes,526 550,0,none,yes
+TAB:I,3,fair,tall,end,526 555 235,472,H-2084,824 892 413,no,526 555,0,none,yes
+TAB:I,3,fair,tall,end,527 550 233,1061,H-1294,700 032,yes,527 550,0,none,yes
+TAB:I,3,fair,tall,end,690 368 817,405,H-2192,740 630 240 031 032 171,no,690 368,0,none,yes
+TAB:I,3,fair,tall,end,700 031 033,630,H-2207,400 740 032 027,no,700 031,0,none,no
+TAB:I,3,fair,tall,end,700 220 004,311,H-1192,400 740 767 220 416,no,700 220,0,none,no
+TAB:I,3,fair,tall,end,740 032 840,1328,H-306,700 033,yes,740 032,0,none,yes
+TAB:I,3,fair,tall,end,740 100 176,3932,H-2137,700 034,yes,740 100,1,yes,yes
+TAB:I,3,fair,tall,end,740 100 240,1345,H-323,033 700,yes,740 100,1,yes,yes
+TAB:I,3,fair,tall,end,740 143 067,425,H-2125,700 033,yes,740 143,0,none,yes
+TAB:I,3,fair,tall,end,740 255 032,643,H-2198,700 032,yes,740 255,0,none,yes
+TAB:I,3,fair,tall,end,740 760 797,1381,H-362,700 032,yes,740 760,0,none,yes
+TAB:I,3,fair,tall,end,740 797 688,830,H-2104,400 137,no,740 797,0,none,yes
+TAB:I,3,fair,tall,end,740 840 013,1348 1804 1805,H-326 H-924 H-925,700 033,yes,740 840,0,none,yes
+TAB:I,3,fair,tall,end,740 861 877,1363,H-343,700 033,yes,740 861,0,none,yes
+TAB:I,3,fair,tall,end,824 892 413,472 1323,H-2084 H-301,400 740 636 240 031 032 171 | 526 555 235,no,824 892,0,none,yes
+TAB:I,3,fair,tall,end,868 705 590,532 647 1778,H-2069 H-2062 H-896,400 156 435 255 | 700 034 400 525 550,no,868 705,0,none,yes
+TAB:I,3,fair,tall,end,868 706 590,390 671 1321 1779 4052,H-2063 H-2066 H-299 H-1181 H-897,400 156 435 255,no,868 706,0,none,yes
+TAB:I,3,fair,tall,start,002 861 416,476 488 518 621 665,H-2094 H-2097 H-2095 - H-2096,034 700 | 700 034,yes,861 416,0,none,yes
+TAB:I,3,fair,tall,start,074 220 415,827,H-2145,700 034,yes,220 415,1,mixed,yes
+TAB:I,3,fair,tall,start,090 740 327,838,H-2190,861 003,no,740 327,0,none,yes
+TAB:I,3,fair,tall,start,090 740 362,1365,H-345,700 033,yes,740 362,0,none,yes
+TAB:I,3,fair,tall,start,090 740 792,740 752,- H-2143,700 034,yes,740 792,0,none,yes
+TAB:I,3,fair,tall,start,220 700 004,1324 1793 4056,H-302 H-912 H-1191,400 740 760 220 416 | 400 760 740 220 416,no,700 004,0,none,no
+TAB:I,3,fair,tall,start,400 151 229,1828,H-948,700 033,yes,151 229,0,none,yes
+TAB:I,3,fair,tall,start,400 158 690,834,H-2185,700 032,yes,158 690,0,none,yes
+TAB:I,3,fair,tall,start,400 740 176,260 265 1330 1331 1334 1335 1336 1337 1338 1339 1372 1375 1813 1814 1837 1839 1855 1856 4073 4077 4085 4087 4088,- H-1273 H-308 H-309 H-312 H-313 H-314 H-315 H-316 H-317 H-353 H-356 H-933 H-934 H-960 H-962 H-978 H-979 H-1302 H-1303 H-1344 H-1346 H-1347,034 700 | 700 032 | 700 033 | 700 034,yes,740 176,0,none,yes
+TAB:I,3,fair,tall,start,400 740 178,1333 1836,H-311 H-959,700 033,yes,740 178,0,none,yes
+TAB:I,3,fair,tall,start,400 740 337,1775,H-893,700 034,yes,740 337,0,none,yes
+TAB:I,3,fair,tall,start,520 220 016,1822,H-942,033 700,yes,220 016,0,none,yes
+TAB:I,3,fair,tall,start,520 220 415,481 816 848 1366 1820,H-2148 H-2240 H-2149 H-346 H-940,110 | 590 032 645 003 | 700 090 | 869 575,no,220 415,1,yes,yes
+TAB:I,3,fair,tall,start,520 220 415,841 1341 1818 4069,H-2146 H-319 H-938 H-1284,034 700 | 700 032 | 700 034,yes,220 415,1,yes,yes
+TAB:I,3,fair,tall,start,526 550 233,1845,H-968,700 032,yes,550 233,1,yes,yes
+TAB:I,3,fair,tall,start,526 555 235,472,H-2084,824 892 413,no,555 235,0,none,yes
+TAB:I,3,fair,tall,start,527 550 233,1061,H-1294,700 032,yes,550 233,1,yes,yes
+TAB:I,3,fair,tall,start,690 368 817,405,H-2192,740 630 240 031 032 171,no,368 817,0,none,yes
+TAB:I,3,fair,tall,start,700 031 033,630,H-2207,400 740 032 027,no,031 033,0,none,no
+TAB:I,3,fair,tall,start,700 220 004,311,H-1192,400 740 767 220 416,no,220 004,0,none,no
+TAB:I,3,fair,tall,start,740 032 840,1328,H-306,700 033,yes,032 840,0,none,yes
+TAB:I,3,fair,tall,start,740 100 176,3932,H-2137,700 034,yes,100 176,0,none,yes
+TAB:I,3,fair,tall,start,740 100 240,1345,H-323,033 700,yes,100 240,0,none,yes
+TAB:I,3,fair,tall,start,740 143 067,425,H-2125,700 033,yes,143 067,0,none,yes
+TAB:I,3,fair,tall,start,740 255 032,643,H-2198,700 032,yes,255 032,0,none,yes
+TAB:I,3,fair,tall,start,740 760 797,1381,H-362,700 032,yes,760 797,0,none,yes
+TAB:I,3,fair,tall,start,740 797 688,830,H-2104,400 137,no,797 688,0,none,yes
+TAB:I,3,fair,tall,start,740 840 013,1348 1804 1805,H-326 H-924 H-925,700 033,yes,840 013,0,none,yes
+TAB:I,3,fair,tall,start,740 861 877,1363,H-343,700 033,yes,861 877,0,none,yes
+TAB:I,3,fair,tall,start,824 892 413,472 1323,H-2084 H-301,400 740 636 240 031 032 171 | 526 555 235,no,892 413,0,none,yes
+TAB:I,3,fair,tall,start,868 705 590,532 647 1778,H-2069 H-2062 H-896,400 156 435 255 | 700 034 400 525 550,no,705 590,0,none,yes
+TAB:I,3,fair,tall,start,868 706 590,390 671 1321 1779 4052,H-2063 H-2066 H-299 H-1181 H-897,400 156 435 255,no,706 590,0,none,yes
+TAB:I,3,fair,tall,middle,002 861 416,476 488 518 621 665,H-2094 H-2097 H-2095 - H-2096,034 700 | 700 034,yes,002 416,0,none,yes
+TAB:I,3,fair,tall,middle,074 220 415,827,H-2145,700 034,yes,074 415,0,none,yes
+TAB:I,3,fair,tall,middle,090 740 327,838,H-2190,861 003,no,090 327,0,none,yes
+TAB:I,3,fair,tall,middle,090 740 362,1365,H-345,700 033,yes,090 362,0,none,yes
+TAB:I,3,fair,tall,middle,090 740 792,740 752,- H-2143,700 034,yes,090 792,0,none,yes
+TAB:I,3,fair,tall,middle,220 700 004,1324 1793 4056,H-302 H-912 H-1191,400 740 760 220 416 | 400 760 740 220 416,no,220 004,0,none,no
+TAB:I,3,fair,tall,middle,400 151 229,1828,H-948,700 033,yes,400 229,0,none,yes
+TAB:I,3,fair,tall,middle,400 158 690,834,H-2185,700 032,yes,400 690,0,none,yes
+TAB:I,3,fair,tall,middle,400 740 176,260 265 1330 1331 1334 1335 1336 1337 1338 1339 1372 1375 1813 1814 1837 1839 1855 1856 4073 4077 4085 4087 4088,- H-1273 H-308 H-309 H-312 H-313 H-314 H-315 H-316 H-317 H-353 H-356 H-933 H-934 H-960 H-962 H-978 H-979 H-1302 H-1303 H-1344 H-1346 H-1347,034 700 | 700 032 | 700 033 | 700 034,yes,400 176,0,none,yes
+TAB:I,3,fair,tall,middle,400 740 178,1333 1836,H-311 H-959,700 033,yes,400 178,0,none,yes
+TAB:I,3,fair,tall,middle,400 740 337,1775,H-893,700 034,yes,400 337,0,none,yes
+TAB:I,3,fair,tall,middle,520 220 016,1822,H-942,033 700,yes,520 016,0,none,yes
+TAB:I,3,fair,tall,middle,520 220 415,481 816 848 1366 1820,H-2148 H-2240 H-2149 H-346 H-940,110 | 590 032 645 003 | 700 090 | 869 575,no,520 415,0,none,yes
+TAB:I,3,fair,tall,middle,520 220 415,841 1341 1818 4069,H-2146 H-319 H-938 H-1284,034 700 | 700 032 | 700 034,yes,520 415,0,none,yes
+TAB:I,3,fair,tall,middle,526 550 233,1845,H-968,700 032,yes,526 233,0,none,yes
+TAB:I,3,fair,tall,middle,526 555 235,472,H-2084,824 892 413,no,526 235,0,none,yes
+TAB:I,3,fair,tall,middle,527 550 233,1061,H-1294,700 032,yes,527 233,0,none,yes
+TAB:I,3,fair,tall,middle,690 368 817,405,H-2192,740 630 240 031 032 171,no,690 817,0,none,yes
+TAB:I,3,fair,tall,middle,700 031 033,630,H-2207,400 740 032 027,no,700 033,0,none,no
+TAB:I,3,fair,tall,middle,700 220 004,311,H-1192,400 740 767 220 416,no,700 004,0,none,no
+TAB:I,3,fair,tall,middle,740 032 840,1328,H-306,700 033,yes,740 840,0,none,yes
+TAB:I,3,fair,tall,middle,740 100 176,3932,H-2137,700 034,yes,740 176,0,none,yes
+TAB:I,3,fair,tall,middle,740 100 240,1345,H-323,033 700,yes,740 240,0,none,yes
+TAB:I,3,fair,tall,middle,740 143 067,425,H-2125,700 033,yes,740 067,0,none,yes
+TAB:I,3,fair,tall,middle,740 255 032,643,H-2198,700 032,yes,740 032,0,none,yes
+TAB:I,3,fair,tall,middle,740 760 797,1381,H-362,700 032,yes,740 797,0,none,yes
+TAB:I,3,fair,tall,middle,740 797 688,830,H-2104,400 137,no,740 688,0,none,yes
+TAB:I,3,fair,tall,middle,740 840 013,1348 1804 1805,H-326 H-924 H-925,700 033,yes,740 013,0,none,yes
+TAB:I,3,fair,tall,middle,740 861 877,1363,H-343,700 033,yes,740 877,0,none,yes
+TAB:I,3,fair,tall,middle,824 892 413,472 1323,H-2084 H-301,400 740 636 240 031 032 171 | 526 555 235,no,824 413,0,none,yes
+TAB:I,3,fair,tall,middle,868 705 590,532 647 1778,H-2069 H-2062 H-896,400 156 435 255 | 700 034 400 525 550,no,868 590,1,no,yes
+TAB:I,3,fair,tall,middle,868 706 590,390 671 1321 1779 4052,H-2063 H-2066 H-299 H-1181 H-897,400 156 435 255,no,868 590,1,no,yes
+TAB:I,3,fair,either,end,002 861 416,476 488 518 621 665,H-2094 H-2097 H-2095 - H-2096,034 700 | 700 034,yes,002 861,0,none,yes
+TAB:I,3,fair,either,end,074 220 415,827,H-2145,700 034,yes,074 220,0,none,yes
+TAB:I,3,fair,either,end,090 740 327,838,H-2190,861 003,no,090 740,2,yes,yes
+TAB:I,3,fair,either,end,090 740 362,1365,H-345,700 033,yes,090 740,2,mixed,yes
+TAB:I,3,fair,either,end,090 740 792,740 752,- H-2143,700 034,yes,090 740,2,mixed,yes
+TAB:I,3,fair,either,end,220 700 004,1324 1793 4056,H-302 H-912 H-1191,400 740 760 220 416 | 400 760 740 220 416,no,220 700,0,none,no
+TAB:I,3,fair,either,end,400 151 229,1828,H-948,700 033,yes,400 151,0,none,yes
+TAB:I,3,fair,either,end,400 158 690,834,H-2185,700 032,yes,400 158,0,none,yes
+TAB:I,3,fair,either,end,400 740 176,260 265 1330 1331 1334 1335 1336 1337 1338 1339 1372 1375 1813 1814 1837 1839 1855 1856 4073 4077 4085 4087 4088,- H-1273 H-308 H-309 H-312 H-313 H-314 H-315 H-316 H-317 H-353 H-356 H-933 H-934 H-960 H-962 H-978 H-979 H-1302 H-1303 H-1344 H-1346 H-1347,034 700 | 700 032 | 700 033 | 700 034,yes,400 740,2,yes,yes
+TAB:I,3,fair,either,end,400 740 178,1333 1836,H-311 H-959,700 033,yes,400 740,2,yes,yes
+TAB:I,3,fair,either,end,400 740 337,1775,H-893,700 034,yes,400 740,2,yes,yes
+TAB:I,3,fair,either,end,520 220 016,1822,H-942,033 700,yes,520 220,1,mixed,yes
+TAB:I,3,fair,either,end,520 220 415,481 816 848 1366 1820,H-2148 H-2240 H-2149 H-346 H-940,110 | 590 032 645 003 | 700 090 | 869 575,no,520 220,1,yes,yes
+TAB:I,3,fair,either,end,520 220 415,841 1341 1818 4069,H-2146 H-319 H-938 H-1284,034 700 | 700 032 | 700 034,yes,520 220,1,yes,yes
+TAB:I,3,fair,either,end,526 550 233,1845,H-968,700 032,yes,526 550,0,none,yes
+TAB:I,3,fair,either,end,526 555 235,472,H-2084,824 892 413,no,526 555,0,none,yes
+TAB:I,3,fair,either,end,527 550 233,1061,H-1294,700 032,yes,527 550,0,none,yes
+TAB:I,3,fair,either,end,690 368 817,405,H-2192,740 630 240 031 032 171,no,690 368,0,none,yes
+TAB:I,3,fair,either,end,700 031 033,630,H-2207,400 740 032 027,no,700 031,0,none,no
+TAB:I,3,fair,either,end,700 220 004,311,H-1192,400 740 767 220 416,no,700 220,0,none,no
+TAB:I,3,fair,either,end,740 032 840,1328,H-306,700 033,yes,740 032,0,none,yes
+TAB:I,3,fair,either,end,740 100 176,3932,H-2137,700 034,yes,740 100,1,yes,yes
+TAB:I,3,fair,either,end,740 100 240,1345,H-323,033 700,yes,740 100,1,yes,yes
+TAB:I,3,fair,either,end,740 143 067,425,H-2125,700 033,yes,740 143,0,none,yes
+TAB:I,3,fair,either,end,740 255 032,643,H-2198,700 032,yes,740 255,0,none,yes
+TAB:I,3,fair,either,end,740 760 797,1381,H-362,700 032,yes,740 760,0,none,yes
+TAB:I,3,fair,either,end,740 797 688,830,H-2104,400 137,no,740 797,0,none,yes
+TAB:I,3,fair,either,end,740 840 013,1348 1804 1805,H-326 H-924 H-925,700 033,yes,740 840,0,none,yes
+TAB:I,3,fair,either,end,740 861 877,1363,H-343,700 033,yes,740 861,0,none,yes
+TAB:I,3,fair,either,end,824 892 413,472 1323,H-2084 H-301,400 740 636 240 031 032 171 | 526 555 235,no,824 892,0,none,yes
+TAB:I,3,fair,either,end,868 705 590,532 647 1778,H-2069 H-2062 H-896,400 156 435 255 | 700 034 400 525 550,no,868 705,0,none,yes
+TAB:I,3,fair,either,end,868 706 590,390 671 1321 1779 4052,H-2063 H-2066 H-299 H-1181 H-897,400 156 435 255,no,868 706,0,none,yes
+TAB:I,3,fair,either,start,002 861 416,476 488 518 621 665,H-2094 H-2097 H-2095 - H-2096,034 700 | 700 034,yes,861 416,0,none,yes
+TAB:I,3,fair,either,start,074 220 415,827,H-2145,700 034,yes,220 415,1,mixed,yes
+TAB:I,3,fair,either,start,090 740 327,838,H-2190,861 003,no,740 327,0,none,yes
+TAB:I,3,fair,either,start,090 740 362,1365,H-345,700 033,yes,740 362,0,none,yes
+TAB:I,3,fair,either,start,090 740 792,740 752,- H-2143,700 034,yes,740 792,0,none,yes
+TAB:I,3,fair,either,start,220 700 004,1324 1793 4056,H-302 H-912 H-1191,400 740 760 220 416 | 400 760 740 220 416,no,700 004,0,none,no
+TAB:I,3,fair,either,start,400 151 229,1828,H-948,700 033,yes,151 229,0,none,yes
+TAB:I,3,fair,either,start,400 158 690,834,H-2185,700 032,yes,158 690,0,none,yes
+TAB:I,3,fair,either,start,400 740 176,260 265 1330 1331 1334 1335 1336 1337 1338 1339 1372 1375 1813 1814 1837 1839 1855 1856 4073 4077 4085 4087 4088,- H-1273 H-308 H-309 H-312 H-313 H-314 H-315 H-316 H-317 H-353 H-356 H-933 H-934 H-960 H-962 H-978 H-979 H-1302 H-1303 H-1344 H-1346 H-1347,034 700 | 700 032 | 700 033 | 700 034,yes,740 176,0,none,yes
+TAB:I,3,fair,either,start,400 740 178,1333 1836,H-311 H-959,700 033,yes,740 178,0,none,yes
+TAB:I,3,fair,either,start,400 740 337,1775,H-893,700 034,yes,740 337,0,none,yes
+TAB:I,3,fair,either,start,520 220 016,1822,H-942,033 700,yes,220 016,0,none,yes
+TAB:I,3,fair,either,start,520 220 415,481 816 848 1366 1820,H-2148 H-2240 H-2149 H-346 H-940,110 | 590 032 645 003 | 700 090 | 869 575,no,220 415,1,yes,yes
+TAB:I,3,fair,either,start,520 220 415,841 1341 1818 4069,H-2146 H-319 H-938 H-1284,034 700 | 700 032 | 700 034,yes,220 415,1,yes,yes
+TAB:I,3,fair,either,start,526 550 233,1845,H-968,700 032,yes,550 233,1,yes,yes
+TAB:I,3,fair,either,start,526 555 235,472,H-2084,824 892 413,no,555 235,0,none,yes
+TAB:I,3,fair,either,start,527 550 233,1061,H-1294,700 032,yes,550 233,1,yes,yes
+TAB:I,3,fair,either,start,690 368 817,405,H-2192,740 630 240 031 032 171,no,368 817,0,none,yes
+TAB:I,3,fair,either,start,700 031 033,630,H-2207,400 740 032 027,no,031 033,0,none,no
+TAB:I,3,fair,either,start,700 220 004,311,H-1192,400 740 767 220 416,no,220 004,0,none,no
+TAB:I,3,fair,either,start,740 032 840,1328,H-306,700 033,yes,032 840,0,none,yes
+TAB:I,3,fair,either,start,740 100 176,3932,H-2137,700 034,yes,100 176,0,none,yes
+TAB:I,3,fair,either,start,740 100 240,1345,H-323,033 700,yes,100 240,0,none,yes
+TAB:I,3,fair,either,start,740 143 067,425,H-2125,700 033,yes,143 067,0,none,yes
+TAB:I,3,fair,either,start,740 255 032,643,H-2198,700 032,yes,255 032,0,none,yes
+TAB:I,3,fair,either,start,740 760 797,1381,H-362,700 032,yes,760 797,0,none,yes
+TAB:I,3,fair,either,start,740 797 688,830,H-2104,400 137,no,797 688,0,none,yes
+TAB:I,3,fair,either,start,740 840 013,1348 1804 1805,H-326 H-924 H-925,700 033,yes,840 013,0,none,yes
+TAB:I,3,fair,either,start,740 861 877,1363,H-343,700 033,yes,861 877,0,none,yes
+TAB:I,3,fair,either,start,824 892 413,472 1323,H-2084 H-301,400 740 636 240 031 032 171 | 526 555 235,no,892 413,0,none,yes
+TAB:I,3,fair,either,start,868 705 590,532 647 1778,H-2069 H-2062 H-896,400 156 435 255 | 700 034 400 525 550,no,705 590,0,none,yes
+TAB:I,3,fair,either,start,868 706 590,390 671 1321 1779 4052,H-2063 H-2066 H-299 H-1181 H-897,400 156 435 255,no,706 590,0,none,yes
+TAB:I,3,fair,either,middle,002 861 416,476 488 518 621 665,H-2094 H-2097 H-2095 - H-2096,034 700 | 700 034,yes,002 416,0,none,yes
+TAB:I,3,fair,either,middle,074 220 415,827,H-2145,700 034,yes,074 415,0,none,yes
+TAB:I,3,fair,either,middle,090 740 327,838,H-2190,861 003,no,090 327,0,none,yes
+TAB:I,3,fair,either,middle,090 740 362,1365,H-345,700 033,yes,090 362,0,none,yes
+TAB:I,3,fair,either,middle,090 740 792,740 752,- H-2143,700 034,yes,090 792,0,none,yes
+TAB:I,3,fair,either,middle,220 700 004,1324 1793 4056,H-302 H-912 H-1191,400 740 760 220 416 | 400 760 740 220 416,no,220 004,0,none,no
+TAB:I,3,fair,either,middle,400 151 229,1828,H-948,700 033,yes,400 229,0,none,yes
+TAB:I,3,fair,either,middle,400 158 690,834,H-2185,700 032,yes,400 690,0,none,yes
+TAB:I,3,fair,either,middle,400 740 176,260 265 1330 1331 1334 1335 1336 1337 1338 1339 1372 1375 1813 1814 1837 1839 1855 1856 4073 4077 4085 4087 4088,- H-1273 H-308 H-309 H-312 H-313 H-314 H-315 H-316 H-317 H-353 H-356 H-933 H-934 H-960 H-962 H-978 H-979 H-1302 H-1303 H-1344 H-1346 H-1347,034 700 | 700 032 | 700 033 | 700 034,yes,400 176,0,none,yes
+TAB:I,3,fair,either,middle,400 740 178,1333 1836,H-311 H-959,700 033,yes,400 178,0,none,yes
+TAB:I,3,fair,either,middle,400 740 337,1775,H-893,700 034,yes,400 337,0,none,yes
+TAB:I,3,fair,either,middle,520 220 016,1822,H-942,033 700,yes,520 016,0,none,yes
+TAB:I,3,fair,either,middle,520 220 415,481 816 848 1366 1820,H-2148 H-2240 H-2149 H-346 H-940,110 | 590 032 645 003 | 700 090 | 869 575,no,520 415,0,none,yes
+TAB:I,3,fair,either,middle,520 220 415,841 1341 1818 4069,H-2146 H-319 H-938 H-1284,034 700 | 700 032 | 700 034,yes,520 415,0,none,yes
+TAB:I,3,fair,either,middle,526 550 233,1845,H-968,700 032,yes,526 233,0,none,yes
+TAB:I,3,fair,either,middle,526 555 235,472,H-2084,824 892 413,no,526 235,0,none,yes
+TAB:I,3,fair,either,middle,527 550 233,1061,H-1294,700 032,yes,527 233,0,none,yes
+TAB:I,3,fair,either,middle,690 368 817,405,H-2192,740 630 240 031 032 171,no,690 817,0,none,yes
+TAB:I,3,fair,either,middle,700 031 033,630,H-2207,400 740 032 027,no,700 033,0,none,no
+TAB:I,3,fair,either,middle,700 220 004,311,H-1192,400 740 767 220 416,no,700 004,0,none,no
+TAB:I,3,fair,either,middle,740 032 840,1328,H-306,700 033,yes,740 840,0,none,yes
+TAB:I,3,fair,either,middle,740 100 176,3932,H-2137,700 034,yes,740 176,0,none,yes
+TAB:I,3,fair,either,middle,740 100 240,1345,H-323,033 700,yes,740 240,0,none,yes
+TAB:I,3,fair,either,middle,740 143 067,425,H-2125,700 033,yes,740 067,0,none,yes
+TAB:I,3,fair,either,middle,740 255 032,643,H-2198,700 032,yes,740 032,0,none,yes
+TAB:I,3,fair,either,middle,740 760 797,1381,H-362,700 032,yes,740 797,0,none,yes
+TAB:I,3,fair,either,middle,740 797 688,830,H-2104,400 137,no,740 688,0,none,yes
+TAB:I,3,fair,either,middle,740 840 013,1348 1804 1805,H-326 H-924 H-925,700 033,yes,740 013,0,none,yes
+TAB:I,3,fair,either,middle,740 861 877,1363,H-343,700 033,yes,740 877,0,none,yes
+TAB:I,3,fair,either,middle,824 892 413,472 1323,H-2084 H-301,400 740 636 240 031 032 171 | 526 555 235,no,824 413,0,none,yes
+TAB:I,3,fair,either,middle,868 705 590,532 647 1778,H-2069 H-2062 H-896,400 156 435 255 | 700 034 400 525 550,no,868 590,1,no,yes
+TAB:I,3,fair,either,middle,868 706 590,390 671 1321 1779 4052,H-2063 H-2066 H-299 H-1181 H-897,400 156 435 255,no,868 590,1,no,yes
+TAB:I,4,all,tall,end,001 480 388 032,814,H-2134,700 034,yes,001 480 388,0,none,yes
+TAB:I,4,all,tall,end,031 480 388 032,866,H-2133,700 034,yes,031 480 388,0,none,yes
+TAB:I,4,all,tall,end,388 134 368 590,1831,H-951,700 033,yes,388 134 368,0,none,yes
+TAB:I,4,all,tall,end,390 004 155 390,519,H-2186,700 032,yes,390 004 155,0,none,yes
+TAB:I,4,all,tall,end,400 156 140 032,264,H-1287,700 033,yes,400 156 140,0,none,yes
+TAB:I,4,all,tall,end,400 156 384 031,1346,H-324,700 034,yes,400 156 384,0,none,yes
+TAB:I,4,all,tall,end,400 156 435 255,234 390 647 671 1321 1778 1779 4052,- H-2063 H-2062 H-2066 H-299 H-896 H-1181 H-897,868 705 590 | 868 706 590,no,400 156 435,0,none,yes
+TAB:I,4,all,tall,end,400 520 231 240,1781,H-899,868 705 590,no,400 520 231,0,none,yes
+TAB:I,4,all,tall,end,400 740 032 014,640,H-2108,690 681,no,400 740 032,5,mixed,yes
+TAB:I,4,all,tall,end,400 740 032 015,490,H-2184,700 032,yes,400 740 032,5,mixed,yes
+TAB:I,4,all,tall,end,400 740 032 025,638,H-2209,700 033,yes,400 740 032,5,mixed,yes
+TAB:I,4,all,tall,end,400 740 032 027,630 1797,H-2207 H-917,690 687 | 700 031 033,no,400 740 032,5,mixed,yes
+TAB:I,4,all,tall,end,400 740 032 027,549 659 1325,H-2208 H-2204 H-303,034 700 | 700 033 | 700 034,yes,400 740 032,5,mixed,yes
+TAB:I,4,all,tall,end,400 740 032 028,544 1344,H-2115 H-322,700 032 | 700 033,yes,400 740 032,5,mixed,yes
+TAB:I,4,all,tall,end,400 740 032 059,1796,H-916,700 033,yes,400 740 032,5,mixed,yes
+TAB:I,4,all,tall,end,400 740 176 240,753,H-2201,700 032,yes,400 740 176,0,none,yes
+TAB:I,4,all,tall,end,400 740 336 176,1362 1774,H-341 H-892,034 700 | 700 032,yes,400 740 336,0,none,yes
+TAB:I,4,all,tall,end,400 740 636 240,1320 1776 4031,H-298 H-894 H-1178,700 125 | 700 126,no,400 740 636,0,none,yes
+TAB:I,4,all,tall,end,400 740 637 240,1859,H-983,700 034,yes,400 740 637,0,none,yes
+TAB:I,4,all,tall,end,400 740 776 495,1322,H-300,690 368 817,no,400 740 776,0,none,yes
+TAB:I,4,all,tall,end,400 740 817 175,1051,H-1182,033 033,no,400 740 817,2,yes,yes
+TAB:I,4,all,tall,end,400 740 817 276,862,H-2070,700 034,yes,400 740 817,2,mixed,yes
+TAB:I,4,all,tall,end,400 740 817 491,801 1052 1782,H-2173 - H-900,700 032 | 700 033 | 700 034,yes,400 740 817,2,mixed,yes
+TAB:I,4,all,tall,end,400 740 892 617,681 897,H-2090 H-2089,869 060 001 820 | 869 060 820,no,400 740 892,0,none,yes
+TAB:I,4,all,tall,end,400 741 717 235,1350,H-328,690 004,no,400 741 717,0,none,yes
+TAB:I,4,all,tall,end,455 590 142 220,491 589,H-2127 H-2128,504 350 741 060 920,no,455 590 142,0,none,yes
+TAB:I,4,all,tall,end,565 740 176 231,397 418,H-2141 H-2140,700 034,yes,565 740 176,0,none,yes
+TAB:I,4,all,tall,end,590 032 645 003,848 1821,H-2149 H-941,520 220 415,no,590 032 645,0,none,yes
+TAB:I,4,all,tall,end,700 840 032 741,829,H-2211,700 032,yes,700 840 032,0,none,no
+TAB:I,4,all,tall,end,710 455 220 032,1830,H-950,033 700,yes,710 455 220,0,none,yes
+TAB:I,4,all,tall,end,740 032 840 002,1786,H-904,700 033 900 645 368 817,no,740 032 840,0,none,yes
+TAB:I,4,all,tall,end,740 690 630 240,1343,H-321,032 700,yes,740 690 630,0,none,yes
+TAB:I,4,all,tall,end,740 690 636 240,1058 1842 1843,H-1308 H-965 H-966,700 032 | 700 033,yes,740 690 636,0,none,yes
+TAB:I,4,all,tall,end,740 690 642 240,1369,H-350,700 034,yes,740 690 642,0,none,yes
+TAB:I,4,all,tall,end,824 032 578 415,1379,H-360,740 636 240 060 692,no,824 032 578,0,none,yes
+TAB:I,4,all,tall,end,869 060 001 820,897,H-2089,400 740 892 617,no,869 060 001,0,none,yes
+TAB:I,4,all,either,end,001 480 388 032,814,H-2134,700 034,yes,001 480 388,0,none,yes
+TAB:I,4,all,either,end,031 480 388 032,866,H-2133,700 034,yes,031 480 388,0,none,yes
+TAB:I,4,all,either,end,388 134 368 590,1831,H-951,700 033,yes,388 134 368,0,none,yes
+TAB:I,4,all,either,end,390 004 155 390,519,H-2186,700 032,yes,390 004 155,0,none,yes
+TAB:I,4,all,either,end,400 156 140 032,264,H-1287,700 033,yes,400 156 140,0,none,yes
+TAB:I,4,all,either,end,400 156 384 031,1346,H-324,700 034,yes,400 156 384,0,none,yes
+TAB:I,4,all,either,end,400 156 435 255,234 390 647 671 1321 1778 1779 4052,- H-2063 H-2062 H-2066 H-299 H-896 H-1181 H-897,868 705 590 | 868 706 590,no,400 156 435,0,none,yes
+TAB:I,4,all,either,end,400 520 231 240,1781,H-899,868 705 590,no,400 520 231,0,none,yes
+TAB:I,4,all,either,end,400 740 032 014,640,H-2108,690 681,no,400 740 032,5,mixed,yes
+TAB:I,4,all,either,end,400 740 032 015,490,H-2184,700 032,yes,400 740 032,5,mixed,yes
+TAB:I,4,all,either,end,400 740 032 025,638,H-2209,700 033,yes,400 740 032,5,mixed,yes
+TAB:I,4,all,either,end,400 740 032 027,630 1797,H-2207 H-917,690 687 | 700 031 033,no,400 740 032,5,mixed,yes
+TAB:I,4,all,either,end,400 740 032 027,549 659 1325,H-2208 H-2204 H-303,034 700 | 700 033 | 700 034,yes,400 740 032,5,mixed,yes
+TAB:I,4,all,either,end,400 740 032 028,544 1344,H-2115 H-322,700 032 | 700 033,yes,400 740 032,5,mixed,yes
+TAB:I,4,all,either,end,400 740 032 059,1796,H-916,700 033,yes,400 740 032,5,mixed,yes
+TAB:I,4,all,either,end,400 740 176 240,753,H-2201,700 032,yes,400 740 176,0,none,yes
+TAB:I,4,all,either,end,400 740 336 176,1362 1774,H-341 H-892,034 700 | 700 032,yes,400 740 336,0,none,yes
+TAB:I,4,all,either,end,400 740 636 240,1320 1776 4031,H-298 H-894 H-1178,700 125 | 700 126,no,400 740 636,0,none,yes
+TAB:I,4,all,either,end,400 740 637 240,1859,H-983,700 034,yes,400 740 637,0,none,yes
+TAB:I,4,all,either,end,400 740 776 495,1322,H-300,690 368 817,no,400 740 776,0,none,yes
+TAB:I,4,all,either,end,400 740 817 175,1051,H-1182,033 033,no,400 740 817,2,yes,yes
+TAB:I,4,all,either,end,400 740 817 276,862,H-2070,700 034,yes,400 740 817,2,mixed,yes
+TAB:I,4,all,either,end,400 740 817 491,801 1052 1782,H-2173 - H-900,700 032 | 700 033 | 700 034,yes,400 740 817,2,mixed,yes
+TAB:I,4,all,either,end,400 740 892 617,681 897,H-2090 H-2089,869 060 001 820 | 869 060 820,no,400 740 892,0,none,yes
+TAB:I,4,all,either,end,400 741 717 235,1350,H-328,690 004,no,400 741 717,0,none,yes
+TAB:I,4,all,either,end,455 590 142 220,491 589,H-2127 H-2128,504 350 741 060 920,no,455 590 142,0,none,yes
+TAB:I,4,all,either,end,565 740 176 231,397 418,H-2141 H-2140,700 034,yes,565 740 176,0,none,yes
+TAB:I,4,all,either,end,590 032 645 003,848 1821,H-2149 H-941,520 220 415,no,590 032 645,0,none,yes
+TAB:I,4,all,either,end,700 840 032 741,829,H-2211,700 032,yes,700 840 032,0,none,no
+TAB:I,4,all,either,end,710 455 220 032,1830,H-950,033 700,yes,710 455 220,0,none,yes
+TAB:I,4,all,either,end,740 032 840 002,1786,H-904,700 033 900 645 368 817,no,740 032 840,0,none,yes
+TAB:I,4,all,either,end,740 690 630 240,1343,H-321,032 700,yes,740 690 630,0,none,yes
+TAB:I,4,all,either,end,740 690 636 240,1058 1842 1843,H-1308 H-965 H-966,700 032 | 700 033,yes,740 690 636,0,none,yes
+TAB:I,4,all,either,end,740 690 642 240,1369,H-350,700 034,yes,740 690 642,0,none,yes
+TAB:I,4,all,either,end,824 032 578 415,1379,H-360,740 636 240 060 692,no,824 032 578,0,none,yes
+TAB:I,4,all,either,end,869 060 001 820,897,H-2089,400 740 892 617,no,869 060 001,0,none,yes
+TAB:I,4,fair,tall,end,031 480 388 032,866,H-2133,700 034,yes,031 480 388,0,none,yes
+TAB:I,4,fair,tall,end,388 134 368 590,1831,H-951,700 033,yes,388 134 368,0,none,yes
+TAB:I,4,fair,tall,end,390 004 155 390,519,H-2186,700 032,yes,390 004 155,0,none,yes
+TAB:I,4,fair,tall,end,400 156 435 255,390 647 671 1321 1778 1779 4052,H-2063 H-2062 H-2066 H-299 H-896 H-1181 H-897,868 705 590 | 868 706 590,no,400 156 435,0,none,yes
+TAB:I,4,fair,tall,end,400 740 032 014,640,H-2108,690 681,no,400 740 032,4,mixed,yes
+TAB:I,4,fair,tall,end,400 740 032 015,490,H-2184,700 032,yes,400 740 032,4,mixed,yes
+TAB:I,4,fair,tall,end,400 740 032 025,638,H-2209,700 033,yes,400 740 032,4,mixed,yes
+TAB:I,4,fair,tall,end,400 740 032 027,630 1797,H-2207 H-917,690 687 | 700 031 033,no,400 740 032,4,mixed,yes
+TAB:I,4,fair,tall,end,400 740 032 027,549 659 1325,H-2208 H-2204 H-303,034 700 | 700 033 | 700 034,yes,400 740 032,4,mixed,yes
+TAB:I,4,fair,tall,end,400 740 032 028,544,H-2115,700 033,yes,400 740 032,4,mixed,yes
+TAB:I,4,fair,tall,end,400 740 336 176,1774,H-892,034 700,yes,400 740 336,0,none,yes
+TAB:I,4,fair,tall,end,400 740 636 240,1320 1776 4031,H-298 H-894 H-1178,700 125 | 700 126,no,400 740 636,0,none,yes
+TAB:I,4,fair,tall,end,400 740 637 240,1859,H-983,700 034,yes,400 740 637,0,none,yes
+TAB:I,4,fair,tall,end,400 740 817 276,862,H-2070,700 034,yes,400 740 817,1,yes,yes
+TAB:I,4,fair,tall,end,400 740 817 491,801,H-2173,700 032,yes,400 740 817,1,yes,yes
+TAB:I,4,fair,tall,end,400 740 892 617,897,H-2089,869 060 001 820,no,400 740 892,0,none,yes
+TAB:I,4,fair,tall,end,455 590 142 220,491 589,H-2127 H-2128,504 350 741 060 920,no,455 590 142,0,none,yes
+TAB:I,4,fair,tall,end,565 740 176 231,397 418,H-2141 H-2140,700 034,yes,565 740 176,0,none,yes
+TAB:I,4,fair,tall,end,590 032 645 003,848,H-2149,520 220 415,no,590 032 645,0,none,yes
+TAB:I,4,fair,tall,end,700 840 032 741,829,H-2211,700 032,yes,700 840 032,0,none,no
+TAB:I,4,fair,tall,end,740 032 840 002,1786,H-904,700 033 900 645 368 817,no,740 032 840,0,none,yes
+TAB:I,4,fair,tall,end,740 690 630 240,1343,H-321,032 700,yes,740 690 630,0,none,yes
+TAB:I,4,fair,tall,end,740 690 636 240,1843,H-966,700 032,yes,740 690 636,0,none,yes
+TAB:I,4,fair,tall,end,740 690 642 240,1369,H-350,700 034,yes,740 690 642,0,none,yes
+TAB:I,4,fair,tall,end,824 032 578 415,1379,H-360,740 636 240 060 692,no,824 032 578,0,none,yes
+TAB:I,4,fair,tall,end,869 060 001 820,897,H-2089,400 740 892 617,no,869 060 001,0,none,yes
+TAB:I,4,fair,either,end,031 480 388 032,866,H-2133,700 034,yes,031 480 388,0,none,yes
+TAB:I,4,fair,either,end,388 134 368 590,1831,H-951,700 033,yes,388 134 368,0,none,yes
+TAB:I,4,fair,either,end,390 004 155 390,519,H-2186,700 032,yes,390 004 155,0,none,yes
+TAB:I,4,fair,either,end,400 156 435 255,390 647 671 1321 1778 1779 4052,H-2063 H-2062 H-2066 H-299 H-896 H-1181 H-897,868 705 590 | 868 706 590,no,400 156 435,0,none,yes
+TAB:I,4,fair,either,end,400 740 032 014,640,H-2108,690 681,no,400 740 032,4,mixed,yes
+TAB:I,4,fair,either,end,400 740 032 015,490,H-2184,700 032,yes,400 740 032,4,mixed,yes
+TAB:I,4,fair,either,end,400 740 032 025,638,H-2209,700 033,yes,400 740 032,4,mixed,yes
+TAB:I,4,fair,either,end,400 740 032 027,630 1797,H-2207 H-917,690 687 | 700 031 033,no,400 740 032,4,mixed,yes
+TAB:I,4,fair,either,end,400 740 032 027,549 659 1325,H-2208 H-2204 H-303,034 700 | 700 033 | 700 034,yes,400 740 032,4,mixed,yes
+TAB:I,4,fair,either,end,400 740 032 028,544,H-2115,700 033,yes,400 740 032,4,mixed,yes
+TAB:I,4,fair,either,end,400 740 336 176,1774,H-892,034 700,yes,400 740 336,0,none,yes
+TAB:I,4,fair,either,end,400 740 636 240,1320 1776 4031,H-298 H-894 H-1178,700 125 | 700 126,no,400 740 636,0,none,yes
+TAB:I,4,fair,either,end,400 740 637 240,1859,H-983,700 034,yes,400 740 637,0,none,yes
+TAB:I,4,fair,either,end,400 740 817 276,862,H-2070,700 034,yes,400 740 817,1,yes,yes
+TAB:I,4,fair,either,end,400 740 817 491,801,H-2173,700 032,yes,400 740 817,1,yes,yes
+TAB:I,4,fair,either,end,400 740 892 617,897,H-2089,869 060 001 820,no,400 740 892,0,none,yes
+TAB:I,4,fair,either,end,455 590 142 220,491 589,H-2127 H-2128,504 350 741 060 920,no,455 590 142,0,none,yes
+TAB:I,4,fair,either,end,565 740 176 231,397 418,H-2141 H-2140,700 034,yes,565 740 176,0,none,yes
+TAB:I,4,fair,either,end,590 032 645 003,848,H-2149,520 220 415,no,590 032 645,0,none,yes
+TAB:I,4,fair,either,end,700 840 032 741,829,H-2211,700 032,yes,700 840 032,0,none,no
+TAB:I,4,fair,either,end,740 032 840 002,1786,H-904,700 033 900 645 368 817,no,740 032 840,0,none,yes
+TAB:I,4,fair,either,end,740 690 630 240,1343,H-321,032 700,yes,740 690 630,0,none,yes
+TAB:I,4,fair,either,end,740 690 636 240,1843,H-966,700 032,yes,740 690 636,0,none,yes
+TAB:I,4,fair,either,end,740 690 642 240,1369,H-350,700 034,yes,740 690 642,0,none,yes
+TAB:I,4,fair,either,end,824 032 578 415,1379,H-360,740 636 240 060 692,no,824 032 578,0,none,yes
+TAB:I,4,fair,either,end,869 060 001 820,897,H-2089,400 740 892 617,no,869 060 001,0,none,yes
+TAB:I,5,all,tall,end,156 176 741 060 920,257,H-1309,700 032,yes,156 176 741 060,0,none,yes
+TAB:I,5,all,tall,end,400 151 336 630 706,1319,H-297,700 034,yes,400 151 336 630,0,none,yes
+TAB:I,5,all,tall,end,400 740 032 060 013,1370,H-351,700 034,yes,400 740 032 060,0,none,yes
+TAB:I,5,all,tall,end,400 740 575 017 798,749,H-2183,700 032,yes,400 740 575 017,1,yes,yes
+TAB:I,5,all,tall,end,400 740 575 017 920,1318,H-296,700 033,yes,400 740 575 017,1,yes,yes
+TAB:I,5,all,tall,end,400 740 760 220 416,1793 4056,H-912 H-1191,220 700 004,no,400 740 760 220,0,none,yes
+TAB:I,5,all,tall,end,400 740 767 220 416,311,H-1192,700 220 004,no,400 740 767 220,0,none,yes
+TAB:I,5,all,tall,end,400 760 740 220 416,1324,H-302,220 700 004,no,400 760 740 220,0,none,yes
+TAB:I,5,all,tall,end,504 350 741 060 920,491 589,H-2127 H-2128,455 590 142 220,no,504 350 741 060,0,none,yes
+TAB:I,5,all,tall,end,700 034 400 525 550,532,H-2069,868 705 590,no,700 034 400 525,0,none,no
+TAB:I,5,all,tall,end,700 034 690 368 817,1785,H-903,740 760 240,no,700 034 690 368,0,none,no
+TAB:I,5,all,tall,end,740 031 904 001 032,229,H-1312,700 032,yes,740 031 904 001,0,none,yes
+TAB:I,5,all,tall,end,740 061 001 031 820,4059,H-1198,700 033,yes,740 061 001 031,0,none,yes
+TAB:I,5,all,tall,end,740 176 033 705 235,596,H-2139,700 032,yes,740 176 033 705,0,none,yes
+TAB:I,5,all,tall,end,740 636 240 060 692,1379,H-360,824 032 578 415,no,740 636 240 060,0,none,yes
+TAB:I,5,all,either,end,156 176 741 060 920,257,H-1309,700 032,yes,156 176 741 060,0,none,yes
+TAB:I,5,all,either,end,400 151 336 630 706,1319,H-297,700 034,yes,400 151 336 630,0,none,yes
+TAB:I,5,all,either,end,400 740 032 060 013,1370,H-351,700 034,yes,400 740 032 060,0,none,yes
+TAB:I,5,all,either,end,400 740 575 017 798,749,H-2183,700 032,yes,400 740 575 017,1,yes,yes
+TAB:I,5,all,either,end,400 740 575 017 920,1318,H-296,700 033,yes,400 740 575 017,1,yes,yes
+TAB:I,5,all,either,end,400 740 760 220 416,1793 4056,H-912 H-1191,220 700 004,no,400 740 760 220,0,none,yes
+TAB:I,5,all,either,end,400 740 767 220 416,311,H-1192,700 220 004,no,400 740 767 220,0,none,yes
+TAB:I,5,all,either,end,400 760 740 220 416,1324,H-302,220 700 004,no,400 760 740 220,0,none,yes
+TAB:I,5,all,either,end,504 350 741 060 920,491 589,H-2127 H-2128,455 590 142 220,no,504 350 741 060,0,none,yes
+TAB:I,5,all,either,end,700 034 400 525 550,532,H-2069,868 705 590,no,700 034 400 525,0,none,no
+TAB:I,5,all,either,end,700 034 690 368 817,1785,H-903,740 760 240,no,700 034 690 368,0,none,no
+TAB:I,5,all,either,end,740 031 904 001 032,229,H-1312,700 032,yes,740 031 904 001,0,none,yes
+TAB:I,5,all,either,end,740 061 001 031 820,4059,H-1198,700 033,yes,740 061 001 031,0,none,yes
+TAB:I,5,all,either,end,740 176 033 705 235,596,H-2139,700 032,yes,740 176 033 705,0,none,yes
+TAB:I,5,all,either,end,740 636 240 060 692,1379,H-360,824 032 578 415,no,740 636 240 060,0,none,yes
+TAB:I,5,fair,tall,end,156 176 741 060 920,257,H-1309,700 032,yes,156 176 741 060,0,none,yes
+TAB:I,5,fair,tall,end,400 151 336 630 706,1319,H-297,700 034,yes,400 151 336 630,0,none,yes
+TAB:I,5,fair,tall,end,400 740 032 060 013,1370,H-351,700 034,yes,400 740 032 060,0,none,yes
+TAB:I,5,fair,tall,end,400 740 760 220 416,1793 4056,H-912 H-1191,220 700 004,no,400 740 760 220,0,none,yes
+TAB:I,5,fair,tall,end,400 740 767 220 416,311,H-1192,700 220 004,no,400 740 767 220,0,none,yes
+TAB:I,5,fair,tall,end,400 760 740 220 416,1324,H-302,220 700 004,no,400 760 740 220,0,none,yes
+TAB:I,5,fair,tall,end,504 350 741 060 920,491 589,H-2127 H-2128,455 590 142 220,no,504 350 741 060,0,none,yes
+TAB:I,5,fair,tall,end,700 034 400 525 550,532,H-2069,868 705 590,no,700 034 400 525,0,none,no
+TAB:I,5,fair,tall,end,740 031 904 001 032,229,H-1312,700 032,yes,740 031 904 001,0,none,yes
+TAB:I,5,fair,tall,end,740 061 001 031 820,4059,H-1198,700 033,yes,740 061 001 031,0,none,yes
+TAB:I,5,fair,tall,end,740 176 033 705 235,596,H-2139,700 032,yes,740 176 033 705,0,none,yes
+TAB:I,5,fair,tall,end,740 636 240 060 692,1379,H-360,824 032 578 415,no,740 636 240 060,0,none,yes
+TAB:I,5,fair,either,end,156 176 741 060 920,257,H-1309,700 032,yes,156 176 741 060,0,none,yes
+TAB:I,5,fair,either,end,400 151 336 630 706,1319,H-297,700 034,yes,400 151 336 630,0,none,yes
+TAB:I,5,fair,either,end,400 740 032 060 013,1370,H-351,700 034,yes,400 740 032 060,0,none,yes
+TAB:I,5,fair,either,end,400 740 760 220 416,1793 4056,H-912 H-1191,220 700 004,no,400 740 760 220,0,none,yes
+TAB:I,5,fair,either,end,400 740 767 220 416,311,H-1192,700 220 004,no,400 740 767 220,0,none,yes
+TAB:I,5,fair,either,end,400 760 740 220 416,1324,H-302,220 700 004,no,400 760 740 220,0,none,yes
+TAB:I,5,fair,either,end,504 350 741 060 920,491 589,H-2127 H-2128,455 590 142 220,no,504 350 741 060,0,none,yes
+TAB:I,5,fair,either,end,700 034 400 525 550,532,H-2069,868 705 590,no,700 034 400 525,0,none,no
+TAB:I,5,fair,either,end,740 031 904 001 032,229,H-1312,700 032,yes,740 031 904 001,0,none,yes
+TAB:I,5,fair,either,end,740 061 001 031 820,4059,H-1198,700 033,yes,740 061 001 031,0,none,yes
+TAB:I,5,fair,either,end,740 176 033 705 235,596,H-2139,700 032,yes,740 176 033 705,0,none,yes
+TAB:I,5,fair,either,end,740 636 240 060 692,1379,H-360,824 032 578 415,no,740 636 240 060,0,none,yes

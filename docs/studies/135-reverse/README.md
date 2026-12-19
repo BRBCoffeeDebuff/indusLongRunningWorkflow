@@ -1,0 +1,75 @@
+# Study 135 · Can we predict the reverse?
+
+[Four-page illustrated report](../../reverse.pdf) · [Plan](plan.md) · [Sources](sources.csv) · [Methods](../../methods.md#reproduce-study-135) · [Code](../../../tools/reverses.py)
+
+**Four remains a testable prediction. I would leave the reverse blank in a reconstruction.** On Harappa relief tablets, the evidence that two signs specify how many strokes to expect is much weaker than it looked in [Study 134](../134-nets/). The strongest new reading is on a different tablet, H-218. I can see two strokes clearly where the digital catalogue gives three.
+
+![Two known tablet designs and the Mohenjo-daro seal which prompted the prediction.](../../figures/reverse-forecast.svg)
+
+The [three Room 3 pieces](https://www.harappa.com/sites/default/files/pdf/Harappa1986-90_13_Dales-Kenoyer-5_seasons.pdf#page=70) share one design. The catalogue splits their last signs between 221 and 222. I grouped the three together. Their field numbers are H90-1593, H90-1595 and H90-1596. The fourth tablet, H-1871 from Trench 11, has 235 instead. I still lack an independent photograph of H96-3110, cited as fig. 21.04 of the 1996 season report. Removing this one record leaves just the Room 3 design.
+
+The question concerns a future Harappa relief tablet with **exactly** `151 740 231`. That sequence is on a [seal from Mohenjo-daro](https://archive.org/details/TheIndusScript.TextConcordanceAndTablesIravathanMahadevan/Corpus%20of%20Indus%20Seals%20and%20Inscriptions.%20Collections%20in%20India/page/n90/mode/1up). We have no recorded tablet with this complete line. The [related prism H-853](https://archive.org/details/TheIndusScript.TextConcordanceAndTablesIravathanMahadevan/Corpus%20of%20Indus%20Seals%20and%20Inscriptions.%20Collections%20in%20Pakistan/page/n366/mode/1up) ends with the marked fish and has four strokes opposite, but it starts differently. The diagrams give shape codes in catalogue order. Orientation varies on the actual pieces.
+
+## How good is the analogy?
+
+I took the [paired fields in Study 111](../111-layers/records.csv), kept relief and incised tablets separate, and hid the entire line being tested and all its copies. If a line appears with both two and three strokes, neither count can help predict the other. The earlier data and examples were known when I made the [plan](plan.md). This tests the procedure retrospectively.
+
+**Two other designs required.** Of 45 three-sign relief lines, only three have at least two other endings after their first two signs. All three start with `400 740`. H-1102 ends with 382 and has two strokes. H-233 ends with 176 and has three. H-1854 ends with 717 and has four. Each time we hide one, the others disagree. **There are zero predictions to score**, so this test gives no success rate for the proposed third fish form. The incised series also gives no predictions under this rule.
+
+**Allow one other design.** Nine lines now receive a prediction, covering ten distinct pairs of line and count. Only five different openings contribute. Count matching predictions in opposite directions as dependent observations.
+
+![Five recurring openings, their endings and the counts on the opposite face.](../../figures/reverse-openings.svg)
+
+* **151 740.** Two designs with four. The two successful predictions reuse the very examples that suggested the test.
+* **390 004.** [H-777](https://archive.org/details/TheIndusScript.TextConcordanceAndTablesIravathanMahadevan/Corpus%20of%20Indus%20Seals%20and%20Inscriptions.%20Collections%20in%20Pakistan/page/n358/mode/1up) ends with a human figure and [H-778](https://archive.org/details/TheIndusScript.TextConcordanceAndTablesIravathanMahadevan/Corpus%20of%20Indus%20Seals%20and%20Inscriptions.%20Collections%20in%20Pakistan/page/n359/mode/1up) with a divided oval. Both show two long strokes beside the open vessel, on opposite sides of it. The fourth short stroke beside the fork on H-777 is difficult to separate. The [twisted terracotta tablet H-2003](https://www.harappa.com/slide/tablet-inscription) has an additional upper pair in the transcription. I could not verify all six small marks in the photograph. Its narrative scene cannot supply a count.
+* **400 154.** The catalogue gives four for H-1844, another Trench 11 find, and three for [H-792 and H-793](https://archive.org/details/TheIndusScript.TextConcordanceAndTablesIravathanMahadevan/Corpus%20of%20Indus%20Seals%20and%20Inscriptions.%20Collections%20in%20Pakistan/page/n359/mode/1up). Holding out either ending predicts the wrong count. I could not independently check the photograph cited for H-1844.
+* **400 236.** H-1873 gives three. This succeeds on H-1872 and H-1124 but fails on H-1941. The copies with three contribute one hit between them. In the reverse direction the two counts disagree, so the procedure abstains.
+* **740 336.** This is the comparison that changes when the editions disagree.
+
+## H-218 and the two rows of short marks
+
+Look at [the left side of the plate](https://archive.org/details/TheIndusScript.TextConcordanceAndTablesIravathanMahadevan/Corpus%20of%20Indus%20Seals%20and%20Inscriptions.%20Collections%20in%20India/page/n249/mode/1up) below H-214. On **H-218 B** I see part of an open form at the edge, a worn space and two definite uprights. [Text 5293](https://archive.org/download/TheIndusScript.TextConcordanceAndTablesIravathanMahadevan/The%20Indus%20Script.%20Text%2C%20Concordance%20and%20Tables%20-Iravathan%20Mahadevan.pdf#page=148) gives two. [The index](https://archive.org/download/TheIndusScript.TextConcordanceAndTablesIravathanMahadevan/The%20Indus%20Script.%20Text%2C%20Concordance%20and%20Tables%20-Iravathan%20Mahadevan.pdf#page=832) and the [museum register](https://archive.org/details/TheIndusScript.TextConcordanceAndTablesIravathanMahadevan/Corpus%20of%20Indus%20Seals%20and%20Inscriptions.%20Collections%20in%20India/page/n406/mode/1up) agree on both field 14063 and ASI 63.11.187. This is one object with two readings. The width is recorded as 14 mm. I cannot place it in a room or exclude loss of a third stroke.
+
+![The 740 336 group with and without a comb. On the companion face the number varies.](../../figures/reverse-marks.svg)
+
+My working entry is **H-218 · 740 336 176 / vessel with two visible strokes, possibly three.** In the [five-object comparison](review.csv) the printed two removes an apparent agreement with H-818 and gives the same count as H-341. H-341 has the extra comb. The same longer sequence also goes with four on H-892. A comb cannot by itself specify a fixed increase or decrease.
+
+| Tablet | Find context | What we can check |
+| --- | --- | --- |
+| [H-341](https://archive.org/details/TheIndusScript.TextConcordanceAndTablesIravathanMahadevan/Corpus%20of%20Indus%20Seals%20and%20Inscriptions.%20Collections%20in%20India/page/n264/mode/1up), incised | [Vats p. 183, item 3](https://archive.org/details/in.gov.ignca.18220/page/n209/mode/1up), 4080, Area J, Stratum I, 1 ft. The report gives Q30/13 where the digital record gives Q30/10. | Two strokes on [plate 419](h341.jpg) and in [4419](https://archive.org/download/TheIndusScript.TextConcordanceAndTablesIravathanMahadevan/The%20Indus%20Script.%20Text%2C%20Concordance%20and%20Tables%20-Iravathan%20Mahadevan.pdf#page=123). The triangular piece is graded Poor. |
+| [H-892](https://archive.org/details/TheIndusScript.TextConcordanceAndTablesIravathanMahadevan/Corpus%20of%20Indus%20Seals%20and%20Inscriptions.%20Collections%20in%20Pakistan/page/n371/mode/1up), incised | [Vats p. 102, item 4](https://archive.org/details/in.gov.ignca.18220/page/n128/mode/1up), 995, Mound F, M12/16, 13 ft. The middle portion has no complete room in the [excavator’s description](https://archive.org/details/in.gov.ignca.18220/page/n127/mode/1up). | Four on [plate 451](h892.jpg) and in [4451](https://archive.org/download/TheIndusScript.TextConcordanceAndTablesIravathanMahadevan/The%20Indus%20Script.%20Text%2C%20Concordance%20and%20Tables%20-Iravathan%20Mahadevan.pdf#page=125). |
+| [H-817](https://archive.org/details/TheIndusScript.TextConcordanceAndTablesIravathanMahadevan/Corpus%20of%20Indus%20Seals%20and%20Inscriptions.%20Collections%20in%20Pakistan/page/n362/mode/1up), relief | [Vats p. 101, item 4](https://archive.org/details/in.gov.ignca.18220/page/n127/mode/1up), 1235, Mound F, M11/19, 12 ft 9 in, near House 2. | Two flanked by dots on [plate 369](h817.jpg). [4369](https://archive.org/download/TheIndusScript.TextConcordanceAndTablesIravathanMahadevan/The%20Indus%20Script.%20Text%2C%20Concordance%20and%20Tables%20-Iravathan%20Mahadevan.pdf#page=120) shows two. Count just the tall strokes here. |
+| [H-818](https://archive.org/details/TheIndusScript.TextConcordanceAndTablesIravathanMahadevan/Corpus%20of%20Indus%20Seals%20and%20Inscriptions.%20Collections%20in%20Pakistan/page/n362/mode/1up), relief | J449, Q31/7, scattered in Area J. The [field list](https://archive.org/details/in.gov.ignca.18220/page/n212/mode/1up) says 6 ft 10 in. The [register](https://archive.org/details/in.gov.ignca.18220/page/n371/mode/1up) says 8 ft 10 in, agreeing with the digital depth. | Three on [plate 376](h818.jpg). [4376](https://archive.org/download/TheIndusScript.TextConcordanceAndTablesIravathanMahadevan/The%20Indus%20Script.%20Text%2C%20Concordance%20and%20Tables%20-Iravathan%20Mahadevan.pdf#page=121) marks the group of short strokes on the other face as doubtful. |
+
+Vats distinguished the [shield-shaped pieces](https://archive.org/details/in.gov.ignca.18220/page/n360/mode/1up). H-818 also has a different recorded direction from H-218 on the first face. The apparent match depends on catalogue order. Neither a common workshop nor a shared depositional event can be inferred. On the broken incised H-2057 from Trench 11, `740 336` survives at an edge but neither the ending nor a separate count is secure. See the [raw records including fragments](registry.csv).
+
+## How much does one reading change?
+
+| Relief tablets with one or more agreeing parallels | Right by opening | Right by always guessing three |
+| --- | ---: | ---: |
+| Digital readings | 7/10 | 4/10 |
+| H-218 read with two | 5/10 | 3/10 |
+| H-218 omitted | 5/8 | 2/8 |
+| Digital readings, without 151 740 | 5/8 | 4/8 |
+| H-218 read with two, without 151 740 | **3/8** | **3/8** |
+| H-218 read with two, without 151 740 or H-777 | 1/6 | 3/6 |
+
+One change flips two predictions because H-218 and H-818 predict one another. This affects how much weight we give the analogy. H-218 itself is outside the fish group. At Fair or better alone, the opening gets 5/10 against 3/10 on a changed sample. When one count must explain **every** observed outcome of a line, the digital result is six of nine lines, and two of seven after changing H-218 and excluding the motivating opening. See [individual trials](predictions.csv), [sensitivity checks](sensitivity.csv) and [other lengths and sign positions](comparison.csv). The small, overlapping groups give no reliable odds for four on an unseen tablet.
+
+## Predict the layout separately
+
+A second test allows a different kind of inscription on the other face. For each three-sign line on a relief tablet with two complete fields, hide every object carrying that line. Ask whether other lines sharing the opening all have, or all lack, a separate vessel and tall strokes. Count each distinct combination of line and yes or no outcome once.
+
+* With **tall strokes**, 14 of 68 combinations receive a prediction and 12 are right. Always saying yes gets 11 right on those same cases.
+* The two misses are one pair. H-1995 has a vessel and three tall strokes. [H-1917](../127-leaf/) has a vessel and four short strokes. After seeing this I allowed either height. All 14 now work. All 14 also fit the simpler rule “expect a separate vessel and strokes if the visible line lacks 700.” The two negative predictions are both lines already beginning with `700 032`.
+* On four-sign relief lines the same comparison gives eight correct predictions in 46 opportunities. The two gains over the simpler rule come from a single opening, `740 048 741`. The corresponding other fields on H-205 and H-1810 are longer than a vessel and count. On **incised** three-sign lines, either definition yields seven of 14 correct in 48 opportunities. The simple rule gets eight.
+
+These are [layout comparisons](format.csv) conditional on having two legible fields. A single inscribed face with a picture on the back cannot be evaluated by this test. The [individual rows](presence.csv) also explain why `400 740 176` fails to specify the layout. H-233 has the short count field while H-1827 continues past it.
+
+## A workshop check
+
+The [colour photograph](https://www.harappa.com/slide/faience-tablet) of H2001-5082 shows the two faces of H-1825. Compare [figures 3.10 and 3.13](https://www.harappa.com/sites/default/files/pdf/Kenoyer%202005%20Faience%20Workshop.pdf#page=9) and [4.1](https://www.harappa.com/sites/default/files/pdf/Kenoyer%202005%20Faience%20Workshop.pdf#page=10). The excavators [identify a common mould](https://www.harappa.com/sites/default/files/pdf/Kenoyer2005_Excavations%20at%20Harappa%202000-2001%20New%20insights%20on.pdf#page=13) despite different outlines. H-1826 and H-1910 are fragments from [production debris](https://www.harappa.com/sites/default/files/pdf/Kenoyer2005_Excavations%20at%20Harappa%202000-2001%20New%20insights%20on.pdf#page=12). H-1825 [eroded from a room](https://www.harappa.com/sites/default/files/pdf/Kenoyer2005_Excavations%20at%20Harappa%202000-2001%20New%20insights%20on.pdf#page=14) in the Trench 54 area. A workshop can explain similarity without three independent uses of the inscription.
+
+The photograph caption mentions identical two-colour tablets in Area J. The [published account](https://www.harappa.com/sites/default/files/pdf/Kenoyer%202005%20Faience%20Workshop.pdf#page=4) gives its [specific older parallels](https://www.harappa.com/sites/default/files/pdf/Kenoyer%202005%20Faience%20Workshop.pdf#page=5) for the fourth, lenticular piece H2000-4385, **H-1800**. [Study 124](../124-band/) questions those catalogue numbers too. The Area J tablet [H-696](https://archive.org/details/TheIndusScript.TextConcordanceAndTablesIravathanMahadevan/Corpus%20of%20Indus%20Seals%20and%20Inscriptions.%20Collections%20in%20Pakistan/page/n350/mode/1up), J409, has a partial visual resemblance and an animal on the other face. I found no complete Area J duplicate of both H-1825 fields among the J-numbered relief records. Two colours alone cannot supply a second four.
+
+**What would decide the prediction?** Verify the Trench 11 original and look for an independently made Harappa relief tablet with the exact line from M-209. Record its technique, front, completeness and find context before inspecting the reverse. Score the presence of the vessel, stroke height and number separately. Three clear strokes would preserve the layout while defeating four. A missing face leaves the question open. Even a correct four would leave the unit, commodity and spoken reading undetermined.

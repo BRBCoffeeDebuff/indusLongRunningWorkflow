@@ -1,0 +1,864 @@
+technique,condition,length,changed,line,keys,truth,pairs,known,witnesses,witness_keys,votes,baseline,result,control
+relief,all,3,end,032 257 840,1663,4,1,032 257,0,,,3,none,wrong
+relief,all,3,end,032 920 491,414,3,1,032 920,0,,,3,none,full
+relief,all,3,end,137 002 820,1607,3,1,137 002,0,,,3,none,full
+relief,all,3,end,151 740 222,506 508 509,4,1,151 740,1,784,4,3,full,wrong
+relief,all,3,end,151 740 235,784,4,1,151 740,1,506 508 509,4,3,full,wrong
+relief,all,3,end,151 840 416,1662,3,1,151 840,0,,,3,none,full
+relief,all,3,end,158 003 494,922,2,1,158 003,0,,,3,none,wrong
+relief,all,3,end,200 705 380,395 1759,3,1,200 705,0,,,3,none,full
+relief,all,3,end,390 004 104,1668,2,1,390 004,1,1669,2,3,full,wrong
+relief,all,3,end,390 004 817,1669,2,1,390 004,1,1668,2,3,full,wrong
+relief,all,3,end,400 151 142,869,3,1,400 151,0,,,3,none,full
+relief,all,3,end,400 153 118,557,2,1,400 153,0,,,3,none,wrong
+relief,all,3,end,400 154 690,780,4,1,400 154,1,1683 1684,3,3,wrong,wrong
+relief,all,3,end,400 154 896,1683 1684,3,1,400 154,1,780,4,3,wrong,full
+relief,all,3,end,400 156 118,1243,2,1,400 156,0,,,3,none,wrong
+relief,all,3,end,400 226 032,317,2,1,400 226,0,,,3,none,wrong
+relief,all,3,end,400 232 235,1685,2,1,400 232,0,,,3,none,wrong
+relief,all,3,end,400 236 220,751 927 3969,2 3,2,400 236,1,560,3,3,partial,partial
+relief,all,3,end,400 236 233,560,3,1,400 236,1,751 927 3969,2 3,3,tie,full
+relief,all,3,end,400 368 741,419,3,1,400 368,0,,,3,none,full
+relief,all,3,end,400 525 554,624,4,1,400 525,0,,,3,none,wrong
+relief,all,3,end,400 617 829,386,2,1,400 617,0,,,3,none,wrong
+relief,all,3,end,400 740 176,1260,3,1,400 740,2,273 427,2 4,3,tie,full
+relief,all,3,end,400 740 382,273,2,1,400 740,2,427 1260,3 4,3,tie,wrong
+relief,all,3,end,400 740 717,427,4,1,400 740,2,273 1260,2 3,3,tie,wrong
+relief,all,3,end,400 775 516,396 468,4,1,400 775,0,,,3,none,wrong
+relief,all,3,end,400 892 831,249 863,2 3,2,400 892,0,,,3,none,partial
+relief,all,3,end,415 035 171,1250 1692,3 6,2,415 035,0,,,3,none,partial
+relief,all,3,end,511 032 142,765,2,1,511 032,0,,,3,none,wrong
+relief,all,3,end,520 033 033,831,4,1,520 033,0,,,3,none,wrong
+relief,all,3,end,520 072 219,1257 1704,2,1,520 072,0,,,3,none,wrong
+relief,all,3,end,525 550 220,313,2,1,525 550,0,,,3,none,wrong
+relief,all,3,end,526 550 233,945,3,1,526 550,0,,,3,none,full
+relief,all,3,end,550 003 435,373,3,1,550 003,0,,,3,none,full
+relief,all,3,end,740 176 220,467,4,1,740 176,0,,,3,none,wrong
+relief,all,3,end,740 177 231,1739,4,1,740 177,0,,,3,none,wrong
+relief,all,3,end,740 336 018,1707,3,1,740 336,1,1249,3,3,full,full
+relief,all,3,end,740 336 176,1249,3,1,740 336,1,1707,3,3,full,full
+relief,all,3,end,740 337 484,1247 1248,2 3,2,740 337,0,,,3,none,partial
+relief,all,3,end,740 384 031,422,4,1,740 384,0,,,3,none,wrong
+relief,all,3,end,740 790 032,930,3,1,740 790,0,,,3,none,full
+relief,all,3,end,740 817 491,453,2,1,740 817,0,,,3,none,wrong
+relief,all,3,end,740 904 240,316 1672,3,1,740 904,0,,,3,none,full
+relief,all,3,end,740 923 235,675,3,1,740 923,0,,,3,none,full
+relief,all,3,end,804 740 219,225,3,1,804 740,0,,,3,none,full
+relief,all,3,start,032 257 840,1663,4,1,257 840,0,,,3,none,wrong
+relief,all,3,start,032 920 491,414,3,1,920 491,0,,,3,none,full
+relief,all,3,start,137 002 820,1607,3,1,002 820,0,,,3,none,full
+relief,all,3,start,151 740 222,506 508 509,4,1,740 222,0,,,3,none,wrong
+relief,all,3,start,151 740 235,784,4,1,740 235,0,,,3,none,wrong
+relief,all,3,start,151 840 416,1662,3,1,840 416,0,,,3,none,full
+relief,all,3,start,158 003 494,922,2,1,003 494,0,,,3,none,wrong
+relief,all,3,start,200 705 380,395 1759,3,1,705 380,0,,,3,none,full
+relief,all,3,start,390 004 104,1668,2,1,004 104,0,,,3,none,wrong
+relief,all,3,start,390 004 817,1669,2,1,004 817,0,,,3,none,wrong
+relief,all,3,start,400 151 142,869,3,1,151 142,0,,,3,none,full
+relief,all,3,start,400 153 118,557,2,1,153 118,0,,,3,none,wrong
+relief,all,3,start,400 154 690,780,4,1,154 690,0,,,3,none,wrong
+relief,all,3,start,400 154 896,1683 1684,3,1,154 896,0,,,3,none,full
+relief,all,3,start,400 156 118,1243,2,1,156 118,0,,,3,none,wrong
+relief,all,3,start,400 226 032,317,2,1,226 032,0,,,3,none,wrong
+relief,all,3,start,400 232 235,1685,2,1,232 235,0,,,3,none,wrong
+relief,all,3,start,400 236 220,751 927 3969,2 3,2,236 220,0,,,3,none,partial
+relief,all,3,start,400 236 233,560,3,1,236 233,0,,,3,none,full
+relief,all,3,start,400 368 741,419,3,1,368 741,0,,,3,none,full
+relief,all,3,start,400 525 554,624,4,1,525 554,0,,,3,none,wrong
+relief,all,3,start,400 617 829,386,2,1,617 829,0,,,3,none,wrong
+relief,all,3,start,400 740 176,1260,3,1,740 176,0,,,3,none,full
+relief,all,3,start,400 740 382,273,2,1,740 382,0,,,3,none,wrong
+relief,all,3,start,400 740 717,427,4,1,740 717,0,,,3,none,wrong
+relief,all,3,start,400 775 516,396 468,4,1,775 516,0,,,3,none,wrong
+relief,all,3,start,400 892 831,249 863,2 3,2,892 831,0,,,3,none,partial
+relief,all,3,start,415 035 171,1250 1692,3 6,2,035 171,0,,,3,none,partial
+relief,all,3,start,511 032 142,765,2,1,032 142,0,,,3,none,wrong
+relief,all,3,start,520 033 033,831,4,1,033 033,0,,,3,none,wrong
+relief,all,3,start,520 072 219,1257 1704,2,1,072 219,0,,,3,none,wrong
+relief,all,3,start,525 550 220,313,2,1,550 220,0,,,3,none,wrong
+relief,all,3,start,526 550 233,945,3,1,550 233,0,,,3,none,full
+relief,all,3,start,550 003 435,373,3,1,003 435,0,,,3,none,full
+relief,all,3,start,740 176 220,467,4,1,176 220,0,,,3,none,wrong
+relief,all,3,start,740 177 231,1739,4,1,177 231,0,,,3,none,wrong
+relief,all,3,start,740 336 018,1707,3,1,336 018,0,,,3,none,full
+relief,all,3,start,740 336 176,1249,3,1,336 176,0,,,3,none,full
+relief,all,3,start,740 337 484,1247 1248,2 3,2,337 484,0,,,3,none,partial
+relief,all,3,start,740 384 031,422,4,1,384 031,0,,,3,none,wrong
+relief,all,3,start,740 790 032,930,3,1,790 032,0,,,3,none,full
+relief,all,3,start,740 817 491,453,2,1,817 491,0,,,3,none,wrong
+relief,all,3,start,740 904 240,316 1672,3,1,904 240,0,,,3,none,full
+relief,all,3,start,740 923 235,675,3,1,923 235,0,,,3,none,full
+relief,all,3,start,804 740 219,225,3,1,740 219,0,,,3,none,full
+relief,all,3,middle,032 257 840,1663,4,1,032 840,0,,,3,none,wrong
+relief,all,3,middle,032 920 491,414,3,1,032 491,0,,,3,none,full
+relief,all,3,middle,137 002 820,1607,3,1,137 820,0,,,3,none,full
+relief,all,3,middle,151 740 222,506 508 509,4,1,151 222,0,,,3,none,wrong
+relief,all,3,middle,151 740 235,784,4,1,151 235,0,,,3,none,wrong
+relief,all,3,middle,151 840 416,1662,3,1,151 416,0,,,3,none,full
+relief,all,3,middle,158 003 494,922,2,1,158 494,0,,,3,none,wrong
+relief,all,3,middle,200 705 380,395 1759,3,1,200 380,0,,,3,none,full
+relief,all,3,middle,390 004 104,1668,2,1,390 104,0,,,3,none,wrong
+relief,all,3,middle,390 004 817,1669,2,1,390 817,0,,,3,none,wrong
+relief,all,3,middle,400 151 142,869,3,1,400 142,0,,,3,none,full
+relief,all,3,middle,400 153 118,557,2,1,400 118,1,1243,2,3,full,wrong
+relief,all,3,middle,400 154 690,780,4,1,400 690,0,,,3,none,wrong
+relief,all,3,middle,400 154 896,1683 1684,3,1,400 896,0,,,3,none,full
+relief,all,3,middle,400 156 118,1243,2,1,400 118,1,557,2,3,full,wrong
+relief,all,3,middle,400 226 032,317,2,1,400 032,0,,,3,none,wrong
+relief,all,3,middle,400 232 235,1685,2,1,400 235,0,,,3,none,wrong
+relief,all,3,middle,400 236 220,751 927 3969,2 3,2,400 220,0,,,3,none,partial
+relief,all,3,middle,400 236 233,560,3,1,400 233,0,,,3,none,full
+relief,all,3,middle,400 368 741,419,3,1,400 741,0,,,3,none,full
+relief,all,3,middle,400 525 554,624,4,1,400 554,0,,,3,none,wrong
+relief,all,3,middle,400 617 829,386,2,1,400 829,0,,,3,none,wrong
+relief,all,3,middle,400 740 176,1260,3,1,400 176,0,,,3,none,full
+relief,all,3,middle,400 740 382,273,2,1,400 382,0,,,3,none,wrong
+relief,all,3,middle,400 740 717,427,4,1,400 717,0,,,3,none,wrong
+relief,all,3,middle,400 775 516,396 468,4,1,400 516,0,,,3,none,wrong
+relief,all,3,middle,400 892 831,249 863,2 3,2,400 831,0,,,3,none,partial
+relief,all,3,middle,415 035 171,1250 1692,3 6,2,415 171,0,,,3,none,partial
+relief,all,3,middle,511 032 142,765,2,1,511 142,0,,,3,none,wrong
+relief,all,3,middle,520 033 033,831,4,1,520 033,0,,,3,none,wrong
+relief,all,3,middle,520 072 219,1257 1704,2,1,520 219,0,,,3,none,wrong
+relief,all,3,middle,525 550 220,313,2,1,525 220,0,,,3,none,wrong
+relief,all,3,middle,526 550 233,945,3,1,526 233,0,,,3,none,full
+relief,all,3,middle,550 003 435,373,3,1,550 435,0,,,3,none,full
+relief,all,3,middle,740 176 220,467,4,1,740 220,0,,,3,none,wrong
+relief,all,3,middle,740 177 231,1739,4,1,740 231,0,,,3,none,wrong
+relief,all,3,middle,740 336 018,1707,3,1,740 018,0,,,3,none,full
+relief,all,3,middle,740 336 176,1249,3,1,740 176,0,,,3,none,full
+relief,all,3,middle,740 337 484,1247 1248,2 3,2,740 484,0,,,3,none,partial
+relief,all,3,middle,740 384 031,422,4,1,740 031,0,,,3,none,wrong
+relief,all,3,middle,740 790 032,930,3,1,740 032,0,,,3,none,full
+relief,all,3,middle,740 817 491,453,2,1,740 491,0,,,3,none,wrong
+relief,all,3,middle,740 904 240,316 1672,3,1,740 240,0,,,3,none,full
+relief,all,3,middle,740 923 235,675,3,1,740 235,0,,,3,none,full
+relief,all,3,middle,804 740 219,225,3,1,804 219,0,,,3,none,full
+relief,all,4,end,032 820 100 415,1690,3,1,032 820 100,0,,,3,none,full
+relief,all,4,end,400 520 220 016,1680,3,1,400 520 220,0,,,3,none,full
+relief,all,4,end,400 520 400 352,917 1244,2 3,2,400 520 400,1,1245,2,3,partial,partial
+relief,all,4,end,400 520 400 353,1245,2,1,400 520 400,1,917 1244,2 3,3,tie,wrong
+relief,all,4,end,400 740 032 840,567,2,1,400 740 032,0,,,3,none,wrong
+relief,all,4,end,400 740 061 140,382 921,3 4,2,400 740 061,0,,,3,none,partial
+relief,all,4,end,400 740 067 100,458,3,1,400 740 067,0,,,3,none,full
+relief,all,4,end,400 740 100 240,406 1276,2 4,2,400 740 100,0,,,3,none,wrong
+relief,all,4,end,400 740 176 519,550,3,1,400 740 176,1,548,2,3,wrong,full
+relief,all,4,end,400 740 176 791,548,2,1,400 740 176,1,550,3,3,wrong,wrong
+relief,all,4,end,400 740 177 519,1259,2,1,400 740 177,0,,,3,none,wrong
+relief,all,4,end,400 740 335 003,1740,2,1,400 740 335,0,,,3,none,wrong
+relief,all,4,end,400 740 336 018,1706,2,1,400 740 336,0,,,3,none,wrong
+relief,all,4,end,400 740 384 033,1681,3,1,400 740 384,0,,,3,none,full
+relief,all,4,end,400 740 390 590,1705,3,1,400 740 390,0,,,3,none,full
+relief,all,4,end,400 740 760 382,480,4,1,400 740 760,0,,,3,none,wrong
+relief,all,4,end,400 740 892 617,1256 1735 1736,2 3,2,400 740 892,0,,,3,none,partial
+relief,all,4,end,400 740 898 617,1242,3,1,400 740 898,0,,,3,none,full
+relief,all,4,end,400 740 904 240,410,3,1,400 740 904,0,,,3,none,full
+relief,all,4,end,400 807 740 219,1270,3,1,400 807 740,0,,,3,none,full
+relief,all,4,end,400 820 100 415,1703,2,1,400 820 100,0,,,3,none,wrong
+relief,all,4,end,405 035 002 861,409,2,1,405 035 002,0,,,3,none,wrong
+relief,all,4,end,415 700 033 171,375,6,1,415 700 033,0,,,3,none,wrong
+relief,all,4,end,526 554 002 820,682 1719,2,1,526 554 002,0,,,3,none,wrong
+relief,all,4,end,740 031 001 140,371 383 400,2,1,740 031 001,0,,,3,none,wrong
+relief,all,4,end,740 337 692 490,1691,3,1,740 337 692,0,,,3,none,full
+relief,all,4,end,740 390 590 235,1741,3,1,740 390 590,1,1057 1633,3,3,full,full
+relief,all,4,end,740 390 590 240,1057 1633,3,1,740 390 590,1,1741,3,3,full,full
+relief,all,4,end,740 400 142 061,1671,4,1,740 400 142,0,,,3,none,wrong
+relief,all,4,end,740 540 204 255,652,2,1,740 540 204,0,,,3,none,wrong
+relief,all,4,end,740 690 435 255,516 938,3 4,2,740 690 435,0,,,3,none,partial
+relief,all,5,end,400 090 740 400 090,554,2,1,400 090 740 400,0,,,3,none,wrong
+relief,all,5,end,400 740 100 031 705,1732,3,1,400 740 100 031,0,,,2 3,none,tie
+relief,all,5,end,400 740 220 415 798,1659,3,1,400 740 220 415,0,,,2 3,none,tie
+relief,all,5,end,400 740 335 482 175,1021,2,1,400 740 335 482,0,,,3,none,wrong
+relief,all,5,end,400 740 388 717 705,923,2,1,400 740 388 717,0,,,3,none,wrong
+relief,all,5,end,400 740 690 436 255,1720,3,1,400 740 690 436,0,,,2 3,none,tie
+relief,all,5,end,520 220 240 002 820,1258,3,1,520 220 240 002,0,,,2 3,none,tie
+relief,all,5,end,740 100 175 630 705,593,3,1,740 100 175 630,0,,,2 3,none,tie
+relief,all,5,end,740 142 062 002 817,599,2,1,740 142 062 002,0,,,3,none,wrong
+relief,all,5,end,740 176 031 060 201,646,4,1,740 176 031 060,0,,,3,none,wrong
+relief,all,5,end,740 603 240 060 692,198 686,4,1,740 603 240 060,0,,,3,none,wrong
+relief,all,5,end,740 615 495 002 817,1724,3,1,740 615 495 002,0,,,2 3,none,tie
+relief,all,5,end,740 636 240 060 692,1712,4,1,740 636 240 060,0,,,3,none,wrong
+relief,all,5,end,740 642 240 001 692,1710 1711,3,1,740 642 240 001,0,,,2 3,none,tie
+relief,all,5,end,740 642 240 060 692,424 1263,3 4,2,740 642 240 060,0,,,2 3,none,tie
+relief,all,5,end,740 690 435 255 055,570,2,1,740 690 435 255,0,,,3,none,wrong
+relief,all,5,end,740 760 268 233 220,1738,2,1,740 760 268 233,0,,,3,none,wrong
+relief,all,5,end,740 904 240 002 817,280 1602 3959,2,1,740 904 240 002,0,,,3,none,wrong
+relief,all,6,end,390 004 455 371 741 590,394,4,1,390 004 455 371 741,0,,,3,none,wrong
+relief,all,6,end,400 740 798 365 415 001,649,4,1,400 740 798 365 415,0,,,3,none,wrong
+relief,all,6,end,400 921 690 435 255 055,1240,2,1,400 921 690 435 255,0,,,3,none,wrong
+relief,all,6,end,740 642 240 204 705 621,1237,3,1,740 642 240 204 705,0,,,3,none,full
+relief,all,6,end,740 690 435 176 233 803,631,3,1,740 690 435 176 233,0,,,3,none,full
+relief,all,6,end,740 803 741 031 032 716,1667,3,1,740 803 741 031 032,0,,,3,none,full
+relief,all,6,end,740 803 892 031 002 861,1024,3,1,740 803 892 031 002,0,,,3,none,full
+relief,all,7,end,400 297 352 892 590 740 176,415,4,1,400 297 352 892 590 740,0,,,2 3,none,tie
+relief,all,7,end,400 740 920 320 233 240 798,569 1273,2 3,2,400 740 920 320 233 240,0,,,4,none,wrong
+relief,fair,3,end,032 257 840,1663,4,1,032 257,0,,,3,none,wrong
+relief,fair,3,end,032 920 491,414,3,1,032 920,0,,,3,none,full
+relief,fair,3,end,151 740 222,506 508 509,4,1,151 740,1,784,4,3,full,wrong
+relief,fair,3,end,151 740 235,784,4,1,151 740,1,506 508 509,4,3,full,wrong
+relief,fair,3,end,151 840 416,1662,3,1,151 840,0,,,3,none,full
+relief,fair,3,end,158 003 494,922,2,1,158 003,0,,,3,none,wrong
+relief,fair,3,end,200 705 380,395 1759,3,1,200 705,0,,,3,none,full
+relief,fair,3,end,390 004 104,1668,2,1,390 004,1,1669,2,3,full,wrong
+relief,fair,3,end,390 004 817,1669,2,1,390 004,1,1668,2,3,full,wrong
+relief,fair,3,end,400 151 142,869,3,1,400 151,0,,,3,none,full
+relief,fair,3,end,400 153 118,557,2,1,400 153,0,,,3,none,wrong
+relief,fair,3,end,400 154 690,780,4,1,400 154,1,1683 1684,3,3,wrong,wrong
+relief,fair,3,end,400 154 896,1683 1684,3,1,400 154,1,780,4,3,wrong,full
+relief,fair,3,end,400 156 118,1243,2,1,400 156,0,,,3,none,wrong
+relief,fair,3,end,400 232 235,1685,2,1,400 232,0,,,3,none,wrong
+relief,fair,3,end,400 236 220,751 927 3969,2 3,2,400 236,1,560,3,3,partial,partial
+relief,fair,3,end,400 236 233,560,3,1,400 236,1,751 927 3969,2 3,3,tie,full
+relief,fair,3,end,400 525 554,624,4,1,400 525,0,,,3,none,wrong
+relief,fair,3,end,400 617 829,386,2,1,400 617,0,,,3,none,wrong
+relief,fair,3,end,400 740 176,1260,3,1,400 740,1,427,4,3,wrong,full
+relief,fair,3,end,400 740 717,427,4,1,400 740,1,1260,3,3,wrong,wrong
+relief,fair,3,end,400 775 516,396 468,4,1,400 775,0,,,3,none,wrong
+relief,fair,3,end,400 892 831,249 863,2 3,2,400 892,0,,,3,none,partial
+relief,fair,3,end,415 035 171,1250,3,1,415 035,0,,,3,none,full
+relief,fair,3,end,511 032 142,765,2,1,511 032,0,,,3,none,wrong
+relief,fair,3,end,520 033 033,831,4,1,520 033,0,,,3,none,wrong
+relief,fair,3,end,520 072 219,1257 1704,2,1,520 072,0,,,3,none,wrong
+relief,fair,3,end,525 550 220,313,2,1,525 550,0,,,3,none,wrong
+relief,fair,3,end,526 550 233,945,3,1,526 550,0,,,3,none,full
+relief,fair,3,end,550 003 435,373,3,1,550 003,0,,,3,none,full
+relief,fair,3,end,740 176 220,467,4,1,740 176,0,,,3,none,wrong
+relief,fair,3,end,740 177 231,1739,4,1,740 177,0,,,3,none,wrong
+relief,fair,3,end,740 336 018,1707,3,1,740 336,0,,,3,none,full
+relief,fair,3,end,740 337 484,1247 1248,2 3,2,740 337,0,,,3,none,partial
+relief,fair,3,end,740 384 031,422,4,1,740 384,0,,,3,none,wrong
+relief,fair,3,end,740 790 032,930,3,1,740 790,0,,,3,none,full
+relief,fair,3,end,740 817 491,453,2,1,740 817,0,,,3,none,wrong
+relief,fair,3,end,740 904 240,316 1672,3,1,740 904,0,,,3,none,full
+relief,fair,3,end,740 923 235,675,3,1,740 923,0,,,3,none,full
+relief,fair,3,start,032 257 840,1663,4,1,257 840,0,,,3,none,wrong
+relief,fair,3,start,032 920 491,414,3,1,920 491,0,,,3,none,full
+relief,fair,3,start,151 740 222,506 508 509,4,1,740 222,0,,,3,none,wrong
+relief,fair,3,start,151 740 235,784,4,1,740 235,0,,,3,none,wrong
+relief,fair,3,start,151 840 416,1662,3,1,840 416,0,,,3,none,full
+relief,fair,3,start,158 003 494,922,2,1,003 494,0,,,3,none,wrong
+relief,fair,3,start,200 705 380,395 1759,3,1,705 380,0,,,3,none,full
+relief,fair,3,start,390 004 104,1668,2,1,004 104,0,,,3,none,wrong
+relief,fair,3,start,390 004 817,1669,2,1,004 817,0,,,3,none,wrong
+relief,fair,3,start,400 151 142,869,3,1,151 142,0,,,3,none,full
+relief,fair,3,start,400 153 118,557,2,1,153 118,0,,,3,none,wrong
+relief,fair,3,start,400 154 690,780,4,1,154 690,0,,,3,none,wrong
+relief,fair,3,start,400 154 896,1683 1684,3,1,154 896,0,,,3,none,full
+relief,fair,3,start,400 156 118,1243,2,1,156 118,0,,,3,none,wrong
+relief,fair,3,start,400 232 235,1685,2,1,232 235,0,,,3,none,wrong
+relief,fair,3,start,400 236 220,751 927 3969,2 3,2,236 220,0,,,3,none,partial
+relief,fair,3,start,400 236 233,560,3,1,236 233,0,,,3,none,full
+relief,fair,3,start,400 525 554,624,4,1,525 554,0,,,3,none,wrong
+relief,fair,3,start,400 617 829,386,2,1,617 829,0,,,3,none,wrong
+relief,fair,3,start,400 740 176,1260,3,1,740 176,0,,,3,none,full
+relief,fair,3,start,400 740 717,427,4,1,740 717,0,,,3,none,wrong
+relief,fair,3,start,400 775 516,396 468,4,1,775 516,0,,,3,none,wrong
+relief,fair,3,start,400 892 831,249 863,2 3,2,892 831,0,,,3,none,partial
+relief,fair,3,start,415 035 171,1250,3,1,035 171,0,,,3,none,full
+relief,fair,3,start,511 032 142,765,2,1,032 142,0,,,3,none,wrong
+relief,fair,3,start,520 033 033,831,4,1,033 033,0,,,3,none,wrong
+relief,fair,3,start,520 072 219,1257 1704,2,1,072 219,0,,,3,none,wrong
+relief,fair,3,start,525 550 220,313,2,1,550 220,0,,,3,none,wrong
+relief,fair,3,start,526 550 233,945,3,1,550 233,0,,,3,none,full
+relief,fair,3,start,550 003 435,373,3,1,003 435,0,,,3,none,full
+relief,fair,3,start,740 176 220,467,4,1,176 220,0,,,3,none,wrong
+relief,fair,3,start,740 177 231,1739,4,1,177 231,0,,,3,none,wrong
+relief,fair,3,start,740 336 018,1707,3,1,336 018,0,,,3,none,full
+relief,fair,3,start,740 337 484,1247 1248,2 3,2,337 484,0,,,3,none,partial
+relief,fair,3,start,740 384 031,422,4,1,384 031,0,,,3,none,wrong
+relief,fair,3,start,740 790 032,930,3,1,790 032,0,,,3,none,full
+relief,fair,3,start,740 817 491,453,2,1,817 491,0,,,3,none,wrong
+relief,fair,3,start,740 904 240,316 1672,3,1,904 240,0,,,3,none,full
+relief,fair,3,start,740 923 235,675,3,1,923 235,0,,,3,none,full
+relief,fair,3,middle,032 257 840,1663,4,1,032 840,0,,,3,none,wrong
+relief,fair,3,middle,032 920 491,414,3,1,032 491,0,,,3,none,full
+relief,fair,3,middle,151 740 222,506 508 509,4,1,151 222,0,,,3,none,wrong
+relief,fair,3,middle,151 740 235,784,4,1,151 235,0,,,3,none,wrong
+relief,fair,3,middle,151 840 416,1662,3,1,151 416,0,,,3,none,full
+relief,fair,3,middle,158 003 494,922,2,1,158 494,0,,,3,none,wrong
+relief,fair,3,middle,200 705 380,395 1759,3,1,200 380,0,,,3,none,full
+relief,fair,3,middle,390 004 104,1668,2,1,390 104,0,,,3,none,wrong
+relief,fair,3,middle,390 004 817,1669,2,1,390 817,0,,,3,none,wrong
+relief,fair,3,middle,400 151 142,869,3,1,400 142,0,,,3,none,full
+relief,fair,3,middle,400 153 118,557,2,1,400 118,1,1243,2,3,full,wrong
+relief,fair,3,middle,400 154 690,780,4,1,400 690,0,,,3,none,wrong
+relief,fair,3,middle,400 154 896,1683 1684,3,1,400 896,0,,,3,none,full
+relief,fair,3,middle,400 156 118,1243,2,1,400 118,1,557,2,3,full,wrong
+relief,fair,3,middle,400 232 235,1685,2,1,400 235,0,,,3,none,wrong
+relief,fair,3,middle,400 236 220,751 927 3969,2 3,2,400 220,0,,,3,none,partial
+relief,fair,3,middle,400 236 233,560,3,1,400 233,0,,,3,none,full
+relief,fair,3,middle,400 525 554,624,4,1,400 554,0,,,3,none,wrong
+relief,fair,3,middle,400 617 829,386,2,1,400 829,0,,,3,none,wrong
+relief,fair,3,middle,400 740 176,1260,3,1,400 176,0,,,3,none,full
+relief,fair,3,middle,400 740 717,427,4,1,400 717,0,,,3,none,wrong
+relief,fair,3,middle,400 775 516,396 468,4,1,400 516,0,,,3,none,wrong
+relief,fair,3,middle,400 892 831,249 863,2 3,2,400 831,0,,,3,none,partial
+relief,fair,3,middle,415 035 171,1250,3,1,415 171,0,,,3,none,full
+relief,fair,3,middle,511 032 142,765,2,1,511 142,0,,,3,none,wrong
+relief,fair,3,middle,520 033 033,831,4,1,520 033,0,,,3,none,wrong
+relief,fair,3,middle,520 072 219,1257 1704,2,1,520 219,0,,,3,none,wrong
+relief,fair,3,middle,525 550 220,313,2,1,525 220,0,,,3,none,wrong
+relief,fair,3,middle,526 550 233,945,3,1,526 233,0,,,3,none,full
+relief,fair,3,middle,550 003 435,373,3,1,550 435,0,,,3,none,full
+relief,fair,3,middle,740 176 220,467,4,1,740 220,0,,,3,none,wrong
+relief,fair,3,middle,740 177 231,1739,4,1,740 231,0,,,3,none,wrong
+relief,fair,3,middle,740 336 018,1707,3,1,740 018,0,,,3,none,full
+relief,fair,3,middle,740 337 484,1247 1248,2 3,2,740 484,0,,,3,none,partial
+relief,fair,3,middle,740 384 031,422,4,1,740 031,0,,,3,none,wrong
+relief,fair,3,middle,740 790 032,930,3,1,740 032,0,,,3,none,full
+relief,fair,3,middle,740 817 491,453,2,1,740 491,0,,,3,none,wrong
+relief,fair,3,middle,740 904 240,316 1672,3,1,740 240,0,,,3,none,full
+relief,fair,3,middle,740 923 235,675,3,1,740 235,0,,,3,none,full
+relief,fair,4,end,032 820 100 415,1690,3,1,032 820 100,0,,,3,none,full
+relief,fair,4,end,400 520 220 016,1680,3,1,400 520 220,0,,,3,none,full
+relief,fair,4,end,400 520 400 352,917 1244,2 3,2,400 520 400,1,1245,2,3,partial,partial
+relief,fair,4,end,400 520 400 353,1245,2,1,400 520 400,1,917 1244,2 3,3,tie,wrong
+relief,fair,4,end,400 740 032 840,567,2,1,400 740 032,0,,,3,none,wrong
+relief,fair,4,end,400 740 061 140,921,3,1,400 740 061,0,,,3,none,full
+relief,fair,4,end,400 740 067 100,458,3,1,400 740 067,0,,,3,none,full
+relief,fair,4,end,400 740 100 240,406 1276,2 4,2,400 740 100,0,,,3,none,wrong
+relief,fair,4,end,400 740 176 519,550,3,1,400 740 176,1,548,2,3,wrong,full
+relief,fair,4,end,400 740 176 791,548,2,1,400 740 176,1,550,3,3,wrong,wrong
+relief,fair,4,end,400 740 177 519,1259,2,1,400 740 177,0,,,3,none,wrong
+relief,fair,4,end,400 740 336 018,1706,2,1,400 740 336,0,,,3,none,wrong
+relief,fair,4,end,400 740 384 033,1681,3,1,400 740 384,0,,,3,none,full
+relief,fair,4,end,400 740 390 590,1705,3,1,400 740 390,0,,,3,none,full
+relief,fair,4,end,400 740 760 382,480,4,1,400 740 760,0,,,3,none,wrong
+relief,fair,4,end,400 740 892 617,1256 1735,2 3,2,400 740 892,0,,,3,none,partial
+relief,fair,4,end,400 740 904 240,410,3,1,400 740 904,0,,,3,none,full
+relief,fair,4,end,400 807 740 219,1270,3,1,400 807 740,0,,,3,none,full
+relief,fair,4,end,405 035 002 861,409,2,1,405 035 002,0,,,3,none,wrong
+relief,fair,4,end,415 700 033 171,375,6,1,415 700 033,0,,,3,none,wrong
+relief,fair,4,end,526 554 002 820,682 1719,2,1,526 554 002,0,,,3,none,wrong
+relief,fair,4,end,740 031 001 140,371 400,2,1,740 031 001,0,,,3,none,wrong
+relief,fair,4,end,740 337 692 490,1691,3,1,740 337 692,0,,,3,none,full
+relief,fair,4,end,740 400 142 061,1671,4,1,740 400 142,0,,,3,none,wrong
+relief,fair,4,end,740 690 435 255,516 938,3 4,2,740 690 435,0,,,3,none,partial
+relief,fair,5,end,400 090 740 400 090,554,2,1,400 090 740 400,0,,,3,none,wrong
+relief,fair,5,end,400 740 100 031 705,1732,3,1,400 740 100 031,0,,,3,none,full
+relief,fair,5,end,400 740 220 415 798,1659,3,1,400 740 220 415,0,,,3,none,full
+relief,fair,5,end,400 740 335 482 175,1021,2,1,400 740 335 482,0,,,3,none,wrong
+relief,fair,5,end,400 740 690 436 255,1720,3,1,400 740 690 436,0,,,3,none,full
+relief,fair,5,end,520 220 240 002 820,1258,3,1,520 220 240 002,0,,,3,none,full
+relief,fair,5,end,740 100 175 630 705,593,3,1,740 100 175 630,0,,,3,none,full
+relief,fair,5,end,740 142 062 002 817,599,2,1,740 142 062 002,0,,,3,none,wrong
+relief,fair,5,end,740 176 031 060 201,646,4,1,740 176 031 060,0,,,3,none,wrong
+relief,fair,5,end,740 603 240 060 692,198 686,4,1,740 603 240 060,0,,,3,none,wrong
+relief,fair,5,end,740 615 495 002 817,1724,3,1,740 615 495 002,0,,,3,none,full
+relief,fair,5,end,740 636 240 060 692,1712,4,1,740 636 240 060,0,,,3,none,wrong
+relief,fair,5,end,740 642 240 001 692,1710 1711,3,1,740 642 240 001,0,,,3,none,full
+relief,fair,5,end,740 642 240 060 692,424 1263,3 4,2,740 642 240 060,0,,,3,none,partial
+relief,fair,5,end,740 690 435 255 055,570,2,1,740 690 435 255,0,,,3,none,wrong
+relief,fair,5,end,740 760 268 233 220,1738,2,1,740 760 268 233,0,,,3,none,wrong
+relief,fair,5,end,740 904 240 002 817,280 1602 3959,2,1,740 904 240 002,0,,,3,none,wrong
+relief,fair,6,end,390 004 455 371 741 590,394,4,1,390 004 455 371 741,0,,,3,none,wrong
+relief,fair,6,end,400 740 798 365 415 001,649,4,1,400 740 798 365 415,0,,,3,none,wrong
+relief,fair,6,end,740 642 240 204 705 621,1237,3,1,740 642 240 204 705,0,,,3,none,full
+relief,fair,6,end,740 690 435 176 233 803,631,3,1,740 690 435 176 233,0,,,3,none,full
+relief,fair,6,end,740 803 741 031 032 716,1667,3,1,740 803 741 031 032,0,,,3,none,full
+relief,fair,6,end,740 803 892 031 002 861,1024,3,1,740 803 892 031 002,0,,,3,none,full
+relief,fair,7,end,400 297 352 892 590 740 176,415,4,1,400 297 352 892 590 740,0,,,2 3,none,tie
+relief,fair,7,end,400 740 920 320 233 240 798,569 1273,2 3,2,400 740 920 320 233 240,0,,,4,none,wrong
+relief,outside,3,end,032 257 840,1663,4,1,032 257,0,,,3,none,wrong
+relief,outside,3,end,032 920 491,414,3,1,032 920,0,,,3,none,full
+relief,outside,3,end,137 002 820,1607,3,1,137 002,0,,,3,none,full
+relief,outside,3,end,151 840 416,1662,3,1,151 840,0,,,3,none,full
+relief,outside,3,end,158 003 494,922,2,1,158 003,0,,,3,none,wrong
+relief,outside,3,end,200 705 380,395 1759,3,1,200 705,0,,,3,none,full
+relief,outside,3,end,390 004 104,1668,2,1,390 004,1,1669,2,3,full,wrong
+relief,outside,3,end,390 004 817,1669,2,1,390 004,1,1668,2,3,full,wrong
+relief,outside,3,end,400 151 142,869,3,1,400 151,0,,,3,none,full
+relief,outside,3,end,400 153 118,557,2,1,400 153,0,,,3,none,wrong
+relief,outside,3,end,400 154 690,780,4,1,400 154,1,1683 1684,3,3,wrong,wrong
+relief,outside,3,end,400 154 896,1683 1684,3,1,400 154,1,780,4,3,wrong,full
+relief,outside,3,end,400 156 118,1243,2,1,400 156,0,,,3,none,wrong
+relief,outside,3,end,400 226 032,317,2,1,400 226,0,,,3,none,wrong
+relief,outside,3,end,400 232 235,1685,2,1,400 232,0,,,3,none,wrong
+relief,outside,3,end,400 236 220,751 927 3969,2 3,2,400 236,1,560,3,3,partial,partial
+relief,outside,3,end,400 236 233,560,3,1,400 236,1,751 927 3969,2 3,3,tie,full
+relief,outside,3,end,400 368 741,419,3,1,400 368,0,,,3,none,full
+relief,outside,3,end,400 525 554,624,4,1,400 525,0,,,3,none,wrong
+relief,outside,3,end,400 617 829,386,2,1,400 617,0,,,3,none,wrong
+relief,outside,3,end,400 740 176,1260,3,1,400 740,2,273 427,2 4,3,tie,full
+relief,outside,3,end,400 740 382,273,2,1,400 740,2,427 1260,3 4,3,tie,wrong
+relief,outside,3,end,400 740 717,427,4,1,400 740,2,273 1260,2 3,3,tie,wrong
+relief,outside,3,end,400 775 516,396 468,4,1,400 775,0,,,3,none,wrong
+relief,outside,3,end,400 892 831,249 863,2 3,2,400 892,0,,,3,none,partial
+relief,outside,3,end,415 035 171,1250 1692,3 6,2,415 035,0,,,3,none,partial
+relief,outside,3,end,511 032 142,765,2,1,511 032,0,,,3,none,wrong
+relief,outside,3,end,520 033 033,831,4,1,520 033,0,,,3,none,wrong
+relief,outside,3,end,520 072 219,1257 1704,2,1,520 072,0,,,3,none,wrong
+relief,outside,3,end,525 550 220,313,2,1,525 550,0,,,3,none,wrong
+relief,outside,3,end,526 550 233,945,3,1,526 550,0,,,3,none,full
+relief,outside,3,end,550 003 435,373,3,1,550 003,0,,,3,none,full
+relief,outside,3,end,740 176 220,467,4,1,740 176,0,,,3,none,wrong
+relief,outside,3,end,740 177 231,1739,4,1,740 177,0,,,3,none,wrong
+relief,outside,3,end,740 336 018,1707,3,1,740 336,1,1249,3,3,full,full
+relief,outside,3,end,740 336 176,1249,3,1,740 336,1,1707,3,3,full,full
+relief,outside,3,end,740 337 484,1247 1248,2 3,2,740 337,0,,,3,none,partial
+relief,outside,3,end,740 384 031,422,4,1,740 384,0,,,3,none,wrong
+relief,outside,3,end,740 790 032,930,3,1,740 790,0,,,3,none,full
+relief,outside,3,end,740 817 491,453,2,1,740 817,0,,,3,none,wrong
+relief,outside,3,end,740 904 240,316 1672,3,1,740 904,0,,,3,none,full
+relief,outside,3,end,740 923 235,675,3,1,740 923,0,,,3,none,full
+relief,outside,3,end,804 740 219,225,3,1,804 740,0,,,3,none,full
+relief,outside,3,start,032 257 840,1663,4,1,257 840,0,,,3,none,wrong
+relief,outside,3,start,032 920 491,414,3,1,920 491,0,,,3,none,full
+relief,outside,3,start,137 002 820,1607,3,1,002 820,0,,,3,none,full
+relief,outside,3,start,151 840 416,1662,3,1,840 416,0,,,3,none,full
+relief,outside,3,start,158 003 494,922,2,1,003 494,0,,,3,none,wrong
+relief,outside,3,start,200 705 380,395 1759,3,1,705 380,0,,,3,none,full
+relief,outside,3,start,390 004 104,1668,2,1,004 104,0,,,3,none,wrong
+relief,outside,3,start,390 004 817,1669,2,1,004 817,0,,,3,none,wrong
+relief,outside,3,start,400 151 142,869,3,1,151 142,0,,,3,none,full
+relief,outside,3,start,400 153 118,557,2,1,153 118,0,,,3,none,wrong
+relief,outside,3,start,400 154 690,780,4,1,154 690,0,,,3,none,wrong
+relief,outside,3,start,400 154 896,1683 1684,3,1,154 896,0,,,3,none,full
+relief,outside,3,start,400 156 118,1243,2,1,156 118,0,,,3,none,wrong
+relief,outside,3,start,400 226 032,317,2,1,226 032,0,,,3,none,wrong
+relief,outside,3,start,400 232 235,1685,2,1,232 235,0,,,3,none,wrong
+relief,outside,3,start,400 236 220,751 927 3969,2 3,2,236 220,0,,,3,none,partial
+relief,outside,3,start,400 236 233,560,3,1,236 233,0,,,3,none,full
+relief,outside,3,start,400 368 741,419,3,1,368 741,0,,,3,none,full
+relief,outside,3,start,400 525 554,624,4,1,525 554,0,,,3,none,wrong
+relief,outside,3,start,400 617 829,386,2,1,617 829,0,,,3,none,wrong
+relief,outside,3,start,400 740 176,1260,3,1,740 176,0,,,3,none,full
+relief,outside,3,start,400 740 382,273,2,1,740 382,0,,,3,none,wrong
+relief,outside,3,start,400 740 717,427,4,1,740 717,0,,,3,none,wrong
+relief,outside,3,start,400 775 516,396 468,4,1,775 516,0,,,3,none,wrong
+relief,outside,3,start,400 892 831,249 863,2 3,2,892 831,0,,,3,none,partial
+relief,outside,3,start,415 035 171,1250 1692,3 6,2,035 171,0,,,3,none,partial
+relief,outside,3,start,511 032 142,765,2,1,032 142,0,,,3,none,wrong
+relief,outside,3,start,520 033 033,831,4,1,033 033,0,,,3,none,wrong
+relief,outside,3,start,520 072 219,1257 1704,2,1,072 219,0,,,3,none,wrong
+relief,outside,3,start,525 550 220,313,2,1,550 220,0,,,3,none,wrong
+relief,outside,3,start,526 550 233,945,3,1,550 233,0,,,3,none,full
+relief,outside,3,start,550 003 435,373,3,1,003 435,0,,,3,none,full
+relief,outside,3,start,740 176 220,467,4,1,176 220,0,,,3,none,wrong
+relief,outside,3,start,740 177 231,1739,4,1,177 231,0,,,3,none,wrong
+relief,outside,3,start,740 336 018,1707,3,1,336 018,0,,,3,none,full
+relief,outside,3,start,740 336 176,1249,3,1,336 176,0,,,3,none,full
+relief,outside,3,start,740 337 484,1247 1248,2 3,2,337 484,0,,,3,none,partial
+relief,outside,3,start,740 384 031,422,4,1,384 031,0,,,3,none,wrong
+relief,outside,3,start,740 790 032,930,3,1,790 032,0,,,3,none,full
+relief,outside,3,start,740 817 491,453,2,1,817 491,0,,,3,none,wrong
+relief,outside,3,start,740 904 240,316 1672,3,1,904 240,0,,,3,none,full
+relief,outside,3,start,740 923 235,675,3,1,923 235,0,,,3,none,full
+relief,outside,3,start,804 740 219,225,3,1,740 219,0,,,3,none,full
+relief,outside,3,middle,032 257 840,1663,4,1,032 840,0,,,3,none,wrong
+relief,outside,3,middle,032 920 491,414,3,1,032 491,0,,,3,none,full
+relief,outside,3,middle,137 002 820,1607,3,1,137 820,0,,,3,none,full
+relief,outside,3,middle,151 840 416,1662,3,1,151 416,0,,,3,none,full
+relief,outside,3,middle,158 003 494,922,2,1,158 494,0,,,3,none,wrong
+relief,outside,3,middle,200 705 380,395 1759,3,1,200 380,0,,,3,none,full
+relief,outside,3,middle,390 004 104,1668,2,1,390 104,0,,,3,none,wrong
+relief,outside,3,middle,390 004 817,1669,2,1,390 817,0,,,3,none,wrong
+relief,outside,3,middle,400 151 142,869,3,1,400 142,0,,,3,none,full
+relief,outside,3,middle,400 153 118,557,2,1,400 118,1,1243,2,3,full,wrong
+relief,outside,3,middle,400 154 690,780,4,1,400 690,0,,,3,none,wrong
+relief,outside,3,middle,400 154 896,1683 1684,3,1,400 896,0,,,3,none,full
+relief,outside,3,middle,400 156 118,1243,2,1,400 118,1,557,2,3,full,wrong
+relief,outside,3,middle,400 226 032,317,2,1,400 032,0,,,3,none,wrong
+relief,outside,3,middle,400 232 235,1685,2,1,400 235,0,,,3,none,wrong
+relief,outside,3,middle,400 236 220,751 927 3969,2 3,2,400 220,0,,,3,none,partial
+relief,outside,3,middle,400 236 233,560,3,1,400 233,0,,,3,none,full
+relief,outside,3,middle,400 368 741,419,3,1,400 741,0,,,3,none,full
+relief,outside,3,middle,400 525 554,624,4,1,400 554,0,,,3,none,wrong
+relief,outside,3,middle,400 617 829,386,2,1,400 829,0,,,3,none,wrong
+relief,outside,3,middle,400 740 176,1260,3,1,400 176,0,,,3,none,full
+relief,outside,3,middle,400 740 382,273,2,1,400 382,0,,,3,none,wrong
+relief,outside,3,middle,400 740 717,427,4,1,400 717,0,,,3,none,wrong
+relief,outside,3,middle,400 775 516,396 468,4,1,400 516,0,,,3,none,wrong
+relief,outside,3,middle,400 892 831,249 863,2 3,2,400 831,0,,,3,none,partial
+relief,outside,3,middle,415 035 171,1250 1692,3 6,2,415 171,0,,,3,none,partial
+relief,outside,3,middle,511 032 142,765,2,1,511 142,0,,,3,none,wrong
+relief,outside,3,middle,520 033 033,831,4,1,520 033,0,,,3,none,wrong
+relief,outside,3,middle,520 072 219,1257 1704,2,1,520 219,0,,,3,none,wrong
+relief,outside,3,middle,525 550 220,313,2,1,525 220,0,,,3,none,wrong
+relief,outside,3,middle,526 550 233,945,3,1,526 233,0,,,3,none,full
+relief,outside,3,middle,550 003 435,373,3,1,550 435,0,,,3,none,full
+relief,outside,3,middle,740 176 220,467,4,1,740 220,0,,,3,none,wrong
+relief,outside,3,middle,740 177 231,1739,4,1,740 231,0,,,3,none,wrong
+relief,outside,3,middle,740 336 018,1707,3,1,740 018,0,,,3,none,full
+relief,outside,3,middle,740 336 176,1249,3,1,740 176,0,,,3,none,full
+relief,outside,3,middle,740 337 484,1247 1248,2 3,2,740 484,0,,,3,none,partial
+relief,outside,3,middle,740 384 031,422,4,1,740 031,0,,,3,none,wrong
+relief,outside,3,middle,740 790 032,930,3,1,740 032,0,,,3,none,full
+relief,outside,3,middle,740 817 491,453,2,1,740 491,0,,,3,none,wrong
+relief,outside,3,middle,740 904 240,316 1672,3,1,740 240,0,,,3,none,full
+relief,outside,3,middle,740 923 235,675,3,1,740 235,0,,,3,none,full
+relief,outside,3,middle,804 740 219,225,3,1,804 219,0,,,3,none,full
+relief,outside,4,end,032 820 100 415,1690,3,1,032 820 100,0,,,3,none,full
+relief,outside,4,end,400 520 220 016,1680,3,1,400 520 220,0,,,3,none,full
+relief,outside,4,end,400 520 400 352,917 1244,2 3,2,400 520 400,1,1245,2,3,partial,partial
+relief,outside,4,end,400 520 400 353,1245,2,1,400 520 400,1,917 1244,2 3,3,tie,wrong
+relief,outside,4,end,400 740 032 840,567,2,1,400 740 032,0,,,3,none,wrong
+relief,outside,4,end,400 740 061 140,382 921,3 4,2,400 740 061,0,,,3,none,partial
+relief,outside,4,end,400 740 067 100,458,3,1,400 740 067,0,,,3,none,full
+relief,outside,4,end,400 740 100 240,406 1276,2 4,2,400 740 100,0,,,3,none,wrong
+relief,outside,4,end,400 740 176 519,550,3,1,400 740 176,1,548,2,3,wrong,full
+relief,outside,4,end,400 740 176 791,548,2,1,400 740 176,1,550,3,3,wrong,wrong
+relief,outside,4,end,400 740 177 519,1259,2,1,400 740 177,0,,,3,none,wrong
+relief,outside,4,end,400 740 335 003,1740,2,1,400 740 335,0,,,3,none,wrong
+relief,outside,4,end,400 740 336 018,1706,2,1,400 740 336,0,,,3,none,wrong
+relief,outside,4,end,400 740 384 033,1681,3,1,400 740 384,0,,,3,none,full
+relief,outside,4,end,400 740 390 590,1705,3,1,400 740 390,0,,,3,none,full
+relief,outside,4,end,400 740 760 382,480,4,1,400 740 760,0,,,3,none,wrong
+relief,outside,4,end,400 740 892 617,1256 1735 1736,2 3,2,400 740 892,0,,,3,none,partial
+relief,outside,4,end,400 740 898 617,1242,3,1,400 740 898,0,,,3,none,full
+relief,outside,4,end,400 740 904 240,410,3,1,400 740 904,0,,,3,none,full
+relief,outside,4,end,400 807 740 219,1270,3,1,400 807 740,0,,,3,none,full
+relief,outside,4,end,400 820 100 415,1703,2,1,400 820 100,0,,,3,none,wrong
+relief,outside,4,end,405 035 002 861,409,2,1,405 035 002,0,,,3,none,wrong
+relief,outside,4,end,415 700 033 171,375,6,1,415 700 033,0,,,3,none,wrong
+relief,outside,4,end,526 554 002 820,682 1719,2,1,526 554 002,0,,,3,none,wrong
+relief,outside,4,end,740 031 001 140,371 383 400,2,1,740 031 001,0,,,3,none,wrong
+relief,outside,4,end,740 337 692 490,1691,3,1,740 337 692,0,,,3,none,full
+relief,outside,4,end,740 390 590 235,1741,3,1,740 390 590,1,1057 1633,3,3,full,full
+relief,outside,4,end,740 390 590 240,1057 1633,3,1,740 390 590,1,1741,3,3,full,full
+relief,outside,4,end,740 400 142 061,1671,4,1,740 400 142,0,,,3,none,wrong
+relief,outside,4,end,740 540 204 255,652,2,1,740 540 204,0,,,3,none,wrong
+relief,outside,4,end,740 690 435 255,516 938,3 4,2,740 690 435,0,,,3,none,partial
+relief,outside,5,end,400 090 740 400 090,554,2,1,400 090 740 400,0,,,3,none,wrong
+relief,outside,5,end,400 740 100 031 705,1732,3,1,400 740 100 031,0,,,2 3,none,tie
+relief,outside,5,end,400 740 220 415 798,1659,3,1,400 740 220 415,0,,,2 3,none,tie
+relief,outside,5,end,400 740 335 482 175,1021,2,1,400 740 335 482,0,,,3,none,wrong
+relief,outside,5,end,400 740 388 717 705,923,2,1,400 740 388 717,0,,,3,none,wrong
+relief,outside,5,end,400 740 690 436 255,1720,3,1,400 740 690 436,0,,,2 3,none,tie
+relief,outside,5,end,520 220 240 002 820,1258,3,1,520 220 240 002,0,,,2 3,none,tie
+relief,outside,5,end,740 100 175 630 705,593,3,1,740 100 175 630,0,,,2 3,none,tie
+relief,outside,5,end,740 142 062 002 817,599,2,1,740 142 062 002,0,,,3,none,wrong
+relief,outside,5,end,740 176 031 060 201,646,4,1,740 176 031 060,0,,,3,none,wrong
+relief,outside,5,end,740 603 240 060 692,198 686,4,1,740 603 240 060,0,,,3,none,wrong
+relief,outside,5,end,740 615 495 002 817,1724,3,1,740 615 495 002,0,,,2 3,none,tie
+relief,outside,5,end,740 636 240 060 692,1712,4,1,740 636 240 060,0,,,3,none,wrong
+relief,outside,5,end,740 642 240 001 692,1710 1711,3,1,740 642 240 001,0,,,2 3,none,tie
+relief,outside,5,end,740 642 240 060 692,424 1263,3 4,2,740 642 240 060,0,,,2 3,none,tie
+relief,outside,5,end,740 690 435 255 055,570,2,1,740 690 435 255,0,,,3,none,wrong
+relief,outside,5,end,740 760 268 233 220,1738,2,1,740 760 268 233,0,,,3,none,wrong
+relief,outside,5,end,740 904 240 002 817,280 1602 3959,2,1,740 904 240 002,0,,,3,none,wrong
+relief,outside,6,end,390 004 455 371 741 590,394,4,1,390 004 455 371 741,0,,,3,none,wrong
+relief,outside,6,end,400 740 798 365 415 001,649,4,1,400 740 798 365 415,0,,,3,none,wrong
+relief,outside,6,end,400 921 690 435 255 055,1240,2,1,400 921 690 435 255,0,,,3,none,wrong
+relief,outside,6,end,740 642 240 204 705 621,1237,3,1,740 642 240 204 705,0,,,3,none,full
+relief,outside,6,end,740 690 435 176 233 803,631,3,1,740 690 435 176 233,0,,,3,none,full
+relief,outside,6,end,740 803 741 031 032 716,1667,3,1,740 803 741 031 032,0,,,3,none,full
+relief,outside,6,end,740 803 892 031 002 861,1024,3,1,740 803 892 031 002,0,,,3,none,full
+relief,outside,7,end,400 297 352 892 590 740 176,415,4,1,400 297 352 892 590 740,0,,,2 3,none,tie
+relief,outside,7,end,400 740 920 320 233 240 798,569 1273,2 3,2,400 740 920 320 233 240,0,,,4,none,wrong
+incised,all,3,end,002 861 416,476 488 518 621 665 1792,4,1,002 861,0,,,2 3,none,tie
+incised,all,3,end,074 220 415,827,4,1,074 220,0,,,2 3,none,tie
+incised,all,3,end,090 740 362,1365,3,1,090 740,1,740 752,4,2,wrong,wrong
+incised,all,3,end,090 740 792,740 752,4,1,090 740,1,1365,3,2 3,wrong,tie
+incised,all,3,end,154 435 255,274,4,1,154 435,0,,,2 3,none,tie
+incised,all,3,end,156 435 255,1861,4,1,156 435,0,,,2 3,none,tie
+incised,all,3,end,400 151 229,1828,3,1,400 151,0,,,2,none,wrong
+incised,all,3,end,400 158 592,1823 1824,2,1,400 158,1,834,2,3,full,wrong
+incised,all,3,end,400 158 690,834,2,1,400 158,1,1823 1824,2,3,full,wrong
+incised,all,3,end,400 740 176,260 265 1330 1331 1334 1335 1336 1337 1338 1339 1372 1375 1376 1813 1814 1815 1816 1837 1839 1855 1856 4073 4077 4085 4086 4087 4088 5470,2 3 4,3,400 740,2,1333 1775 1836,3 4,2 3,tie,tie
+incised,all,3,end,400 740 178,1333 1836,3,1,400 740,2,260 265 1330 1331 1334 1335 1336 1337 1338 1339 1372 1375 1376 1775 1813 1814 1815 1816 1837 1839 1855 1856 4073 4077 4085 4086 4087 4088 5470,2 3 4,2,tie,wrong
+incised,all,3,end,400 740 337,1775,4,1,400 740,2,260 265 1330 1331 1333 1334 1335 1336 1337 1338 1339 1372 1375 1376 1813 1814 1815 1816 1836 1837 1839 1855 1856 4073 4077 4085 4086 4087 4088 5470,2 3 4,2 3,tie,tie
+incised,all,3,end,520 220 016,1822,3,1,520 220,1,841 1341 1818 1819 4069,2 4,2,tie,wrong
+incised,all,3,end,520 220 415,841 1341 1818 1819 4069,2 4,2,520 220,1,1822,3,3,wrong,wrong
+incised,all,3,end,526 550 220,1364 1378,2 3,2,526 550,1,1845,2,2 3 4,partial,tie
+incised,all,3,end,526 550 233,1845,2,1,526 550,1,1364 1378,2 3,3,tie,wrong
+incised,all,3,end,527 550 233,1061,2,1,527 550,0,,,3,none,wrong
+incised,all,3,end,740 032 025,871,4,1,740 032,1,1328,3,2 3,wrong,tie
+incised,all,3,end,740 032 840,1328,3,1,740 032,1,871,4,2,wrong,wrong
+incised,all,3,end,740 100 176,3932,4,1,740 100,1,1345,3,2 3,wrong,tie
+incised,all,3,end,740 100 240,1345,3,1,740 100,1,3932,4,2,wrong,wrong
+incised,all,3,end,740 143 067,425,3,1,740 143,0,,,2,none,wrong
+incised,all,3,end,740 255 032,643,2,1,740 255,0,,,3,none,wrong
+incised,all,3,end,740 760 382,1852,2,1,740 760,1,1381,2,3,full,wrong
+incised,all,3,end,740 760 797,1381,2,1,740 760,1,1852,2,3,full,wrong
+incised,all,3,end,740 840 013,1348 1804 1805,3,1,740 840,0,,,2,none,wrong
+incised,all,3,end,740 861 877,1363,3,1,740 861,0,,,2,none,wrong
+incised,all,3,end,740 900 004,1810,2,1,740 900,0,,,3,none,wrong
+incised,all,3,start,002 861 416,476 488 518 621 665 1792,4,1,861 416,0,,,2 3,none,tie
+incised,all,3,start,074 220 415,827,4,1,220 415,1,841 1341 1818 1819 4069,2 4,2 3,tie,tie
+incised,all,3,start,090 740 362,1365,3,1,740 362,0,,,2,none,wrong
+incised,all,3,start,090 740 792,740 752,4,1,740 792,0,,,2 3,none,tie
+incised,all,3,start,154 435 255,274,4,1,435 255,1,1861,4,2 3,full,tie
+incised,all,3,start,156 435 255,1861,4,1,435 255,1,274,4,2 3,full,tie
+incised,all,3,start,400 151 229,1828,3,1,151 229,0,,,2,none,wrong
+incised,all,3,start,400 158 592,1823 1824,2,1,158 592,0,,,3,none,wrong
+incised,all,3,start,400 158 690,834,2,1,158 690,0,,,3,none,wrong
+incised,all,3,start,400 740 176,260 265 1330 1331 1334 1335 1336 1337 1338 1339 1372 1375 1376 1813 1814 1815 1816 1837 1839 1855 1856 4073 4077 4085 4086 4087 4088 5470,2 3 4,3,740 176,0,,,2 3,none,tie
+incised,all,3,start,400 740 178,1333 1836,3,1,740 178,0,,,2,none,wrong
+incised,all,3,start,400 740 337,1775,4,1,740 337,0,,,2 3,none,tie
+incised,all,3,start,520 220 016,1822,3,1,220 016,0,,,2,none,wrong
+incised,all,3,start,520 220 415,841 1341 1818 1819 4069,2 4,2,220 415,1,827,4,3,partial,wrong
+incised,all,3,start,526 550 220,1364 1378,2 3,2,550 220,0,,,2 3 4,none,tie
+incised,all,3,start,526 550 233,1845,2,1,550 233,1,1061,2,3,full,wrong
+incised,all,3,start,527 550 233,1061,2,1,550 233,1,1845,2,3,full,wrong
+incised,all,3,start,740 032 025,871,4,1,032 025,0,,,2 3,none,tie
+incised,all,3,start,740 032 840,1328,3,1,032 840,0,,,2,none,wrong
+incised,all,3,start,740 100 176,3932,4,1,100 176,0,,,2 3,none,tie
+incised,all,3,start,740 100 240,1345,3,1,100 240,0,,,2,none,wrong
+incised,all,3,start,740 143 067,425,3,1,143 067,0,,,2,none,wrong
+incised,all,3,start,740 255 032,643,2,1,255 032,0,,,3,none,wrong
+incised,all,3,start,740 760 382,1852,2,1,760 382,0,,,3,none,wrong
+incised,all,3,start,740 760 797,1381,2,1,760 797,0,,,3,none,wrong
+incised,all,3,start,740 840 013,1348 1804 1805,3,1,840 013,0,,,2,none,wrong
+incised,all,3,start,740 861 877,1363,3,1,861 877,0,,,2,none,wrong
+incised,all,3,start,740 900 004,1810,2,1,900 004,0,,,3,none,wrong
+incised,all,3,middle,002 861 416,476 488 518 621 665 1792,4,1,002 416,0,,,2 3,none,tie
+incised,all,3,middle,074 220 415,827,4,1,074 415,0,,,2 3,none,tie
+incised,all,3,middle,090 740 362,1365,3,1,090 362,0,,,2,none,wrong
+incised,all,3,middle,090 740 792,740 752,4,1,090 792,0,,,2 3,none,tie
+incised,all,3,middle,154 435 255,274,4,1,154 255,0,,,2 3,none,tie
+incised,all,3,middle,156 435 255,1861,4,1,156 255,0,,,2 3,none,tie
+incised,all,3,middle,400 151 229,1828,3,1,400 229,0,,,2,none,wrong
+incised,all,3,middle,400 158 592,1823 1824,2,1,400 592,0,,,3,none,wrong
+incised,all,3,middle,400 158 690,834,2,1,400 690,0,,,3,none,wrong
+incised,all,3,middle,400 740 176,260 265 1330 1331 1334 1335 1336 1337 1338 1339 1372 1375 1376 1813 1814 1815 1816 1837 1839 1855 1856 4073 4077 4085 4086 4087 4088 5470,2 3 4,3,400 176,0,,,2 3,none,tie
+incised,all,3,middle,400 740 178,1333 1836,3,1,400 178,0,,,2,none,wrong
+incised,all,3,middle,400 740 337,1775,4,1,400 337,0,,,2 3,none,tie
+incised,all,3,middle,520 220 016,1822,3,1,520 016,0,,,2,none,wrong
+incised,all,3,middle,520 220 415,841 1341 1818 1819 4069,2 4,2,520 415,0,,,3,none,wrong
+incised,all,3,middle,526 550 220,1364 1378,2 3,2,526 220,0,,,2 3 4,none,tie
+incised,all,3,middle,526 550 233,1845,2,1,526 233,0,,,3,none,wrong
+incised,all,3,middle,527 550 233,1061,2,1,527 233,0,,,3,none,wrong
+incised,all,3,middle,740 032 025,871,4,1,740 025,0,,,2 3,none,tie
+incised,all,3,middle,740 032 840,1328,3,1,740 840,0,,,2,none,wrong
+incised,all,3,middle,740 100 176,3932,4,1,740 176,0,,,2 3,none,tie
+incised,all,3,middle,740 100 240,1345,3,1,740 240,0,,,2,none,wrong
+incised,all,3,middle,740 143 067,425,3,1,740 067,0,,,2,none,wrong
+incised,all,3,middle,740 255 032,643,2,1,740 032,0,,,3,none,wrong
+incised,all,3,middle,740 760 382,1852,2,1,740 382,0,,,3,none,wrong
+incised,all,3,middle,740 760 797,1381,2,1,740 797,0,,,3,none,wrong
+incised,all,3,middle,740 840 013,1348 1804 1805,3,1,740 013,0,,,2,none,wrong
+incised,all,3,middle,740 861 877,1363,3,1,740 877,0,,,2,none,wrong
+incised,all,3,middle,740 900 004,1810,2,1,740 004,0,,,3,none,wrong
+incised,all,4,end,001 480 388 032,814,4,1,001 480 388,0,,,2 3 4,none,tie
+incised,all,4,end,031 480 388 032,866,4,1,031 480 388,0,,,2 3 4,none,tie
+incised,all,4,end,388 134 368 590,1831,3,1,388 134 368,0,,,4,none,wrong
+incised,all,4,end,390 004 155 390,519,2,1,390 004 155,0,,,4,none,wrong
+incised,all,4,end,400 156 140 032,264,3,1,400 156 140,0,,,4,none,wrong
+incised,all,4,end,400 156 384 031,1346,4,1,400 156 384,0,,,2 3 4,none,tie
+incised,all,4,end,400 740 032 015,490,2,1,400 740 032,4,544 549 638 659 1325 1344 1796,2 3 4,4,tie,wrong
+incised,all,4,end,400 740 032 025,638,3,1,400 740 032,4,490 544 549 659 1325 1344 1796,2 3 4,4,tie,wrong
+incised,all,4,end,400 740 032 027,549 659 1325,3 4,2,400 740 032,4,490 544 638 1344 1796,2 3,2 4,tie,tie
+incised,all,4,end,400 740 032 028,544 1344,2 3,2,400 740 032,4,490 549 638 659 1325 1796,2 3 4,4,tie,wrong
+incised,all,4,end,400 740 032 059,1796,3,1,400 740 032,4,490 544 549 638 659 1325 1344,2 3 4,4,tie,wrong
+incised,all,4,end,400 740 176 240,753,2,1,400 740 176,0,,,4,none,wrong
+incised,all,4,end,400 740 336 176,1362 1774,2 4,2,400 740 336,0,,,3 4,none,tie
+incised,all,4,end,400 740 637 240,1859,4,1,400 740 637,0,,,2 3 4,none,tie
+incised,all,4,end,400 740 817 276,862,4,1,400 740 817,1,801 1052 1782,2 3 4,2 3 4,tie,tie
+incised,all,4,end,400 740 817 491,801 1052 1782,2 3 4,3,400 740 817,1,862,4,4,partial,partial
+incised,all,4,end,565 740 176 231,397 418,4,1,565 740 176,0,,,2 3 4,none,tie
+incised,all,4,end,700 840 032 741,829,2,1,700 840 032,0,,,4,none,wrong
+incised,all,4,end,710 455 220 032,1830,3,1,710 455 220,0,,,4,none,wrong
+incised,all,4,end,740 690 630 240,1343,2,1,740 690 630,0,,,4,none,wrong
+incised,all,4,end,740 690 636 240,1058 1842 1843,2 3,2,740 690 636,0,,,4,none,wrong
+incised,all,4,end,740 690 642 240,1369,4,1,740 690 642,0,,,2 3 4,none,tie
+incised,all,5,end,156 176 741 060 920,257,2,1,156 176 741 060,0,,,2,none,full
+incised,all,5,end,400 151 336 630 706,1319,4,1,400 151 336 630,0,,,2,none,wrong
+incised,all,5,end,400 740 032 060 013,1370,4,1,400 740 032 060,0,,,2,none,wrong
+incised,all,5,end,400 740 575 017 798,749,2,1,400 740 575 017,1,1318,3,2,wrong,full
+incised,all,5,end,400 740 575 017 920,1318,3,1,400 740 575 017,1,749,2,2,wrong,wrong
+incised,all,5,end,740 031 904 001 032,229,2,1,740 031 904 001,0,,,2,none,full
+incised,all,5,end,740 061 001 031 820,4059,3,1,740 061 001 031,0,,,2,none,wrong
+incised,all,5,end,740 176 033 705 235,596,2,1,740 176 033 705,0,,,2,none,full
+incised,all,6,end,400 090 740 100 390 231,578,3,1,400 090 740 100 390,0,,,,none,none
+incised,fair,3,end,002 861 416,476 488 518 621 665,4,1,002 861,0,,,3,none,wrong
+incised,fair,3,end,074 220 415,827,4,1,074 220,0,,,3,none,wrong
+incised,fair,3,end,090 740 362,1365,3,1,090 740,1,740 752,4,3,wrong,full
+incised,fair,3,end,090 740 792,740 752,4,1,090 740,1,1365,3,3,wrong,wrong
+incised,fair,3,end,400 151 229,1828,3,1,400 151,0,,,3,none,full
+incised,fair,3,end,400 158 690,834,2,1,400 158,0,,,3,none,wrong
+incised,fair,3,end,400 740 176,260 265 1330 1331 1334 1335 1336 1337 1338 1339 1372 1375 1813 1814 1837 1839 1855 1856 4073 4077 4085 4087 4088,2 3 4,3,400 740,2,1333 1775 1836,3 4,3,tie,partial
+incised,fair,3,end,400 740 178,1333 1836,3,1,400 740,2,260 265 1330 1331 1334 1335 1336 1337 1338 1339 1372 1375 1775 1813 1814 1837 1839 1855 1856 4073 4077 4085 4087 4088,2 3 4,3,tie,full
+incised,fair,3,end,400 740 337,1775,4,1,400 740,2,260 265 1330 1331 1333 1334 1335 1336 1337 1338 1339 1372 1375 1813 1814 1836 1837 1839 1855 1856 4073 4077 4085 4087 4088,2 3 4,3,tie,wrong
+incised,fair,3,end,520 220 016,1822,3,1,520 220,1,841 1341 1818 4069,2 4,3,tie,full
+incised,fair,3,end,520 220 415,841 1341 1818 4069,2 4,2,520 220,1,1822,3,3,wrong,wrong
+incised,fair,3,end,526 550 233,1845,2,1,526 550,0,,,3,none,wrong
+incised,fair,3,end,527 550 233,1061,2,1,527 550,0,,,3,none,wrong
+incised,fair,3,end,740 032 840,1328,3,1,740 032,0,,,3,none,full
+incised,fair,3,end,740 100 176,3932,4,1,740 100,1,1345,3,3,wrong,wrong
+incised,fair,3,end,740 100 240,1345,3,1,740 100,1,3932,4,3,wrong,full
+incised,fair,3,end,740 143 067,425,3,1,740 143,0,,,3,none,full
+incised,fair,3,end,740 255 032,643,2,1,740 255,0,,,3,none,wrong
+incised,fair,3,end,740 760 797,1381,2,1,740 760,0,,,3,none,wrong
+incised,fair,3,end,740 840 013,1348 1804 1805,3,1,740 840,0,,,3,none,full
+incised,fair,3,end,740 861 877,1363,3,1,740 861,0,,,3,none,full
+incised,fair,3,start,002 861 416,476 488 518 621 665,4,1,861 416,0,,,3,none,wrong
+incised,fair,3,start,074 220 415,827,4,1,220 415,1,841 1341 1818 4069,2 4,3,tie,wrong
+incised,fair,3,start,090 740 362,1365,3,1,740 362,0,,,3,none,full
+incised,fair,3,start,090 740 792,740 752,4,1,740 792,0,,,3,none,wrong
+incised,fair,3,start,400 151 229,1828,3,1,151 229,0,,,3,none,full
+incised,fair,3,start,400 158 690,834,2,1,158 690,0,,,3,none,wrong
+incised,fair,3,start,400 740 176,260 265 1330 1331 1334 1335 1336 1337 1338 1339 1372 1375 1813 1814 1837 1839 1855 1856 4073 4077 4085 4087 4088,2 3 4,3,740 176,0,,,3,none,partial
+incised,fair,3,start,400 740 178,1333 1836,3,1,740 178,0,,,3,none,full
+incised,fair,3,start,400 740 337,1775,4,1,740 337,0,,,3,none,wrong
+incised,fair,3,start,520 220 016,1822,3,1,220 016,0,,,3,none,full
+incised,fair,3,start,520 220 415,841 1341 1818 4069,2 4,2,220 415,1,827,4,3,partial,wrong
+incised,fair,3,start,526 550 233,1845,2,1,550 233,1,1061,2,3,full,wrong
+incised,fair,3,start,527 550 233,1061,2,1,550 233,1,1845,2,3,full,wrong
+incised,fair,3,start,740 032 840,1328,3,1,032 840,0,,,3,none,full
+incised,fair,3,start,740 100 176,3932,4,1,100 176,0,,,3,none,wrong
+incised,fair,3,start,740 100 240,1345,3,1,100 240,0,,,3,none,full
+incised,fair,3,start,740 143 067,425,3,1,143 067,0,,,3,none,full
+incised,fair,3,start,740 255 032,643,2,1,255 032,0,,,3,none,wrong
+incised,fair,3,start,740 760 797,1381,2,1,760 797,0,,,3,none,wrong
+incised,fair,3,start,740 840 013,1348 1804 1805,3,1,840 013,0,,,3,none,full
+incised,fair,3,start,740 861 877,1363,3,1,861 877,0,,,3,none,full
+incised,fair,3,middle,002 861 416,476 488 518 621 665,4,1,002 416,0,,,3,none,wrong
+incised,fair,3,middle,074 220 415,827,4,1,074 415,0,,,3,none,wrong
+incised,fair,3,middle,090 740 362,1365,3,1,090 362,0,,,3,none,full
+incised,fair,3,middle,090 740 792,740 752,4,1,090 792,0,,,3,none,wrong
+incised,fair,3,middle,400 151 229,1828,3,1,400 229,0,,,3,none,full
+incised,fair,3,middle,400 158 690,834,2,1,400 690,0,,,3,none,wrong
+incised,fair,3,middle,400 740 176,260 265 1330 1331 1334 1335 1336 1337 1338 1339 1372 1375 1813 1814 1837 1839 1855 1856 4073 4077 4085 4087 4088,2 3 4,3,400 176,0,,,3,none,partial
+incised,fair,3,middle,400 740 178,1333 1836,3,1,400 178,0,,,3,none,full
+incised,fair,3,middle,400 740 337,1775,4,1,400 337,0,,,3,none,wrong
+incised,fair,3,middle,520 220 016,1822,3,1,520 016,0,,,3,none,full
+incised,fair,3,middle,520 220 415,841 1341 1818 4069,2 4,2,520 415,0,,,3,none,wrong
+incised,fair,3,middle,526 550 233,1845,2,1,526 233,0,,,3,none,wrong
+incised,fair,3,middle,527 550 233,1061,2,1,527 233,0,,,3,none,wrong
+incised,fair,3,middle,740 032 840,1328,3,1,740 840,0,,,3,none,full
+incised,fair,3,middle,740 100 176,3932,4,1,740 176,0,,,3,none,wrong
+incised,fair,3,middle,740 100 240,1345,3,1,740 240,0,,,3,none,full
+incised,fair,3,middle,740 143 067,425,3,1,740 067,0,,,3,none,full
+incised,fair,3,middle,740 255 032,643,2,1,740 032,0,,,3,none,wrong
+incised,fair,3,middle,740 760 797,1381,2,1,740 797,0,,,3,none,wrong
+incised,fair,3,middle,740 840 013,1348 1804 1805,3,1,740 013,0,,,3,none,full
+incised,fair,3,middle,740 861 877,1363,3,1,740 877,0,,,3,none,full
+incised,fair,4,end,031 480 388 032,866,4,1,031 480 388,0,,,2 4,none,tie
+incised,fair,4,end,388 134 368 590,1831,3,1,388 134 368,0,,,4,none,wrong
+incised,fair,4,end,390 004 155 390,519,2,1,390 004 155,0,,,4,none,wrong
+incised,fair,4,end,400 740 032 015,490,2,1,400 740 032,3,544 549 638 659 1325,3 4,4,tie,wrong
+incised,fair,4,end,400 740 032 025,638,3,1,400 740 032,3,490 544 549 659 1325,2 3 4,4,tie,wrong
+incised,fair,4,end,400 740 032 027,549 659 1325,3 4,2,400 740 032,3,490 544 638,2 3,2 4,tie,tie
+incised,fair,4,end,400 740 032 028,544,3,1,400 740 032,3,490 549 638 659 1325,2 3 4,4,tie,wrong
+incised,fair,4,end,400 740 336 176,1774,4,1,400 740 336,0,,,2 4,none,tie
+incised,fair,4,end,400 740 637 240,1859,4,1,400 740 637,0,,,2 4,none,tie
+incised,fair,4,end,400 740 817 276,862,4,1,400 740 817,1,801,2,2 4,wrong,tie
+incised,fair,4,end,400 740 817 491,801,2,1,400 740 817,1,862,4,4,wrong,wrong
+incised,fair,4,end,565 740 176 231,397 418,4,1,565 740 176,0,,,2 4,none,tie
+incised,fair,4,end,700 840 032 741,829,2,1,700 840 032,0,,,4,none,wrong
+incised,fair,4,end,740 690 630 240,1343,2,1,740 690 630,0,,,4,none,wrong
+incised,fair,4,end,740 690 636 240,1843,2,1,740 690 636,0,,,4,none,wrong
+incised,fair,4,end,740 690 642 240,1369,4,1,740 690 642,0,,,2 4,none,tie
+incised,fair,5,end,156 176 741 060 920,257,2,1,156 176 741 060,0,,,2 4,none,tie
+incised,fair,5,end,400 151 336 630 706,1319,4,1,400 151 336 630,0,,,2,none,wrong
+incised,fair,5,end,400 740 032 060 013,1370,4,1,400 740 032 060,0,,,2,none,wrong
+incised,fair,5,end,740 031 904 001 032,229,2,1,740 031 904 001,0,,,2 4,none,tie
+incised,fair,5,end,740 061 001 031 820,4059,3,1,740 061 001 031,0,,,2,none,wrong
+incised,fair,5,end,740 176 033 705 235,596,2,1,740 176 033 705,0,,,2 4,none,tie
+incised,fair,6,end,400 090 740 100 390 231,578,3,1,400 090 740 100 390,0,,,,none,none
+incised,outside,3,end,002 861 416,476 488 518 621 665 1792,4,1,002 861,0,,,2 3,none,tie
+incised,outside,3,end,074 220 415,827,4,1,074 220,0,,,2 3,none,tie
+incised,outside,3,end,090 740 362,1365,3,1,090 740,1,740 752,4,2,wrong,wrong
+incised,outside,3,end,090 740 792,740 752,4,1,090 740,1,1365,3,2 3,wrong,tie
+incised,outside,3,end,154 435 255,274,4,1,154 435,0,,,2 3,none,tie
+incised,outside,3,end,156 435 255,1861,4,1,156 435,0,,,2 3,none,tie
+incised,outside,3,end,400 151 229,1828,3,1,400 151,0,,,2,none,wrong
+incised,outside,3,end,400 158 592,1823 1824,2,1,400 158,1,834,2,3,full,wrong
+incised,outside,3,end,400 158 690,834,2,1,400 158,1,1823 1824,2,3,full,wrong
+incised,outside,3,end,400 740 176,260 265 1330 1331 1334 1335 1336 1337 1338 1339 1372 1375 1376 1813 1814 1815 1816 1837 1839 1855 1856 4073 4077 4085 4086 4087 4088 5470,2 3 4,3,400 740,2,1333 1775 1836,3 4,2 3,tie,tie
+incised,outside,3,end,400 740 178,1333 1836,3,1,400 740,2,260 265 1330 1331 1334 1335 1336 1337 1338 1339 1372 1375 1376 1775 1813 1814 1815 1816 1837 1839 1855 1856 4073 4077 4085 4086 4087 4088 5470,2 3 4,2,tie,wrong
+incised,outside,3,end,400 740 337,1775,4,1,400 740,2,260 265 1330 1331 1333 1334 1335 1336 1337 1338 1339 1372 1375 1376 1813 1814 1815 1816 1836 1837 1839 1855 1856 4073 4077 4085 4086 4087 4088 5470,2 3 4,2 3,tie,tie
+incised,outside,3,end,520 220 016,1822,3,1,520 220,1,841 1341 1818 1819 4069,2 4,2,tie,wrong
+incised,outside,3,end,520 220 415,841 1341 1818 1819 4069,2 4,2,520 220,1,1822,3,3,wrong,wrong
+incised,outside,3,end,526 550 220,1364 1378,2 3,2,526 550,1,1845,2,2 3 4,partial,tie
+incised,outside,3,end,526 550 233,1845,2,1,526 550,1,1364 1378,2 3,3,tie,wrong
+incised,outside,3,end,527 550 233,1061,2,1,527 550,0,,,3,none,wrong
+incised,outside,3,end,740 032 025,871,4,1,740 032,1,1328,3,2 3,wrong,tie
+incised,outside,3,end,740 032 840,1328,3,1,740 032,1,871,4,2,wrong,wrong
+incised,outside,3,end,740 100 176,3932,4,1,740 100,1,1345,3,2 3,wrong,tie
+incised,outside,3,end,740 100 240,1345,3,1,740 100,1,3932,4,2,wrong,wrong
+incised,outside,3,end,740 143 067,425,3,1,740 143,0,,,2,none,wrong
+incised,outside,3,end,740 255 032,643,2,1,740 255,0,,,3,none,wrong
+incised,outside,3,end,740 760 382,1852,2,1,740 760,1,1381,2,3,full,wrong
+incised,outside,3,end,740 760 797,1381,2,1,740 760,1,1852,2,3,full,wrong
+incised,outside,3,end,740 840 013,1348 1804 1805,3,1,740 840,0,,,2,none,wrong
+incised,outside,3,end,740 861 877,1363,3,1,740 861,0,,,2,none,wrong
+incised,outside,3,end,740 900 004,1810,2,1,740 900,0,,,3,none,wrong
+incised,outside,3,start,002 861 416,476 488 518 621 665 1792,4,1,861 416,0,,,2 3,none,tie
+incised,outside,3,start,074 220 415,827,4,1,220 415,1,841 1341 1818 1819 4069,2 4,2 3,tie,tie
+incised,outside,3,start,090 740 362,1365,3,1,740 362,0,,,2,none,wrong
+incised,outside,3,start,090 740 792,740 752,4,1,740 792,0,,,2 3,none,tie
+incised,outside,3,start,154 435 255,274,4,1,435 255,1,1861,4,2 3,full,tie
+incised,outside,3,start,156 435 255,1861,4,1,435 255,1,274,4,2 3,full,tie
+incised,outside,3,start,400 151 229,1828,3,1,151 229,0,,,2,none,wrong
+incised,outside,3,start,400 158 592,1823 1824,2,1,158 592,0,,,3,none,wrong
+incised,outside,3,start,400 158 690,834,2,1,158 690,0,,,3,none,wrong
+incised,outside,3,start,400 740 176,260 265 1330 1331 1334 1335 1336 1337 1338 1339 1372 1375 1376 1813 1814 1815 1816 1837 1839 1855 1856 4073 4077 4085 4086 4087 4088 5470,2 3 4,3,740 176,0,,,2 3,none,tie
+incised,outside,3,start,400 740 178,1333 1836,3,1,740 178,0,,,2,none,wrong
+incised,outside,3,start,400 740 337,1775,4,1,740 337,0,,,2 3,none,tie
+incised,outside,3,start,520 220 016,1822,3,1,220 016,0,,,2,none,wrong
+incised,outside,3,start,520 220 415,841 1341 1818 1819 4069,2 4,2,220 415,1,827,4,3,partial,wrong
+incised,outside,3,start,526 550 220,1364 1378,2 3,2,550 220,0,,,2 3 4,none,tie
+incised,outside,3,start,526 550 233,1845,2,1,550 233,1,1061,2,3,full,wrong
+incised,outside,3,start,527 550 233,1061,2,1,550 233,1,1845,2,3,full,wrong
+incised,outside,3,start,740 032 025,871,4,1,032 025,0,,,2 3,none,tie
+incised,outside,3,start,740 032 840,1328,3,1,032 840,0,,,2,none,wrong
+incised,outside,3,start,740 100 176,3932,4,1,100 176,0,,,2 3,none,tie
+incised,outside,3,start,740 100 240,1345,3,1,100 240,0,,,2,none,wrong
+incised,outside,3,start,740 143 067,425,3,1,143 067,0,,,2,none,wrong
+incised,outside,3,start,740 255 032,643,2,1,255 032,0,,,3,none,wrong
+incised,outside,3,start,740 760 382,1852,2,1,760 382,0,,,3,none,wrong
+incised,outside,3,start,740 760 797,1381,2,1,760 797,0,,,3,none,wrong
+incised,outside,3,start,740 840 013,1348 1804 1805,3,1,840 013,0,,,2,none,wrong
+incised,outside,3,start,740 861 877,1363,3,1,861 877,0,,,2,none,wrong
+incised,outside,3,start,740 900 004,1810,2,1,900 004,0,,,3,none,wrong
+incised,outside,3,middle,002 861 416,476 488 518 621 665 1792,4,1,002 416,0,,,2 3,none,tie
+incised,outside,3,middle,074 220 415,827,4,1,074 415,0,,,2 3,none,tie
+incised,outside,3,middle,090 740 362,1365,3,1,090 362,0,,,2,none,wrong
+incised,outside,3,middle,090 740 792,740 752,4,1,090 792,0,,,2 3,none,tie
+incised,outside,3,middle,154 435 255,274,4,1,154 255,0,,,2 3,none,tie
+incised,outside,3,middle,156 435 255,1861,4,1,156 255,0,,,2 3,none,tie
+incised,outside,3,middle,400 151 229,1828,3,1,400 229,0,,,2,none,wrong
+incised,outside,3,middle,400 158 592,1823 1824,2,1,400 592,0,,,3,none,wrong
+incised,outside,3,middle,400 158 690,834,2,1,400 690,0,,,3,none,wrong
+incised,outside,3,middle,400 740 176,260 265 1330 1331 1334 1335 1336 1337 1338 1339 1372 1375 1376 1813 1814 1815 1816 1837 1839 1855 1856 4073 4077 4085 4086 4087 4088 5470,2 3 4,3,400 176,0,,,2 3,none,tie
+incised,outside,3,middle,400 740 178,1333 1836,3,1,400 178,0,,,2,none,wrong
+incised,outside,3,middle,400 740 337,1775,4,1,400 337,0,,,2 3,none,tie
+incised,outside,3,middle,520 220 016,1822,3,1,520 016,0,,,2,none,wrong
+incised,outside,3,middle,520 220 415,841 1341 1818 1819 4069,2 4,2,520 415,0,,,3,none,wrong
+incised,outside,3,middle,526 550 220,1364 1378,2 3,2,526 220,0,,,2 3 4,none,tie
+incised,outside,3,middle,526 550 233,1845,2,1,526 233,0,,,3,none,wrong
+incised,outside,3,middle,527 550 233,1061,2,1,527 233,0,,,3,none,wrong
+incised,outside,3,middle,740 032 025,871,4,1,740 025,0,,,2 3,none,tie
+incised,outside,3,middle,740 032 840,1328,3,1,740 840,0,,,2,none,wrong
+incised,outside,3,middle,740 100 176,3932,4,1,740 176,0,,,2 3,none,tie
+incised,outside,3,middle,740 100 240,1345,3,1,740 240,0,,,2,none,wrong
+incised,outside,3,middle,740 143 067,425,3,1,740 067,0,,,2,none,wrong
+incised,outside,3,middle,740 255 032,643,2,1,740 032,0,,,3,none,wrong
+incised,outside,3,middle,740 760 382,1852,2,1,740 382,0,,,3,none,wrong
+incised,outside,3,middle,740 760 797,1381,2,1,740 797,0,,,3,none,wrong
+incised,outside,3,middle,740 840 013,1348 1804 1805,3,1,740 013,0,,,2,none,wrong
+incised,outside,3,middle,740 861 877,1363,3,1,740 877,0,,,2,none,wrong
+incised,outside,3,middle,740 900 004,1810,2,1,740 004,0,,,3,none,wrong
+incised,outside,4,end,001 480 388 032,814,4,1,001 480 388,0,,,2 3 4,none,tie
+incised,outside,4,end,031 480 388 032,866,4,1,031 480 388,0,,,2 3 4,none,tie
+incised,outside,4,end,388 134 368 590,1831,3,1,388 134 368,0,,,4,none,wrong
+incised,outside,4,end,390 004 155 390,519,2,1,390 004 155,0,,,4,none,wrong
+incised,outside,4,end,400 156 140 032,264,3,1,400 156 140,0,,,4,none,wrong
+incised,outside,4,end,400 156 384 031,1346,4,1,400 156 384,0,,,2 3 4,none,tie
+incised,outside,4,end,400 740 032 015,490,2,1,400 740 032,4,544 549 638 659 1325 1344 1796,2 3 4,4,tie,wrong
+incised,outside,4,end,400 740 032 025,638,3,1,400 740 032,4,490 544 549 659 1325 1344 1796,2 3 4,4,tie,wrong
+incised,outside,4,end,400 740 032 027,549 659 1325,3 4,2,400 740 032,4,490 544 638 1344 1796,2 3,2 4,tie,tie
+incised,outside,4,end,400 740 032 028,544 1344,2 3,2,400 740 032,4,490 549 638 659 1325 1796,2 3 4,4,tie,wrong
+incised,outside,4,end,400 740 032 059,1796,3,1,400 740 032,4,490 544 549 638 659 1325 1344,2 3 4,4,tie,wrong
+incised,outside,4,end,400 740 176 240,753,2,1,400 740 176,0,,,4,none,wrong
+incised,outside,4,end,400 740 336 176,1362 1774,2 4,2,400 740 336,0,,,3 4,none,tie
+incised,outside,4,end,400 740 637 240,1859,4,1,400 740 637,0,,,2 3 4,none,tie
+incised,outside,4,end,400 740 817 276,862,4,1,400 740 817,1,801 1052 1782,2 3 4,2 3 4,tie,tie
+incised,outside,4,end,400 740 817 491,801 1052 1782,2 3 4,3,400 740 817,1,862,4,4,partial,partial
+incised,outside,4,end,565 740 176 231,397 418,4,1,565 740 176,0,,,2 3 4,none,tie
+incised,outside,4,end,700 840 032 741,829,2,1,700 840 032,0,,,4,none,wrong
+incised,outside,4,end,710 455 220 032,1830,3,1,710 455 220,0,,,4,none,wrong
+incised,outside,4,end,740 690 630 240,1343,2,1,740 690 630,0,,,4,none,wrong
+incised,outside,4,end,740 690 636 240,1058 1842 1843,2 3,2,740 690 636,0,,,4,none,wrong
+incised,outside,4,end,740 690 642 240,1369,4,1,740 690 642,0,,,2 3 4,none,tie
+incised,outside,5,end,156 176 741 060 920,257,2,1,156 176 741 060,0,,,2,none,full
+incised,outside,5,end,400 151 336 630 706,1319,4,1,400 151 336 630,0,,,2,none,wrong
+incised,outside,5,end,400 740 032 060 013,1370,4,1,400 740 032 060,0,,,2,none,wrong
+incised,outside,5,end,400 740 575 017 798,749,2,1,400 740 575 017,1,1318,3,2,wrong,full
+incised,outside,5,end,400 740 575 017 920,1318,3,1,400 740 575 017,1,749,2,2,wrong,wrong
+incised,outside,5,end,740 031 904 001 032,229,2,1,740 031 904 001,0,,,2,none,full
+incised,outside,5,end,740 061 001 031 820,4059,3,1,740 061 001 031,0,,,2,none,wrong
+incised,outside,5,end,740 176 033 705 235,596,2,1,740 176 033 705,0,,,2,none,full
+incised,outside,6,end,400 090 740 100 390 231,578,3,1,400 090 740 100 390,0,,,,none,none

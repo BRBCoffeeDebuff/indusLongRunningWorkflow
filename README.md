@@ -85,6 +85,7 @@ The [baseline guide](docs/baseline.md) starts with one public transcription, 4,6
 | [132 · Do similar seals share inscriptions?](docs/studies/132-style/) | Compare 55 published carving groups and follow a line from Harappa tablets to two clay discs bearing the imprint of matting at Mohenjo-daro. |
 | [133 · What was tied to the clay?](docs/studies/133-cords/) | Compare a Harappa tablet with a probable package sealing, test whether two clay discs share a stamp and reconstruct a damaged impression on a pot. |
 | [134 · A carrier by the river?](docs/studies/134-nets/) | Compare a painted fishing scene and a seal from the same excavation square. Test how two forms of the carrying figure occur with fish signs. |
+| [135 · Can we predict the reverse?](docs/studies/135-reverse/) | Hold out whole inscriptions, check the two readings of H-218 and score predictions of layout and stroke count separately. |
 
 ## Repository guide
 
@@ -93,6 +94,8 @@ The [baseline guide](docs/baseline.md) starts with one public transcription, 4,6
 - [docs/figures/](docs/figures/) contains schematic drawings. [docs/](docs/) also holds illustrated PDFs and two interactive viewers. The large source archives, historical working files and private copies of scans stay outside the repository.
 
 ## Current work on tablets, seals and pottery
+
+**[Study 135](docs/studies/135-reverse/) tests the four-stroke prediction on known tablets.** Only three of 45 different three-sign lines have two other designs with the same opening. In all three cases the two disagree about the number. On H-218 the older edition and the visible marks favour two where the digital catalogue gives three. That single disputed count changes two scores. [See the illustrated comparison](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/reverse.pdf).
 
 **[Study 134](docs/studies/134-nets/) finds a painted fishing scene and a two-sign seal in the same 100-foot square at Harappa.** The [trench plan](docs/studies/134-nets/square0.jpg) and field entries put limits on how closely we can connect them. A carrier with two hanging ends and a marked fish are visible on H-73. The word “fisherman” remains a guess. The [illustrated report](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/nets.pdf) shows how to test a prediction about a tablet’s other face.
 
@@ -206,6 +209,7 @@ Can the signs labelled 176 and 178 be distinguished on the original surfaces? [T
 
 ## Downloads
 
+- [Can we predict the reverse? · Four-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/reverse.pdf) · [Alternative readings · CSV](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/studies/135-reverse/sensitivity.csv)
 - [A carrier by the river? · Five-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/nets.pdf) · [Matched groups · CSV](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/studies/134-nets/contrast.csv)
 - [What was tied to the clay? · Four-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/cords.pdf) · [Restoration tests · CSV](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/studies/133-cords/restoration.csv)
 - [Do similar seals share inscriptions? · Five-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/style.pdf) · [Seal register · CSV](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/studies/132-style/members.csv) · [Tablet links · CSV](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/studies/132-style/tablet.csv)

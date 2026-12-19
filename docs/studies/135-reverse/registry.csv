@@ -1,0 +1,84 @@
+key,object,site,type,grade,field,m77,area,square,depth,color,shape,symbol,raw,directions
+70,C-70,Chanhu-daro,SEAL:S,Fair,CH 2848,6202,,sq. 8/E,+8.0 ft,White,square,Bull1:II,+032-031/151-740-240-235+,R/L
+77,C-51,Chanhu-daro,SEAL:S,Fine,CH 3318,6228,,sq. 10/F,+6.7 ft,White,square,Bull1:W,+151-740-100-240+,R/L
+240,H-73,Harappa,SEAL:S,Poor,12002,4617,AB,Q28/16,-14.0 ft,White,square,Bull1:I,+151-231+,R/L
+370,H-2016,Harappa,TAB:B,Fair,H2000-4374,-1,,,- -,-,rectangular,None,+317-740-335-740-176-002-920-491+ | +700-032-740-335-575-413+,R/L | R/L
+376,H-1800,Harappa,TAB:B,Poor,H2000-4385,-1,E,,- -,-,rectangular,None,+700-033[ | +400-740-390-000[,R/L | R/L
+394,H-1987,Harappa,TAB:B,Fair,H2000-4426,-1,E,,- -,-,rectangular,None,+700-034+ | +390-004-455-371-741-590+,R/L | R/L
+401,H-2003,Harappa,TAB:B,Poor,H2000-4441,-1,E,,- -,-,rectangular,Mult,+390-004-002-817+,R/L
+415,H-1832,Harappa,TAB:B,Fair,H2000-4470,-1,E,,- -,-,rectangular,None,+700-034+ | +400-297-352-892-590-740-176+,R/L | R/L
+423,H-1997,Harappa,TAB:B,Good,H2000-4483,-1,E,,- -,-,unusual,Mult,+400-740-176-235+,R/L
+462,H-1826,Harappa,TAB:B,Poor,H2001-5077,-1,E,,- -,Brown and White,rectangular,None,]034[ | ]740-176[,- | L/R
+463,H-1827,Harappa,TAB:B,Good,H2001-5078,-1,E,,- -,Red,rectangular,None,+700-032-690-368-817+ | +400-740-176+,R/L | R/L
+467,H-1825,Harappa,TAB:B,Good,H2001-5082,-1,E,,- -,Brown and White,rectangular,None,+700-034+ | +740-176-220+,L/R | L/R
+474,H-1910,Harappa,TAB:B,Poor,H2001-5090,-1,E,,- -,Brown and White,semi-circular,None,]000-700+ | ]740-176-000[,L/R | L/R
+506,H-1867,Harappa,TAB:B,Fair,H90-1593,-1,,,- -,-,rectangular,None,+700-034+ | +151-740-221+,R/L | R/L
+508,H-1869,Harappa,TAB:B,Fair,H90-1595,-1,,,- -,-,rectangular,None,+700-034+ | +151-740-222+,R/L | R/L
+509,H-1868,Harappa,TAB:B,Fair,H90-1596,-1,,,- -,-,rectangular,None,+700-034+ | +151-740-222+,R/L | R/L
+545,H-1969,Harappa,TAB:B,Poor,H94-2173,-1,E,,- -,-,rectangular,Gaur,+090-740-176[,R/L
+548,H-1931,Harappa,TAB:B,Good,H94-2177,-1,,,-0.0 m,-,prism,Gavi,+700-032+ | +400-740-176-791+,R/L | R/L
+550,H-1822,Harappa,TAB:B,Fair,H94-2181,-1,E,,- -,-,cuboid,None,+700-033+ | +400-740-176-519+,R/L | L/R
+585,H-1954,Harappa,TAB:B,Poor,H94-2319,-1,ET,,- -,-,rectangular,Bull,+400-740-176+,R/L
+646,H-1824,Harappa,TAB:B,Good,H95-2434,-1,E,,- -,-,rectangular,None,+700-034+ | +740-176-031-060-201+,R/L | R/L
+677,H-2024,Harappa,TAB:B,Poor,H95-2519,-1,E,,- -,-,prism,Mult,+090-740-176-741-347+,R/L
+729,H-2010,Harappa,TAB:B,Fair,H96-2708,-1,F,,- -,-,oval,Bull1,+740-176-220-235+ | +740-482-240-002-861+,R/L | R/L
+781,H-2057,Harappa,TAB:I,Poor,H96-3107,-1,E,,- -,-,rectangular,None,+400-740[ | +740-336[,R/L | R/L
+784,H-1871,Harappa,TAB:B,Fair,H96-3110,-1,E,,- -,-,rectangular,None,+700-034+ | +151-740-235+,R/L | R/L
+800,H-1935,Harappa,TAB:B,Fair,H96-3131,-1,E,,- -,-,prism,Mult,+090-740-176-741-347+,R/L
+807,H-1934,Harappa,TAB:B,Poor,H96-3163,-1,E,,- -,-,prism,Mult,+090-740-176-741-347+,R/L
+842,H-2026,Harappa,TAB:B,Poor,H97-3301,-1,E,,- -,-,rectangular,Mult,+090-740-176-741-347+,R/L
+880,H-2028,Harappa,TAB:B,Fair,H97-3343,-1,E,,- -,-,rectangular,Mult,+090-740-176-741-347+,R/L
+882,H-2029,Harappa,TAB:B,Poor,H97-3346,-1,E,,- -,-,rectangular,Mult,+090-740-176-741-347+,R/L
+884,H-2027,Harappa,TAB:B,Fair,H97-3349,-1,E,,- -,-,rectangular,Mult,+090-740-176-741-347+,R/L
+886,H-2030,Harappa,TAB:B,Poor,H97-3352,-1,E,,- -,-,rectangular,Mult,+090-740-176-741-347+,R/L
+937,H-2011,Harappa,TAB:B,Poor,H98-3500,-1,E,,- -,-,elliptical,Bull1,+740-176-220-235+ | +740-482-240-002-861+,R/L | R/L
+1049,H-1353,Harappa,TAB:B,Poor,J212,4589,D,S30/4,-4.5 ft,White,prism,None,+000-142-480-000-617+ | +032-700+ | +700-000-000+,- | - | -
+1050,H-1154,Harappa,TAB:B,Poor,J219,4649,D,S30/9,-7.0 ft,Yellow,prism,Bult,]740-436-255[ | ]000-033[,R/L | R/L
+1053,H-731,Harappa,TAB:B,Poor,J29,5332,D,S30/6,-2.0 ft,White,cylindrical,Phyt,+740-798-463-000[,R/L
+1057,H-733,Harappa,TAB:B,Poor,J533,5222,D,Q30/19,-2.58 ft,White,cylindrical,Phyt,+740-390-590-240+ | +700-033+,R/L | R/L
+1206,H-171,Harappa,TAB:B,Poor,Af22,4312,F,,-4.0 ft,Green,rectangular,Bull,+740-176-798-231+,R/L
+1224,H-191,Harappa,TAB:B,Poor,J10,4332,D,S30/1,-1.0 ft,Green,rectangular,Phyt,+740-798-463-354+,R/L
+1237,H-206,Harappa,TAB:B,Good,J462,4345,D,Q30/15,-6.17 ft,-,rectangular,None,+740-642-240-204-705-621+ | +700-033+,R/L | R/L
+1241,H-210,Harappa,TAB:B,Poor,J494,4355,D,Q30/8,-3.58 ft,Green,rectangular,None,+740-100-176-101+ | +698+,R/L | NR
+1249,H-218,Harappa,TAB:B,Poor,14063,5293,,,- -,-,rectangular,None,+740-336-176+ | +700-033+,R/L | R/L
+1259,H-232,Harappa,TAB:B,Fair,H550,4368,H,S24/9,-5.25 ft,White,notched oval,None,+400-740-177-519+ | +700-032+,L/R | R/L
+1260,H-233,Harappa,TAB:B,Good,12544,4387,F,M12/25,-11.67 ft,Yellow,crescent,None,+400-740-176+ | +700-033+,R/L | R/L
+1362,H-341,Harappa,TAB:I,Poor,4080,4419,D,Q30/10,-1.0 ft,White,triangular,None,+400-740-336-176+ | +700-032+,R/L | R/L
+1601,H-696,Harappa,TAB:B,Poor,J409,4677,D,Q31/12,-9.0 ft,White,rectangular,Bull1,+740-176+,R/L
+1604,H-699,Harappa,TAB:B,Poor,13689,5288,,,- -,-,-,Zebu,+740-176-798-231+,R/L
+1605,H-700,Harappa,TAB:B,Poor,H89-1416,-1,,,- -,-,oval,Zebu,+740-176-798-231+,R/L
+1632,H-730,Harappa,TAB:B,Poor,J121,0,D,R30/11,-5.5 ft,Grey,cylindrical,Phyt,+740-798-460-000+,R/L
+1667,H-776,Harappa,TAB:B,Fair,J463,4350,D,Q30/14,-4.42 ft,Brown,rectangular,None,+740-803-741-031-032-716+ | +033-700+,R/L | R/L
+1668,H-777,Harappa,TAB:B,Fair,H86-01,-1,,,- -,-,rectangular,None,+032-700+ | +390-004-104+,R/L | R/L
+1669,H-778,Harappa,TAB:B,Good,12994,0,,,- -,-,rectangular,None,+700-032+ | +390-004-817+,R/L | R/L
+1678,H-787,Harappa,TAB:B,Fair,H88-1200,-1,,,- -,-,rectangular,None,+824-892-413+ | +400-740-176-700-033+,L/R | L/R
+1684,H-793,Harappa,TAB:B,Good,J283,4680,D,S30/4,-6.75 ft,Yellow,rectangular,None,+400-154-896+ | +033-700+,R/L | R/L
+1691,H-800,Harappa,TAB:B,Good,J228,4689,D,S30/8,-4.67 ft,Yellow,plano-convex,None,+740-337-692-490+ | +700-033+,R/L | R/L
+1695,H-806,Harappa,TAB:B,Fair,1646,4343,F,M10/15,-9.0 ft,Red,twisted rectangular-rounded,None,+740-482-240-002-861+ | +740-176-220-235+,R/L | R/L
+1696,H-807,Harappa,TAB:B,Poor,1646,5237,,,- -,-,twisted rectangular-rounded,None,+740-482-240-002-861+ | +740-176-220-235+,R/L | R/L
+1697,H-808,Harappa,TAB:B,Poor,1646,5238,,,- -,-,twisted rectangular-rounded,None,+740-482-240-002-861+ | +740-176-220-235+,R/L | R/L
+1700,H-811,Harappa,TAB:B,Fair,J455,4349,D,Q31/13,-4.0 ft,Grey,twisted rectangular,None,+317-740-335-740-176-002-920-491+ | +700-032-740-335-575-413+,R/L | R/L
+1701,H-812,Harappa,TAB:B,Good,J403,4686,,Q30/19,-4.0 ft,White,twisted rectangular,None,+368-035+ | +033-700+,R/L | R/L
+1706,H-817,Harappa,TAB:B,Fair,1235,4369,F,M11/19,-12.75 ft,White,notched oval,None,+400-740-336-018+ | +032-700+,R/L | R/L
+1707,H-818,Harappa,TAB:B,Fair,J449,4376,D,Q31/7,-8.83 ft,White,notched oval,None,+740-336-018+ | +700-033+,L/R | R/L
+1719,H-833,Harappa,TAB:B,Good,J394,4370,D,Q30/14,-3.75 ft,Green,circular,None,+526-554-002-820+ | +700-032+,R/L | R/L
+1723,H-837,Harappa,TAB:B,Poor,J275,4381,D,S30/4,-4.67 ft,Yellow,circular,None,+000-480-176+ | +700-032+,- | R/L
+1725,H-839,Harappa,TAB:B,Fair,J593,4378,D,Q31/16,-7.75 ft,Green,circular,None,+032-700+ | +400-140+,R/L | R/L
+1735,H-849,Harappa,TAB:B,Fair,J359,4645,D,Q30/14,-2.83 ft,Yellow,prism,Fish,+400-740-892-617+ | +032-700+,R/L | R/L
+1736,H-850,Harappa,TAB:B,Poor,J619,4642,D,Q30/13,-4.58 ft,White,prism,Fish,+400-740-892-617+ | +032-700+,R/L | R/L
+1739,H-853,Harappa,TAB:B,Fair,13556,5277,,,- -,-,prism,Bult,+740-177-231+ | +034-700+,R/L | R/L
+1759,H-876,Harappa,TAB:B,Fair,J466,4675,D,Q30/18,-7.0 ft,-,cylindrical,None,+200-705-380+ | +700-033+,R/L | R/L
+1774,H-892,Harappa,TAB:I,Fair,995,4451,F,M12/16,-13.0 ft,White,rectangular,None,+400-740-336-176+ | +034-700+,R/L | R/L
+2082,L-140,Lothal,TAG,Poor,01879,7244,SRG 3,,-2.6 ft,-,-,Bull1,+151-740-000-000-000+,R/L
+2108,L-184,Lothal,TAG,Poor,01872,0,,,- -,Red,-,-,]151-740[,R/L
+2562,M-34,Mohenjo-daro,SEAL:S,Good,HR2582,1058,HR,I,-8.0 ft,White,square,Bull1:W,+740-336-176-002-405-372-374+,R/L
+2667,M-140,Mohenjo-daro,SEAL:S,Good,DK5432,2563,DK,,-16.7 ft,-,square,Bull1:S,+740-336-002-220-065-440-455+,R/L
+2733,M-209,Mohenjo-daro,SEAL:S,Good,DK8227,2375,DK,VI,-11.8 ft,-,square,Bull1:J,+151-740-231+,R/L
+2975,M-494,Mohenjo-daro,TAB:B,Poor,DKE1517,1623,DK,,-10.0 ft,Grey,prism,None,+390-697-151-740-176-798-838+ | +032-840-221-150-741-070-255+ | +921-100-415-904-017-032-820-740-904-741+,R/L | R/L | R/L
+2976,M-495,Mohenjo-daro,TAB:B,Fair,DK6417,2847,DK,,-16.7 ft,-,prism,None,+390-697-151-740-176-798-838+ | +032-840-267-150-741-070+ | +740-100-415-904-017-032-820-740-904-741+,R/L | R/L | R/L
+3157,M-733,Mohenjo-daro,SEAL:S,Good,DK8104,2519,DK,V,-15.4 ft,-,square,Bull1:W,+151-740-760-220/892-590-850-032+,R/L
+3970,H-1130,Harappa,TAB:B,Poor,1646,5239,,,- -,-,rectangular-round,None,+740-482-240-002-861+ | +740-176-220-235+,R/L | R/L
+3971,H-1131,Harappa,TAB:B,Poor,1646,5240,,,- -,-,twisted rectangular,None,+740-482-240-002-861+ | +740-176-220-235+,R/L | R/L
+3976,H-1140,Harappa,TAB:B,Poor,J493,0,,,- -,-,fish,None,+690-368-817+ | +740-032-840-679+,R/L | R/L
+4213,-,Dholavira,SEAL:S,Poor,,0,Middle Town,,- -,White,square,?,+151-740-000[,R/L
+4413,H-173,Harappa,TAB:B,Poor,J478,4333,D,Q30/23,-9 ft,Red,cylindrical,Gavi,]000+,-

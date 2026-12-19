@@ -16,6 +16,8 @@ The fish, both hanging forms and the band carry similar hatching. Compare the fi
 
 The seal and the painting share a carrying figure with two suspended objects and a nearby fish form. The waisted outlines and mesh are missing on H-73. Vats [also noticed](https://archive.org/details/in.gov.ignca.18220/page/n346/mode/1up) that the animal faces the unusual way and lacks a stand. Those details give no independent identification of the loads.
 
+[Study 135](../135-reverse/) tests the prediction at the end of this study against known tablets. Few lines have two other designs with the same opening. The later study also distinguishes the two-colour workshop fragments from a different tablet cited for its older parallels.
+
 ## How close were they?
 
 ![The trench at the southern edge of Mound AB, with subdivisions of Q28 towards the left.](square0.jpg)
