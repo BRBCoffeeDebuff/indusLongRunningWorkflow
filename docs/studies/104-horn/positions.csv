@@ -1,0 +1,307 @@
+group,strokes,side,site,medium,design,position,neighbor,stroke,copies,within,within_hits,matched,matched_hits,keys
+triangle,row,left,Chanhu-daro,MISC,740 463 503,3,463,0,1,1,0,0,0,5272
+triangle,wide,left,Chanhu-daro,MISC,740 463 503,3,463,0,1,1,0,0,0,5272
+triangle,row,left,Harappa,SEAL:R,154 615 503,3,615,0,1,1,0,16,0,1198
+triangle,wide,left,Harappa,SEAL:R,154 615 503,3,615,0,1,1,0,16,0,1198
+triangle,row,left,Harappa,SEAL:R,368 861 503,3,861,0,1,1,0,16,0,1180
+triangle,wide,left,Harappa,SEAL:R,368 861 503,3,861,0,1,1,0,16,0,1180
+triangle,row,left,Harappa,SEAL:R,740 007 503 626 484,3,007,1,1,3,0,4,1,1581
+triangle,wide,left,Harappa,SEAL:R,740 007 503 626 484,3,007,1,1,3,0,4,1,1581
+triangle,row,right,Harappa,SEAL:R,740 007 503 626 484,3,626,0,1,3,1,4,2,1581
+triangle,wide,right,Harappa,SEAL:R,740 007 503 626 484,3,626,0,1,3,1,4,3,1581
+triangle,row,right,Harappa,SEAL:S,503 233 240,1,233,0,1,1,0,25,5,261
+triangle,wide,right,Harappa,SEAL:S,503 233 240,1,233,0,1,1,0,25,5,261
+triangle,row,left,Harappa,SEAL:S,740 176 240 002 702 503,6,702,0,1,4,1,25,4,1413
+triangle,wide,left,Harappa,SEAL:S,740 176 240 002 702 503,6,702,0,1,4,1,25,4,1413
+triangle,row,left,Harappa,SEAL:S,740 760 615 503 002 817,4,615,0,1,4,1,25,4,1074
+triangle,wide,left,Harappa,SEAL:S,740 760 615 503 002 817,4,615,0,1,4,1,25,5,1074
+triangle,row,right,Harappa,SEAL:S,740 760 615 503 002 817,4,002,1,1,4,0,25,4,1074
+triangle,wide,right,Harappa,SEAL:S,740 760 615 503 002 817,4,002,1,1,4,0,25,4,1074
+triangle,row,left,Harappa,TAB:B,400 740 016 503,4,016,0,3,2,0,69,10,737 1614 1615
+triangle,wide,left,Harappa,TAB:B,400 740 016 503,4,016,1,3,2,0,69,11,737 1614 1615
+triangle,row,left,Harappa,TAB:B,400 740 017 503,4,017,0,2,2,0,69,10,730 1208
+triangle,wide,left,Harappa,TAB:B,400 740 017 503,4,017,1,2,2,0,69,11,730 1208
+triangle,row,left,Mohenjo-daro,SEAL:R,740 460 503,3,460,0,1,1,0,19,2,3612
+triangle,wide,left,Mohenjo-daro,SEAL:R,740 460 503,3,460,0,1,1,0,19,2,3612
+triangle,row,left,Mohenjo-daro,SEAL:R,740 463 503,3,463,0,1,1,0,19,2,2406
+triangle,wide,left,Mohenjo-daro,SEAL:R,740 463 503,3,463,0,1,1,0,19,2,2406
+triangle,row,left,Mohenjo-daro,SEAL:R,740 007 503 002 817,3,007,1,1,3,1,24,2,2858
+triangle,wide,left,Mohenjo-daro,SEAL:R,740 007 503 002 817,3,007,1,1,3,1,24,3,2858
+triangle,row,right,Mohenjo-daro,SEAL:R,740 007 503 002 817,3,002,1,1,3,1,24,5,2858
+triangle,wide,right,Mohenjo-daro,SEAL:R,740 007 503 002 817,3,002,1,1,3,1,24,7,2858
+triangle,row,left,Mohenjo-daro,SEAL:R,740 460 503 002 880,3,460,0,1,3,1,24,2,3623
+triangle,wide,left,Mohenjo-daro,SEAL:R,740 460 503 002 880,3,460,0,1,3,1,24,3,3623
+triangle,row,right,Mohenjo-daro,SEAL:R,740 460 503 002 880,3,002,1,1,3,0,24,5,3623
+triangle,wide,right,Mohenjo-daro,SEAL:R,740 460 503 002 880,3,002,1,1,3,0,24,7,3623
+triangle,row,left,Mohenjo-daro,SEAL:R,740 900 003 615 503,5,615,0,1,3,1,24,5,2870
+triangle,wide,left,Mohenjo-daro,SEAL:R,740 900 003 615 503,5,615,0,1,3,1,24,7,2870
+triangle,row,left,Mohenjo-daro,SEAL:R,400 456 503 337 484 920 140,3,456,0,1,5,0,16,2,3578
+triangle,wide,left,Mohenjo-daro,SEAL:R,400 456 503 337 484 920 140,3,456,0,1,5,0,16,2,3578
+triangle,row,right,Mohenjo-daro,SEAL:R,400 456 503 337 484 920 140,3,337,0,1,5,0,16,3,3578
+triangle,wide,right,Mohenjo-daro,SEAL:R,400 456 503 337 484 920 140,3,337,0,1,5,0,16,3,3578
+triangle,row,left,Mohenjo-daro,SEAL:S,740 007 503,3,007,1,1,1,0,118,14,3272
+triangle,wide,left,Mohenjo-daro,SEAL:S,740 007 503,3,007,1,1,1,0,118,15,3272
+triangle,row,left,Mohenjo-daro,SEAL:S,740 017 503,3,017,0,1,1,0,118,14,2499
+triangle,wide,left,Mohenjo-daro,SEAL:S,740 017 503,3,017,1,1,1,0,118,15,2499
+triangle,row,left,Mohenjo-daro,SEAL:S,740 615 503,3,615,0,1,1,0,118,14,2320
+triangle,wide,left,Mohenjo-daro,SEAL:S,740 615 503,3,615,0,1,1,0,118,15,2320
+triangle,row,left,Mohenjo-daro,SEAL:S,400 158 460 503,4,460,0,1,2,0,119,46,3356
+triangle,wide,left,Mohenjo-daro,SEAL:S,400 158 460 503,4,460,0,1,2,0,119,48,3356
+triangle,row,left,Mohenjo-daro,SEAL:S,520 070 503 240,3,070,0,1,2,0,119,22,3984
+triangle,wide,left,Mohenjo-daro,SEAL:S,520 070 503 240,3,070,0,1,2,0,119,25,3984
+triangle,row,right,Mohenjo-daro,SEAL:S,520 070 503 240,3,240,0,1,2,0,119,10,3984
+triangle,wide,right,Mohenjo-daro,SEAL:S,520 070 503 240,3,240,0,1,2,0,119,10,3984
+triangle,row,left,Mohenjo-daro,SEAL:S,740 760 017 503,4,017,0,1,2,0,119,46,3848
+triangle,wide,left,Mohenjo-daro,SEAL:S,740 760 017 503,4,017,1,1,2,0,119,48,3848
+triangle,row,left,Mohenjo-daro,SEAL:S,400 740 017 503 240,4,017,0,1,3,0,161,40,2314
+triangle,wide,left,Mohenjo-daro,SEAL:S,400 740 017 503 240,4,017,1,1,3,0,161,44,2314
+triangle,row,right,Mohenjo-daro,SEAL:S,400 740 017 503 240,4,240,0,1,3,0,161,5,2314
+triangle,wide,right,Mohenjo-daro,SEAL:S,400 740 017 503 240,4,240,0,1,3,1,161,6,2314
+triangle,row,left,Mohenjo-daro,SEAL:S,740 460 503 002 817,3,460,0,1,3,1,161,21,2586
+triangle,wide,left,Mohenjo-daro,SEAL:S,740 460 503 002 817,3,460,0,1,3,1,161,23,2586
+triangle,row,right,Mohenjo-daro,SEAL:S,740 460 503 002 817,3,002,1,1,3,0,161,53,2586
+triangle,wide,right,Mohenjo-daro,SEAL:S,740 460 503 002 817,3,002,1,1,3,0,161,53,2586
+triangle,row,left,Mohenjo-daro,SEAL:S,740 776 503 002 817,3,776,0,1,3,1,161,21,2542
+triangle,wide,left,Mohenjo-daro,SEAL:S,740 776 503 002 817,3,776,0,1,3,1,161,23,2542
+triangle,row,right,Mohenjo-daro,SEAL:S,740 776 503 002 817,3,002,1,1,3,0,161,53,2542
+triangle,wide,right,Mohenjo-daro,SEAL:S,740 776 503 002 817,3,002,1,1,3,0,161,53,2542
+triangle,row,left,Mohenjo-daro,SEAL:S,390 503 740 168 002 817,2,390,0,1,4,1,110,1,2628
+triangle,wide,left,Mohenjo-daro,SEAL:S,390 503 740 168 002 817,2,390,0,1,4,1,110,1,2628
+triangle,row,right,Mohenjo-daro,SEAL:S,390 503 740 168 002 817,2,740,0,1,4,1,110,21,2628
+triangle,wide,right,Mohenjo-daro,SEAL:S,390 503 740 168 002 817,2,740,0,1,4,1,110,23,2628
+triangle,row,left,Mohenjo-daro,SEAL:S,740 503 235 233 002 817,2,740,0,1,4,1,110,1,2769
+triangle,wide,left,Mohenjo-daro,SEAL:S,740 503 235 233 002 817,2,740,0,1,4,1,110,1,2769
+triangle,row,right,Mohenjo-daro,SEAL:S,740 503 235 233 002 817,2,235,0,1,4,1,110,21,2769
+triangle,wide,right,Mohenjo-daro,SEAL:S,740 503 235 233 002 817,2,235,0,1,4,1,110,23,2769
+triangle,row,left,Mohenjo-daro,SEAL:S,740 760 017 503 368 817,4,017,0,1,4,0,110,21,2272
+triangle,wide,left,Mohenjo-daro,SEAL:S,740 760 017 503 368 817,4,017,1,1,4,0,110,23,2272
+triangle,row,right,Mohenjo-daro,SEAL:S,740 760 017 503 368 817,4,368,0,1,4,0,110,36,2272
+triangle,wide,right,Mohenjo-daro,SEAL:S,740 760 017 503 368 817,4,368,0,1,4,1,110,36,2272
+triangle,row,left,Mohenjo-daro,SEAL:S,861 292 590 520 515 503,6,515,0,1,4,0,110,36,3467
+triangle,wide,left,Mohenjo-daro,SEAL:S,861 292 590 520 515 503,6,515,0,1,4,0,110,36,3467
+triangle,row,left,Mohenjo-daro,SEAL:S,740 460 503 031 002 900 615,3,460,0,1,5,2,67,8,3332
+triangle,wide,left,Mohenjo-daro,SEAL:S,740 460 503 031 002 900 615,3,460,0,1,5,2,67,8,3332
+triangle,row,right,Mohenjo-daro,SEAL:S,740 460 503 031 002 900 615,3,031,1,1,5,1,67,15,3332
+triangle,wide,right,Mohenjo-daro,SEAL:S,740 460 503 031 002 900 615,3,031,1,1,5,1,67,16,3332
+triangle,row,left,Mohenjo-daro,SEAL:S,740 752 017 503 240 235 806,4,017,0,1,5,0,67,12,2558
+triangle,wide,left,Mohenjo-daro,SEAL:S,740 752 017 503 240 235 806,4,017,1,1,5,0,67,13,2558
+triangle,row,right,Mohenjo-daro,SEAL:S,740 752 017 503 240 235 806,4,240,0,1,5,0,67,22,2558
+triangle,wide,right,Mohenjo-daro,SEAL:S,740 752 017 503 240 235 806,4,240,0,1,5,1,67,24,2558
+triangle,row,left,Mohenjo-daro,SEAL:S,740 760 070 921 460 503 002 817,6,460,0,1,6,1,30,3,2768
+triangle,wide,left,Mohenjo-daro,SEAL:S,740 760 070 921 460 503 002 817,6,460,0,1,6,1,30,3,2768
+triangle,row,right,Mohenjo-daro,SEAL:S,740 760 070 921 460 503 002 817,6,002,1,1,6,0,30,8,2768
+triangle,wide,right,Mohenjo-daro,SEAL:S,740 760 070 921 460 503 002 817,6,002,1,1,6,0,30,8,2768
+triangle,row,left,Mohenjo-daro,SEAL:S,740 055 240 235 806 002 220 455 503,9,455,0,1,7,1,21,3,2557
+triangle,wide,left,Mohenjo-daro,SEAL:S,740 055 240 235 806 002 220 455 503,9,455,0,1,7,1,21,3,2557
+triangle,row,left,Mohenjo-daro,SEAL:S,740 752 006 503 236 806 002 031 502,4,006,1,1,7,2,21,1,3116
+triangle,wide,left,Mohenjo-daro,SEAL:S,740 752 006 503 236 806 002 031 502,4,006,1,1,7,2,21,3,3116
+triangle,row,right,Mohenjo-daro,SEAL:S,740 752 006 503 236 806 002 031 502,4,236,0,1,7,3,21,7,3116
+triangle,wide,right,Mohenjo-daro,SEAL:S,740 752 006 503 236 806 002 031 502,4,236,0,1,7,3,21,7,3116
+triangle,row,left,Mohenjo-daro,TAB:B,400 740 033 503,4,033,1,1,2,0,12,0,3697
+triangle,wide,left,Mohenjo-daro,TAB:B,400 740 033 503,4,033,1,1,2,0,12,0,3697
+triangle,row,left,Mohenjo-daro,TAB:C,740 615 503,3,615,0,3,1,0,6,1,2522 2992 2993
+triangle,wide,left,Mohenjo-daro,TAB:C,740 615 503,3,615,0,3,1,0,6,1,2522 2992 2993
+triangle,row,left,Mohenjo-daro,TAB:C,740 752 615 503,4,615,0,29,2,0,13,1,2275 2308 2458 2520 3023 3024 3025 3026 3027 3028 3029 3030 3031 3032 3033 3034 3035 3036 3037 3760 3761 3762 3763 3764 3765 3766 3767 3768 4025
+triangle,wide,left,Mohenjo-daro,TAB:C,740 752 615 503,4,615,0,29,2,0,13,1,2275 2308 2458 2520 3023 3024 3025 3026 3027 3028 3029 3030 3031 3032 3033 3034 3035 3036 3037 3760 3761 3762 3763 3764 3765 3766 3767 3768 4025
+curved,row,left,Allahdino,SEAL:S,740 017 495 235 741 066,3,017,0,1,4,0,0,0,9
+curved,wide,left,Allahdino,SEAL:S,740 017 495 235 741 066,3,017,1,1,4,0,0,0,9
+curved,row,right,Allahdino,SEAL:S,740 017 495 235 741 066,3,235,0,1,4,0,0,0,9
+curved,wide,right,Allahdino,SEAL:S,740 017 495 235 741 066,3,235,0,1,4,1,0,0,9
+curved,row,left,Chanhu-daro,SEAL:S,151 790 031 790 495,5,790,0,1,3,1,7,3,107
+curved,wide,left,Chanhu-daro,SEAL:S,151 790 031 790 495,5,790,0,1,3,1,7,3,107
+curved,row,left,Dholavira,SEAL:S,520 460 495,3,460,0,1,1,0,8,1,131
+curved,wide,left,Dholavira,SEAL:S,520 460 495,3,460,0,1,1,0,8,1,131
+curved,row,left,Gola Dhoro (Bagasra),SEAL:S,520 070 495 240 060 297 368 632 032,3,070,0,1,7,0,0,0,5218
+curved,wide,left,Gola Dhoro (Bagasra),SEAL:S,520 070 495 240 060 297 368 632 032,3,070,0,1,7,0,0,0,5218
+curved,row,right,Gola Dhoro (Bagasra),SEAL:S,520 070 495 240 060 297 368 632 032,3,240,0,1,7,1,0,0,5218
+curved,wide,right,Gola Dhoro (Bagasra),SEAL:S,520 070 495 240 060 297 368 632 032,3,240,0,1,7,1,0,0,5218
+curved,row,left,Harappa,POT:T:g,817 495,2,817,0,1,0,0,18,8,700
+curved,wide,left,Harappa,POT:T:g,817 495,2,817,0,1,0,0,18,8,700
+curved,row,left,Harappa,POT:T:s,740 100 692 491 002 817,4,692,0,1,4,1,0,0,1007
+curved,wide,left,Harappa,POT:T:s,740 100 692 491 002 817,4,692,0,1,4,1,0,0,1007
+curved,row,right,Harappa,POT:T:s,740 100 692 491 002 817,4,002,1,1,4,0,0,0,1007
+curved,wide,right,Harappa,POT:T:s,740 100 692 491 002 817,4,002,1,1,4,0,0,0,1007
+curved,row,left,Harappa,SEAL:S,390 003 491,3,003,1,1,1,0,25,4,1129
+curved,wide,left,Harappa,SEAL:S,390 003 491,3,003,1,1,1,0,25,4,1129
+curved,row,left,Harappa,SEAL:S,740 615 495 002 825,3,615,0,1,3,1,37,2,1552
+curved,wide,left,Harappa,SEAL:S,740 615 495 002 825,3,615,0,1,3,1,37,2,1552
+curved,row,right,Harappa,SEAL:S,740 615 495 002 825,3,002,1,1,3,0,37,14,1552
+curved,wide,right,Harappa,SEAL:S,740 615 495 002 825,3,002,1,1,3,0,37,15,1552
+curved,row,left,Harappa,TAB:B,032 920 491,3,920,0,1,1,1,75,13,414
+curved,wide,left,Harappa,TAB:B,032 920 491,3,920,0,1,1,1,75,13,414
+curved,row,left,Harappa,TAB:B,158 003 494,3,003,1,1,1,0,75,13,922
+curved,wide,left,Harappa,TAB:B,158 003 494,3,003,1,1,1,0,75,13,922
+curved,row,left,Harappa,TAB:B,740 817 491,3,817,0,2,1,0,75,13,453 454
+curved,wide,left,Harappa,TAB:B,740 817 491,3,817,0,2,1,0,75,13,453 454
+curved,row,left,Harappa,TAB:B,400 740 463 495,4,463,0,1,2,0,70,10,1220
+curved,wide,left,Harappa,TAB:B,400 740 463 495,4,463,0,1,2,0,70,13,1220
+curved,row,left,Harappa,TAB:B,740 615 495 002 817,3,615,0,1,3,1,40,4,1724
+curved,wide,left,Harappa,TAB:B,740 615 495 002 817,3,615,0,1,3,1,40,4,1724
+curved,row,right,Harappa,TAB:B,740 615 495 002 817,3,002,1,1,3,0,40,12,1724
+curved,wide,right,Harappa,TAB:B,740 615 495 002 817,3,002,1,1,3,0,40,12,1724
+curved,row,left,Harappa,TAB:B,740 752 463 495 240 415,4,463,0,1,4,0,17,0,601
+curved,wide,left,Harappa,TAB:B,740 752 463 495 240 415,4,463,0,1,4,0,17,0,601
+curved,row,right,Harappa,TAB:B,740 752 463 495 240 415,4,240,0,1,4,0,17,2,601
+curved,wide,right,Harappa,TAB:B,740 752 463 495 240 415,4,240,0,1,4,0,17,2,601
+curved,row,left,Harappa,TAB:B,317 740 335 740 176 002 920 491,8,920,0,2,6,1,0,0,370 1700
+curved,wide,left,Harappa,TAB:B,317 740 335 740 176 002 920 491,8,920,0,2,6,1,0,0,370 1700
+curved,row,left,Harappa,TAB:I,776 495,2,776,0,1,0,0,53,7,235
+curved,wide,left,Harappa,TAB:I,776 495,2,776,0,1,0,0,53,7,235
+curved,row,left,Harappa,TAB:I,400 740 776 495,4,776,0,1,2,0,45,8,1322
+curved,wide,left,Harappa,TAB:I,400 740 776 495,4,776,0,1,2,0,45,8,1322
+curved,row,left,Harappa,TAB:I,400 740 817 491,4,817,0,3,2,0,45,8,801 1052 1782
+curved,wide,left,Harappa,TAB:I,400 740 817 491,4,817,0,3,2,0,45,8,801 1052 1782
+curved,row,left,Kalibangan,SEAL:R,400 740 776 495,4,776,0,1,2,0,2,1,1876
+curved,wide,left,Kalibangan,SEAL:R,400 740 776 495,4,776,0,1,2,0,2,1,1876
+curved,row,left,Kalibangan,SEAL:S,440 411 740 335 002 285 491,7,285,0,1,5,1,4,1,1902
+curved,wide,left,Kalibangan,SEAL:S,440 411 740 335 002 285 491,7,285,0,1,5,1,4,1,1902
+curved,row,left,Lothal,SEAL:S,390 004 491,3,004,1,1,1,0,9,2,1998
+curved,wide,left,Lothal,SEAL:S,390 004 491,3,004,1,1,1,0,9,2,1998
+curved,row,left,Mohenjo-daro,SEAL:R,423 003 491,3,003,1,1,1,0,20,1,3627
+curved,wide,left,Mohenjo-daro,SEAL:R,423 003 491,3,003,1,1,1,0,20,1,3627
+curved,row,right,Mohenjo-daro,SEAL:R,494 615 179 100 001 033 426,1,615,0,1,5,2,16,2,2898
+curved,wide,right,Mohenjo-daro,SEAL:R,494 615 179 100 001 033 426,1,615,0,1,5,2,16,2,2898
+curved,row,left,Mohenjo-daro,SEAL:S,740 615 495,3,615,0,1,1,0,120,15,2792
+curved,wide,left,Mohenjo-daro,SEAL:S,740 615 495,3,615,0,1,1,0,120,17,2792
+curved,row,left,Mohenjo-daro,SEAL:S,226 491 742 705 575,2,226,0,1,3,0,160,3,3164
+curved,wide,left,Mohenjo-daro,SEAL:S,226 491 742 705 575,2,226,0,1,3,0,160,3,3164
+curved,row,right,Mohenjo-daro,SEAL:S,226 491 742 705 575,2,742,0,1,3,0,160,38,3164
+curved,wide,right,Mohenjo-daro,SEAL:S,226 491 742 705 575,2,742,0,1,3,0,160,43,3164
+curved,row,left,Mohenjo-daro,SEAL:S,241 803 002 850 491,5,850,0,1,3,1,160,55,2843
+curved,wide,left,Mohenjo-daro,SEAL:S,241 803 002 850 491,5,850,0,1,3,1,160,55,2843
+curved,row,left,Mohenjo-daro,SEAL:S,241 803 002 850 493,5,850,0,1,3,1,160,55,2843
+curved,wide,left,Mohenjo-daro,SEAL:S,241 803 002 850 493,5,850,0,1,3,1,160,55,2843
+curved,row,left,Mohenjo-daro,SEAL:S,861 495 368 836 741,2,861,0,1,3,0,160,3,2721
+curved,wide,left,Mohenjo-daro,SEAL:S,861 495 368 836 741,2,861,0,1,3,0,160,3,2721
+curved,row,right,Mohenjo-daro,SEAL:S,861 495 368 836 741,2,368,0,1,3,0,160,38,2721
+curved,wide,right,Mohenjo-daro,SEAL:S,861 495 368 836 741,2,368,0,1,3,0,160,43,2721
+curved,row,left,Mohenjo-daro,SEAL:S,520 460 495 002 595 906,3,460,0,1,4,1,112,13,3222
+curved,wide,left,Mohenjo-daro,SEAL:S,520 460 495 002 595 906,3,460,0,1,4,1,112,14,3222
+curved,row,right,Mohenjo-daro,SEAL:S,520 460 495 002 595 906,3,002,1,1,4,0,112,34,3222
+curved,wide,right,Mohenjo-daro,SEAL:S,520 460 495 002 595 906,3,002,1,1,4,0,112,36,3222
+curved,row,left,Mohenjo-daro,SEAL:S,740 615 495 240 002 861,3,615,0,1,4,1,112,13,2276
+curved,wide,left,Mohenjo-daro,SEAL:S,740 615 495 240 002 861,3,615,0,1,4,1,112,14,2276
+curved,row,right,Mohenjo-daro,SEAL:S,740 615 495 240 002 861,3,240,0,1,4,1,112,34,2276
+curved,wide,right,Mohenjo-daro,SEAL:S,740 615 495 240 002 861,3,240,0,1,4,1,112,36,2276
+curved,row,left,Mohenjo-daro,SEAL:S,892 070 590 495 520 231 368 861,4,590,0,1,6,0,30,6,3299
+curved,wide,left,Mohenjo-daro,SEAL:S,892 070 590 495 520 231 368 861,4,590,0,1,6,0,30,6,3299
+curved,row,right,Mohenjo-daro,SEAL:S,892 070 590 495 520 231 368 861,4,520,0,1,6,0,30,3,3299
+curved,wide,right,Mohenjo-daro,SEAL:S,892 070 590 495 520 231 368 861,4,520,0,1,6,0,30,3,3299
+curved,row,left,Mohenjo-daro,TAB:C,407 004 002 365 460 495,6,460,0,1,4,2,3,1,3782
+curved,wide,left,Mohenjo-daro,TAB:C,407 004 002 365 460 495,6,460,0,1,4,2,3,1,3782
+curved,row,left,Nausharo,SEAL:S,740 033 495,3,033,1,1,1,0,1,0,3856
+curved,wide,left,Nausharo,SEAL:S,740 033 495,3,033,1,1,1,0,1,0,3856
+one_bar,row,left,Harappa,POT:T:s,740 100 692 491 002 817,4,692,0,1,4,1,0,0,1007
+one_bar,wide,left,Harappa,POT:T:s,740 100 692 491 002 817,4,692,0,1,4,1,0,0,1007
+one_bar,row,right,Harappa,POT:T:s,740 100 692 491 002 817,4,002,1,1,4,0,0,0,1007
+one_bar,wide,right,Harappa,POT:T:s,740 100 692 491 002 817,4,002,1,1,4,0,0,0,1007
+one_bar,row,left,Harappa,SEAL:S,390 003 491,3,003,1,1,1,0,25,4,1129
+one_bar,wide,left,Harappa,SEAL:S,390 003 491,3,003,1,1,1,0,25,4,1129
+one_bar,row,left,Harappa,TAB:B,032 920 491,3,920,0,1,1,1,76,14,414
+one_bar,wide,left,Harappa,TAB:B,032 920 491,3,920,0,1,1,1,76,14,414
+one_bar,row,left,Harappa,TAB:B,740 817 491,3,817,0,2,1,0,76,14,453 454
+one_bar,wide,left,Harappa,TAB:B,740 817 491,3,817,0,2,1,0,76,14,453 454
+one_bar,row,left,Harappa,TAB:B,317 740 335 740 176 002 920 491,8,920,0,2,6,1,0,0,370 1700
+one_bar,wide,left,Harappa,TAB:B,317 740 335 740 176 002 920 491,8,920,0,2,6,1,0,0,370 1700
+one_bar,row,left,Harappa,TAB:I,400 740 817 491,4,817,0,3,2,0,46,8,801 1052 1782
+one_bar,wide,left,Harappa,TAB:I,400 740 817 491,4,817,0,3,2,0,46,8,801 1052 1782
+one_bar,row,left,Kalibangan,SEAL:S,440 411 740 335 002 285 491,7,285,0,1,5,1,4,1,1902
+one_bar,wide,left,Kalibangan,SEAL:S,440 411 740 335 002 285 491,7,285,0,1,5,1,4,1,1902
+one_bar,row,left,Lothal,SEAL:S,390 004 491,3,004,1,1,1,0,9,2,1998
+one_bar,wide,left,Lothal,SEAL:S,390 004 491,3,004,1,1,1,0,9,2,1998
+one_bar,row,left,Mohenjo-daro,SEAL:R,423 003 491,3,003,1,1,1,0,20,1,3627
+one_bar,wide,left,Mohenjo-daro,SEAL:R,423 003 491,3,003,1,1,1,0,20,1,3627
+one_bar,row,left,Mohenjo-daro,SEAL:S,226 491 742 705 575,2,226,0,1,3,0,162,3,3164
+one_bar,wide,left,Mohenjo-daro,SEAL:S,226 491 742 705 575,2,226,0,1,3,0,162,3,3164
+one_bar,row,right,Mohenjo-daro,SEAL:S,226 491 742 705 575,2,742,0,1,3,0,162,39,3164
+one_bar,wide,right,Mohenjo-daro,SEAL:S,226 491 742 705 575,2,742,0,1,3,0,162,44,3164
+one_bar,row,left,Mohenjo-daro,SEAL:S,241 803 002 850 491,5,850,0,1,3,1,162,55,2843
+one_bar,wide,left,Mohenjo-daro,SEAL:S,241 803 002 850 491,5,850,0,1,3,1,162,55,2843
+expanded,row,left,Allahdino,SEAL:S,740 017 495 235 741 066,3,017,0,1,4,0,0,0,9
+expanded,wide,left,Allahdino,SEAL:S,740 017 495 235 741 066,3,017,1,1,4,0,0,0,9
+expanded,row,right,Allahdino,SEAL:S,740 017 495 235 741 066,3,235,0,1,4,0,0,0,9
+expanded,wide,right,Allahdino,SEAL:S,740 017 495 235 741 066,3,235,0,1,4,1,0,0,9
+expanded,row,left,Chanhu-daro,SEAL:S,151 790 031 790 495,5,790,0,1,3,1,7,3,107
+expanded,wide,left,Chanhu-daro,SEAL:S,151 790 031 790 495,5,790,0,1,3,1,7,3,107
+expanded,row,left,Dholavira,SEAL:S,520 460 495,3,460,0,1,1,0,8,1,131
+expanded,wide,left,Dholavira,SEAL:S,520 460 495,3,460,0,1,1,0,8,1,131
+expanded,row,left,Gola Dhoro (Bagasra),SEAL:S,520 070 495 240 060 297 368 632 032,3,070,0,1,7,0,0,0,5218
+expanded,wide,left,Gola Dhoro (Bagasra),SEAL:S,520 070 495 240 060 297 368 632 032,3,070,0,1,7,0,0,0,5218
+expanded,row,right,Gola Dhoro (Bagasra),SEAL:S,520 070 495 240 060 297 368 632 032,3,240,0,1,7,1,0,0,5218
+expanded,wide,right,Gola Dhoro (Bagasra),SEAL:S,520 070 495 240 060 297 368 632 032,3,240,0,1,7,1,0,0,5218
+expanded,row,left,Harappa,POT:T:g,817 495,2,817,0,1,0,0,18,8,700
+expanded,wide,left,Harappa,POT:T:g,817 495,2,817,0,1,0,0,18,8,700
+expanded,row,left,Harappa,POT:T:s,740 100 692 491 002 817,4,692,0,1,4,1,0,0,1007
+expanded,wide,left,Harappa,POT:T:s,740 100 692 491 002 817,4,692,0,1,4,1,0,0,1007
+expanded,row,right,Harappa,POT:T:s,740 100 692 491 002 817,4,002,1,1,4,0,0,0,1007
+expanded,wide,right,Harappa,POT:T:s,740 100 692 491 002 817,4,002,1,1,4,0,0,0,1007
+expanded,row,left,Harappa,SEAL:S,390 003 491,3,003,1,1,1,0,25,4,1129
+expanded,wide,left,Harappa,SEAL:S,390 003 491,3,003,1,1,1,0,25,4,1129
+expanded,row,left,Harappa,SEAL:S,740 615 495 002 825,3,615,0,1,3,1,37,2,1552
+expanded,wide,left,Harappa,SEAL:S,740 615 495 002 825,3,615,0,1,3,1,37,2,1552
+expanded,row,right,Harappa,SEAL:S,740 615 495 002 825,3,002,1,1,3,0,37,14,1552
+expanded,wide,right,Harappa,SEAL:S,740 615 495 002 825,3,002,1,1,3,0,37,15,1552
+expanded,row,left,Harappa,TAB:B,032 920 491,3,920,0,1,1,1,75,13,414
+expanded,wide,left,Harappa,TAB:B,032 920 491,3,920,0,1,1,1,75,13,414
+expanded,row,left,Harappa,TAB:B,158 003 494,3,003,1,1,1,0,75,13,922
+expanded,wide,left,Harappa,TAB:B,158 003 494,3,003,1,1,1,0,75,13,922
+expanded,row,left,Harappa,TAB:B,740 817 491,3,817,0,2,1,0,75,13,453 454
+expanded,wide,left,Harappa,TAB:B,740 817 491,3,817,0,2,1,0,75,13,453 454
+expanded,row,left,Harappa,TAB:B,400 740 463 495,4,463,0,1,2,0,70,10,1220
+expanded,wide,left,Harappa,TAB:B,400 740 463 495,4,463,0,1,2,0,70,13,1220
+expanded,row,left,Harappa,TAB:B,740 615 495 002 817,3,615,0,1,3,1,40,4,1724
+expanded,wide,left,Harappa,TAB:B,740 615 495 002 817,3,615,0,1,3,1,40,4,1724
+expanded,row,right,Harappa,TAB:B,740 615 495 002 817,3,002,1,1,3,0,40,12,1724
+expanded,wide,right,Harappa,TAB:B,740 615 495 002 817,3,002,1,1,3,0,40,12,1724
+expanded,row,left,Harappa,TAB:B,740 752 463 495 240 415,4,463,0,1,4,0,17,0,601
+expanded,wide,left,Harappa,TAB:B,740 752 463 495 240 415,4,463,0,1,4,0,17,0,601
+expanded,row,right,Harappa,TAB:B,740 752 463 495 240 415,4,240,0,1,4,0,17,2,601
+expanded,wide,right,Harappa,TAB:B,740 752 463 495 240 415,4,240,0,1,4,0,17,2,601
+expanded,row,left,Harappa,TAB:B,317 740 335 740 176 002 920 491,8,920,0,2,6,1,0,0,370 1700
+expanded,wide,left,Harappa,TAB:B,317 740 335 740 176 002 920 491,8,920,0,2,6,1,0,0,370 1700
+expanded,row,left,Harappa,TAB:I,776 495,2,776,0,1,0,0,53,7,235
+expanded,wide,left,Harappa,TAB:I,776 495,2,776,0,1,0,0,53,7,235
+expanded,row,left,Harappa,TAB:I,400 740 776 495,4,776,0,1,2,0,45,8,1322
+expanded,wide,left,Harappa,TAB:I,400 740 776 495,4,776,0,1,2,0,45,8,1322
+expanded,row,left,Harappa,TAB:I,400 740 817 491,4,817,0,3,2,0,45,8,801 1052 1782
+expanded,wide,left,Harappa,TAB:I,400 740 817 491,4,817,0,3,2,0,45,8,801 1052 1782
+expanded,row,left,Kalibangan,SEAL:R,400 740 776 495,4,776,0,1,2,0,2,1,1876
+expanded,wide,left,Kalibangan,SEAL:R,400 740 776 495,4,776,0,1,2,0,2,1,1876
+expanded,row,left,Kalibangan,SEAL:S,440 411 740 335 002 285 491,7,285,0,1,5,1,4,1,1902
+expanded,wide,left,Kalibangan,SEAL:S,440 411 740 335 002 285 491,7,285,0,1,5,1,4,1,1902
+expanded,row,left,Lothal,SEAL:S,390 004 491,3,004,1,1,1,0,9,2,1998
+expanded,wide,left,Lothal,SEAL:S,390 004 491,3,004,1,1,1,0,9,2,1998
+expanded,row,left,Mohenjo-daro,SEAL:R,423 003 491,3,003,1,1,1,0,20,1,3627
+expanded,wide,left,Mohenjo-daro,SEAL:R,423 003 491,3,003,1,1,1,0,20,1,3627
+expanded,row,right,Mohenjo-daro,SEAL:R,494 615 179 100 001 033 426,1,615,0,1,5,2,16,2,2898
+expanded,wide,right,Mohenjo-daro,SEAL:R,494 615 179 100 001 033 426,1,615,0,1,5,2,16,2,2898
+expanded,row,left,Mohenjo-daro,SEAL:S,740 615 495,3,615,0,1,1,0,120,15,2792
+expanded,wide,left,Mohenjo-daro,SEAL:S,740 615 495,3,615,0,1,1,0,120,17,2792
+expanded,row,left,Mohenjo-daro,SEAL:S,226 491 742 705 575,2,226,0,1,3,0,160,3,3164
+expanded,wide,left,Mohenjo-daro,SEAL:S,226 491 742 705 575,2,226,0,1,3,0,160,3,3164
+expanded,row,right,Mohenjo-daro,SEAL:S,226 491 742 705 575,2,742,0,1,3,0,160,38,3164
+expanded,wide,right,Mohenjo-daro,SEAL:S,226 491 742 705 575,2,742,0,1,3,0,160,43,3164
+expanded,row,left,Mohenjo-daro,SEAL:S,241 803 002 850 491,5,850,0,1,3,1,160,55,2843
+expanded,wide,left,Mohenjo-daro,SEAL:S,241 803 002 850 491,5,850,0,1,3,1,160,55,2843
+expanded,row,left,Mohenjo-daro,SEAL:S,241 803 002 850 493,5,850,0,1,3,1,160,55,2843
+expanded,wide,left,Mohenjo-daro,SEAL:S,241 803 002 850 493,5,850,0,1,3,1,160,55,2843
+expanded,row,left,Mohenjo-daro,SEAL:S,861 495 368 836 741,2,861,0,1,3,0,160,3,2721
+expanded,wide,left,Mohenjo-daro,SEAL:S,861 495 368 836 741,2,861,0,1,3,0,160,3,2721
+expanded,row,right,Mohenjo-daro,SEAL:S,861 495 368 836 741,2,368,0,1,3,0,160,38,2721
+expanded,wide,right,Mohenjo-daro,SEAL:S,861 495 368 836 741,2,368,0,1,3,0,160,43,2721
+expanded,row,left,Mohenjo-daro,SEAL:S,520 460 495 002 595 906,3,460,0,1,4,1,112,13,3222
+expanded,wide,left,Mohenjo-daro,SEAL:S,520 460 495 002 595 906,3,460,0,1,4,1,112,14,3222
+expanded,row,right,Mohenjo-daro,SEAL:S,520 460 495 002 595 906,3,002,1,1,4,0,112,34,3222
+expanded,wide,right,Mohenjo-daro,SEAL:S,520 460 495 002 595 906,3,002,1,1,4,0,112,36,3222
+expanded,row,left,Mohenjo-daro,SEAL:S,740 615 495 240 002 861,3,615,0,1,4,1,112,13,2276
+expanded,wide,left,Mohenjo-daro,SEAL:S,740 615 495 240 002 861,3,615,0,1,4,1,112,14,2276
+expanded,row,right,Mohenjo-daro,SEAL:S,740 615 495 240 002 861,3,240,0,1,4,1,112,34,2276
+expanded,wide,right,Mohenjo-daro,SEAL:S,740 615 495 240 002 861,3,240,0,1,4,1,112,36,2276
+expanded,row,left,Mohenjo-daro,SEAL:S,892 070 590 495 520 231 368 861,4,590,0,1,6,0,30,6,3299
+expanded,wide,left,Mohenjo-daro,SEAL:S,892 070 590 495 520 231 368 861,4,590,0,1,6,0,30,6,3299
+expanded,row,right,Mohenjo-daro,SEAL:S,892 070 590 495 520 231 368 861,4,520,0,1,6,0,30,3,3299
+expanded,wide,right,Mohenjo-daro,SEAL:S,892 070 590 495 520 231 368 861,4,520,0,1,6,0,30,3,3299
+expanded,row,left,Mohenjo-daro,TAB:C,407 004 002 365 460 495,6,460,0,1,4,2,3,1,3782
+expanded,wide,left,Mohenjo-daro,TAB:C,407 004 002 365 460 495,6,460,0,1,4,2,3,1,3782
+expanded,row,left,Nausharo,SEAL:S,740 033 495,3,033,1,1,1,0,1,0,3856
+expanded,wide,left,Nausharo,SEAL:S,740 033 495,3,033,1,1,1,0,1,0,3856

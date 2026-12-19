@@ -54,6 +54,7 @@ The [baseline guide](docs/baseline.md) starts with one public transcription, 4,6
 | [101 · One inscription, three different companions](docs/studies/101-cross/) | A four-sign field accompanies two different stroke counts and a cross beside a roofed figure. Two editions of H-304 give different matches. |
 | [102 · What can the overlapping loops predict?](docs/studies/102-bangles/) | Two recurring arrangements suggest how to read an unclear sign on two tablets. A separate size test links field records to 19 marked bangles. |
 | [103 · The rhinoceros and the rods](docs/studies/103-rods/) | A bracketed group accompanies a rhinoceros on five tablets. Its use in longer lines and a disputed sixth example limit the reading. |
+| [104 · The fork and the wedge](docs/studies/104-horn/) | A Dholavira photograph resolves a disputed stroke count. Three and four strokes alternate in five settings, including one shared by Harappa and Lothal. |
 
 ## Repository guide
 
@@ -61,7 +62,11 @@ The [baseline guide](docs/baseline.md) starts with one public transcription, 4,6
 - [docs/methods.md](docs/methods.md) explains the identifiers, source versions, filters and reproduction commands. [tools/](tools/) contains the Python scripts. Most calculation checks use the standard library. Image comparisons need the additional packages listed in the methods.
 - [docs/figures/](docs/figures/) contains schematic drawings. [docs/](docs/) also holds illustrated PDFs and two interactive viewers. The large source archives, historical working files and private copies of scans stay outside the repository.
 
-## Current work on the tablets
+## Current work on tablets and seals
+
+[Study 104](docs/studies/104-horn/) compares three strokes on a Harappa seal with four on a Lothal seal. The two openings occur with the same four endings and can also stand alone. A [photograph of Dholavira 9697](https://archive.org/details/dholavirareportpreliminaryjan2015_860_K/page/n283/mode/1up) supports four where one catalogue gives three. The pattern tells us where a contrast occurs. To tell a quantity from a category, we still need evidence of what was marked.
+
+![H-70 and L-20 show the same fork and wedge with three or four intervening strokes.](docs/figures/fork-wedge.svg)
 
 [Study 103](docs/studies/103-rods/) asks whether the group in brackets means **rhinoceros**. All five tablets with this group as their only recorded inscription carry the animal in the catalogue. Four come from Mohenjo-daro and one from Harappa. The same scene could have been copied. The group also occurs inside longer lines on three tablets with no confirmed rhinoceros. On a broken piece, M-2019, the excavation report identifies the animal but the editors disagree about the signs.
 
@@ -81,6 +86,7 @@ Can the signs labelled 176 and 178 be distinguished on the original surfaces? [T
 
 ## Downloads
 
+- [The fork and the wedge · Three-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/horn.pdf) · [Seal comparisons · CSV](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/studies/104-horn/endings.csv)
 - [The rhinoceros and the rods · Three-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/rods.pdf) · [Compare seven records · CSV](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/studies/103-rods/crosswalk.csv)
 - [Overlapping loops on tablets, seals and bangles · Illustrated PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/bangles.pdf)
 - [Three Harappa tablets and the disputed reading of H-304 · Three-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/cross.pdf)

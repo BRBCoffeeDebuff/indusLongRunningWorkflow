@@ -1,0 +1,5 @@
+target,first,second,first_alone,second_alone,following_designs,preceding_designs
+390 003 491,390,003 491,1,0,76,1
+390 003 491,390 003,491,1,0,12,7
+390 004 491,390,004 491,1,0,76,0
+390 004 491,390 004,491,1,0,13,7

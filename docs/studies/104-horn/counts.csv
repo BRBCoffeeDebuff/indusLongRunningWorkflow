@@ -1,0 +1,17 @@
+group,strokes,side,copies,hits,unique,unique_hits,blocks,block_hits,within_eligible,within_observed,within_expected,matched_eligible,matched_observed,matched_expected
+curved,row,left,36,5,31,5,32,5,30,5,4.2833,28,5,5.1003
+curved,row,right,12,4,12,4,12,4,12,4,0.7929,9,3,2.1032
+curved,wide,left,36,6,31,6,32,6,30,6,4.2833,28,5,5.1776
+curved,wide,right,12,4,12,4,12,4,12,4,1.0429,9,3,2.2284
+expanded,row,left,36,5,31,5,32,5,30,5,4.2833,28,5,5.1003
+expanded,row,right,12,4,12,4,12,4,12,4,0.7929,9,3,2.1032
+expanded,wide,left,36,6,31,6,32,6,30,6,4.2833,28,5,5.1776
+expanded,wide,right,12,4,12,4,12,4,12,4,1.0429,9,3,2.2284
+one_bar,row,left,15,3,11,3,11,3,11,3,1.95,9,3,1.5826
+one_bar,row,right,2,1,2,1,2,1,2,1,0.0,1,0,0.2407
+one_bar,wide,left,15,3,11,3,11,3,11,3,1.95,9,3,1.5826
+one_bar,wide,right,2,1,2,1,2,1,2,1,0.0,1,0,0.2716
+triangle,row,left,68,5,33,5,35,5,35,5,3.6619,34,5,4.7626
+triangle,row,right,17,7,17,7,17,7,17,7,1.7952,17,7,4.099
+triangle,wide,left,68,15,33,12,35,12,35,12,3.6619,34,12,5.2605
+triangle,wide,right,17,7,17,7,17,7,17,7,2.5786,17,7,4.603

@@ -1,0 +1,88 @@
+scope,continuation,both,keys_three,keys_four,sites_three,sites_four
+all,end,1,464 489 1539 1924 2191 2408 2705,33 1913 2177,Harappa Kalibangan Mohenjo-daro,Banawali Kalibangan Mohenjo-daro
+all,002 031 376,0,,3991,,Mohenjo-daro
+all,002 031 575,0,2836,,Mohenjo-daro,
+all,002 111 165,0,2622,,Mohenjo-daro,
+all,002 125 350,0,2774,,Mohenjo-daro,
+all,002 390 125 820,0,,3875,,Surkotada
+all,002 705 127,0,,3884,,Tell Umma
+all,002 803,0,2702,,Mohenjo-daro,
+all,002 817,1,61 1412 2560,401 951 2418 2453,Chanhu-daro Harappa Mohenjo-daro,Dholavira Harappa Mohenjo-daro
+all,002 820,1,634 2386 3855 3990,2630,Harappa Mohenjo-daro Nausharo,Mohenjo-daro
+all,002 861,1,1938 2228 3137,2450,Kalibangan Mohenjo-daro,Mohenjo-daro
+all,002 861 125,0,,1114,,Harappa
+all,003,0,50,,Bhirrana,
+all,060 550,0,374,,Harappa,
+all,060 920,0,2812,,Mohenjo-daro,
+all,104,0,,1668,,Harappa
+all,155 390,0,,519,,Harappa
+all,260,0,,2454,,Mohenjo-daro
+all,368 817,0,1113,,Harappa,
+all,455 371 741 590,0,,394,,Harappa
+all,480 368 861,0,2006,,Lothal,
+all,491,1,1129,1998,Harappa,Lothal
+all,741 617,0,,2429,,Mohenjo-daro
+all,817,0,,1669,,Harappa
+square,end,1,464 1539 2191 2705,33 1913 2177,Harappa Mohenjo-daro,Banawali Kalibangan Mohenjo-daro
+square,002 031 376,0,,3991,,Mohenjo-daro
+square,002 031 575,0,2836,,Mohenjo-daro,
+square,002 111 165,0,2622,,Mohenjo-daro,
+square,002 125 350,0,2774,,Mohenjo-daro,
+square,002 390 125 820,0,,3875,,Surkotada
+square,002 803,0,2702,,Mohenjo-daro,
+square,002 817,1,61 1412 2560,951 2418 2453,Chanhu-daro Harappa Mohenjo-daro,Dholavira Mohenjo-daro
+square,002 820,1,634 2386 3855 3990,2630,Harappa Mohenjo-daro Nausharo,Mohenjo-daro
+square,002 861,1,2228 3137,2450,Mohenjo-daro,Mohenjo-daro
+square,002 861 125,0,,1114,,Harappa
+square,003,0,50,,Bhirrana,
+square,060 920,0,2812,,Mohenjo-daro,
+square,260,0,,2454,,Mohenjo-daro
+square,368 817,0,1113,,Harappa,
+square,480 368 861,0,2006,,Lothal,
+square,491,1,1129,1998,Harappa,Lothal
+square,741 617,0,,2429,,Mohenjo-daro
+strict,end,1,464 2705,33 2177,Harappa Mohenjo-daro,Banawali Mohenjo-daro
+strict,002 031 376,0,,3991,,Mohenjo-daro
+strict,002 031 575,0,2836,,Mohenjo-daro,
+strict,002 111 165,0,2622,,Mohenjo-daro,
+strict,002 125 350,0,2774,,Mohenjo-daro,
+strict,002 803,0,2702,,Mohenjo-daro,
+strict,002 817,1,61 1412 2560,951,Chanhu-daro Harappa Mohenjo-daro,Dholavira
+strict,002 820,1,2386 3855 3990,2630,Mohenjo-daro Nausharo,Mohenjo-daro
+strict,002 861,1,2228,2450,Mohenjo-daro,Mohenjo-daro
+strict,002 861 125,0,,1114,,Harappa
+strict,060 920,0,2812,,Mohenjo-daro,
+strict,368 817,0,1113,,Harappa,
+strict,480 368 861,0,2006,,Lothal,
+strict,491,1,1129,1998,Harappa,Lothal
+strict,741 617,0,,2429,,Mohenjo-daro
+strict_without_951,end,1,464 2705,33 2177,Harappa Mohenjo-daro,Banawali Mohenjo-daro
+strict_without_951,002 031 376,0,,3991,,Mohenjo-daro
+strict_without_951,002 031 575,0,2836,,Mohenjo-daro,
+strict_without_951,002 111 165,0,2622,,Mohenjo-daro,
+strict_without_951,002 125 350,0,2774,,Mohenjo-daro,
+strict_without_951,002 803,0,2702,,Mohenjo-daro,
+strict_without_951,002 817,0,61 1412 2560,,Chanhu-daro Harappa Mohenjo-daro,
+strict_without_951,002 820,1,2386 3855 3990,2630,Mohenjo-daro Nausharo,Mohenjo-daro
+strict_without_951,002 861,1,2228,2450,Mohenjo-daro,Mohenjo-daro
+strict_without_951,002 861 125,0,,1114,,Harappa
+strict_without_951,060 920,0,2812,,Mohenjo-daro,
+strict_without_951,368 817,0,1113,,Harappa,
+strict_without_951,480 368 861,0,2006,,Lothal,
+strict_without_951,491,1,1129,1998,Harappa,Lothal
+strict_without_951,741 617,0,,2429,,Mohenjo-daro
+agreement,end,1,464 2705,33 2177,Harappa Mohenjo-daro,Banawali Mohenjo-daro
+agreement,002 031 376,0,,3991,,Mohenjo-daro
+agreement,002 031 575,0,2836,,Mohenjo-daro,
+agreement,002 111 165,0,2622,,Mohenjo-daro,
+agreement,002 125 350,0,2774,,Mohenjo-daro,
+agreement,002 803,0,2702,,Mohenjo-daro,
+agreement,002 817,0,61 1412 2560,,Chanhu-daro Harappa Mohenjo-daro,
+agreement,002 820,1,2386 3855 3990,2630,Mohenjo-daro Nausharo,Mohenjo-daro
+agreement,002 861,1,2228,2450,Mohenjo-daro,Mohenjo-daro
+agreement,002 861 125,0,,1114,,Harappa
+agreement,060 920,0,2812,,Mohenjo-daro,
+agreement,368 817,0,1113,,Harappa,
+agreement,480 368 861,0,2006,,Lothal,
+agreement,491,1,1129,1998,Harappa,Lothal
+agreement,741 617,0,,2429,,Mohenjo-daro
