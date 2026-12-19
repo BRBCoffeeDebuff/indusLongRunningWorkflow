@@ -77,6 +77,7 @@ The [baseline guide](docs/baseline.md) starts with one public transcription, 4,6
 | [124 · A square at the break](docs/studies/124-band/) | Test a restoration on H-1800, check the published comparisons and map two older tablets near the stamped goblets. |
 | [125 · The axe and the peaks](docs/studies/125-axe/) | Check a proposed mountain name against seven seals, a copper axe and the places where they were found. |
 | [126 · Two goblets and four seals](docs/studies/126-enclosure/) | Compare two designs found together at Harappa with a pair of seals from one enclosure at Mohenjo-daro. Check the well and the tablet in the next court. |
+| [127 · Four strokes beside a tree](docs/studies/127-leaf/) | Test “four pots” against seal inscriptions, two faces of a Harappa tablet and an ivory rod. Can a leaf-shaped sign predict a tree? |
 
 ## Repository guide
 
@@ -85,6 +86,8 @@ The [baseline guide](docs/baseline.md) starts with one public transcription, 4,6
 - [docs/figures/](docs/figures/) contains schematic drawings. [docs/](docs/) also holds illustrated PDFs and two interactive viewers. The large source archives, historical working files and private copies of scans stay outside the repository.
 
 ## Current work on tablets, seals and pottery
+
+**[Study 127](docs/studies/127-leaf/) tests a proposed reading of a tablet with a kneeling figure at a tree.** Cover the vessel and four strokes on M-478 and the rest of the line appears on seal M-830. [Another seal pair and an ivory rod](docs/figures/leaf-seals.svg) support the same division. A Harappa tablet appears to carry both parts on separate faces, subject to a stroke-height difference and a photograph check. “Four pots offered” goes beyond what we can verify.
 
 **[Study 126](docs/studies/126-enclosure/) traces both goblet designs to possible parallels in one enclosure.** At Mohenjo-daro two seals found in one enclosure have three peaks beside either a box or a striped triangle. Compare the [marks in their original orientations](docs/figures/enclosure-faces.svg). The seals add a baseline and stems to the angles on the Harappa goblets. Neither pairing is preserved in the tablet sample.
 
@@ -182,6 +185,7 @@ Can the signs labelled 176 and 178 be distinguished on the original surfaces? [T
 
 ## Downloads
 
+- [Four strokes beside a tree · Four-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/leaf.pdf) · [Object register · CSV](docs/studies/127-leaf/objects.csv)
 - [Two goblets and four seals · Four-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/enclosure.pdf) · [Seal register · CSV](docs/studies/126-enclosure/seals.csv)
 - [The axe and the peaks · Four-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/axe.pdf) · [Object comparisons · CSV](docs/studies/125-axe/objects.csv)
 - [A square at the break · Five-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/band.pdf) · [Tablet measurements · CSV](docs/studies/124-band/spacing.csv)

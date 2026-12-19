@@ -58,6 +58,8 @@ The one pair is M-723 and M-937. Another shared opening in the same recorded pla
 
 The two other finds are suggestive. Swapping in every available northern Late I rectangular seal and Late II square seal gives [144 possible combinations](echoes.csv), including the observed one. Of these, 36 have 032 002 on the rectangular seal, four have 503 on the square and one has both. That comparison relies on the disputed classification of no. 63 and on choosing the shared signs after inspection. It cannot establish a joint deposit.
 
+[Study 127](../127-leaf/) follows sign 382 through two picture inventories. A different tree scene gives a test of the proposed reading “four pots”.
+
 ## What transfers to tablets?
 
 [Seven of 1,539 complete seal fields](fields.csv) have closed peaks followed by a box and seven have closed peaks followed by an upright striped triangle. Neither pair occurs in 1,552 complete tablet fields. Only seven of those have closed peaks at all. Even keeping [all 1,426 tablet records](broad.csv), including damaged text, and allowing either order with open angles or either peak form next to any of the three partner forms, there is no preserved match. Missing signs remain unknown. [Study 123](../123-tree/) examines the different peak combinations on plant tablets.

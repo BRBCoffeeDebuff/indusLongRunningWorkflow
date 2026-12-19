@@ -1,0 +1,110 @@
+key,cisi,site,type,material,shape,grade,fields,catalogue_first,area,section,block,house,room,depth,period,phase,excavation,entry,m77,notes
+145,Dlv-1,Dholavira,SEAL:S,-,square,Poor,+151-382-031-002-861+,+151-382-031-002-861+,,,,,,,,,,,9121,
+260,-,Harappa,TAB:I,Steatite,oval,Good,+700-033+ | +400-740-176+,+700-033+,F,,,,,-15.25,,,2355,542,0,"The CISI gives VATS:2355 = H-959 but while VATS:#405 does match, this record VATS:#542 does not."
+265,H-1273,Harappa,TAB:I,Steatite,rectangular,Good,+400-740-176+ | +700-034+,+700-034+,F,,,N9/10,,-19.5,,Stratum VII,2568,508,4508,
+273,H-1102,Harappa,TAB:B,Faience,rectangular,Poor,+400-740-382+ | +700-032+,+700-032+,F,,,I9/9,,-11.75,,Stratum V,2891,347,4347,
+300,-,Harappa,TAB:B,-,rectangular,Poor,+740-048-741-851+ | +700-033-711-335-575-413+,+740-048-741-851+,F,,,M12/11,,-4.67,,Stratum II,59,344,4344,
+307,H-1122,Harappa,TAB:B,Faience,rectangular,Poor,]000-760-382+ | ]034+,]034+,,,,,,-2.83,,,8053,685,4685,
+370,H-2016,Harappa,TAB:B,Clay,rectangular,Fair,+317-740-335-740-176-002-920-491+ | +700-032-740-335-575-413+,+317-740-335-740-176-002-920-491+,,,,,,,3,B/C,H2000-4374,Figure 36.02,-1,
+374,H-1893,Harappa,TAB:B,Faience,rectangular,Good,+000-151-097-001-820+ | +390-003-060-550+,+000-151-097-001-820+,,,,,,,3,B/C,H2000-4378,Figure 36.01,-1,
+401,H-2003,Harappa,TAB:B,Clay,rectangular,Poor,+390-004-002-817+,+390-004-002-817+,E,,Trench 54,,,,3,B/C,H2000-4441,Figure 40.04,-1,
+434,H-2570,Harappa,ROD,Bone,cylindrical,Fair,+700-034-001+,+700-034-001+,E,,Trench 55,,,,3,B/C,H2000-4561,Figure 46.09,-1,
+448,H-1967,Harappa,TAB:B,Clay,rectangular,Poor,+382-760-382-002-820+,+382-760-382-002-820+,E,,Trench 54,,,,3,B,H2001-5062,Figure 45.08,-1,
+463,H-1827,Harappa,TAB:B,Faience,rectangular,Good,+700-032-690-368-817+ | +400-740-176+,+700-032-690-365-817+,E,,Trench 54,,,,3,B,H2001-5078,Figure 44.02,-1,
+480,H-1850,Harappa,TAB:B,Faience,rectangular,Fair,+700-034+ | +400-740-760-382+,+700-034+,E,,Trench 11,,,,3,B/C,H2001-5141,Figure 48.07,-1,
+485,H-1953,Harappa,TAB:B,Clay,rectangular,Fair,+700-032-220+ | +520-220-415-240-803+,+700-032-220+,E,,Trench 11,,,,3,C,H2001-5148,Figure 48.09,-1,
+498,H-1921,Harappa,TAB:B,-,circular,Poor,+125-700-033+ | ]000-740-233-240+,+125-700-033+,,,,,,,,,H90-1571,,-1,
+499,H-1862,Harappa,TAB:B,-,rectangular,Fair,+700-033-368-091+ | +700-033-400-740-388+,+700-033-368-091+,,,,,,,,,H90-1572,,-1,
+532,H-2069,Harappa,TAB:I,Steatite,rectangular,Good,+868-705-590+ | +700-034-400-525-550+,+861-705-590+,E-ET,,Trench 10W,,,,3,B/C,H93-2106,Figure 16.e,-1,
+581,H-1990,Harappa,TAB:B,Clay,rectangular,Fair,+851-740-705-924-156+ | +700-033-711-335-575-413+,+851-740-705-924-156+,ET,,Trench 27,,,,3,B/C,H94-2273,Figure 23.01,-1,
+627,H-1917,Harappa,TAB:B,Faience,triangular,Fair,+700-004+ | +400-151-097+,+700-004+,ET,,Trench 27,,,,3,B/C,H95-2411,Figure 22.05,-1,
+630,H-2207,Harappa,TAB:I,Steatite,prism,Good,+700-031-033+ | +400-740-032-027+,+700-031-033+,E,,Trench 10W/11,,,,3,B/C,H95-2415,Figure 27.05,-1,
+637,H-1860,Harappa,TAB:B,Faience,rectangular,Good,+700-034+ | +400-097+,+700-034+,E,,Trench 10W/11,,,,3,B/C,H95-2422,Figure 28.09,-1,
+653,H-1813,Harappa,TAB:B,Faience,rectangular,Fair,+400-525-550-033-705-220+ | +700-033-711-335-575-413+,+400-525-550-033-705-220+,E,,Trench 10W/11,,,,3,B/C,H95-2443,Figure 26.11,-1,
+687,H-1989,Harappa,TAB:B,Clay,rectangular,Fair,+851-740-705-924-156+ | +700-033-711-335-575-413+,+851-740-705-924-156+,ET,,Trench 27,,,,3,B/C,H95-2597,Figure 23.03,-1,
+689,H-1988,Harappa,TAB:B,Clay,rectangular,Fair,+851-740-705-924-156+ | +700-033-711-335-575-413+,+851-740-705-924-156+,E,,Trench 32,,,,3,B/C,H95-2600,Figure 23.02,-1,
+715,H-1734,Harappa,POT:T:s,Clay,-,Poor,+016-220-382+,+016-220-382+,E,,Trench 10W/11,,,,,,H95-4450-31,Figure 39.11,-1,
+774,H-1861,Harappa,TAB:B,Faience,rectangular,Good,+700-033+ | +368-091+,+700-033+,E,,Trench 11,,,,3,B/C,H96-3053,Figure 21.08,-1,
+775,H-1666,Harappa,SEAL:S,Steatite,square,Good,+161-097-741-140+,+161-097-741-140+,F,,Trench 36,,,,3,B/C,H96-3054,Figure 18.17,-1,
+867,H-1812,Harappa,TAB:B,Faience,rectangular,Poor,+400-525-550-033-705-240+ | +700-033-711-335-575-413+,+400-525-550-033-705-240+,E,,Trench 11,,,,3,C,H97-3329,Figure 14.05,-1,
+916,H-1811,Harappa,TAB:B,Faience,rectangular,Fair,+400-525-550-033-705-240+ | +700-033-711-335-575-413+,+400-525-550-033-705-240+,E,,Trench 11,,,,,,H97-3421,Figure 14.06,-1,
+1169,H-103,Harappa,SEAL:S,Steatite,square,Fair,+159-097/520-033-705/740-717-220-415-806+,+097-159/520-033-705/740-717-220-415-806+,AB,,,R24/12,,-6.0,,,2789,254,4254,
+1204,H-164,Harappa,SEAL:R,Steatite,rectangular,Poor,+161-097-002-817+,+161-097-002-817+,F,,,,,-9.0,,,11442,,5046,
+1211,H-177,Harappa,TAB:B,Faience,rectangular,Fair,+700-033-151-706-031-002-817+,+700-033-151-706-031-002-817+,G,,,,,-3.5,,,G107,316,4316,
+1236,H-205,Harappa,TAB:B,Faience,rectangular,Fair,+740-048-741-850+ | +700-033-711-335-575-413+,+700-033-711-335-575-413+,F,,,J9/24,,-15.5,,Stratum VI,3581(1),,5254,H-205 obverse can be reconstucted using H-890.
+1260,H-233,Harappa,TAB:B,Faience,crescent,Good,+400-740-176+ | +700-033+,+700-033+,F,,,M12/25,,-11.67,,Stratum V,12544,387,4387,
+1271,H-246,Harappa,TAB:B,-,circular,Fair,+400-804-000-233-240+ | +125-700-033+,+125-700-033+,,,,,,,,,13689,,5283,
+1307,H-285,Harappa,TAB:I,Steatite,rectangular,Poor,+740-382-002[ | +700-034+,+740-382-002[,D,,,O31/17,,-6.33,,Stratum III,J581,406,4406,Maybe a fragment of a larger object.
+1324,H-302,Harappa,TAB:I,Steatite,rectangular,Good,+220-700-004+ | +400-760-740-220-416+,+220-700-004+,F,,,,,-7.0,,Stratum IV,8650c,864,0,8650c = H-912 is given in CISI and so is 8650c = H-302; There is a great deal of confusion but the photos indicate four artifacts with the same number 8650c.  Vats pictures 2 and the CISI pictures two different ones.  All given here as 8650c
+1330,H-308,Harappa,TAB:I,Steatite,rectangular,Fair,+400-740-176+ | +700-034+,+700-034+,F,,,M10/20,,-14.0,,Stratum V,2569,,5427,
+1331,H-309,Harappa,TAB:I,Steatite,rectangular,Good,+400-740-176+ | +700-033+,+700-033+,F,,,M10/20,,-12.0,,,2056(1),,5419,
+1334,H-312,Harappa,TAB:I,Steatite,elliptical,Fair,+400-740-176+ | +700-034+,+700-034+,F,,,M11/11,,-15.0,,Stratum VI,2483,,5426,
+1335,H-313,Harappa,TAB:I,Steatite,oval,Fair,+400-740-176+ | +700-034+,+700-034+,F,,,M11/16,,-16.0,,Stratum VI,2648,,5432,
+1336,H-314,Harappa,TAB:I,Steatite,oval,Good,+400-740-176+ | +700-034+,+700-034+,F,,,M11/17,,-12.58,,Stratum V,3091,,5447,
+1337,H-315,Harappa,TAB:I,Steatite,oval,Fair,+400-740-176+ | +700-032+,+700-032+,F,,,,,-5.0,,,10185c,,5464,
+1338,H-316,Harappa,TAB:I,Steatite,oval,Good,+400-740-176+ | +700-033+,+700-033+,,,,,,,,,2480,,5425,
+1339,H-317,Harappa,TAB:I,Steatite,oval,Fair,+400-740-176+ | +700-034+,+700-034+,F,,,,,-12.0,,,3025,,5442,
+1371,H-352,Harappa,SEAL:R,Steatite,prism,Fair,+400-740-176+ | +700-033+,+700-033+,F,,,M/11/18,,-13.0,,Stratum V,1278,575,4575,
+1372,H-353,Harappa,TAB:I,Steatite,prism,Good,+400-740-176+ | +700-033+,+700-033+,F,,,M11/18,,-13.0,,Stratum V,1348,,5416,
+1373,H-354,Harappa,SEAL:R,Steatite,prism,Fair,+400-740-176+ | +700-033+,+700-033+,F,,,M/11/18,,-13.0,,Stratum V,1278,,5499,
+1374,H-355,Harappa,TAB:I,-,prism,Poor,+400-740-176+ | +700-033+ | +700-033+,+700-033+,,,,,,,,,1274,,5413,
+1375,H-356,Harappa,TAB:I,-,prism,Fair,+700-033+ | +400-740-176+,+700-033+,F,,,N9/10,,-16.42,,Stratum VI,2478,,0,
+1376,H-357,Harappa,TAB:I,Steatite,prism,Poor,+400-740-176+ | +700-033+,+700-033+,F,,,M11/17,,12.0-,,Stratum V,2917,,5437,
+1386,H-367,Harappa,SEAL:R,Steatite,cuboid,Poor,+700+ | +033+,+700+,F,,,H12/23,,-7.0,,Stratum IV,8148,401,4401,
+1506,H-543,Harappa,SEAL:S,Steatite,square,Poor,+151-097[,+151-097[,F,,,N9/7,,-11.0,,Stratum V,1962,177,4177,Heavy erosion.
+1507,H-544,Harappa,SEAL:S,Steatite,square,Poor,+151-097[,+151-097[,F,,,I9/19,,-10.25,,Stratum V,2367,144,4144,Heavy erosion.
+1607,H-702,Harappa,TAB:B,Faience,rectangular,Poor,+137-002-820+ | +700-033+,+700-033+,,,,J9/4,,-9.5,,Stratum IV,2276,601,4601,
+1611,H-706,Harappa,TAB:B,Faience,rectangular,Poor,+700-033-137-002-820+,+700-033-137-002-820+,F,,,I8/17,,-8.0,,Stratum III,9041,340,4340,Maybe sign 740 in terminal position?
+1665,H-773,Harappa,TAB:B,Faience,plano-convex,Fair,+740-798-803-002-390-530-741+ | +700-033-711-335-575-413+,+034-700-335-575-413+,F,,,I14/22,,-6.67,,,12377,351,4351,
+1666,H-774,Harappa,TAB:B,Faience,rectangular,Good,+400-525-550-033-705-240+ | +700-033-711-335-575-413+,+400-525-550-033-705-240+,F,,,Trench Ab,,-4.0,,Stratum II,Ab473,672,4672,
+1678,H-787,Harappa,TAB:B,-,rectangular,Fair,+824-892-413+ | +400-740-176-700-033+,+824-892-413+,,,,,,,,,H88-1200,,-1,
+1700,H-811,Harappa,TAB:B,Faience,twisted rectangular,Fair,+317-740-335-740-176-002-920-491+ | +700-032-740-335-575-413+,+700-032-740-335-575-413+,D,,,Q31/13,,-4.0,,Stratum II,J455,349,4349,
+1717,H-829,Harappa,TAB:B,-,semi-circular,Fair,+139-002-820+ | +700-032-390+,+700-032-390+,,,,,,,,,12882,,5303,
+1785,H-903,Harappa,TAB:I,Steatite,rectangular,Poor,+740-760-240+ | +700-034-690-368-817+,+700-034-690-368-817+,F,,,M10/15,,-15.0,,Stratum VI,2728,485,4485,
+1786,H-904,Harappa,TAB:I,Steatite,rectangular,Fair,+740-032-840-002+ | +700-033-900-645-368-817+,+700-033-900-645-368-817+,D,,,S20/7,,-2.0,,Stratum I,J213 (D),477,4477,
+1793,H-912,Harappa,TAB:I,Steatite,rectangular,Fair,+400-740-760-220-416+ | +220-700-004+,+220-700-004+,F,,,,,-7.0,,Stratum IV,8650c,448,5460,8650c = H-912 is given in CISI and so is 8650c = H-302  There is a great deal of confusion but the photos indicate four artifacts with the same number 8650c.  Vats pictures 2 and the CISI pictures two different ones.  All given here as 8650c
+1814,H-934,Harappa,TAB:I,Steatite,rectangular,Fair,+700-033+ | +400-740-176+,+700-033+,F,,,O9/23,,-9.0,,Stratum IV,11380,,0,
+1815,H-935,Harappa,TAB:I,Steatite,rectangular,Poor,+400-740-176+ | +700-033+,+700-033+,F,,,M11/18,,-13.0,,Stratum V,1280,509,4509,
+1816,H-936,Harappa,TAB:I,Steatite,rectangular,Poor,+400-740-176+ | +700-034+,+700-034+,F,,,M11/17,,-12.0,,Stratum V,1242,,5405,
+1837,H-960,Harappa,TAB:I,Steatite,oval,Fair,+700-034+ | +400-740-176+,+700-034+,,,,,,,,,,,0,
+1839,H-962,Harappa,TAB:I,Steatite,oval,Fair,+400-740-176+ | +700-032+,+700-032+,F,,,M11/16,,-16.0,,Stratum VI,2642,548,4548,
+1852,H-975,Harappa,TAB:I,Steatite,prism,Poor,+740-760-382+ | +700-032+,+700-032+,F,,,,,-15.0,,,2256,402,4402,
+1855,H-978,Harappa,TAB:I,Steatite,prism,Good,+400-740-176+ | +700-033+,+700-033+,F,,,M11/18,,-13.0,,Stratum V,1277,,5412,
+1856,H-979,Harappa,TAB:I,-,prism,Fair,+700-033+ | +400-740-176+,+700-033+,,,,,,,,,3534b,,0,
+1863,H-987,Harappa,TAB:I,Steatite,prism,Fair,+690-365-817+ | +700-033+ | +400-740-176+,+700-033+,F,,,I13/21,,-13.25,,Stratum V,11715,586,4586,
+2032,L-66,Lothal,SEAL:S,Steatite,square,Poor,+013+ | +647+ | +000+ | +220+ | +000-904-220-032-000-000-000+,+013+,,,,,,-0,,,07341(2),CLIV-A/B,7048,no further data given
+2236,M-1677,Mohenjo-daro,SEAL:S,Steatite,square,Fair,+520-382-032-002-820-001-440-012+,+520-382-032-002-820-001-440-012+,DK,G. (N),25,I,6,-6.7,Late,II,DK11358,130,2130,Bottom right corner missing.
+2273,M-1839,Mohenjo-daro,SEAL:S,Steatite,square,Good,+151-097+,+151-097+,DK,G. (S),10,IV,87,-12.2,Intermediate,I,DK6340,389,2389,
+2328,M-1816,Mohenjo-daro,SEAL:S,Steatite,square,Fair,+151-097+,+151-097+,DK,G. (S),Long Lane betw. 10A/12,,,-18.1,Intermediate,III,DK6209,602,2602,General erosion.
+2432,M-2014,Mohenjo-daro,TAB:B,Clay,spherical,Fair,+740-032-840-220+ | +527-550-798-220+,+740-032-840-220+,HR,A,Deadmans Lane,,,-6.0,,,HR1051,CXVI:28,1628,
+2524,M-1703,Mohenjo-daro,SEAL:S,Steatite,square,Poor,+151-097-232-416+,+151-097-232-416+,VS,A,1,I,35,-7.0,,,VS3595,117,1117,Excavated in NW-corner of room 35. Marshall (1931:215) gives depth -3ft.
+2527,M-2104,Mohenjo-daro,ROD,Ivory,-,Fair,+151-097-700-034+,+151-097-700-034+,VS,A,4,XXVII,70,-12.0,,,VS875,CXIV:532,1532,Found on floor level of building in court next to room 70.
+2561,M-33,Mohenjo-daro,SEAL:S,Steatite,square,Fair,+740-032-923-382-233-002-112+,+740-032-923-382-233-002-112+,HR,B,5,XXIII,1,-2.0,,,HR4356,042,1042,
+2639,M-112,Mohenjo-daro,SEAL:S,Steatite,square,Good,+740-760-220-016-382-741-572-684+,+740-760-220-016-382-741-572-684+,DK,G. (N),18,,39,-6.1,Late,II,DK11359,99,2099,
+2722,M-197,Mohenjo-daro,SEAL:S,Steatite,square,Good,+161-097+,+161-097+,DK,G,First Street,,35,-11.7,Intermediate,I,DK10924,371,2371,
+2906,M-410,Mohenjo-daro,SEAL:R,Steatite,cuboid,Good,+220+,+220+,DK,G. (S),9,VIII,20,-6.8,Late,II,DK8037,133,2133,
+2937,M-452,Mohenjo-daro,TAB:B,Clay,rectangular,Poor,+856-000-000-368+ | +000-000+,+000-000+,DK,G. (S),7,I,3,-16.8,Intermediate,III,DK8377,101.15,2855,No slip
+2962,M-478,Mohenjo-daro,TAB:B,Clay,rectangular,Good,+400-097-700-004+,+400-097-700-004+,DK,G. (N),15,IV,12,-2.2,Late,I,DK10237,90.23,2815,No slip. Sign 114 is pictographic and removed
+2963,M-479,Mohenjo-daro,TAB:B,Clay,rectangular,Good,+400-097-700-004+,+400-097-700-004+,DK,G. (N),15,IV,12,-6,Late,II,DK10078,90.24,3224,Sign 114 is pictographic and removed
+2964,M-480,Mohenjo-daro,TAB:B,Clay,rectangular,Good,+400-097-700-004+,+400-097-700-004+,DK,,,,,,,,DK11618,,3230,Sign 114 is pictographic and removed
+2987,M-511,Mohenjo-daro,TAB:C,Copper,square,Good,+165-900-700-003+ | +740-176-220-032+,+165-900-700-003+,DK,G. (S),6,II,7,-11.7,Intermediate,I,DK4143,93.5,2905,
+2988,M-512,Mohenjo-daro,TAB:C,Copper,square,Good,+165-900-700-003+ | +740-176-220-032+,+165-900-700-003+,DK,G. (S),6,II,10,-10.0,Intermediate,I,DK3962,93.6,2906,
+3141,M-716,Mohenjo-daro,SEAL:S,Steatite,square,Poor,]000-151-097+,]000-151-097+,DK,G. (N),18,,88,-5.5,Late,II,DK11997,76,2076,"Badly eroded across the top, top left worst."
+3189,M-772,Mohenjo-daro,SEAL:S,Steatite,square,Poor,+740-100-415-382-000+,+740-100-415-382-000+,DK,G. (S),1,Central Corridor,71,-13.4,Intermediate,II,DK6664,453,2453,Right half missing.
+3230,M-817,Mohenjo-daro,SEAL:S,Steatite,square,Good,+520-382-878+,+520-382-878+,DK,G. (S),7,VIII,22,-13.0,Intermediate,I,DK6229,435,2435,
+3242,M-830,Mohenjo-daro,SEAL:S,Steatite,square,Fair,+400-097+,+400-097+,DK,G. (S),9A,VIII,55,-9.6,Late,III,DK12857,274,2274,General erosion.
+3312,M-915,Mohenjo-daro,SEAL:S,Steatite,square,Fair,+151-097-031+,+151-097-031+,HR,,,,,,,,HR5789,218,1218,
+3691,M-1400,Mohenjo-daro,TAB:B,Clay,rectangular-rounded,Poor,+871-000-740-368-002+ | +705-700-000+ | +000-382+,+705-700-000+,DK,G. (S),7,I,3,-18.9,Intermediate,III,DK8358,101.11,2851,No slip
+3710,M-1425,Mohenjo-daro,TAB:B,Clay,twisted rectangular,Good,+400-097-700-004+,+400-097-700-004+,DK,,,,,,,,DK11677,,0,Sign 114 is pictographic and removed
+3715,M-1431,Mohenjo-daro,TAB:B,Clay,cuboid,Poor,+000-000-382-000+,+000-000-382-000+,DK,G. (N),16,II,13,-3.9,Late,I,DK11583,90.13,2805,
+4056,H-1191,Harappa,TAB:I,-,rectangular,Good,+400-740-760-220-416+ | +220-700-004+,+400-740-760-220-416+,F,,,,,-6,,,8650c,448,4448,
+4073,H-1302,Harappa,TAB:I,Steatite,oval,Good,+400-740-176+ | +700-033+,+400-740-176+,,,,,,,,,2366,880,5423,CISI vol. 3.1
+4077,H-1303,Harappa,TAB:I,Steatite,oval,Fair,+400-740-176+ | +700-033+,+400-740-176+,,,,,,,,,2357,879,5422,CISI vol. 3.1
+4085,H-1344,Harappa,TAB:I,-,prism,Fair,+400-740-176+ | +700-033+,+400-740-176+,,,,,,,,,,752,0,CISI vol. 3.1
+4086,H-1345,Harappa,TAB:I,Steatite,prism,Poor,+400-740-176+ | +700-033+,+400-740-176+,,,,,,,,,3509,902,5457,CISI vol. 3.1
+4087,H-1346,Harappa,TAB:I,Steatite,prism,Fair,+400-740-176+ | +700-033+,+400-740-176+,,,,,,,,,2894,900,5434,CISI vol. 3.1
+4088,H-1347,Harappa,TAB:I,Steatite,prism,Fair,+400-740-176+ | +700-033+,+400-740-176+,,,,,,,,,1262,896,5409,CISI vol. 3.1
+4191,-,Dholavira,SEAL,-,-,Poor,]740-760-382/000-740-220-000[,]740-760-382/000-740-220-000[,Middle Town,,46 x 44 x 1,,,,4,,,ASI 21892,0,
+5242,-,Lakhanjo-daro,TAB:B,Terracotta,T-shaped,Fair,+156+ | +382-382-382+,+156+,Trench B,,,,,,,,,,0,
+5470,H-1304,Harappa,TAB:I,-,oval,Poor,+400-740-176+ | +700-033+,,,,,,,,,,,,,
+5563,-,Rakhigarhi,POT:T:g,-,-,Poor,+382-520+,,,,,,,,,,,,,
