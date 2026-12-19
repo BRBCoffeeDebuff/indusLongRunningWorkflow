@@ -1,0 +1,177 @@
+filter,mode,frame,distinct_pairs,inside,opposite,keys
+screened,strokes,001 480 388 ?,1,2,4,814
+screened,strokes,031 480 388 ?,1,2,4,866
+screened,strokes,368 ?,1,5,3,1701
+screened,strokes,400 156 140 ?,1,2,3,264
+screened,strokes,400 156 384 ?,1,1,4,1346
+screened,strokes,400 226 ?,1,2,2,317
+screened,strokes,400 740 100 ? 705,1,1,3,1732
+screened,strokes,400 740 384 ?,1,3,3,1681
+screened,strokes,400 740 ? 015,1,2,2,490
+screened,strokes,400 740 ? 025,1,2,3,638
+screened,strokes,400 740 ? 027,2,2,3,1325
+screened,strokes,400 740 ? 027,2,2,4,549 659
+screened,strokes,400 740 ? 028,2,2,2,1344
+screened,strokes,400 740 ? 028,2,2,3,544
+screened,strokes,400 740 ? 059,1,2,3,1796
+screened,strokes,400 740 ? 060 013,1,2,4,1370
+screened,strokes,400 740 ? 840,1,2,2,567
+screened,strokes,400 854 ?,1,2,2,679
+screened,strokes,405 ? 002 861,1,5,2,409
+screened,strokes,415 700 ? 171,1,3,6,375
+screened,strokes,415 ? 171,2,5,3,1250
+screened,strokes,415 ? 171,2,5,6,1692
+screened,strokes,511 ? 142,1,2,2,765
+screened,strokes,520 033 ?,1,3,4,831
+screened,strokes,520 ? 033,1,3,4,831
+screened,strokes,700 840 ? 741,1,2,2,829
+screened,strokes,700 ?,1,3,3,1374
+screened,strokes,710 455 220 ?,1,2,3,1830
+screened,strokes,740 031 904 001 ?,1,2,2,229
+screened,strokes,740 061 001 ? 820,1,1,3,4059
+screened,strokes,740 176 ? 060 201,1,1,4,646
+screened,strokes,740 176 ? 705 235,1,3,2,596
+screened,strokes,740 255 ?,1,2,2,643
+screened,strokes,740 384 ?,1,1,4,422
+screened,strokes,740 790 ?,1,2,3,930
+screened,strokes,740 803 741 031 ? 716,1,2,3,1667
+screened,strokes,740 803 741 ? 032 716,1,1,3,1667
+screened,strokes,740 803 892 ? 002 861,1,1,3,1024
+screened,strokes,740 ? 001 140,1,1,2,371 383 400
+screened,strokes,740 ? 025,1,2,4,871
+screened,strokes,740 ? 840,1,2,3,1328
+screened,strokes,740 ? 904 001 032,1,1,2,229
+screened,strokes,824 ? 578 415,2,2,3,407
+screened,strokes,824 ? 578 415,2,2,4,222 484
+screened,strokes,876 ? 578 415,1,2,3,672
+screened,strokes,? 257 840,1,2,4,1663
+screened,strokes,? 480 388 032,1,1,4,866
+screened,strokes,? 820 100 415,1,2,3,1690
+screened,strokes,? 920 491,1,2,3,414
+screened,with_adjacent_700,001 480 388 ?,1,2,4,814
+screened,with_adjacent_700,031 480 388 ?,1,2,4,866
+screened,with_adjacent_700,368 ?,1,5,3,1701
+screened,with_adjacent_700,400 156 140 ?,1,2,3,264
+screened,with_adjacent_700,400 156 384 ?,1,1,4,1346
+screened,with_adjacent_700,400 226 ?,1,2,2,317
+screened,with_adjacent_700,400 740 100 ? 705,1,1,3,1732
+screened,with_adjacent_700,400 740 384 ?,1,3,3,1681
+screened,with_adjacent_700,400 740 ? 015,1,2,2,490
+screened,with_adjacent_700,400 740 ? 025,1,2,3,638
+screened,with_adjacent_700,400 740 ? 027,2,2,3,1325
+screened,with_adjacent_700,400 740 ? 027,2,2,4,549 659
+screened,with_adjacent_700,400 740 ? 028,2,2,2,1344
+screened,with_adjacent_700,400 740 ? 028,2,2,3,544
+screened,with_adjacent_700,400 740 ? 059,1,2,3,1796
+screened,with_adjacent_700,400 740 ? 060 013,1,2,4,1370
+screened,with_adjacent_700,400 740 ? 840,1,2,2,567
+screened,with_adjacent_700,400 854 ?,1,2,2,679
+screened,with_adjacent_700,405 ? 002 861,1,5,2,409
+screened,with_adjacent_700,415 ? 171,3,3,6,375
+screened,with_adjacent_700,415 ? 171,3,5,3,1250
+screened,with_adjacent_700,415 ? 171,3,5,6,1692
+screened,with_adjacent_700,511 ? 142,1,2,2,765
+screened,with_adjacent_700,520 033 ?,1,3,4,831
+screened,with_adjacent_700,520 ? 033,1,3,4,831
+screened,with_adjacent_700,700 840 ? 741,1,2,2,829
+screened,with_adjacent_700,710 455 220 ?,1,2,3,1830
+screened,with_adjacent_700,740 031 904 001 ?,1,2,2,229
+screened,with_adjacent_700,740 061 001 ? 820,1,1,3,4059
+screened,with_adjacent_700,740 176 ? 060 201,1,1,4,646
+screened,with_adjacent_700,740 176 ? 705 235,1,3,2,596
+screened,with_adjacent_700,740 255 ?,1,2,2,643
+screened,with_adjacent_700,740 384 ?,1,1,4,422
+screened,with_adjacent_700,740 790 ?,1,2,3,930
+screened,with_adjacent_700,740 803 741 031 ? 716,1,2,3,1667
+screened,with_adjacent_700,740 803 741 ? 032 716,1,1,3,1667
+screened,with_adjacent_700,740 803 892 ? 002 861,1,1,3,1024
+screened,with_adjacent_700,740 ? 001 140,1,1,2,371 383 400
+screened,with_adjacent_700,740 ? 025,1,2,4,871
+screened,with_adjacent_700,740 ? 840,1,2,3,1328
+screened,with_adjacent_700,740 ? 904 001 032,1,1,2,229
+screened,with_adjacent_700,824 ? 578 415,2,2,3,407
+screened,with_adjacent_700,824 ? 578 415,2,2,4,222 484
+screened,with_adjacent_700,876 ? 578 415,1,2,3,672
+screened,with_adjacent_700,?,1,3,3,1374
+screened,with_adjacent_700,? 257 840,1,2,4,1663
+screened,with_adjacent_700,? 480 388 032,1,1,4,866
+screened,with_adjacent_700,? 820 100 415,1,2,3,1690
+screened,with_adjacent_700,? 920 491,1,2,3,414
+Fair_or_better,strokes,031 480 388 ?,1,2,4,866
+Fair_or_better,strokes,368 ?,1,5,3,1701
+Fair_or_better,strokes,400 740 100 ? 705,1,1,3,1732
+Fair_or_better,strokes,400 740 384 ?,1,3,3,1681
+Fair_or_better,strokes,400 740 ? 015,1,2,2,490
+Fair_or_better,strokes,400 740 ? 025,1,2,3,638
+Fair_or_better,strokes,400 740 ? 027,2,2,3,1325
+Fair_or_better,strokes,400 740 ? 027,2,2,4,549 659
+Fair_or_better,strokes,400 740 ? 028,1,2,3,544
+Fair_or_better,strokes,400 740 ? 060 013,1,2,4,1370
+Fair_or_better,strokes,400 740 ? 840,1,2,2,567
+Fair_or_better,strokes,400 854 ?,1,2,2,679
+Fair_or_better,strokes,405 ? 002 861,1,5,2,409
+Fair_or_better,strokes,415 700 ? 171,1,3,6,375
+Fair_or_better,strokes,415 ? 171,1,5,3,1250
+Fair_or_better,strokes,511 ? 142,1,2,2,765
+Fair_or_better,strokes,520 033 ?,1,3,4,831
+Fair_or_better,strokes,520 ? 033,1,3,4,831
+Fair_or_better,strokes,700 840 ? 741,1,2,2,829
+Fair_or_better,strokes,740 031 904 001 ?,1,2,2,229
+Fair_or_better,strokes,740 061 001 ? 820,1,1,3,4059
+Fair_or_better,strokes,740 176 ? 060 201,1,1,4,646
+Fair_or_better,strokes,740 176 ? 705 235,1,3,2,596
+Fair_or_better,strokes,740 255 ?,1,2,2,643
+Fair_or_better,strokes,740 384 ?,1,1,4,422
+Fair_or_better,strokes,740 790 ?,1,2,3,930
+Fair_or_better,strokes,740 803 741 031 ? 716,1,2,3,1667
+Fair_or_better,strokes,740 803 741 ? 032 716,1,1,3,1667
+Fair_or_better,strokes,740 803 892 ? 002 861,1,1,3,1024
+Fair_or_better,strokes,740 ? 001 140,1,1,2,371 400
+Fair_or_better,strokes,740 ? 840,1,2,3,1328
+Fair_or_better,strokes,740 ? 904 001 032,1,1,2,229
+Fair_or_better,strokes,824 ? 578 415,2,2,3,407
+Fair_or_better,strokes,824 ? 578 415,2,2,4,222 484
+Fair_or_better,strokes,876 ? 578 415,1,2,3,672
+Fair_or_better,strokes,? 257 840,1,2,4,1663
+Fair_or_better,strokes,? 480 388 032,1,1,4,866
+Fair_or_better,strokes,? 820 100 415,1,2,3,1690
+Fair_or_better,strokes,? 920 491,1,2,3,414
+Fair_or_better,with_adjacent_700,031 480 388 ?,1,2,4,866
+Fair_or_better,with_adjacent_700,368 ?,1,5,3,1701
+Fair_or_better,with_adjacent_700,400 740 100 ? 705,1,1,3,1732
+Fair_or_better,with_adjacent_700,400 740 384 ?,1,3,3,1681
+Fair_or_better,with_adjacent_700,400 740 ? 015,1,2,2,490
+Fair_or_better,with_adjacent_700,400 740 ? 025,1,2,3,638
+Fair_or_better,with_adjacent_700,400 740 ? 027,2,2,3,1325
+Fair_or_better,with_adjacent_700,400 740 ? 027,2,2,4,549 659
+Fair_or_better,with_adjacent_700,400 740 ? 028,1,2,3,544
+Fair_or_better,with_adjacent_700,400 740 ? 060 013,1,2,4,1370
+Fair_or_better,with_adjacent_700,400 740 ? 840,1,2,2,567
+Fair_or_better,with_adjacent_700,400 854 ?,1,2,2,679
+Fair_or_better,with_adjacent_700,405 ? 002 861,1,5,2,409
+Fair_or_better,with_adjacent_700,415 ? 171,2,3,6,375
+Fair_or_better,with_adjacent_700,415 ? 171,2,5,3,1250
+Fair_or_better,with_adjacent_700,511 ? 142,1,2,2,765
+Fair_or_better,with_adjacent_700,520 033 ?,1,3,4,831
+Fair_or_better,with_adjacent_700,520 ? 033,1,3,4,831
+Fair_or_better,with_adjacent_700,700 840 ? 741,1,2,2,829
+Fair_or_better,with_adjacent_700,740 031 904 001 ?,1,2,2,229
+Fair_or_better,with_adjacent_700,740 061 001 ? 820,1,1,3,4059
+Fair_or_better,with_adjacent_700,740 176 ? 060 201,1,1,4,646
+Fair_or_better,with_adjacent_700,740 176 ? 705 235,1,3,2,596
+Fair_or_better,with_adjacent_700,740 255 ?,1,2,2,643
+Fair_or_better,with_adjacent_700,740 384 ?,1,1,4,422
+Fair_or_better,with_adjacent_700,740 790 ?,1,2,3,930
+Fair_or_better,with_adjacent_700,740 803 741 031 ? 716,1,2,3,1667
+Fair_or_better,with_adjacent_700,740 803 741 ? 032 716,1,1,3,1667
+Fair_or_better,with_adjacent_700,740 803 892 ? 002 861,1,1,3,1024
+Fair_or_better,with_adjacent_700,740 ? 001 140,1,1,2,371 400
+Fair_or_better,with_adjacent_700,740 ? 840,1,2,3,1328
+Fair_or_better,with_adjacent_700,740 ? 904 001 032,1,1,2,229
+Fair_or_better,with_adjacent_700,824 ? 578 415,2,2,3,407
+Fair_or_better,with_adjacent_700,824 ? 578 415,2,2,4,222 484
+Fair_or_better,with_adjacent_700,876 ? 578 415,1,2,3,672
+Fair_or_better,with_adjacent_700,? 257 840,1,2,4,1663
+Fair_or_better,with_adjacent_700,? 480 388 032,1,1,4,866
+Fair_or_better,with_adjacent_700,? 820 100 415,1,2,3,1690
+Fair_or_better,with_adjacent_700,? 920 491,1,2,3,414

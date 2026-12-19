@@ -57,6 +57,7 @@ The [baseline guide](docs/baseline.md) starts with one public transcription, 4,6
 | [104 · The fork and the wedge](docs/studies/104-horn/) | A Dholavira photograph resolves a disputed stroke count. Three and four strokes alternate in five settings, including one shared by Harappa and Lothal. |
 | [105 · Two tablets, two mounds](docs/studies/105-provenance/) | The photographed field number and the trench description favor Mound D for H-174. Three and six strokes on proposed parallels remain uncertain. |
 | [106 · What do the tall strokes measure?](docs/studies/106-impressions/) | One tall stroke changes to two on seals from two cities. Three weighed discs share a stamp and fit one of four regional weight ranges. |
+| [107 · What fits in a Harappan jar?](docs/studies/107-vessels/) | Three large vessels suggest a local scale. A small pot rules out using either proposed large measure for all such marks. |
 
 ## Repository guide
 
@@ -64,7 +65,11 @@ The [baseline guide](docs/baseline.md) starts with one public transcription, 4,6
 - [docs/methods.md](docs/methods.md) explains the identifiers, source versions, filters and reproduction commands. [tools/](tools/) contains the Python scripts. Most calculation checks use the standard library. Image comparisons need the additional packages listed in the methods.
 - [docs/figures/](docs/figures/) contains schematic drawings. [docs/](docs/) also holds illustrated PDFs and two interactive viewers. The large source archives, historical working files and private copies of scans stay outside the repository.
 
-## Current work on tablets and seals
+## Current work on tablets, seals and pottery
+
+[Study 107](docs/studies/107-vessels/) tests whether strokes on jars can tell us how to read similar groups on tablets. Three large Harappa vessels fit about 40 litres per stroke under one disputed reading. On H-373, even a cylinder twice the apparent height and diameter falls short of the smallest prediction. On tablets, two strokes inside a longer inscription can stay fixed while the count in another field changes from three to four.
+
+![Five strokes between fork and loops are paired with three and six on two tablets. The third needs an image check.](docs/figures/jar-tablets.svg)
 
 [Study 106](docs/studies/106-impressions/) checks a change from one tall stroke to two on H-129 and M-723. Two short marks stay in place. Could a stroke indicate a standard weight? Three Kanmer discs weigh 15.0, 15.0 and 15.7 g. They fit one regional range, but their dimensions predict mass nearly as well. The proposed three-stroke counterpart lacks a verified field number or weight.
 
@@ -96,6 +101,7 @@ Can the signs labelled 176 and 178 be distinguished on the original surfaces? [T
 
 ## Downloads
 
+- [What fits in a Harappan jar? · Three-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/vessels.pdf) · [Paired tablet counts · CSV](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/studies/107-vessels/paired.csv)
 - [What do the tall strokes measure? · Three-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/impressions.pdf) · [Dholavira sealing register · CSV](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/studies/106-impressions/register.csv)
 - [Two tablets, two mounds · Three-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/provenance.pdf) · [Object corrections · CSV](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/studies/105-provenance/corrections.csv)
 - [The fork and the wedge · Three-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/horn.pdf) · [Seal comparisons · CSV](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/studies/104-horn/endings.csv)
