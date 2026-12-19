@@ -1,0 +1,6 @@
+screen,known,bases,mode,chevrons,prongs,hits_using_mode,hits_best_base,same_chevron_base,chevron_pairs,at_least,subsets,same_base_like_mark,like_pairs,same_base_unlike_mark,unlike_pairs
+reported,23,0 0 1 1 1 2 2 3 3 4 4 4 4 4 4 4 4 4 5 5 5 5 5,4,7,1 4 4 4 4 5 5,4,4,7,21,36761,245157,7,22,45,231
+without_uncertain,20,0 0 1 1 1 2 3 4 4 4 4 4 4 4 4 5 5 5 5 5,4,7,1 4 4 4 4 5 5,4,4,7,21,13915,77520,7,22,35,168
+area_1,16,0 0 1 2 3 3 4 4 4 4 4 4 5 5 5 5,4,6,1 4 4 4 4 5,4,4,6,15,882,8008,6,15,17,105
+area_1_late,8,0 1 2 3 4 4 4 5,4,5,1 4 4 4 5,3,3,3,10,10,56,3,10,0,18
+export_chevrons,21,0 0 1 1 2 2 3 3 4 4 4 4 4 4 4 4 5 5 5 5 5,4,5,4 4 4 5 5,3,3,4,10,2151,20349,4,11,38,199
