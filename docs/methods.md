@@ -480,6 +480,36 @@ Use complete uninterrupted lines across all sites and media, regardless of motif
 
 [Alternatives](studies/123-tree/alternatives.csv) compares every two-sign beginning with every single sign allowing distinct keys, requiring an end on the single-sign side. full counts blocks ending on both sides. extra_only lists blocks with no such full match. The table omits pairs with no hit. In both searches the merged pass replaces 463 with 460 throughout, including in openings. Neither pass introduces open angles or guesses a direction for them. The results concern the catalogue order.
 
+## Reproduce Study 124
+
+Run `python3 tools/band.py data` on the [two pinned inputs](#reproduce-the-eleven-tables-for-studies-95-and-96) to check eight calculated tables byte for byte. Use `--write` to regenerate them. The [plan](studies/124-band/plan.md) explains which comparisons suggested the tests. [Links](studies/124-band/links.csv), [sources](studies/124-band/sources.csv), [landmarks](studies/124-band/landmarks.csv), [scale](studies/124-band/scale.csv) and [finds](studies/124-band/finds.csv) record manual observations. These are unblinded measurements by one reader. The checks reproduce the arithmetic, not independent readings of surfaces.
+
+### Text and exceptions
+
+* [Followers](studies/124-band/followers.csv) uses Study 95’s complete fields. Exclude key 376, then restrict by site, medium or grade before deduplicating exact lines. Count every instance of 390 after 740, and every other instance of 390 separately, including at line start. Count endings separately. A line with the same string in two sites can count in either local pool. The test asks if the prediction can be made without Harappa. It does not establish independent invention.
+* [Instances](studies/124-band/instances.csv) lists literal uninterrupted 740-390 occurrences in the full export. Include damaged fields, repeats and both unknowns, stopping at line separators. [Register](studies/124-band/register.csv) adds comparison objects and preserves the second export's one text per key. Omitted fields cannot be treated as blank. [Matches](studies/124-band/matches.csv) requires a complete tablet line beginning with 400 740 390 or 740 390 with at least one further sign, and a different complete field comprising exactly 700 033 or its reverse. No restriction on motif or shape.
+* [Boxes](studies/124-band/boxes.csv) compares every occurrence of 510 and 590 in distinct complete seal lines outside Harappa. The position is one-based. Keep 460 and 463 separate in the records. For each box, check only its immediate predecessor for a peak or its two immediate predecessors for 740 390. A peak elsewhere in the line does not count. This is an exploratory comparison prompted by the shaft on goblet 23.
+
+### Measuring the end margin
+
+Use the page indicated in sources.csv. Coordinates start at upper left, x right and y down. Render CISI I and II via `pdftoppm -f N -l N -singlefile -scale-to 1200 -jpeg book.pdf page`. N is printed page plus 36 for the India PDF or plus 35 for the Pakistan PDF used here. Archive.org image indices for the latter are N minus one. Measure the whole view, including tails and tips, excluding label and background. Use the B or B bis view specified. Take mark0 and mark1 at the outer edges of the entire open sign and three bars. Trace the relief, ignoring registration ink. Quality is local visibility, separate from the export's grade. A complete field can survive on a physically incomplete object.
+
+For the fragment and ruler use the entire [Kenoyer PDF](https://www.harappa.com/sites/default/files/pdf/Kenoyer%202005%20Faience%20Workshop.pdf#page=10). The coordinates refer to the 1080 × 628 pixel crop produced by the following PyMuPDF call.
+
+```python
+import fitz
+with fitz.open("Kenoyer 2005 Faience Workshop.pdf") as doc:
+    doc[9].get_pixmap(matrix=fitz.Matrix(4, 4), clip=fitz.Rect(150, 164, 420, 321)).save("figure.png")
+```
+
+The [spacing table](studies/124-band/spacing.csv) includes every H number below 1000 in the pinned data with an exact complete 700 033 or 033 700 field on a TAB:B object. The target is shown separately. Use the larger of mark0 − x0 and x1 − mark1 divided by y1 − y0. Compare against 103/127 without rounding. Unknown margins stay empty. The sensitivity columns let each of the two x edges defining the margin and each y boundary move by 5% of the original height. For ratio r this gives max(0, r − 0.1)/1.1 and (r + 0.1)/0.9. These are stress tests, not statistical intervals. Rotation, curvature, mismatched views and the difference between drawings and photographs can cause larger shifts. Another reader can remeasure the rows and rerun the script.
+
+The [length check](studies/124-band/length.csv) uses 444 px per 30 mm. If the band were perfectly centred with the left edge intact, twice the distance from the left edge to the midpoint of the stippled area would recover the original length. Try that on the two faces of the adjacent complete object before using it to estimate missing length.
+
+### Find squares
+
+See Vats I [p. 8](https://archive.org/details/in.gov.ignca.18220/page/n34/mode/1up) and [p. 9](https://archive.org/details/in.gov.ignca.18220/page/n35/mode/1up) and the [plan](https://archive.org/details/in.gov.ignca.9842/page/n32/mode/1up). With north up, numbers 1 to 5 run south. The next five are one column east. [Grid](studies/124-band/grid.csv) uses the northwestern corner of I 12 as origin. Each cell is 20 feet by 20 feet. For the absolute difference in cell indices (dx, dy) from 8892, take the Euclidean norm times 6.096 m. Subtract one from both components, flooring at zero, for the minimum possible separation. Add one to both for the maximum. These are geometric limits on two positions within squares, including two points in 8892 itself. Depth below the local surface is a separate observation.
+
 ## Adding a study
 
 Give each study its own numbered directory. Record what was already known at the time of the prediction. Include the objects and source pages, the count of independent designs, alternative readings, the control, failed predictions and what would change the conclusion. Link corrections to the earlier study so readers can follow the change.

@@ -1,0 +1,46 @@
+number,source,view,x0,x1,y0,y1,mark0,mark1,quality,note
+1800,fac10,2_lower,617,835,379,506,625,732,fragment,Right edge broken. Bounds include all three bars.
+733,c321,B,45,214,420,488,52,105,clear,Tree at right
+734,c321,B,286,455,416,487,288,349,clear,Tree at right
+735,c321,Bbis,664,795,423,493,714,790,uncertain,Tree at left. Abraded. Compare B.
+767,c323,B,591,809,1048,1133,641,772,uncertain,Split by central ridge
+770,c324,B,478,653,212,311,495,624,uncertain,Deep shadows
+776,c324,B,448,607,1029,1117,465,582,clear,
+781,c325,B,664,803,198,280,698,793,clear,
+783,c325,B,230,400,442,512,266,374,uncertain,Check left against inked number
+789,c325,B,440,575,824,897,454,550,clear,
+790,c325,B,109,230,1065,1140,119,218,clear,
+792,c325,B,463,588,1067,1136,472,574,clear,
+793,c325,B,636,761,1068,1136,651,740,clear,
+795,c326,B,245,376,183,246,250,365,uncertain,Faint right sign
+798,c326,B,702,818,288,352,714,813,clear,
+799,c326,B,66,193,496,572,80,183,uncertain,Ink over bars
+800,c326,B,260,409,501,578,273,363,uncertain,Right ink and soft outlines
+812,c327,B,309,442,1031,1099,332,434,clear,Twisted
+816,c328,B,682,827,263,340,698,799,clear,Strokes at left
+818,c328,B,312,456,529,612,325,440,clear,
+821,c328,B,332,521,648,766,379,497,clear,Includes tail at left
+822,c328,B,323,520,794,899,364,490,clear,Includes tail at left
+827,c329,B,516,667,86,159,526,646,uncertain,Profile
+834,c329,B,650,762,1001,1114,675,752,clear,Disc
+838,c330,B,357,449,466,565,372,435,clear,Disc
+846,c331,B,121,248,775,836,138,220,uncertain,Faint bars
+847,c331,B,355,492,779,833,369,473,uncertain,Faint left sign
+848,c331,Bbis,590,740,868,943,,,omit,Too faint for both limits
+857,c333,B,46,185,190,259,66,182,clear,Gap inside the pair
+206,i213,B,340,534,375,463,366,482,clear,
+211,i213,B,65,235,978,1051,89,201,clear,
+216,i214,B,489,647,199,280,509,625,clear,Strokes left in view
+218,i214,B,73,189,475,544,,,omit,Only two strokes clear
+219,i214,B,280,418,478,540,288,400,uncertain,Faint open sign
+229,i215,B,386,528,647,739,401,495,clear,
+231,i215,B,69,265,1018,1093,117,213,uncertain,Faint left arm
+233,i215,B,597,810,991,1088,665,745,uncertain,Crescent. Faint left arm. Includes tips
+237,i216,B,628,810,227,322,674,785,clear,Includes tail at left
+239,i216,B,471,605,570,708,500,580,uncertain,Faint bars
+245,i217,B,155,293,257,386,177,281,clear,
+248,i217,B,60,205,637,776,99,182,clear,
+249,i217,B,472,597,633,759,483,570,clear,
+702,c316,B,659,807,624,699,728,798,clear,Compare B bis. Small animal at left
+703,c316,Bbis,712,807,909,998,732,785,uncertain,Broken. Animal below
+876,c336,B,74,266,461,527,99,242,uncertain,Faint

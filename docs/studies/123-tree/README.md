@@ -57,6 +57,8 @@ A place of origin could travel with a tablet, but a repeated mould can travel to
 
 The [full search](openings.csv) finds 29 different blocks of two or more signs directly after 740 752 in Fair or better complete lines. Pool the peaks and five blocks occur after 520. Some overlap. Three end a line after 520, and only **two** end lines after both openings. With the original codes, **one** remains. [Other beginnings](alternatives.csv) can also substitute. For instance 740 alone shares 615 503 with 740 752. The data support distinct recurring groups in a shared position. They do not tell us that the openings sound alike or mean the same thing.
 
+[Follow-up in Study 124](../124-band/) distinguishes H-1984 from two illustrated finds in the same trench. The prediction for H-1984 remains unscored.
+
 ## Two checks on new evidence
 
 * Before inspecting the missing faces, record a prediction of a tree on a base for **H-1984** (H2000-4478, Trench 54), which preserves 400 740 798 and peaks before a break. **H-1985** (H99-3816, Trench 7/8) has too little for the stronger prediction. Both lack a motif assignment here. A surviving different image would count against the rule. A broken or unreadable face leaves it unresolved.

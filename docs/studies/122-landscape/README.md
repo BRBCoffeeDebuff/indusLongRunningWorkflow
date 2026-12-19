@@ -8,6 +8,8 @@
 
 [Group 8892](https://archive.org/details/in.gov.ignca.18220/page/n97/mode/1up) contained four pointed goblets, two stamped, on Mound F at Harappa, Punjab, Pakistan. Look at the small signs immediately above **23 and 24** on [Vats’s plate CII](https://archive.org/details/in.gov.ignca.9842/page/n211/mode/1up). The drawings preserve opposite orientations relative to the vessels. [Study 119](../119-goblets/) covers dating, pre-firing stamping, capacity and why the three rounded shapes on some tablets deserve a separate test. We cannot identify the building as a warehouse, royal estate or workshop from these records.
 
+[Photographs of the goblet trench itself](../124-band/#the-photographs-from-the-goblet-trench) show both directions along the excavation. The box above goblet 23 has a shaft passing through it. Study 124 compares the signs found beside that box with those found beside a similar box carrying only an upper stem.
+
 ## What was in the background?
 
 ![Mound F at Harappa with a low belt of trees in the distance](photos/mf.jpg)

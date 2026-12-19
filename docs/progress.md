@@ -18,6 +18,8 @@ The diagrams simplify the shapes. Numbers identify catalogue signs. Brown marks 
 
 ## Where the evidence got stronger
 
+**What can we restore at a break?** [Study 124](studies/124-band/) checks the drawing of H-1800. All 20 distinct complete lines outside Harappa that continue beyond the rim and fork have a stemmed square next. A damaged seal differs. A corrected pair of possible references, H-733 and H-734, also suggests a fish and a tree. H-702 is the strongest warning about the picture. It has space beside the same two signs and shows an animal. Two other parallels came from the same stratum as the goblets in Trench V, outside the goblet group. The prediction for H-1984 is still open.
+
 **Can we predict the picture on another face?** In [Study 123](studies/123-tree/) four of 204 Harappa relief-tablet designs include the three peaks. All four have a plant label. Fourteen of the 18 designs with a plant label lack peaks. The two strongest examples with peaks share an adjacent sign too. A tree on a base is a prediction for H-1984 if another face survives. On the H-2021 prism, the line without peaks shares its entire three-sign ending with a triangular token from Room 3 on Mound E.
 
 **Do the goblet angles match the skyline?** [Study 122](studies/122-landscape/) compares photographs and modern elevation samples. The middle 90% of elevations within 10 km of Harappa span only eight metres. A line of trees marks an old riverbed. The peaks could still refer to distant hills. One goblet resembles a published proposal for “high mountains,” subject to orientation and sign classification. A leaf above three triangles on K-53 is a reason to test a base supporting vegetation.
