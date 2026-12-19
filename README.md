@@ -52,6 +52,7 @@ The [baseline guide](docs/baseline.md) starts with one public transcription, 4,6
 | [99 · Four tablets from one square](docs/studies/099-size/) | A probable duplicate carries two sign codes. A simple relationship between mark count and object size breaks down. [Photo references](docs/studies/099-size/photographs.md) narrow the search for the other views. |
 | [100 · What does resemblance predict?](docs/studies/100-comparison/) | A single comparison of 637 signs with Linear B and Sumerian references recovered zero and two of eight stroke counts respectively. No translation passed this check. |
 | [101 · One inscription, three different companions](docs/studies/101-cross/) | A four-sign field accompanies two different stroke counts and a cross beside a roofed figure. Two editions of H-304 give different matches. |
+| [102 · What can the overlapping loops predict?](docs/studies/102-bangles/) | Two recurring arrangements suggest how to read an unclear sign on two tablets. A separate size test links field records to 19 marked bangles. |
 
 ## Repository guide
 
@@ -60,6 +61,10 @@ The [baseline guide](docs/baseline.md) starts with one public transcription, 4,6
 - [docs/figures/](docs/figures/) contains schematic drawings. [docs/](docs/) also holds illustrated PDFs and two interactive viewers. The large source archives, historical working files and private copies of scans stay outside the repository.
 
 ## Current work on the tablets
+
+[Study 102](docs/studies/102-bangles/) compares two tablets with the same reverse. Two tall strokes before the loops on H-306 give way to three short strokes after them on H-924. Both arrangements also appear on seals at Lothal. **Two short cuts above one** is the candidate for an unresolved position on H-845 and H-1151. Neither surface has confirmed it.
+
+![Two Harappa tablets have different arrangements of marks around the loops and identical other fields.](docs/figures/loop-order.svg)
 
 [Study 101](docs/studies/101-cross/) compares three tablets with the same four recorded signs. The first two came from one trench. Their other faces differ even though both pieces are flat. The third, a prism, has a fish on an additional face. The [new prediction for H-2110](docs/studies/101-cross/#a-prediction-for-h-2110) concerns a damaged position after the first two signs.
 
@@ -71,6 +76,7 @@ Can the signs labelled 176 and 178 be distinguished on the original surfaces? [T
 
 ## Downloads
 
+- [Overlapping loops on tablets, seals and bangles · Illustrated PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/bangles.pdf)
 - [Three Harappa tablets and the disputed reading of H-304 · Three-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/cross.pdf)
 - [One shape comparison with Linear B and Sumerian · One-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/comparison.pdf) · [All 637 sign matches · CSV](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/studies/100-comparison/matches.csv)
 - [Four tablets from one square · Two-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/mound-f.pdf)

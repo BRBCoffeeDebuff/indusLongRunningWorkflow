@@ -1,0 +1,20 @@
+field,location,grid,outer_mm,inner_mm,width_mm,height_mm,figure,franke_groups,cisi,comment
+612,MN-E,2950/1250,90,51,19.5,10,IV.1,25 6 34,M-1632,Bowls near channel
+613,E,2750/1725,80,50,15,13,IV.2,33,M-1641,North of trench E
+614,E,2775/1730,85,52,16.5,13,IV.3,2 17 31 4 3,M-1629,North of trench E
+615,DK-M,2760/1720-5,80,55,16.5,12,IV.4,18,M-1642,Use printed register only for identification
+616,MN-E,2950/1250,84,56,14.5,14,IV.5,33 29,M-1635,Bowls near channel
+617,MN,2750/1325,84,56,14.5,13,IV.6,35 2 15,M-1633,Moneer
+618,DK-G,2500/1900,84,54,15.5,12.5,IV.7,12,M-1640,Dump north of DK-G
+619,HR-E,2550/1125,84,,14,13.5,IV.8,17 8 7 1,M-1631,Unexcavated east of HR-A
+620,MD,,90,60,14.5,14,V.1,9 8,M-1644,Partly broken and location unknown
+621,HR-E,2250/1150,87.5,51.5,18,13,V.2,13,M-1628,Whole in catalogue entry and figure V.2
+622,HR-E,2520/995,81,49,16,13.5,V.3,9 6,M-1634,Left edge broken
+623,MN-S,2840/1210,83.5,50.5,17,12,V.4,8 1 5,M-1630,Kiln area and bowl waste
+624,MN-S,2840/1210,82,50,16,13,V.5,6 13,M-1638,Kiln area and bowl waste
+625,MN-S,2640/1250,83,51,15,14.5,VI.1,8,M-1645,Southwest of Moneer
+626,MN-S,2840/1220,84,50,16.5,12.5,VI.2,16 16 24,M-1637,Kiln area and bowl waste
+627,DK-A,2810/1490,87,51,17,12.5,VI.3,10,M-1646,South of DK-C and northeast of DK-A
+628,W-S,1925/1080,92,55,18.5,17,VI.4,27 4 30 / 18,M-1639,Red and two faces in entry and drawing
+629,MN-S,2950/1250,87,59,14.5,14,VI.5,33 29,M-1636,Bowls near channel
+2966,MN-S,2870-5/1245-50,84,51,16,13,VI.6,9,M-1643,Kiln area and bowl waste

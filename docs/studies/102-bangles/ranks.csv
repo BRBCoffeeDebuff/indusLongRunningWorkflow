@@ -1,0 +1,13 @@
+sample,measure,delta_mm,comparisons,closer,tied,farther,within1mm,within2mm
+all,inner_mm,3.0,153,67,9,77,50,65
+all,outer_mm,3.0,171,63,25,83,43,59
+all,width_mm,0.0,171,0,14,157,71,123
+all,height_mm,0.0,171,0,23,148,106,136
+omit_red,inner_mm,3.0,136,63,8,65,46,61
+omit_red,outer_mm,3.0,153,61,25,67,43,57
+omit_red,width_mm,0.0,153,0,14,139,69,116
+omit_red,height_mm,0.0,153,0,23,130,106,136
+omit_615_621_628,inner_mm,3.0,105,49,7,49,37,49
+omit_615_621_628,outer_mm,3.0,120,53,24,43,39,52
+omit_615_621_628,width_mm,0.0,120,0,12,108,59,93
+omit_615_621_628,height_mm,0.0,120,0,17,103,82,105
