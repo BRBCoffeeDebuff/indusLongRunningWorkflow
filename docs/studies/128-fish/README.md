@@ -32,6 +32,8 @@ Another example is [the two-sided tablet H95-2672](https://www.harappa.com/sites
 
 [Study 129](../129-icons/#an-external-check-that-could-not-be-scored) checks a candidate omitted from the long digital transcription. It also repeats the count test with alternate treatment of standalone fish pictures.
 
+[Study 143](../143-four/#a-single-digit-links-the-prism-to-a-goblet) checks a printed comparison between this goblet, H95-2526, and a fish prism. The reciprocal references favour the similar accession H95-2426 for a textual parallel.
+
 ## Does the whole stamp recur?
 
 [All 49 occurrences](six.csv) of the two rows of three (016), including damaged lines, give **15** with the plain fish immediately before and **one** with it immediately after. The latter is H-1734. Its unusual order makes an independent photograph especially valuable.

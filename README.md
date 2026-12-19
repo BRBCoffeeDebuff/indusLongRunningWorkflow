@@ -93,6 +93,7 @@ The [baseline guide](docs/baseline.md) starts with one public transcription, 4,6
 | [140 · Two strokes and a 27.34 g weight](docs/studies/140-weights/) | Trace a tablet and a possible weight to the same grid cell. Check the mass, conflicting layers and whether the tablet outline predicts the count. |
 | [141 · A tree beside the cup](docs/studies/141-measures/) | Compare two impressions of one mould. Check the two-, three- and four-stroke predictions against Harappa findspots and weights from four sites. |
 | [142 · One fish, three counts](docs/studies/142-animals/) | Inspect the animals on Harappa tablets, match inscriptions across shapes and separate two prisms assigned the same field number. |
+| [143 · What came before four strokes?](docs/studies/143-four/) | Propose a missing sign on H-2106, compare stroke spacing on four prisms and check a disputed link to a stamped goblet. |
 
 ## Repository guide
 
@@ -101,6 +102,8 @@ The [baseline guide](docs/baseline.md) starts with one public transcription, 4,6
 - [docs/figures/](docs/figures/) contains schematic drawings. [docs/](docs/) also holds illustrated PDFs and two interactive viewers. The large source archives, historical working files and private copies of scans stay outside the repository.
 
 ## Current work on tablets, seals and pottery
+
+**[Study 143](docs/studies/143-four/) proposes a missing open sign on H-2106.** Four long strokes survive beside a break. In 27 comparison designs that end in the same stroke group, every one has the open sign before it. The other face is harder to restore. The excavation drawings also resolve a comparison of fish prisms and point to a probable error in a goblet reference. [See the drawings and restored sign](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/four.pdf).
 
 **[Study 142](docs/studies/142-animals/) shows one fish with two, three and four strokes on three Harappa prism designs.** The strokes cannot count the animals drawn. H-976 and H-215 have the same comb-like sign and human figure, with different counts. Neither “three fish” nor “fisherman” is established. [Compare the three faces of each prism](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/animals.pdf).
 
@@ -230,6 +233,7 @@ Can the signs labelled 176 and 178 be distinguished on the original surfaces? [T
 
 ## Downloads
 
+- [What came before four strokes? · Four-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/four.pdf) · [Finds by excavation unit · CSV](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/studies/143-four/objects.csv)
 - [One fish, three counts · Four-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/animals.pdf) · [Illustration checks · CSV](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/studies/142-animals/observations.csv)
 - [A tree beside the cup · Four-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/measures.pdf) · [Weight series · CSV](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/studies/141-measures/spectrum.csv)
 - [Two strokes and a 27.34 g weight · Four-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/weights.pdf) · [Local comparisons · CSV](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/studies/140-weights/comparisons.csv)

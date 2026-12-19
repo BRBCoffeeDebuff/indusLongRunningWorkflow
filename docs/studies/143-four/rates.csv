@@ -1,0 +1,15 @@
+end,sample,records,hits,designs,design_hits,exceptions
+034,paired,76,75,54,53,H-244
+034,two_rows,86,84,56,54,H-1833 H-244
+034,fair,61,60,45,44,H-244
+034,incised,44,44,28,28,
+034,other_incised,43,43,27,27,
+034,either,88,87,60,59,H-244
+034,whole_line,111,108,3,1,H-1833 H-244 H-335
+137,paired,6,5,4,3,H-2105
+137,two_rows,6,5,4,3,H-2105
+137,fair,5,5,3,3,
+137,incised,3,2,3,2,H-2105
+137,other_incised,2,2,2,2,
+137,either,8,5,6,3,H-2105 H-2102 H-702
+137,whole_line,8,7,2,1,H-2105

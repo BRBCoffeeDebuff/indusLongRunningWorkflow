@@ -8,6 +8,8 @@
 
 *Schematics in catalogue order. Each row shows three faces of one design. Sizes, fish orientation, stroke spacing and sign details are normalized. The numbers identify signs in the pinned export. They supply no sounds.*
 
+**Correction and extension.** [Study 143](../143-four/#is-a-separated-stroke-still-part-of-the-four) checks two additional prisms using the excavation drawings that I overlooked here. H-2204 and H-2208 each have one fish with four strokes. This adds one clear design. Study 143 also locates the [drawing and dump unit of H-1956](../143-four/#two-human-figures-in-excavation-unit-4429) and records a discrepancy over its material. The 17-object photograph review and its original counts remain available below.
+
 ## Read one object at a time
 
 1. **Two strokes.** [H-849 and H-850](https://archive.org/details/TheIndusScript.TextConcordanceAndTablesIravathanMahadevan/Corpus%20of%20Indus%20Seals%20and%20Inscriptions.%20Collections%20in%20Pakistan/page/n366/mode/1up) show a horizontal fish on C. The second photograph of H-850 C is clearer. Both faience relief tablets have the same recorded fields. H-850 A is worn. Count them once. [Vats](https://archive.org/details/in.gov.ignca.18220/page/n360/mode/1up) identifies a fish on J359 and J619. He places them in [House 4, Room 3, Area J on Mound D](https://archive.org/details/in.gov.ignca.18220/page/n211/mode/1up). A disc from that room also bears the two-stroke field and has a different inscription. [Study 110](../110-panels/#three-pieces-in-one-harappa-room) discusses the depth differences. A room number alone gives no secure occupation, social rank or building function.
@@ -28,7 +30,7 @@ Two comparisons make this tempting. Match the whole line on A. In each row below
 
 ![Across six matching lines the animal-tagged object has fewer strokes four times, the same number once and more twice.](../../figures/animals-difference.svg)
 
-The wider comparison uses **catalogue tags**. Blank imagery cannot be inferred from the value `None`. Matching the technique leaves three decreases and two increases. Every comparison changes tablet shape. None isolates the effect of adding a picture, and two rows share H-976. The photographic comparisons stand on their own. A photograph of H-2208 or H-2204 could independently test the apparent reversal.
+The wider comparison uses **catalogue tags**. Blank imagery cannot be inferred from the value `None`. Matching the technique leaves three decreases and two increases. Every comparison changes tablet shape. None isolates the effect of adding a picture, and two rows share H-976. The photographic comparisons stand on their own. The excavation drawings linked above support the apparent reversal. Photographs would check their accuracy.
 
 ## Does the person mean “fisherman”?
 

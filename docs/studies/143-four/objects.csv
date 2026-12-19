@@ -1,0 +1,33 @@
+figure,accession,unit,trench,deposit,material,sides,lookup,key,cisi,grade,catalogue_material,tag,lines
+8.03,H94-2271,4358-53,11,dump/fill,terracotta,3,H94-2271,580,H-2006,Poor,Clay,-,+700+ / +740-752-175-000-000+
+9.01,H94-2173,4353-01,11,dump,terracotta,2,H94-2173,545,H-1969,Poor,Clay,Gaur,+090-740-176[
+9.03,H95-2519,4419-07,11,dump,terracotta,3,H95-2519,677,H-2024,Poor,Clay,Mult,+090-740-176-741-347+
+9.04,H95-2517,4462-03,11,floor/fill,terracotta,3,H95-2517,676,H-2025,Poor,-,None,+700-000[
+9.05,H95-2520,4427-16,11,dump/fill,terracotta,4,H95-2520,678,H-2031,Poor,Clay,Mult,]176-741-347[
+9.09,H95-2430,4429-02,11,dump,terracotta,2,H95-2430,644,H-1956,Fair,Faience,Mult,+400-137+
+9.10,H95-2487,4466-01,11,dump,terracotta,2,H95-2487,664,H-1975,Fair,Clay,Scene,+740-760-061-060-692+
+10.01,H94-2172,4346-01,11,surface,steatite,2,H94-2172,544,H-2115,Good,Steatite,None,+700-033+ / +400-740-032-028+
+10.02,H95-2426,4429-01,11,dump,steatite,2,H95-2426,640,H-2108,Fair,Steatite,None,+690-681+ / +400-740-032-014+
+10.04,H94-2216,4357-02,11,dump,steatite,2,H94-2216,566,H-2087,Poor,Steatite,None,]000-000-000[ / ]000-000[
+10.05,H94-2179,4357-01,11,dump,steatite,3,H94-2179,549,H-2208,Fair,Steatite,Fish,+034-700+ / +400-740-032-027+
+10.06,H95-2415,4426-01,11,surface,steatite,3,H95-2415,630,H-2207,Good,Steatite,Fish,+700-031-033+ / +400-740-032-027+
+10.07,H95-2482,4419-05,11,dump,steatite,3,H95-2482,659,H-2204,Good,Steatite,Fish,+700-034+ / +400-740-032-027+
+10.08,H95-2427,4614-24,10E,fill,steatite,3,H95-2427,641,H-2205,Poor,Steatite,Fish,]034+ / ]740-032-027+
+10.09,H95-2436,4430-10,11,dump,steatite,2,H95-2436,647,H-2062,Fair,Steatite,None,+400-156-435-255+ / +868-705-590+
+10.10,H95-2497,4417-31,11,dump/fill,steatite,2,H95-2497,671,H-2066,Good,Steatite,None,+868-706-590+ / +400-156-435-255+
+10.11,H95-2429,4429-27,11,dump,steatite,2,H95-2429,643,H-2198,Good,Steatite,None,+740-255-032+ / +700-032+
+10.12,H94-2260,4387-01,11,dump,steatite,2,H94-2260,574,H-2055,Fair,Steatite,S590,+090-740-240-235+
+10.13,H95-2489,4470-01,11,dump,steatite,2,H95-2489,666,H-2054,Good,Steatite,S590,+090-740-240-235+
+10.14,H95-2417,4416-16,11,dump,steatite,2,H95-2417,632,H-2193,Poor,Steatite,None,+590-032-220+ / +000-740-242-235+
+10.15,H94-2320,4406-01,11,street,steatite,2,H94-2320,586,H-2194,Poor,Steatite,None,+590-032-220[ / ]000-740-242-235+
+10.16,H95-2490,4470-02,11,dump,steatite,2,H95-2490,667,H-2196,Poor,Steatite,None,]000[ / ]740[
+10.17,H95-2514,4461-04,11,dump,steatite,2,H95-2514,673,H-2147,Poor,Steatite,None,]110+ / ]220-415+
+10.18,H95-2437,4435-01,11,dump,steatite,2,H95-2437,648,H-2106,Poor,Steatite,None,]034+ / ]137+
+10.19,H95-2428,4429-05,11,dump,steatite,2,H95-2428,642,H-2105,Poor,Steatite,None,+137+ / +700-034+
+10.20,H94-2323,4402-01,11,street,steatite,2,H94-2323,589,H-2128,Good,Steatite,None,+455-590-142-220+ / +504-350-741-060-920+
+10.21,H95-2614,6560-02,11,street/dump,steatite,1,H95-2614,694,H-2187,Fair,Steatite,None,+740-032-840+
+11.07,H95-2420,4418-04,11,dump/fill,faience,2,H95-2420,635,H-1814,Poor,Faience,None,+400-525-550-033-705-240+ / +740-033-711-335-575-413+
+11.08,H95-2443,4433-07,11,surface,faience,2,H95-2443,653,H-1813,Fair,Faience,None,+400-525-550-033-705-220+ / +700-033-711-335-575-413+
+11.10,H94-2181,4354-09,11,dump,faience,2,H94-2181,550,H-1822,Fair,Faience,None,+700-033+ / +400-740-176-519+
+11.11,H95-2672,6562-01,11,surface,faience,2,H95-2672,686,H-1846,Good,Faience,None,+700-034+ / +740-603-240-060-692+
+12.08,H95-2526,4450-31,10W,fill,terracotta,1,H95-4450-31,715,H-1734,Poor,Clay,None,+016-220-382+
