@@ -91,6 +91,7 @@ The [baseline guide](docs/baseline.md) starts with one public transcription, 4,6
 | [138 · Which goblets were in the trough?](docs/studies/138-trough/) | Correct a stamp attribution, check the scale of H-167 and compare a mark on pottery with three signs on gharial tablets. |
 | [139 · Two tablets beside a street](docs/studies/139-street/) | Compare the excavation drawings with two damaged inscriptions. Do a bent sign and a pair of ovals identify the animal? |
 | [140 · Two strokes and a 27.34 g weight](docs/studies/140-weights/) | Trace a tablet and a possible weight to the same grid cell. Check the mass, conflicting layers and whether the tablet outline predicts the count. |
+| [141 · A tree beside the cup](docs/studies/141-measures/) | Compare two impressions of one mould. Check the two-, three- and four-stroke predictions against Harappa findspots and weights from four sites. |
 
 ## Repository guide
 
@@ -99,6 +100,8 @@ The [baseline guide](docs/baseline.md) starts with one public transcription, 4,6
 - [docs/figures/](docs/figures/) contains schematic drawings. [docs/](docs/) also holds illustrated PDFs and two interactive viewers. The large source archives, historical working files and private copies of scans stay outside the repository.
 
 ## Current work on tablets, seals and pottery
+
+**[Study 141](docs/studies/141-measures/) finds a tree-like image beside the cup and two strokes on H-230 and H-815.** Vats attributes both to one mould. A separate test weakens the idea that the strokes identify individual standard weights. Three strokes occur on 70 of 170 tablet designs, yet none of 601 selected weights falls within 1% of the predicted 41.1 g. A total weighed with several stones remains possible. [See the illustrated comparison](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/measures.pdf).
 
 **[Study 140](docs/studies/140-weights/) traces two strokes on H-321 to a possible weight from the same square and depth.** The carnelian piece weighs 27.34 g, close to twice 13.70 g. One source entry disagrees about the layer. A second, broken weight was also present, and rounded tablets often carry two strokes. A direct link between the marks and the mass remains unproven. [Open the four-page comparison](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/weights.pdf).
 
@@ -224,6 +227,7 @@ Can the signs labelled 176 and 178 be distinguished on the original surfaces? [T
 
 ## Downloads
 
+- [A tree beside the cup · Four-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/measures.pdf) · [Weight series · CSV](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/studies/141-measures/spectrum.csv)
 - [Two strokes and a 27.34 g weight · Four-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/weights.pdf) · [Local comparisons · CSV](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/studies/140-weights/comparisons.csv)
 - [Two tablets beside a street · Four-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/street.pdf) · [Object records · CSV](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/studies/139-street/inventory.csv)
 - [The goblets in trough 470 · Four-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/trough.pdf) · [Tablet comparisons · CSV](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/studies/138-trough/groups.csv)
