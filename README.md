@@ -59,6 +59,7 @@ The [baseline guide](docs/baseline.md) starts with one public transcription, 4,6
 | [106 · What do the tall strokes measure?](docs/studies/106-impressions/) | One tall stroke changes to two on seals from two cities. Three weighed discs share a stamp and fit one of four regional weight ranges. |
 | [107 · What fits in a Harappan jar?](docs/studies/107-vessels/) | Three large vessels suggest a local scale. A small pot rules out using either proposed large measure for all such marks. |
 | [108 · Two pairs of seals](docs/studies/108-five/) | Two pairs share locally rare signs at closely matched findspots in Mohenjo-daro. The same test found no matches in 11 pairs elsewhere in the city. |
+| [109 · Six cells or eight?](docs/studies/109-grids/) | H-1951 differs from seal H-49 in the number of grid cells as well as the oval. The oval failed to predict the reverse scene on two other designs. |
 
 ## Repository guide
 
@@ -67,6 +68,10 @@ The [baseline guide](docs/baseline.md) starts with one public transcription, 4,6
 - [docs/figures/](docs/figures/) contains schematic drawings. [docs/](docs/) also holds illustrated PDFs and two interactive viewers. The large source archives, historical working files and private copies of scans stay outside the repository.
 
 ## Current work on tablets, seals and pottery
+
+[Study 109](docs/studies/109-grids/) compares Harappa tablets with closely related seal inscriptions. The H-1951 tablet has eight cells in each grid where seal H-49 has six. Both versions have the same catalogue code. A second comparison separates two signs from a picture on H-199 and corrects its findspot using the excavation register.
+
+![The two grids on H-49 and M-401 have six cells apiece. M-1080 and H-1951 have eight cells per grid but different stroke heights.](docs/figures/grids.svg)
 
 [Study 108](docs/studies/108-five/) follows a group of five strokes and paired loops from Harappa tablets to Mohenjo-daro seals. The most common sign before the loops gives the wrong prediction on both comparison tablets. Two pairs of seals share unusual signs at nearly identical recorded levels. The excavation plans limit what we can infer about the people who used those buildings.
 
@@ -106,6 +111,7 @@ Can the signs labelled 176 and 178 be distinguished on the original surfaces? [T
 
 ## Downloads
 
+- [Six cells or eight? · Three-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/grids.pdf) · [Objects and findspots · CSV](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/studies/109-grids/objects.csv)
 - [Two pairs of seals · Three-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/five.pdf) · [Seal pairs by findspot · CSV](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/studies/108-five/pairs.csv)
 - [What fits in a Harappan jar? · Three-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/vessels.pdf) · [Paired tablet counts · CSV](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/studies/107-vessels/paired.csv)
 - [What do the tall strokes measure? · Three-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/impressions.pdf) · [Dholavira sealing register · CSV](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/studies/106-impressions/register.csv)

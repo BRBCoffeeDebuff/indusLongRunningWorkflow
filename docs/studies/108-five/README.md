@@ -72,3 +72,5 @@ So the five-stroke reading has strong parallels, yet context alone would misread
 [Transcribed lines, including damage](lines.csv) · [Design counts](votes.csv) · [Predictions by site](holdouts.csv) · [Plate measurements](widths.csv) · [Width sensitivity](space.csv)
 
 **Where this leaves translation.** The five strokes and paired loops can travel together across layouts. Two other signs can recur across otherwise distinct seals from closely matched findspots. A shared local designation is worth testing. These observations do not fix a spoken value, an institution, a commodity or a unit of measure.
+
+[Study 109](../109-grids/) follows the marked vessel to H-199 and checks whether the marks inside it repeat the count on another face.
