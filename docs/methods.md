@@ -450,6 +450,20 @@ Use distinct full strings. Split each as left, selected part and right. Either o
 * [Fish](studies/121-two-faces/fish.csv) lists exact matches after deleting one 240. [Squares](studies/121-two-faces/squares.csv) requires four complete lines B, BX, BY, BXY with B at least two signs, X one sign and Y one or two signs starting differently from X. These counts in variation.csv do not depend on the alternative lengths or thresholds. MD means Mohenjo-daro. Only the all sample includes grades below Fair. Alternate readings are run separately.
 * [Motifs](studies/121-two-faces/motifs.csv) uses raw catalogue categories for seals with 240 or the exact trio. [Counts](studies/121-two-faces/counts.csv) requires a separate Harappa tablet field with just 700 and one of 032, 033, 034 in either order. Position is relative to the stored line. Count fields as written and do not infer their function. Compare the photographs where possible.
 
+## Reproduce Study 122
+
+Run `python3 tools/landscape.py data` using the [two pinned inputs](#reproduce-the-eleven-tables-for-studies-95-and-96). Offline verification uses the [committed sample](studies/122-landscape/grid.csv). Add `--refresh` to check the sample against three public terrain tiles, about 30 MB compressed. The program verifies SHA-256 on each uncompressed grid. Add `--write` to regenerate derived tables, and use both flags to replace the sample. [Source register](studies/122-landscape/sources.csv) · [Photo credits](studies/122-landscape/#photographs)
+
+### Terrain
+
+The sample centres come from Vats’s rounded Harappa coordinates, the UNESCO listing for Mohenjo-daro and the camera geotag of the Chamba photograph. They are approximate regional reference points. Chamba was selected for its steep relief as a comparison along the same river. The circles do not reconstruct the view from any particular potter’s workshop.
+
+Read signed big-endian 16-bit heights on Mapzen Skadi one-arc-second grids. For integer offsets at 250 m spacing inside circles of radius 2, 5 and 10 km, use 111,195 m per degree latitude and multiply by cosine of centre latitude for longitude. Select the nearest node and reject missing elevations. Sort the heights. Take the values at rounded zero-based ranks 0.05, 0.50 and 0.95 times the last index. [Elevation summary](studies/122-landscape/relief.csv) gives the outer extremes as well. The profiles use only the row with zero northward offset. Surface cover, elevation errors, curvature beyond the window and changes since occupation limit what the samples can establish. No line-of-sight analysis or ancient river reconstruction is implied. Global GMTED2010 and SRTM terrain data courtesy of the U.S. Geological Survey. Global ETOPO1 terrain data from NOAA.
+
+### Signs
+
+Use the complete fields of Study 95. The [register](studies/122-landscape/marks.csv) gives every occurrence of 460–463 and 697 plus 615 before a tested partner. Keep site and object keys. Look for consecutive codes in the catalogue direction. Count distinct full lines and distinct keys separately for each pair of interest, using all grades and then Fair or better. Keep 460 and 463 together for finding pairs, but keep their full strings distinct when collapsing copies. The open goblet angles in 697, the leaf in 462 and opposed sets in 461 are excluded from the [comparison counts](studies/122-landscape/contrasts.csv). The proposal, prior comparisons in Studies 119 and 121 and the photographs were known when the tests were selected. We did not search for three peaks in arbitrary crops of mountain skylines.
+
 ## Adding a study
 
 Give each study its own numbered directory. Record what was already known at the time of the prediction. Include the objects and source pages, the count of independent designs, alternative readings, the control, failed predictions and what would change the conclusion. Link corrections to the earlier study so readers can follow the change.

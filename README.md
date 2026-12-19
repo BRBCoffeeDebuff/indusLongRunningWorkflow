@@ -72,6 +72,7 @@ The [baseline guide](docs/baseline.md) starts with one public transcription, 4,6
 | [119 · Three marks, three measures?](docs/studies/119-goblets/) | Two stamped goblets, a test on 1,186 seal inscriptions and a proposed reading of three rounded signs on tablets. |
 | [120 · A probable reading for M-540](docs/studies/120-columns/) | Two signs and a patterned panel on a worn tablet. The carrier figure and the findspots of three copies test two possible meanings. |
 | [121 · Two faces of M-471](docs/studies/121-two-faces/) | A seal combines signs from both faces of a tablet. Where the marked fish can stand, and why a disputed sign on an ivory cube matters. |
+| [122 · The view from Harappa](docs/studies/122-landscape/) | Compare the goblet stamps with trees, river channels, mountain slopes and a pipal leaf on a Kalibangan seal. |
 
 ## Repository guide
 
@@ -80,6 +81,8 @@ The [baseline guide](docs/baseline.md) starts with one public transcription, 4,6
 - [docs/figures/](docs/figures/) contains schematic drawings. [docs/](docs/) also holds illustrated PDFs and two interactive viewers. The large source archives, historical working files and private copies of scans stay outside the repository.
 
 ## Current work on tablets, seals and pottery
+
+**[Study 122](docs/studies/122-landscape/) compares the goblet stamps with the landscape.** Early and recent views of Mound F show the old Ravi channel traced by trees. The three sharp angles fit the local horizon poorly. A published “high mountains” proposal fits one goblet if we accept the editor’s reading order and identification of the open angles with closed peaks. The other goblet carries a different second sign. [View the photos and marks together](docs/landscape.pdf).
 
 **[Study 121](docs/studies/121-two-faces/) links a tablet to a seal at Mohenjo-daro.** Keep the first three and last two signs on face A of M-471. Replace the doubled figure between them with the last three signs of face B. This gives the full eight signs of seal M-1085. We can now compare this middle group with a fish-shaped sign in the same position on another seal. The match tells us where to try dividing the text. Its meaning is open.
 
@@ -167,6 +170,7 @@ Can the signs labelled 176 and 178 be distinguished on the original surfaces? [T
 
 ## Downloads
 
+- [The view from Harappa · Four-page photo comparison](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/landscape.pdf) · [Original photos and sources](docs/studies/122-landscape/sources.csv)
 - [Two faces of M-471 · Four-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/two-faces.pdf) · [Matching inscriptions · CSV](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/studies/121-two-faces/alternatives.csv)
 - [A probable reading for M-540 · Four-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/columns.pdf) · [Tablet measurements · CSV](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/studies/120-columns/layout.csv)
 - [Three marks, three measures? · Four-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/goblets.pdf) · [Capacity estimates · CSV](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/studies/119-goblets/capacity.csv)
