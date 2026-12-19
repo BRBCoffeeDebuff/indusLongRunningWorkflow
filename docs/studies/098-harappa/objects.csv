@@ -1,0 +1,113 @@
+key,label,site,type,grade,preservation,shape,section,symbol,area,field,length,width,thickness,fields,reference,id_no,other_reading
+33,B-9,Banawali,SEAL:S,Fair,complete,square,rectangular,Goat:3,--,BNL1 1028,22.8,21,4.9 - 8,+390-004+,BNL1 1028,,+390-004+
+35,B-12,Banawali,SEAL:S,Good,complete,square,rectangular,Goat:2,--,BNL 5132,18.9,18.7,4.2 - 8,+411+,BNL 5132,,+411+
+221,H-1326,Harappa,TAB:I,Fair,complete,rectangular-round,rectangular,Bult,FTrench VI,11334408,16.5,9.7,0,+520-220-415+,11334,408,+520-220-415+
+249,H-1133,Harappa,TAB:B,Fair,complete,conical,-,None,FTrench I,12562610,15.2,7.6,0,+400-892-831+ | +700-032+,12562,610,+700-032+
+258,H-1121,Harappa,TAB:B,Poor,complete,rectangular,rectangular,None,FTrench III,2270356,14,7.1,0,+400-520-220-016+ | +700-033-711-817-000+,2270,356,+400-520-220-016+
+270,H-1156,Harappa,TAB:B,Poor,complete,rectangular,rectangular,None,FTrench I,2787691,12.2,6.9,0,+200-705-380+ | +700-032+,2787,691,+700-032+
+277,H-1184,Harappa,TAB:I,Poor,fragment,rectangular,rectangular,None,F-,3178507,12.2,6.4,0,]000-892-413+ | +520-220[,3178,507,+520-220[
+282,H-1330,Harappa,TAB:I,Fair,complete,circular,rectangular,None,FTrench I,3961551,0,0,0,+700-032+ | +520-220+,3961,551,+700-032+
+304,H-1190,Harappa,TAB:I,Good,chipped,rectangular,rectangular,None,AB-,7155482,15.2,7.6,0,+416-590-033[ | +255-033[,7155,482,+255-033[
+310,H-911,Harappa,TAB:I,Poor,complete,rectangular,rectangular,None,F-,8650b486,15.2,8.9,0,+416-590-033+ | +033-255+,8650b,486,+033-255+
+374,H-1893,Harappa,TAB:B,Good,complete,rectangular,twisted rectangular,None,--,H2000-4378Figure 36.01,18,9,3,+000-151-097-001-820+ | +390-003-060-550+,H2000-4378,Figure 36.01,+000-151-097-001-820+
+392,H-1858,Harappa,TAB:B,Good,complete,rectangular,plano-convex,None,ETrench 54,H2000-4413Figure 41.03,14.4,7.4,4,+033-700+ | +400-137+,H2000-4413,Figure 41.03,+033-700+
+395,H-1994,Harappa,TAB:B,Good,complete,cylindrical,round,None,ETrench 54,H2000-4427Figure 41.04,23,0,8,+700-033+ | +200-705-380+,H2000-4427,Figure 41.04,+700-033+
+405,H-2192,Harappa,TAB:I,Fair,complete,fish,rectangular,None,ETrench 54,H2000-4452Figure 38.05,18,7.3,2.3 - 2.3,+690-368-817+ | +740-630-240-031-032-171+,H2000-4452,Figure 38.05,+690-368-817+
+406,H-1895,Harappa,TAB:B,Fair,complete,oval,rectangular,None,ETrench 54,H2000-4457Figure 39.03,13.5,8.8,2,+700-034+ | +400-740-100-240+,H2000-4457,Figure 39.03,+700-034+
+409,H-1942,Harappa,TAB:B,Good,complete,prism,triangular,Bult,ETrench 54,H2000-4462Figure 39.04,16.3,8.1,0,+032-700+ | +405-035-002-861+,H2000-4462,Figure 39.04,+032-700+
+422,H-1943,Harappa,TAB:B,Good,complete,prism,triangular,Bult,ETrench 54,H2000-4482Figure 42.10,12.8,6.6,0,+700-034+ | +740-384-031+,H2000-4482,Figure 42.10,+700-034+
+424,H-1845,Harappa,TAB:B,Good,complete,rectangular,rectangular,None,ETrench 54,H2000-4484Figure 42.05,23.6,11.5,3,+700-034+ | +740-642-240-060-692+,H2000-4484,Figure 42.05,+700-034+
+453,H-1909,Harappa,TAB:B,Good,complete,semi-circular,rectangular,None,ETrench 54,H2001-5066Figure 45.07,16.4,7.4,2.2,+700-032+ | +740-817-491+,H2001-5066,Figure 45.07,+700-032+
+463,H-1827,Harappa,TAB:B,Good,complete,rectangular,rectangular,None,ETrench 54,H2001-5078Figure 44.02,20,9.2,2.8 - 3,+700-032-690-368-817+ | +400-740-176+,H2001-5078,Figure 44.02,+700-032-690-365-817+
+476,H-2094,Harappa,TAB:I,Fair,complete,rectangular,rectangular,None,ETrench 11,H2001-5134Figure 47.02,12.6,7,2.5,+700-034+ | +002-861-416+,H2001-5134,Figure 47.02,+700-034+
+481,H-2148,Harappa,TAB:I,Good,complete,rectangular,rectangular,None,ETrench 11,H2001-5142Figure 48.01,17.3,8.1,3.3,+520-220-415+ | +110+,H2001-5142,Figure 48.01,+520-220-415+
+484,H-2246,Harappa,TAB:I,Fair,complete,rectangular,rectangular,Bult,ETrench 11,H2001-5145Figure 47.05,14.5,5.5,3.1,+700-034+ | +824-032-578-415+ | +740-760-840-799+,H2001-5145,Figure 47.05,+700-034+
+485,H-1953,Harappa,TAB:B,Fair,complete,rectangular,rectangular,Zebu,ETrench 11,H2001-5148Figure 48.09,19.2,12.7,4 - 5.4,+700-032-220+ | +520-220-415-240-803+,H2001-5148,Figure 48.09,+700-032-220+
+487,H-1796,Harappa,TAB:B,Fair,complete,rectangular,rectangular,Bult,ETrench 11,H2001-5150Figure 48.06,14,7.8,4,+700-033+,H2001-5150,Figure 48.06,+700-033+
+488,H-2097,Harappa,TAB:I,Good,complete,rectangular,rectangular,None,ETrench 11,H2001-5193Figure 48.02,14.5,7.8,3.5,+034-700+ | +002-861-416+,H2001-5193,Figure 48.02,+034-700+
+489,H-2210,Harappa,TAB:I,Fair,complete,prism,triangular,Bult,ETrench 11,H2001-5198Figure 48.05,9,6,0,+390-003+,H2001-5198,Figure 48.05,+390-003+
+518,H-2095,Harappa,TAB:I,Fair,complete,rectangular,-,None,EC,H90-1688Figure 13.44 (d),17,7.5,0,+700-034+ | +002-861-416+,H90-1688,,+700-034+
+544,H-2115,Harappa,TAB:I,Good,complete,rectangular,rectangular,None,ETrench 10W/11,H94-2172Figure 20.d,17,10,3.5,+700-033+ | +400-740-032-028+,H94-2172,Figure 20.d,+700-033+
+549,H-2208,Harappa,TAB:I,Fair,complete,prism,triangular,Fish,ETrench 10W/11,H94-2179Figure 27.04,14.5,7.5,0,+034-700+ | +400-740-032-027+,H94-2179,Figure 27.04,+034-700+
+569,H-1922,Harappa,TAB:B,Good,complete,circular,rectangular,None,ETTrench 27,H94-2247Figure 20.b,0,0,3,+700-032+ | +400-740-920-320-233-240-798+,H94-2247,Figure 20.b,+700-032+
+570,H-1797,Harappa,TAB:B,Good,complete,rectangular,rectangular,Bult,ETrench 7/8,H94-2254Figure 19.05,19.5,9.2,3.9,+032-700+ | +740-690-435-255-055+,H94-2254,Figure 19.05,+032-700+
+574,H-2055,Harappa,TAB:I,Fair,complete,rectangular,rectangular,S590,ETrench 10W/11,H94-2260Figure 30.07,17,6.5,2.9,+090-740-240-235+,H94-2260,Figure 30.07,+090-740-240-235+
+594,H-2022,Harappa,TAB:B,Fair,complete,prism,triangular,Phyt,ETrench 7/8,H95-2433Figure 20.04,45,15,0,+032-850-031+ | +740-752-175-002-861+,H95-2433,Figure 20.04,+032-850-031+
+598,H-1859,Harappa,TAB:B,Good,complete,rectangular,plano-convex,None,ETTrench 19,H94-2499Figure 21.07,13.5,7.4,4.8,+033-700+ | +400-137+,H94-2499,Figure 21.07,+033-700+
+621,-,Harappa,TAB:I,Good,complete,rectangular,rectangular,None,ETrench 10W/11,H95-2260Figure 30.06,13.5,8,3,+002-861-416+ | +700-034+,H95-2260,Figure 30.06,+002-861-416+
+659,H-2204,Harappa,TAB:I,Good,complete,prism,triangular,Fish,ETrench 10W/11,H95-2482Figure 27.06,19,7.3,0,+700-034+ | +400-740-032-027+,H95-2482,Figure 27.06,+700-034+
+665,H-2096,Harappa,TAB:I,Good,complete,rectangular,-,None,--,H95-2488,13.5,8,0,+700-034+ | +002-861-416+,H95-2488,,+700-034+
+666,H-2054,Harappa,TAB:I,Good,complete,rectangular,rectangular,S590,ETrench 10W/11,H95-2489Figure 30.08,17,7,3.2,+090-740-240-235+,H95-2489,Figure 30.08,+090-740-240-235+
+729,H-2010,Harappa,TAB:B,Fair,complete,oval,-,Bull1,FTrench 37,H96-2708Figure 17.05,32.5,17.5,0,+740-176-220-235+ | +740-482-240-002-861+,H96-2708,Figure 17.05,+740-176-220-235+
+751,H-1872,Harappa,TAB:B,Good,complete,rectangular,rectangular,None,FTrench 37,H96-2778Figure 17.13,13.9,8,4.2,+700-033+ | +400-236-220+,H96-2778,Figure 17.13,+700-033+
+762,H-2098,Harappa,TAB:I,Poor,chipped,rectangular,rectangular,None,ETrench 11,H96-2792Figure 19.11,15,9,3.3,+034-700+ | ]861-416+,H96-2792,Figure 19.11,+034-700+
+771,H-1930,Harappa,TAB:B,Fair,complete,prism,triangular,Gavi,ET-,H96-3049Figure 18.10,22,8.8,0,+032-700-601+ | +408-817-920-002-861+,H96-3049,Figure 18.10,+032-700-601+
+786,H-2099,Harappa,TAB:I,Poor,complete,rectangular,rectangular,None,F-,H96-3112Figure 18.05,13,7,2.6,+255-033+ | +416-590-033+,H96-3112,Figure 18.05,+255-033+
+789,H-1785,Harappa,TAB:B,Poor,complete,rectangular-rounded,-,Phyt,ET-,H96-3118Figure 18.11,27,14.3,6.8,+407-004-002-861+,H96-3118,Figure 18.11,+407-004-002-861+
+801,H-2173,Harappa,TAB:I,Good,complete,oval,rectangular,None,ETrench 11,H96-3132Figure 20.06,12.8,7,3,+700-032+ | +400-740-817-491+,H96-3132,Figure 20.06,+700-032+
+805,H-1788,Harappa,TAB:B,Poor,complete,rectangular,rectangular,None,ET-,H96-3152Figure 18.13,27.2,13.3,5,+154-806-470-002-861+,H96-3152,Figure 18.13,+154-806-470-002-861+
+812,H-2155,Harappa,TAB:I,Fair,complete,rectangular,rectangular,None,ETrench 11,H96-3173Figure 19.12,9.2,7.1,2.7,+700-034+ | +400-236+,H96-3173,Figure 19.12,+700-034+
+816,H-2240,Harappa,TAB:I,Good,complete,rectangular,squarish,Bult,ETrench 11,H96-3177Figure 20.03,12,6,5,+520-220-415+ | +869-575+,H96-3177,Figure 20.03,+520-220-415+
+827,H-2145,Harappa,TAB:I,Fair,complete,rectangular,rectangular,None,ETrench 11,H97-3283Figure 16.04,10.3,7,2.3,+700-034+ | +074-220-415+,H97-3283,Figure 16.04,+700-034+
+841,H-2146,Harappa,TAB:I,Fair,complete,rectangular,rectangular,None,ETrench 11,H97-3300Figure 16.14,11,6.8,2.5,+520-220-415+ | +700-032+,H97-3300,Figure 16.14,+520-220-415+
+848,H-2149,Harappa,TAB:I,Fair,complete,rectangular,rectangular,None,ETrench 11,H97-3308Figure 16.18,14.3,8.2,3,+520-220-415+ | +590-032-645-003+,H97-3308,Figure 16.18,+520-220-415+
+863,H-1896,Harappa,TAB:B,Fair,complete,oval,rectangular,None,ETrench 11,H97-3325Figure 14.08,16,11,3.2,+700-033+ | +400-892-831+,H97-3325,Figure 14.08,+700-033+
+892,H-2119,Harappa,TAB:I,Good,complete,rectangular,rectangular,None,ETrench 11,H97-3367Figure 15.11,13,8,3,+861-003+ | +740-416+,H97-3367,Figure 15.11,+861-003+
+913,H-1992,Harappa,TAB:B,Poor,chipped,cylindrical,round,Bull1,ETrench 11,H97-3406Figure 14.18,21,0,6,+520-220-415+ | +520-220-415+,H97-3406,Figure 14.17,+520-220-415+
+917,H-1933,Harappa,TAB:B,Fair,complete,prism,triangular,Gavi,ETrench 11,H97-3422Figure 14.09,17.7,9,0,+700-033+ | +400-520-400-352+,H97-3422,Figure 14.09,+700-033+
+927,H-1941,Harappa,TAB:B,Fair,complete,prism,triangular,Bult,--,H98-3443Figure 25.08,14,7.5,0,+700-032+ | +400-236-220+,H98-3443,Figure 25.08,+700-032+
+937,H-2011,Harappa,TAB:B,Poor,complete,elliptical,twisted rectangular,Bull1,ETrench 11W,H98-3500Figure 24.05,32,16.5,5.5,+740-176-220-235+ | +740-482-240-002-861+,H98-3500,Figure 24.05,+740-176-220-235+
+945,H-2142,Harappa,TAB:B,Fair,complete,rectangular,rectangular,None,FTrench 43,H98-3513Figure 24.08,13.8,8,2.3,+700-033+ | +526-550-233+,H98-3513,Figure 24.08,+700-033+
+1004,H-1966,Harappa,TAB:B,Good,complete,rectangular,twisted rectangular,Gaur,--,H99-3818Figure 34.07,34,15.5,5 - 10,+520-233-049-002-861+,H99-3818,Figure 34.07,+520-233-049-002-861+
+1024,H-1851,Harappa,TAB:B,Good,complete,rectangular,rectangular,None,ETrench 11W,H99-4073Figure 34.06,17.3,9,1,+033-700+ | +740-803-892-031-002-861+,H99-4073,Figure 34.06,+033-700+
+1027,H-2120,Harappa,TAB:I,Poor,fragment,-,rectangular,None,FTrench 41C,H99-4113Figure 33.02,0,8.4,2.3,]416+ | ]861+, H99-4113,Figure 33.02,]416+
+1052,-,Harappa,TAB:I,Poor,complete,rectangular,rectangular,None,D-,J229510,12.7,7.6,0,+400-740-817-491+ | +700-034+,J229,510,+700-034+
+1054,H-1325,Harappa,TAB:I,Poor,complete,fish,rectangular,None,D-,J329427,15.2,7.6,0,+690-368-817+ | +740-032-165-000+,J329,427,+692-368-817+
+1061,H-1294,Harappa,TAB:I,Fair,complete,rectangular,rectangular,None,AB-,PII-1499,15.2,7.6,0,+527-550-233+ | +700-032+,PII-1,499,+700-032+
+1240,H-209,Harappa,TAB:B,Poor,complete,rectangular,plano-convex,None,F-,10242348,17.8,10.9,0,+400-921-690-435-255-055+ | +700-032+,10242,348,+700-032+
+1244,H-213,Harappa,TAB:B,Good,complete,rectangular,-,None,--,13011,18,10,0,+400-520-400-352+ | +700-032+,13011,,+700-032+
+1250,H-219,Harappa,TAB:B,Good,complete,rectangular,-,None,--,12952,17,7.5,0,+415-035-171+ | +700-033+,12952,,+700-033+
+1258,H-231,Harappa,TAB:B,Fair,complete,elliptical,rectangular,None,FTrench VI,11381673,22.9,8.9,0,+520-220-240-002-820+ | +700-033+,11381,673,+700-033+
+1262,H-236,Harappa,TAB:B,Fair,complete,fish,rectangular,None,FTrench VI,12380658,21.6,7.6,0,+690-368-817+ | +740-032-840-679+,12380,658,+690-368-817+
+1263,H-237,Harappa,TAB:B,Fair,complete,fish,-,None,--,-,21,11,0,+740-642-240-060-692+ | +700-033+,,,+700-033+
+1273,H-248,Harappa,TAB:B,Good,complete,circular,rectangular,None,FTrench I,12588371,0,0,0,+400-740-920-320-233-240-798+ | +700-033+,12588,371,+700-033+
+1276,H-251,Harappa,TAB:B,Fair,complete,prism,triangular,Gaur,FGranery,8800342,17.8,10.2,0,+400-740-100-240+ | +700-032+,8800,342,+700-032+
+1322,H-300,Harappa,TAB:I,Poor,complete,rectangular,rectangular,None,FGranery,2868454,17.8,7.6,0,+690-368-817+ | +400-740-776-495+,2868,454,+692-368-817+
+1325,H-303,Harappa,TAB:I,Fair,complete,rectangular,rectangular,None,FTrench VI,11291444,15.2,8.9,0,+400-740-032-027+ | +700-033+,11291,444,+700-033+
+1341,H-319,Harappa,TAB:I,Good,complete,oval,rectangular,None,FTrench IV+V,10060544,13.2,7.6,0,+520-220-415+ | +700-034+,10060,544,+700-034+
+1344,H-322,Harappa,TAB:I,Poor,complete,rectangular-round,-,None,--,-,17,10,0,+400-740-032-028+ | +700-032+,,,+700-032+
+1346,H-324,Harappa,TAB:I,Poor,complete,rectangular-round,rectangular,None,F-,11851484,14,7.6,0,+400-156-384-031+ | +700-034+,11851,484,+700-034+
+1351,H-329,Harappa,TAB:I,Poor,complete,fish,-,None,--,-,15,8,0,+520-220+ | +700-033+,,,+700-033+
+1366,H-346,Harappa,TAB:I,Fair,complete,circular,rectangular,None,FTrench IV+V,11796412,0,0,0,+520-220-415+ | +700-090+,11796,412,+700-090+
+1383,H-364,Harappa,TAB:I,Fair,complete,cuboid,squarish,Fish,FTrench I,3897635,12.7,5.8,3.8,+520-220-415+,3897,635,+520-220-415+
+1622,H-719,Harappa,TAB:B,Fair,complete,rectangular,plano-convex,Phyt,F-,94326,27.9,15.2,0,+405-004-002-861+,93,326,+405-004-002-861+
+1662,H-770,Harappa,TAB:B,Fair,complete,rectangular,rectangular,None,FTrench III,2177353,19.1,10.2,0,+151-840-416+ | +700-033+,2177,353,+700-033+
+1677,H-786,Harappa,TAB:B,Good,complete,rectangular,-,None,--,13178,16,10,0,+824-892-413+ | +520-220-415+,13178,,+824-892-413+
+1680,H-789,Harappa,TAB:B,Good,complete,rectangular,rectangular,None,FTrench I,12549604,16.5,8.9,0,+400-520-220-016+ | +033-700+,12549,604,+033-700+
+1692,H-801,Harappa,TAB:B,Poor,complete,rectangular,-,None,--,H88-1198,17,9,0,+700-036+ | +415-035-171+,H88-1198,,+700-036+
+1695,H-806,Harappa,TAB:B,Fair,complete,twisted rectangular-rounded,rectangular,None,FTrench I,1646343,38.1,15.2,0,+740-482-240-002-861+ | +740-176-220-235+,1646,343,+740-482-240-002-861+
+1696,H-807,Harappa,TAB:B,Poor,complete,twisted rectangular-rounded,rectangular,None,--,1646,34,0,0,+740-482-240-002-861+ | +740-176-220-235+,1646,,+740-482-240-002-861+
+1697,H-808,Harappa,TAB:B,Poor,complete,twisted rectangular-rounded,rectangular,None,--,1646,38,0,0,+740-482-240-002-861+ | +740-176-220-235+,1646,,+740-482-240-002-861+
+1715,H-825,Harappa,TAB:B,Poor,chipped,crescent,-,None,--,13358,0,0,0,+368-817+ | +740-032-840+,13358,,+368-817+
+1759,H-876,Harappa,TAB:B,Fair,complete,cylindrical,round,None,D-,J466675,22,0,0,+200-705-380+ | +700-033+,J466,675,+700-033+
+1782,H-900,Harappa,TAB:I,Poor,chipped,rectangular,rectangular,None,FTrench IV+V,10059455/504,12.7,7.1,0,+400-740-817-491+ | +700-033+,10059,455/504,+700-033+
+1783,H-901,Harappa,TAB:I,Poor,fragment,rectangular,rectangular,None,FTrench IV+V,11757460,10.2,7.6,0,]368-817+ | ]776-495+,11757,460,]368-817+
+1784,H-902,Harappa,TAB:I,Poor,fragment,rectangular,rectangular,None,D-,J250535,0,7.6,0,]368-817+ | ]776-495+,J250,535,]368-817+
+1785,H-903,Harappa,TAB:I,Poor,complete,rectangular,rectangular,None,FTrench I,2728485,15.2,8.1,0,+740-760-240+ | +700-034-690-368-817+,2728,485,+700-034-690-368-817+
+1786,H-904,Harappa,TAB:I,Fair,complete,rectangular,rectangular,None,D-,J213 (D)477,16.5,7.1,0,+740-032-840-002+ | +700-033-900-645-368-817+,J213 (D),477,+700-033-900-645-368-817+
+1792,H-910,Harappa,TAB:I,Poor,complete,rectangular,rectangular,None,FTrench VI,10994470,14.7,7.6,0,+002-861-416+ | +700-034+,10994,470,+700-034+
+1793,H-912,Harappa,TAB:I,Fair,complete,rectangular,rectangular,None,F-,8650c448,19.1,7.6,0,+400-740-760-220-416+ | +220-700-004+,8650c,448,+220-700-004+
+1818,H-938,Harappa,TAB:I,Good,complete,rectangular,rectangular,None,F-,8650b458,14,7.6,0,+520-220-415+ | +034-700+,8650b,458,+034-700+
+1819,H-939,Harappa,TAB:I,Poor,complete,rectangular,rectangular,None,D-,J402,15.2,7.6,0,+700-034+ | +520-220-415+,J402,,+700-034+
+1820,H-940,Harappa,TAB:I,Fair,complete,rectangular,rectangular,None,FGranery,3484453,16.3,8.4,0,+520-220-415+ | +110+,3484,453,+110+
+1821,H-941,Harappa,TAB:I,Poor,complete,rectangular,rectangular,None,FGranery,2703464,14,7.1,0,+590-032-645-003+ | +520-220-415+,2703,464,+590-032-645-003+
+1822,H-942,Harappa,TAB:I,Fair,complete,rectangular,rectangular,None,AB-,5152490,12.7,7.1,0,+520-220-016+ | +033-700+,5152,490,+700-033+
+1827,H-947,Harappa,TAB:I,Poor,complete,rectangular,rectangular,None,F-,8650b493,10.2,5.8,0,+400-236+ | +700-034+,8650b,493,+700-034+
+1845,H-968,Harappa,TAB:I,Fair,complete,rectangular-round,-,None,--,H88-1199,18,8.5,0,+700-032+ | +526-550-233+,H88-1199,,+700-032+
+1853,H-976,Harappa,TAB:I,Good,complete,prism,triangular,Fish,F-,12102588,10.2,7.6,0,+400-137+ | +700-033+,12102,588,+700-033+
+3969,H-1124,Harappa,TAB:B,Fair,complete,rectangular,-,None,--,-451,14,9,0,+400-236-220+ | +700-033+,,451,+400-236-220+
+3970,H-1130,Harappa,TAB:B,Poor,complete,rectangular-round,-,None,--,1646304,34,0,0,+740-482-240-002-861+ | +740-176-220-235+,1646,304,+740-482-240-002-861+
+3971,H-1131,Harappa,TAB:B,Poor,complete,twisted rectangular,-,None,--,1646305,34,0,0,+740-482-240-002-861+ | +740-176-220-235+,1646,305,+740-482-240-002-861+
+3976,H-1140,Harappa,TAB:B,Poor,complete,fish,-,None,--,J493913,23,9,0,+690-368-817+ | +740-032-840-679+,J493,913,+692-368-817+
+4069,H-1284,Harappa,TAB:I,Good,complete,rectangular,rectangular,None,--,-458,13,7,0,+520-220-415+ | +700-034+,,458,+520-220-415+
+4935,H-1141,Harappa,TAB:B,Poor,complete,fish,-,Fish,--,-,22,9.5,0,+690-368-817+ | +740-032-840-679+,,,

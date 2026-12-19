@@ -2,10 +2,11 @@
 
 What can a short inscription tell us before we know the language? This project compares tablets, seals and impressions with excavation records and readable examples from other writing systems.
 
-Five objects from Mohenjo-daro carry the same four signs on one face. The other face varies. Of three ways to divide the four signs, only a split into two pairs has support on both sides in other inscriptions.
+A chipped tablet at Harappa may have lost a pair of short strokes. The surviving line matches just one complete design in a sample of 2,157. The proposed restoration gives us a specific detail to look for on the original.
 
 ## Downloads
 
+- [A chipped tablet at Harappa · Two-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/harappa.pdf)
 - [Four seals and a proposed division · One-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/four-seals.pdf)
 - [Illustrated field notes · PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/field-notes-95-96.pdf)
 - [Progress review · PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/progress.pdf)
@@ -13,6 +14,10 @@ Five objects from Mohenjo-daro carry the same four signs on one face. The other 
 - [All documentation, figures, tables and code · ZIP](https://github.com/BRBCoffeeDebuff/indusLongRunningWorkflow/archive/refs/heads/main.zip) — Start with `README.md`. The viewer is in `docs/compare.html` and works offline.
 
 ## The object comparisons
+
+[Study 98](docs/studies/098-harappa/) tests how often we can recover a hidden sign from earlier records. Of 47 successful predictions, 43 had an exact earlier copy of the whole line. The brown box marks the proposed restoration on H-2098. A photograph of the damaged edge remains the key check.
+
+![Two intact examples and the two short strokes provisionally restored on H-2098](docs/figures/chip.svg)
 
 [Study 97](docs/studies/097-exchanges/) identifies four seals on which two beginnings each combine with two endings. Among 24 such sets in the full sample, just five distinguish the middle division from both alternatives. To check this example, select **Four photographed seals** in the viewer.
 
@@ -38,12 +43,15 @@ Some Harappa tablets repeat the same inscription while the number of marks on an
 | [Study 95 · What changes on the other face?](docs/studies/095-boundaries/) | Which differences in stroke count and order survive a return to the plates |
 | [Study 96 · Where do the four signs divide?](docs/studies/096-two-parts/) | A comparison of three divisions, a disputed cylinder and a graph of 378 designs |
 | [Study 97 · Four photographed seals](docs/studies/097-exchanges/) | Which four-way comparisons can distinguish one cut from another |
-| [Methods and sources](docs/methods.md) | Sign conventions, archaeological context, source versions and how to reproduce 19 tables |
+| [Study 98 · A chipped tablet at Harappa](docs/studies/098-harappa/) | How well surviving signs and marks on another face predict a missing sign |
+| [Methods and sources](docs/methods.md) | Sign conventions, archaeological context, source versions and how to reproduce 29 tables |
 
 The diagrams are schematic drawings of sign forms in catalogue order. Three-digit numbers identify shapes. A group can recur without being a single word.
 
-## Next question
+## Open questions
+
+What survives at the edge of H-2098, field H96-2792? The catalogue refers to figure 19.11. An image of that surface would directly test [the proposed two strokes](docs/studies/098-harappa/).
 
 Can we verify H-1893 and the Dholavira readings from photographs? They complete [a set of four combinations](docs/studies/096-two-parts/#can-the-two-halves-change-partners) in which two recurring beginnings each occur with two different endings. The [omission test](docs/studies/097-exchanges/exclusions.csv) shows that losing either design would remove this four-way match. The original division on the five tablets still has other support.
 
-The repository includes a review of studies 7–93 and individual records for studies 93–97. The historical working archive, raw downloads and cumulative database remain separate.
+The repository includes a review of studies 7–93 and individual records for studies 93–98. The historical working archive, raw downloads and cumulative database remain separate.

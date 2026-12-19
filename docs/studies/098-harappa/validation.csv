@@ -1,0 +1,10 @@
+mode,size,reference_designs,eligible,has_parallel,predictions,correct,correct_with_exact
+suffix,three,253,72,27,25,20,18
+suffix,longer,253,110,31,31,27,25
+suffix,at_least_three,253,182,58,56,47,43
+equal_length,three,253,72,21,21,19,19
+equal_length,longer,253,110,28,28,25,25
+equal_length,at_least_three,253,182,49,49,44,44
+suffix_excluding_exact,three,253,72,9,7,2,0
+suffix_excluding_exact,longer,253,110,6,6,2,0
+suffix_excluding_exact,at_least_three,253,182,15,13,4,0

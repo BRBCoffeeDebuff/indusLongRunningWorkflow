@@ -1,0 +1,13 @@
+subset,omit_family,eligible_designs,endings,keys,matches,ids
+all,0,2157,1,6,002 861 416,476 488 518 621 665 1792
+all,1,2156,0,0,,
+tablets,0,574,1,6,002 861 416,476 488 518 621 665 1792
+tablets,1,573,0,0,,
+harappa_incised,0,184,1,6,002 861 416,476 488 518 621 665 1792
+harappa_incised,1,183,0,0,,
+four,0,59,1,6,002 861 416,476 488 518 621 665 1792
+four,1,58,0,0,,
+opposite_order,0,2157,0,0,,
+opposite_order,1,2156,0,0,,
+alternate_outline,0,2157,0,0,,
+alternate_outline,1,2156,0,0,,

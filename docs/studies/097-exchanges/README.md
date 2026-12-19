@@ -51,3 +51,5 @@ The original 060 550 square relies on H-1893 and two Dholavira records. The [pub
 Removing H-1893 alone or both Dholavira keys eliminates this square. Removing all three changes the independent parallels for the five tablets from **21 beginnings and 18 endings to 21 and 17**. The two other cuts still have zero parallels on one side. The proposed division therefore survives the loss of this supporting comparison.
 
 [Plan and additions](plan.md) · [Sources](sources.csv) · [All 24 sets](sets.csv) · [Filters](filters.csv) · [Exclusions](exclusions.csv) · [Outline test](outlines.csv) · [Reproduction](../../methods.md) · [Overview](../../../README.md)
+
+[Follow-up on Harappa tablets](../098-harappa/) · Do any of the four groups specify a count on another face?

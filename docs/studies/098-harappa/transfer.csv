@@ -1,0 +1,15 @@
+subset,train,test,train_designs,train_pairs,test_designs,mode,test_pairs,unseen,ambiguous,scored,correct,baseline,mode_all
+all,E,F,74,75,78,4,82,73,0,9,3,3,18
+all,F,E,78,82,74,3,75,66,0,9,3,3,22
+incised,E,F,23,23,40,4,44,39,0,5,2,3,16
+incised,F,E,40,44,23,3,23,18,0,5,2,0,2
+fair+,E,F,65,66,53,4,56,51,0,5,1,1,13
+fair+,F,E,53,56,65,3,66,61,0,5,1,2,20
+omit_target,E,F,73,74,77,4,81,73,0,8,2,2,17
+omit_target,F,E,77,81,73,3,74,66,0,8,2,3,22
+omit_1995,E,F,74,75,78,4,82,73,0,9,3,3,18
+omit_1995,F,E,78,82,74,3,75,66,0,9,3,3,22
+mirror,E,F,74,75,78,4,82,73,0,9,3,3,18
+mirror,F,E,78,82,74,3,75,66,0,9,3,3,22
+E_plus_ET,E,F,78,79,78,4,82,72,0,10,3,3,18
+E_plus_ET,F,E,78,82,78,3,79,69,0,10,3,3,25
