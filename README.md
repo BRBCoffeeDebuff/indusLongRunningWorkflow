@@ -102,6 +102,7 @@ The [baseline guide](docs/baseline.md) starts with one public transcription, 4,6
 | [149 · Can tablet shape predict the other face?](docs/studies/149-crescent/) | Test a proposed link between a picture and a sign, and trace the sole format exception to two excavated rooms. |
 | [150 · Contexts at 332 archaeological sites](docs/studies/150-sites/) | Compare 232 development sites across seven regions and reserve 100 new sites for future tests. [Download the tables](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/site-cohort.zip). |
 | [151 · What can a sealing establish?](docs/studies/151-evidence/) | Review administrative evidence at three sites, inspect coverage at 232 and reproduce a three-way language model benchmark. |
+| [152 · Artifacts, rooms and writing](docs/studies/152-inventories/) | Search the same source collections in both groups, trace artifacts to their find contexts and retrieve original text editions. |
 
 ## Repository guide
 
@@ -111,6 +112,8 @@ The [baseline guide](docs/baseline.md) starts with one public transcription, 4,6
 - [docs/figures/](docs/figures/) contains schematic drawings. [docs/](docs/) also holds illustrated PDFs and two interactive viewers. The large source archives, historical working files and private copies of scans stay outside the repository.
 
 ## Current work on tablets, seals and pottery
+
+**[Study 152](docs/studies/152-inventories/) applies the same inventory process to all 332 sites.** The 100 reserved sites have their own [records](docs/studies/152-inventories/holdout.jsonl.gz) and [CDLI text editions](docs/studies/152-inventories/holdout.atf.gz). They remain separate during discovery. The [coverage table](docs/studies/152-inventories/coverage.csv) exposes important gaps, including no matched fields for the reserved Indus sites in the pinned sign catalogue. [Query a single site, context or text](docs/studies/152-inventories/access.md).
 
 **[Study 151](docs/studies/151-evidence/) asks whether seals authenticated trade.** A sealed gold account at Malyan provides direct evidence of accounting. At Ebla, a proposed official appears to have a name in common with a cylinder seal. The evidence reviewed does not establish a specific commercial transfer. [Query the evidence](docs/studies/151-evidence/access.md) or inspect the [language model experiment](docs/studies/151-evidence/scores.csv). The graph recovered an additional complete set of sources, but answer accuracy stayed at 4/12 and the model strongly favored the first option.
 

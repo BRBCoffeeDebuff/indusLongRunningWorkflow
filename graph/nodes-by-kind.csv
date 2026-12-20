@@ -6,13 +6,14 @@ sign,3559
 transcription_record,3008
 adjacent_pair,2529
 test_result,2237
-published_reference,2037
+published_reference,2073
 source_note,1974
 image_index,1712
 sequence_equivalence,1647
 transliterated_number,1487
 reference_character,1204
-published_table,623
+inventory,1026
+published_table,629
 heldout_score,594
 readable_example,575
 sumerian_seal,512
@@ -72,8 +73,8 @@ cdli,67
 sumerian_shared_ending,67
 sign_span,63
 prediction_check,61
+published_study,60
 stroke_position,60
-published_study,59
 forecast,54
 hypothesis,53
 single_position_variant,53
@@ -334,7 +335,6 @@ excavation_unit,1
 faunal_observation,1
 form,1
 iconographic_comparison,1
-inventory,1
 known_grouping,1
 linguistic_hypothesis,1
 location,1

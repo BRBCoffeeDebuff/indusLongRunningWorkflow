@@ -18,6 +18,8 @@ The diagrams simplify the shapes. Numbers identify catalogue signs. Brown marks 
 
 ## Where the evidence got stronger
 
+**Will the reserve support the same questions?** [Study 152](studies/152-inventories/) collected inventories on both sides. The two groups now have original CDLI text extracts and matching context fields. Coverage is unequal. Only 11 reserved sites have literal room mentions and 19 have writing leads. Four have both an edition index and a room mention somewhere at the site. A documented same-room find still needs verification. The original split placed known Indus catalogue localities in development.
+
 **How much does a shared location tell us?** [Study 151](studies/151-evidence/) found two sites with a reported weight standard, seal evidence and an exchange argument. Only one joined these within a bounded phase. No reviewed case joined all three at room scale or finer. Malyan, outside the screen, offers a stronger clue about accounting because the seal and gold account share an object. A language model recovered no more correct answers with graph access than with text search. Moving the same options exposed strong position bias.
 
 **Can a site tell us what was inside a container?** [Study 150](studies/150-sites/) joins samples to contexts across seven regions. At Megiddo a grain bin yielded an olive stone for dating. At Malyan the gold account and the two charcoal samples share an excavation area but have three different lot numbers. We separated 232 development sites from 100 reserved sites. The reserved sites are for future outcomes. Neither a site match nor a room label establishes what a sign means.

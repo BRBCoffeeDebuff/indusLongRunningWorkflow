@@ -1,0 +1,33 @@
+site_id,split,reference,unit,item,writing,relation
+I05,holdout,report01,surface,Pottery on the surface suggested Late Harappan and Painted Grey Ware phases.,unassessed,Do not transfer a surface sherd to the excavated sounding.
+I16,holdout,report02,"dune group, Datrana IV",Anarta and Early Harappan pottery and a microlithic component are reported.,unassessed,The site name spans several dunes. No sample-to-sherd identification.
+I17,holdout,report03,Period I,Thick red vessels have painted geometric patterns and sometimes incision. Grey ware also occurs.,incisions,Decoration alone cannot establish writing.
+I21,holdout,report04,fortified settlement,"The discussion describes a room, a pillar base and stairs as well as a separate ceramic sequence.",unassessed,Do not assign sherds to the room or infer the status of its occupants.
+I29,holdout,report05,site,The chart indexes charred seed evidence with a Willcox 1992 reference.,unassessed,No artifact or room identification from a seed reference.
+I30,holdout,report06,site,"The Japanese account lists geometric painted pottery, human and animal figurines and blade tools.",unassessed,Site association only.
+I32,holdout,report07,pits,"The pit assemblages include sherds, animal remains, steatite microbeads and reed-impressed burnt clay.",unassessed,Reported across pits. Do not infer one sealed deposit.
+I38,holdout,report08,Masudpur VII,The account assigns local ceramics to the Haryana Harappan tradition.,unassessed,Keep separate from Masudpur I and from dated plant samples.
+I45,holdout,report09,lower occupation,Microliths and some pottery occur in an occupation below the later camp.,unassessed,Stratigraphic separation precludes merging the two occupations.
+I46,holdout,report10,Harappan level,The account reports a button-shaped terracotta seal bearing a fish pattern on a reused stud handle.,motif,No phonetic value. The oval structure belongs to a later period.
+I49,holdout,report11,earlier subperiod,"The report associates slipped sherds, microlithic blades and segmented faience beads.",unassessed,No single deposition implied.
+I51,holdout,report12,catalogue Rgp-1 and Rgp-2,The editors distinguish the traceable sherd from another reproduced series of marks.,marks,The status of the pot marks as writing is unresolved.
+I56,holdout,report13,overlap phase,"The report lists Late Harappan pottery, black slipped ware and plain grey ware.",unassessed,Period-level association only.
+I57,holdout,report14,cemetery,"The excavation summary reports graves with grave furniture, with variation in skeletal preservation or presence.",unassessed,Does not identify one tomb assemblage.
+I61,holdout,report15,site,"The entry lists lapis beads, microliths, figurine fragments, bangles and a steatite vessel.",unassessed,Association in the site account alone.
+I63,holdout,report16,dune deposit,The project investigates a microlithic deposit and its relationship to biological remains.,unassessed,Earlier occupation. Do not transfer to the Harappan plant record.
+N11326,holdout,report17,"single-room house floor, Acropolis Northwest",A pile of 18 tablets and fragments lay on the floor across the street from the administrative building.,tablets,The excavators describe school texts. The building across the street is a separate unit.
+N16193,holdout,report18,"N 120, palace area","The entry associates the Tulpun-naya family archive and other tablets, including military material, with N 120.",archive,The grouping does not identify the authors of all records.
+E37,holdout,report19,rubbish mound north of Valley Temple,The cult business papers are reported from a rubbish mound near the town wall.,papyri,A discard location does not identify the writing office.
+N15860,holdout,report20,oval enclosure,"The account reports principally numerical tablets, seals, sealings and ceramics inside the enclosure.",numerical tablets,An enclosure can contain multiple buildings and deposits.
+N20284,holdout,report21,"Sarıkaya palace, storerooms and bulla odası",The author reports numerous bullae with impressions of this seal across the stores and bulla room.,seal impressions,A repeated impression is not evidence for one consignment.
+N13050,holdout,report22,"room north of Seti temple, Late Seti level",A fragment with two vertical columns of hieroglyphs was found in the room.,hieroglyphs,The architectural identification is tentative. Reuse remains possible.
+N1190,development,report23,"House F, Room 205, level X floor 2",The excavation photograph documents several tablets in this room.,tablets,Specific floor. An instructional function is a separate interpretation.
+N9783,development,report24,near southern fortress wall,"The guide reports an archive of ostraca, mostly in ancient Hebrew script. It lists 17 addressed to Elyashiv.",ostraca,Later fortress evidence. Never assign to the Early Bronze Age settlement.
+N3402,development,report25,archive attribution,This publication treats a Hittite fragment as a festival text.,tablet,No room allocated from the modern archive title.
+I19,development,report26,"Mound E, Trench 11, outside perimeter wall",The authors describe 22 incised steatite tablets in secondary Period 3B deposits.,tablets,Recovery in secondary deposits does not locate manufacture or use.
+I54,development,report27,site,The account reports symbols on a convex-sided bowl from Rojdi.,marks,Do not copy the attribution to Rangpur or use the comparison as a decipherment.
+I51,holdout,report28,site,The excavator describes numerous potsherds with graffiti.,marks,Edition coverage is narrower than the excavator's assemblage. Retain both reports.
+N2494,development,report29,debris in and around graves,The deposits include stamp-impressed clay container sealings and LC 2–3 ceramics.,seal impressions,A find in debris need not be a grave offering.
+E02,development,report30,"site, 1903 excavations",The museum describes a commemorative stela with a vignette and inscription dedicated to Tetisheri.,stela,The entry does not put it with the early tags.
+N15936,development,report31,Acropole sequence,The article describes the regional period represented in the Acropole and the numerical and ideographic signs of Proto-Elamite tablets.,period reference,Chronological context only. No individual tablet-to-layer link.
+I04,development,report32,site,"The author mentions Harappan sherds, shell bangles and tall pointed-base jars at Bagasra.",unassessed,The proposal about ship transport does not follow from find association alone.

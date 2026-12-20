@@ -19,7 +19,7 @@ first_stored,2529
 second_stored,2529
 tested_by,2304
 catalogue_match,2272
-lists_reference,2037
+lists_reference,2073
 example,1934
 publication_evidence,1835
 indexed_picture,1712
@@ -31,10 +31,12 @@ observed_number_pair,1116
 area_test,1115
 unicode_entry,1071
 includes_evidence,910
+reference_source,853
 readable_comparison,827
+supplement,694
 attested_on,676
 inscribed_face,668
-publishes,623
+publishes,629
 examined,619
 catalogued_sign,594
 evaluated_position,594
@@ -63,6 +65,8 @@ context_case,343
 case_site,340
 in_region,340
 contains_code,338
+case_inventory,332
+inventory_basis,332
 at_end,319
 carries_legend,315
 one_target_example,309
@@ -460,7 +464,6 @@ model_of,4
 plate_review,4
 possible_parallel,4
 proposed_component,4
-reference_source,4
 reported_imprint_parallel,4
 reported_trace,4
 same_grid_and_stratum,4
@@ -736,7 +739,6 @@ similar_figure_count,1
 source_disagreement,1
 stamp_on_closure,1
 structural_analogy,1
-supplement,1
 supplement_from_plate,1
 supported_on_left,1
 test_by_analogy,1

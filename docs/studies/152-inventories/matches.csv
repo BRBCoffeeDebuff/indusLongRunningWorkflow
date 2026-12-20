@@ -1,0 +1,167 @@
+source,site_id,label,status
+cdli,E02,"Abdju (mod. Abydos, Egypt)",catalogue
+cdli,N10171,uncertain (mod. Lidar Höyük),catalogue
+cdli,N10516,Isqalluna (mod. Ashkelon),catalogue
+cdli,N10662,Qattara (mod. Tell al Rimah),catalogue
+cdli,N10662,Qattara (mod. Tell al Rimah) ?,candidate
+cdli,N10674,Ašnakkum (mod. Chagar Bazar),catalogue
+cdli,N10674,Chagar Bazar,catalogue
+cdli,N1068,uncertain (mod. Abu Salabikh),catalogue
+cdli,N1068,uncertain (mod. Abu Salabikh) ?,candidate
+cdli,N11326,Šubat-Enlil (mod. Leilan),catalogue
+cdli,N11326,Šubat-Enlil (mod. Leilan) ?,candidate
+cdli,N1167,Ur (mod. Tell Muqayyar),catalogue
+cdli,N1167,Ur (mod. Tell Muqayyar) ?,candidate
+cdli,N1190,Nippur (mod. Nuffar),catalogue
+cdli,N1190,Nippur (mod. Nuffar) ?,candidate
+cdli,N12944,uncertain (mod. Tell el-Hesi),catalogue
+cdli,N13062,uncertain (mod. Megiddo),catalogue
+cdli,N14206,uncertain (mod. Lachish),catalogue
+cdli,N15757,uncertain (mod. Tepe Yahya),catalogue
+cdli,N15860,uncertain (mod. Godin Tepe),catalogue
+cdli,N15936,Susa (mod. Shush),catalogue
+cdli,N15936,Susa (mod. Shush) ?,candidate
+cdli,N15939,uncertain (mod. Jebel Aruda),catalogue
+cdli,N15957,uncertain (mod. Tepe Sialk),catalogue
+cdli,N16193,Gasur/Nuzi (mod. Yorgan Tepe),catalogue
+cdli,N16193,Gasur/Nuzi (mod. Yorgan Tepe) ?,candidate
+cdli,N1724,Ugarit (mod. Ras Shamra),catalogue
+cdli,N1724,Ugarit (mod. Ras Shamra) ?,candidate
+cdli,N18849,Til Barsip (mod. Tell Ahmar),catalogue
+cdli,N2494,Nagar (mod. Tell Brak),catalogue
+cdli,N2494,Nagar (mod. Tell Brak) ?,candidate
+cdli,N2657,Mari (mod. Tell Hariri),catalogue
+cdli,N2657,Mari (mod. Tell Hariri) ?,candidate
+cdli,N303288,uncertain (mod. Hazor),catalogue
+cdli,N303304,Antipatris (mod. Tel Aphek),catalogue
+cdli,N303310,Nineveh,catalogue
+cdli,N303310,Nineveh (mod. Kuyunjik),catalogue
+cdli,N303310,Nineveh (mod. Kuyunjik) ?,candidate
+cdli,N303310,Nineveh (mod. Nebi Yunus),catalogue
+cdli,N303313,Anšan (mod. Tell Malyan),catalogue
+cdli,N303360,uncertain (mod. Beydar),catalogue
+cdli,N303362,Urkesh (mod. Tell Mozan),catalogue
+cdli,N303380,Girsu (mod. Tello),catalogue
+cdli,N303380,Girsu (mod. Tello) ?,candidate
+cdli,N303383,Shuruppak (mod. Fara),catalogue
+cdli,N303383,Šuruppak (mod. Fara),catalogue
+cdli,N303383,Šuruppak (mod. Fara) ?,candidate
+cdli,N303390,Hursagkalama (mod. Ingharra),catalogue
+cdli,N303390,Kish (mod. Tell Barguthiat),catalogue
+cdli,N303390,Kish (mod. Tell Ingharra),catalogue
+cdli,N303390,Kish (mod. Tell Ingharra) ?,candidate
+cdli,N303390,Kish (mod. Tell Uhaimir),catalogue
+cdli,N303390,Kish (mod. Tell Uhaimir) ?,candidate
+cdli,N303390,Kish (mod. Tell el-Bender),catalogue
+cdli,N303413,Kalhu (mod. Nimrud),catalogue
+cdli,N303413,Kalhu (mod. Nimrud) ?,candidate
+cdli,N303417,Hamath (mod. Hama),catalogue
+cdli,N303423,Sippar-Amnanum (mod. Tell ed-Der),catalogue
+cdli,N303423,Sippar-Amnanum (mod. Tell ed-Der) ?,candidate
+cdli,N303424,uncertain (mod. Hissar),candidate
+cdli,N303442,Dur-Kurigalzu (mod. Aqar Quf),catalogue
+cdli,N303475,uncertain (mod. Jemdet Nasr),catalogue
+cdli,N303475,uncertain (mod. Jemdet Nasr) ?,candidate
+cdli,N303517,uncertain (mod. Tepe Sofalin),catalogue
+cdli,N3305,Uruk (mod. Warka),catalogue
+cdli,N3305,Uruk (mod. Warka) ?,candidate
+cdli,N3402,Ḫattusa (mod. Boğazkale),catalogue
+cdli,N3450,uncertain (mod. Tell Hammam et-Turkman),catalogue
+cdli,N5701,Ebla (mod. Tell Mardikh),catalogue
+cdli,N6928,Terqa (mod. Ashara),catalogue
+cdli,N6928,Terqa (mod. Ashara) ?,candidate
+cdli,N9429,Ḫarbe (mod. Tell Chuera),catalogue
+cdli,N9773,Melidu (mod. Arslantepe),catalogue
+indus,I01,Alamgirpur,catalogue
+indus,I04,Gola Dhoro (Bagasra),catalogue
+indus,I06,Bala-kot,catalogue
+indus,I09,Banawali,catalogue
+indus,I10,Bhirrana,catalogue
+indus,I12,Tigrana,candidate
+indus,I13,Chanhu-daro,catalogue
+indus,I15,Daimabad,catalogue
+indus,I18,Farmana,catalogue
+indus,I19,Harappa,catalogue
+indus,I20,Hulas,catalogue
+indus,I22,Kalibangan,catalogue
+indus,I23,Kanmer,catalogue
+indus,I25,Khirsara,catalogue
+indus,I26,Kot-Diji,catalogue
+indus,I33,Lothal,catalogue
+indus,I40,Miri Qalat,catalogue
+indus,I42,Mohenjo-daro,catalogue
+indus,I43,Nausharo,catalogue
+indus,I44,Nindowari-damb,catalogue
+indus,I47,Pirak,catalogue
+indus,I50,Rakhigarhi,catalogue
+indus,I52,Rahman-deri,catalogue
+indus,I54,Rodji,catalogue
+indus,I55,Rupar,catalogue
+indus,I58,Shikarpur,catalogue
+indus,I59,Shortughai,catalogue
+indus,I60,Surkotada,catalogue
+indus,N1167,Ur,catalogue
+indus,N1190,Nippur,catalogue
+indus,N15757,Tepe Yahya,catalogue
+indus,N15936,Susa,catalogue
+indus,N303380,Girsu,catalogue
+indus,N303380,Tello,catalogue
+indus,N303390,Kish,catalogue
+met,E02,Abydos,catalogue
+met,E04,"Armant (Iuny, Hermonthis)",catalogue
+met,E06,Elkab,catalogue
+met,E07,Haraga,catalogue
+met,E08,Heliopolis (Ain Shams),catalogue
+met,E08,Heliopolis (Iunu; On),catalogue
+met,E11,Matmar,catalogue
+met,E13,Nag el-Deir,catalogue
+met,E17,Abu Rawash,catalogue
+met,E18,Abusir,catalogue
+met,E19,Elephantine,catalogue
+met,E21,Memphis,catalogue
+met,E21,Memphis (Mit Rahina),catalogue
+met,E23,North Saqqara,catalogue
+met,E23,Saqqara,catalogue
+met,E23,Saqqqara,catalogue
+met,E23,South Saqqara,catalogue
+met,E29,Dendera,catalogue
+met,E30,"Qift (Quft, Keft; Coptos)",catalogue
+met,E32,Meidum,catalogue
+met,E33,Qau,catalogue
+met,E34,Sedment,catalogue
+met,E34,Sidmant el-Gebel (Sedment),catalogue
+met,E35,"Asyut (Assiut, Siut; Lykopolis)",catalogue
+met,E35,Asyut (Lykopolis),catalogue
+met,E36,Hawara,catalogue
+met,E37,Lahun,catalogue
+met,E38,Naqada,catalogue
+met,E38,"Naqada (Nubt, Ombos)",catalogue
+met,E39,Deir Rifa,catalogue
+met,E39,Rifeh,catalogue
+met,E40,Serabit el-Khadim,catalogue
+met,N1167,Ur (modern Tell al-Muqayyar),catalogue
+met,N1190,Nippur,catalogue
+met,N1190,probably from Nippur,candidate
+met,N14206,Lachish (modern Tell ed-Duweir),catalogue
+met,N15883,Tureng Tepe,catalogue
+met,N15936,Susa,catalogue
+met,N15936,possibly from Susa,candidate
+met,N15957,Tepe Sialk,catalogue
+met,N15957,possibly from Tepe Sialk,candidate
+met,N16191,Hasanlu,catalogue
+met,N16191,probably from Hasanlu,candidate
+met,N16197,said to be from Geoy Tepe,candidate
+met,N303310,Nineveh,catalogue
+met,N303310,Nineveh (?),candidate
+met,N303310,probably from Nineveh,candidate
+met,N303310,said to be from Nineveh,candidate
+met,N303380,Girsu (modern Tello),catalogue
+met,N303380,probably from Girsu (modern Tello),candidate
+met,N303390,probably from Kish,candidate
+met,N303413,Nimrud (ancient Kalhu),catalogue
+met,N303419,Dinkha Tepe,catalogue
+met,N303424,Tepe Hissar,catalogue
+met,N3305,Uruk,catalogue
+met,N3305,Uruk (modern Warka),catalogue
+met,N3305,probably from Uruk (modern Warka),candidate
+met,N5705,Mishrifa (Qatna),catalogue

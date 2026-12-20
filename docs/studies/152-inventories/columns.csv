@@ -1,0 +1,10 @@
+collection,columns
+indus,field cisi carrier material area block room_grid excavation period phase depth condition complete sequence
+cdli,label type material period language genre atf square remarks qualification pids
+excavation,pid number
+met,id accession type title medium period date geography location locale locus expedition writing_flag
+dates,date_id lab material species context
+plants,row phase impressions
+egypt,phase setting observation
+atlas,id place periods categories
+reports,reference unit item writing relation

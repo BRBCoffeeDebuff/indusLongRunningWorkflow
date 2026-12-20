@@ -1,0 +1,333 @@
+site_id,site,region,block,split,samples,context_strings,plant_rows,egypt_entries,atlas_entries,reports,indus_objects,indus_fields,indus_room_grid_fields,cdli_ids,cdli_atf,cdli_with_lines,cdli_findspots,cdli_excavation_numbers,museum_records,museum_loci,museum_writing_flags,literal_room_strings,artifacts,rooms,chronology,settlement,trade,economy,weights,seals,writing,associations,coverage,disagreements
+E01,Abusir el-Meleq,Egypt,E01,holdout,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,unresolved,common_pass,unassessed
+E02,Abydos,Egypt,E02,development,0,0,0,1,0,1,0,0,0,186,0,0,186,0,400,285,21,3,indexed,mention,indexed,lead,unresolved,lead,lead,lead,lead,lead,common_pass,unassessed
+E03,El Adaima,Egypt,E03,development,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,unresolved,common_pass,unassessed
+E04,Armant,Egypt,E04,development,0,0,0,1,0,0,0,0,0,0,0,0,0,0,4,0,1,0,indexed,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,lead,unresolved,common_pass,unassessed
+E05,Buto,Egypt,E05,development,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,lead,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,unresolved,common_pass,unassessed
+E06,Elkab,Egypt,E03,development,0,0,0,1,0,0,0,0,0,0,0,0,0,0,3,0,0,0,indexed,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,unresolved,common_pass,unassessed
+E07,Harageh,Egypt,E01,holdout,0,0,0,1,0,0,0,0,0,0,0,0,0,0,21,21,3,0,indexed,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,lead,lead,common_pass,unassessed
+E08,Heliopolis,Egypt,E08,development,0,0,0,1,0,0,0,0,0,0,0,0,0,0,8,0,1,0,indexed,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,lead,lead,common_pass,unassessed
+E09,Maadi,Egypt,E08,development,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,unresolved,common_pass,unassessed
+E10,Mahasna,Egypt,E02,development,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,unresolved,common_pass,unassessed
+E11,Matmar,Egypt,E11,holdout,0,0,0,1,0,0,0,0,0,0,0,0,0,0,19,19,0,0,indexed,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+E12,Minshat Abu Omar,Egypt,E12,development,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,unresolved,common_pass,unassessed
+E13,Naga ed-Deir,Egypt,E02,development,0,0,0,1,0,0,0,0,0,0,0,0,0,0,35,0,1,0,indexed,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,lead,unresolved,common_pass,unassessed
+E14,Qustul,Egypt,E14,development,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,unresolved,common_pass,unassessed
+E15,Turah,Egypt,E08,development,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,unresolved,common_pass,unassessed
+E16,Wadi Digla,Egypt,E08,development,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,unresolved,common_pass,unassessed
+E17,Abu Rowash,Egypt,E08,development,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,indexed,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,unresolved,common_pass,unassessed
+E18,Abusir,Egypt,E08,development,0,0,0,1,0,0,0,0,0,0,0,0,0,0,4,2,0,0,indexed,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+E19,Elephantine,Egypt,E19,development,0,0,0,1,0,0,0,0,0,0,0,0,0,0,4,1,0,0,indexed,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+E20,Helwan,Egypt,E08,development,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,unresolved,common_pass,unassessed
+E21,Memphis,Egypt,E08,development,0,0,0,1,0,0,0,0,0,0,0,0,0,0,88,3,6,0,indexed,unresolved,indexed,lead,unresolved,lead,unresolved,unresolved,lead,lead,common_pass,unassessed
+E22,Old Cairo,Egypt,E08,development,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,unresolved,common_pass,unassessed
+E23,Saqqara,Egypt,E08,development,0,0,0,1,0,0,0,0,0,0,0,0,0,0,520,95,15,7,indexed,mention,indexed,lead,unresolved,unresolved,lead,lead,lead,lead,common_pass,unassessed
+E24,Tell Ibrahim Awad,Egypt,E12,development,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,unresolved,common_pass,unassessed
+E25,Zawiyet el-Aryan,Egypt,E08,development,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,unresolved,common_pass,unassessed
+E26,Abu Ghurab,Egypt,E08,development,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,unresolved,common_pass,unassessed
+E27,Badari,Egypt,E11,holdout,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,unresolved,common_pass,unassessed
+E28,Bet Khallaf,Egypt,E02,development,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,unresolved,common_pass,unassessed
+E29,Denderah,Egypt,E29,development,0,0,0,1,0,0,0,0,0,0,0,0,0,0,151,82,15,0,indexed,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,lead,lead,common_pass,unassessed
+E30,Koptos,Egypt,E29,development,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,1,0,indexed,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,lead,lead,common_pass,unassessed
+E31,Kafr Ammar,Egypt,E01,holdout,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,unresolved,common_pass,unassessed
+E32,Meydum,Egypt,E01,holdout,0,0,0,1,0,0,0,0,0,0,0,0,0,0,31,1,1,0,indexed,unresolved,indexed,lead,unresolved,unresolved,lead,unresolved,lead,lead,common_pass,unassessed
+E33,Qau,Egypt,E11,holdout,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,indexed,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,unresolved,common_pass,unassessed
+E34,Sedment,Egypt,E01,holdout,0,0,0,1,0,0,0,0,0,0,0,0,0,0,11,0,0,0,indexed,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,unresolved,common_pass,unassessed
+E35,Asyut,Egypt,E11,holdout,0,0,0,1,0,0,0,0,0,0,0,0,0,0,45,2,4,0,indexed,unresolved,indexed,lead,unresolved,lead,unresolved,unresolved,lead,lead,common_pass,unassessed
+E36,Hawara,Egypt,E01,holdout,0,0,0,1,0,0,0,0,0,0,0,0,0,0,2,0,0,0,indexed,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+E37,Lahun,Egypt,E01,holdout,0,0,0,1,0,1,0,0,0,0,0,0,0,0,79,31,0,7,indexed,mention,indexed,lead,unresolved,unresolved,unresolved,unresolved,lead,lead,common_pass,unassessed
+E38,Naqada,Egypt,E29,development,0,0,0,1,0,0,0,0,0,0,0,0,0,0,6,0,1,0,indexed,unresolved,indexed,lead,unresolved,unresolved,unresolved,lead,lead,lead,common_pass,unassessed
+E39,Rifeh,Egypt,E11,holdout,0,0,0,1,0,0,0,0,0,0,0,0,0,0,10,4,0,0,indexed,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+E40,Serabit el-Khadim,Egypt,E40,development,0,0,0,1,0,0,0,0,0,0,0,0,0,0,37,0,4,0,indexed,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,lead,lead,common_pass,unassessed
+I01,Alamgirpur,Indus,I01,development,0,0,2,0,0,0,3,3,0,0,0,0,0,0,0,0,0,0,indexed,unresolved,indexed,unresolved,unresolved,lead,unresolved,unresolved,indexed,unresolved,common_pass,unassessed
+I03,Babar Kot,Indus,I03,development,0,0,5,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,lead,unresolved,indexed,unresolved,unresolved,lead,unresolved,unresolved,unresolved,unresolved,common_pass,unassessed
+I04,Bagasra,Indus,I04,development,0,0,1,0,0,1,6,6,0,0,0,0,0,0,0,0,0,0,indexed,unresolved,indexed,unresolved,unresolved,lead,unresolved,lead,indexed,lead,common_pass,unassessed
+I05,Bahola,Indus,I05,holdout,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,lead,unresolved,indexed,unresolved,unresolved,lead,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+I06,Balakot,Indus,I06,development,0,0,2,0,0,0,7,7,0,0,0,0,0,0,0,0,0,0,indexed,unresolved,indexed,unresolved,unresolved,lead,unresolved,lead,indexed,unresolved,common_pass,unassessed
+I08,Balu,Indus,I08,development,0,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,unresolved,unresolved,lead,unresolved,unresolved,unresolved,unresolved,common_pass,unassessed
+I09,Banawali,Indus,I09,development,0,0,2,0,0,0,26,26,0,0,0,0,0,0,0,0,0,0,indexed,unresolved,indexed,unresolved,unresolved,lead,unresolved,lead,indexed,unresolved,common_pass,unassessed
+I10,Bhirrana,Indus,I10,development,0,0,1,0,0,0,6,6,0,0,0,0,0,0,0,0,0,0,indexed,unresolved,indexed,unresolved,unresolved,lead,unresolved,lead,indexed,unresolved,common_pass,unassessed
+I11,Burj,Indus,I11,development,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,unresolved,unresolved,lead,unresolved,unresolved,unresolved,unresolved,common_pass,unassessed
+I12,Burthana-Tigrana,Indus,I12,development,0,0,1,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,indexed,unresolved,indexed,unresolved,unresolved,lead,unresolved,unresolved,indexed,unresolved,common_pass,unassessed
+I13,Chanhu-Daro,Indus,I13,development,0,0,1,0,0,0,72,74,71,0,0,0,0,0,0,0,0,0,indexed,room_or_grid,indexed,unresolved,unresolved,lead,unresolved,lead,indexed,lead,common_pass,unassessed
+I14,Dabli vas Chugta,Indus,I14,development,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,unresolved,unresolved,lead,unresolved,unresolved,unresolved,unresolved,common_pass,unassessed
+I15,Daimabad,Indus,I15,development,0,0,1,0,0,0,2,2,0,0,0,0,0,0,0,0,0,0,indexed,unresolved,indexed,unresolved,unresolved,lead,unresolved,lead,indexed,unresolved,common_pass,unassessed
+I16,Datrana,Indus,I16,holdout,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,lead,unresolved,indexed,unresolved,unresolved,lead,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+I17,Daulatpur,Indus,I17,holdout,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,lead,unresolved,indexed,unresolved,unresolved,lead,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+I18,Farmana,Indus,I18,development,0,0,1,0,0,0,7,8,2,0,0,0,0,0,0,0,0,0,indexed,room_or_grid,indexed,unresolved,unresolved,lead,unresolved,lead,indexed,lead,common_pass,unassessed
+I19,Harappa,Indus,I19,development,0,0,4,0,0,1,1921,2717,808,0,0,0,0,0,0,0,0,0,indexed,room_or_grid,indexed,unresolved,unresolved,lead,unresolved,lead,indexed,lead,common_pass,unassessed
+I20,Hulas,Indus,I20,development,0,0,2,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,indexed,unresolved,indexed,unresolved,unresolved,lead,unresolved,unresolved,indexed,unresolved,common_pass,unassessed
+I21,Juni Kuran,Indus,I21,holdout,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,lead,unresolved,indexed,unresolved,unresolved,lead,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+I22,Kalibangan,Indus,I14,development,0,0,2,0,0,0,197,212,140,0,0,0,0,0,0,0,0,0,indexed,room_or_grid,indexed,unresolved,unresolved,lead,unresolved,lead,indexed,lead,common_pass,unassessed
+I23,Kanmer,Indus,I23,development,0,0,5,0,0,0,8,10,0,0,0,0,0,0,0,0,0,0,indexed,unresolved,indexed,unresolved,unresolved,lead,unresolved,lead,indexed,unresolved,common_pass,unassessed
+I25,Khirsara,Indus,I25,development,0,0,2,0,0,0,4,4,0,0,0,0,0,0,0,0,0,0,indexed,unresolved,indexed,unresolved,unresolved,lead,unresolved,lead,indexed,unresolved,common_pass,unassessed
+I26,Kot Diji,Indus,I26,development,0,0,2,0,0,0,10,11,0,0,0,0,0,0,0,0,0,0,indexed,unresolved,indexed,unresolved,unresolved,lead,unresolved,unresolved,indexed,unresolved,common_pass,unassessed
+I27,Kunal,Indus,I11,development,0,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,lead,unresolved,indexed,unresolved,unresolved,lead,unresolved,unresolved,unresolved,unresolved,common_pass,unassessed
+I28,Kuntasi,Indus,I28,development,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,unresolved,unresolved,lead,unresolved,unresolved,unresolved,unresolved,common_pass,unassessed
+I29,Laduwala,Indus,I29,holdout,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,unresolved,unresolved,lead,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+I30,Lak Largai,Indus,I30,holdout,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,lead,unresolved,indexed,unresolved,unresolved,lead,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+I32,Loteshwar,Indus,I32,holdout,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,lead,unresolved,indexed,unresolved,unresolved,lead,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+I33,Lothal,Indus,I33,development,0,0,2,0,0,0,182,208,2,0,0,0,0,0,0,0,0,0,indexed,room_or_grid,indexed,unresolved,unresolved,lead,unresolved,lead,indexed,lead,common_pass,unassessed
+I35,Mahorana,Indus,I35,development,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,unresolved,unresolved,lead,unresolved,unresolved,unresolved,unresolved,common_pass,unassessed
+I37,MSD I,Indus,I37,development,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,unresolved,unresolved,lead,unresolved,unresolved,unresolved,unresolved,common_pass,unassessed
+I38,MSD VII,Indus,I38,holdout,0,0,3,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,lead,unresolved,indexed,unresolved,unresolved,lead,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+I39,Mehrgarh VII,Indus,I39,development,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,unresolved,unresolved,lead,unresolved,unresolved,unresolved,unresolved,common_pass,unassessed
+I40,Miri Qalat,Indus,I40,development,0,0,2,0,0,0,2,2,0,0,0,0,0,0,0,0,0,0,indexed,unresolved,indexed,unresolved,unresolved,lead,unresolved,lead,indexed,unresolved,common_pass,unassessed
+I41,Mitathal,Indus,I12,development,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,unresolved,unresolved,lead,unresolved,unresolved,unresolved,unresolved,common_pass,unassessed
+I42,Mohenjo-Daro,Indus,I42,development,0,0,1,0,0,0,1795,1923,1161,0,0,0,0,0,0,0,0,0,indexed,room_or_grid,indexed,unresolved,unresolved,lead,unresolved,lead,indexed,lead,common_pass,unassessed
+I43,Nausharo,Indus,I39,development,0,0,1,0,0,0,38,38,0,0,0,0,0,0,0,0,0,0,indexed,unresolved,indexed,unresolved,unresolved,lead,unresolved,lead,indexed,unresolved,common_pass,unassessed
+I44,Nindowari,Indus,I44,development,0,0,1,0,0,0,2,2,0,0,0,0,0,0,0,0,0,0,indexed,unresolved,indexed,unresolved,unresolved,lead,unresolved,lead,indexed,unresolved,common_pass,unassessed
+I45,Oriyo Timbo,Indus,I45,holdout,0,0,2,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,lead,unresolved,indexed,unresolved,unresolved,lead,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+I46,Padri,Indus,I46,holdout,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,lead,unresolved,indexed,unresolved,unresolved,lead,unresolved,lead,unresolved,lead,common_pass,unassessed
+I47,Pirak,Indus,I47,development,0,0,3,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,indexed,unresolved,indexed,unresolved,unresolved,lead,unresolved,lead,indexed,unresolved,common_pass,unassessed
+I49,Prabhas Pathan,Indus,I49,holdout,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,lead,unresolved,indexed,unresolved,unresolved,lead,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+I50,Rakhigarhi,Indus,I50,development,0,0,2,0,0,0,12,13,0,0,0,0,0,0,0,0,0,0,indexed,unresolved,indexed,unresolved,unresolved,lead,unresolved,lead,indexed,unresolved,common_pass,unassessed
+I51,Rangpur,Indus,I51,holdout,0,0,2,0,0,2,0,0,0,0,0,0,0,0,0,0,0,0,lead,unresolved,indexed,unresolved,unresolved,lead,unresolved,unresolved,lead,lead,common_pass,unassessed
+I52,Rehman Dheri,Indus,I52,development,0,0,2,0,0,0,2,2,0,0,0,0,0,0,0,0,0,0,indexed,unresolved,indexed,unresolved,unresolved,lead,unresolved,lead,indexed,unresolved,common_pass,unassessed
+I53,Rohira,Indus,I53,development,0,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,unresolved,unresolved,lead,unresolved,unresolved,unresolved,unresolved,common_pass,unassessed
+I54,Rojdi,Indus,I54,development,0,0,4,0,0,1,4,4,0,0,0,0,0,0,0,0,0,0,indexed,unresolved,indexed,unresolved,unresolved,lead,unresolved,unresolved,indexed,lead,common_pass,unassessed
+I55,Rupar,Indus,I55,development,0,0,1,0,0,0,3,5,0,0,0,0,0,0,0,0,0,0,indexed,unresolved,indexed,unresolved,unresolved,lead,unresolved,unresolved,indexed,unresolved,common_pass,unassessed
+I56,Sanghol,Indus,I56,holdout,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,lead,unresolved,indexed,unresolved,unresolved,lead,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+I57,Sanauli,Indus,I57,holdout,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,unresolved,unresolved,lead,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+I58,Shikarpur,Indus,I58,development,0,0,1,0,0,0,8,8,0,0,0,0,0,0,0,0,0,0,indexed,unresolved,indexed,unresolved,unresolved,lead,unresolved,lead,indexed,unresolved,common_pass,unassessed
+I59,Shortughai,Indus,I59,development,0,0,3,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,indexed,unresolved,indexed,unresolved,unresolved,lead,unresolved,lead,indexed,unresolved,common_pass,unassessed
+I60,Surkotada,Indus,I60,development,0,0,2,0,0,0,6,6,0,0,0,0,0,0,0,0,0,0,indexed,unresolved,indexed,unresolved,unresolved,lead,unresolved,lead,indexed,unresolved,common_pass,unassessed
+I61,Tarakai Qila,Indus,I61,holdout,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,lead,unresolved,indexed,unresolved,unresolved,lead,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+I62,Un,Indus,I62,development,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,lead,unresolved,indexed,unresolved,unresolved,lead,unresolved,unresolved,unresolved,unresolved,common_pass,unassessed
+I63,Vaharvo Timbo,Indus,I63,holdout,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,lead,unresolved,indexed,unresolved,unresolved,lead,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N10082,Gesher,Israel,N10082,development,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N10101,Nahal Zehora,Israel,N10101,development,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,unresolved,common_pass,unassessed
+N10106,Tell Kerma North,Syria,N10106,development,2,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N10128,Kilise Tepe,Anatolia,N10128,holdout,43,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,lead,unresolved,unresolved,unresolved,unresolved,common_pass,unassessed
+N10132,Ein Gedi,Israel,N10132,holdout,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,unresolved,common_pass,unassessed
+N10142,Timna,Israel,N10142,development,3,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N10159,Alanya,Anatolia,N10159,development,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N10171,Lidar Höyük,Anatolia,N10171,holdout,4,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,indexed,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,lead,unresolved,common_pass,unassessed
+N10232,Tell Yaqush,Israel,N10082,development,17,17,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,lead,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N10262,Sataf,Israel,N10262,development,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N1037,Cape Gelidonya,Anatolia,N1037,development,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,unresolved,common_pass,unassessed
+N10399,Pinarbasi,Anatolia,N10399,development,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,lead,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N10417,Arjoune,Syria,N10417,development,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N10516,Ashkelon,Israel,N10516,development,28,27,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,indexed,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,lead,lead,common_pass,unassessed
+N10529,Al-Hadithah,Iraq,N10529,development,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,unresolved,common_pass,unassessed
+N10662,Tell al Rimah,Iraq,N10662,holdout,1,1,0,0,0,0,0,0,0,504,13,13,0,492,0,0,0,0,indexed,unresolved,indexed,lead,unresolved,lead,unresolved,lead,indexed,lead,common_pass,unassessed
+N10664,Yanik Tepe,Iran,N10664,holdout,6,5,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N10674,Chagar Bazar,Syria,N10674,development,7,0,0,0,0,0,0,0,0,351,2,2,0,330,0,0,0,0,indexed,unresolved,indexed,lead,unresolved,lead,unresolved,lead,indexed,unresolved,common_pass,unassessed
+N1068,Abu Salabikh,Iraq,N1068,development,19,11,0,0,0,0,0,0,0,573,148,148,0,571,0,0,0,1,indexed,mention,indexed,lead,unresolved,lead,unresolved,unresolved,indexed,lead,common_pass,unassessed
+N10684,Selenkahiye,Syria,N10684,development,6,6,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,lead,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N10691,Karatas Semayük,Anatolia,N10691,development,7,7,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N10704,Beycesultan,Anatolia,N10704,development,1,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N10750,Tell Tweini,Syria,N10750,holdout,30,27,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N10793,al-Wad Terrace,Israel,N10101,development,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,unresolved,common_pass,unassessed
+N10806,Shunera 7,Israel,N10806,development,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,unresolved,common_pass,unassessed
+N10938,Nahal Mishmar,Israel,N10132,holdout,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,unresolved,common_pass,unassessed
+N11039,Telul eth-Thalathat II,Iraq,N11039,development,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,lead,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N1108,Miletos,Anatolia,N1108,holdout,20,20,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N11244,Tel Bet Yerah,Israel,N11244,development,18,17,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,unresolved,mention,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N11249,Motza,Israel,N10262,development,4,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N11326,Tell Leilan,Syria,N11326,holdout,151,141,0,0,0,1,0,0,0,436,5,5,0,425,0,0,0,1,indexed,mention,indexed,lead,unresolved,lead,unresolved,lead,indexed,lead,common_pass,unassessed
+N11594,Hassuna,Iraq,N11594,development,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N1167,Ur,Iraq,N1167,development,7,7,0,0,0,0,5,5,0,11279,6564,6097,48,9613,16,0,0,3,indexed,mention,indexed,lead,unresolved,lead,unresolved,lead,indexed,lead,common_pass,unassessed
+N1168,Nahal Oren,Israel,N10101,development,2,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,lead,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N1190,Nippur,Iraq,N1190,development,15,10,0,0,0,1,1,1,0,27650,6922,6828,805,2889,196,0,16,15,indexed,mention,indexed,lead,unresolved,lead,lead,lead,indexed,lead,common_pass,unassessed
+N12205,Tel Rehov,Israel,N12205,holdout,104,80,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,lead,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N12311,Khirbet Qeiyafa,Israel,N12311,development,30,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,unresolved,common_pass,unassessed
+N12944,Tell el-Hesi,Israel,N12944,development,4,4,0,0,0,0,0,0,0,1,1,1,0,0,0,0,0,0,indexed,unresolved,indexed,lead,unresolved,lead,unresolved,unresolved,indexed,lead,common_pass,unassessed
+N12947,Tel Erani,Israel,N12944,development,9,8,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,lead,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N12954,Tel Bareket,Israel,N12954,holdout,3,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N12956,Kabri,Israel,N12956,development,25,25,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,lead,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N13042,‘Uvda 9,Israel,N10142,development,9,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,unresolved,common_pass,unassessed
+N13045,Yotvata Hill,Israel,N10142,development,2,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N13046,Har Dimon,Israel,N13046,holdout,3,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,unresolved,mention,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N13047,Horvat 'Illin Tahtit,Israel,N12311,development,9,9,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,lead,unresolved,indexed,lead,unresolved,lead,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N13048,Nahal Refaim (Manahat),Israel,N10262,development,8,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N13050,Beth Shean,Israel,N12205,holdout,22,16,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,unresolved,mention,indexed,lead,unresolved,lead,unresolved,unresolved,lead,lead,common_pass,unassessed
+N13055,Beer Resisim,Israel,N13055,development,3,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N13056,Khirbet Hani (west),Israel,N12954,holdout,2,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N13058,Ein-Ziq,Israel,N13058,development,11,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N13059,Be'er Ora,Israel,N10142,development,5,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,unresolved,common_pass,unassessed
+N13061,Palmahim Quarry,Israel,N13061,development,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,unresolved,mention,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N13062,Megiddo (Tell al-Mutesellim),Israel,N10101,development,123,115,0,0,0,0,0,0,0,2,1,1,1,0,0,0,0,1,indexed,mention,indexed,lead,unresolved,lead,unresolved,lead,indexed,lead,common_pass,unassessed
+N13063,Tel Yarmuth,Israel,N12311,development,37,37,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N13069,Shaharut IV,Israel,N10142,development,3,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N13070,Hartuv,Israel,N12311,development,2,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N13137,Tell Yokneam,Israel,N10101,development,17,14,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N13160,Nahal Lahat,Israel,N13160,development,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,unresolved,common_pass,unassessed
+N13166,Tel Qasile,Israel,N12954,holdout,11,11,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N13167,Kfar Samir,Israel,N13167,development,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,unresolved,common_pass,unassessed
+N13316,Tell es-Safi,Israel,N12944,development,37,37,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,lead,unresolved,indexed,lead,unresolved,lead,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N14206,Lachish,Israel,N12944,development,37,32,0,0,0,0,0,0,0,16,0,0,0,0,80,0,1,0,indexed,unresolved,indexed,lead,unresolved,unresolved,unresolved,lead,lead,lead,common_pass,unassessed
+N1510,Çukuriçi Höyük,Anatolia,N1510,development,17,17,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,lead,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N1537,Alacahöyük,Anatolia,N1537,holdout,7,6,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,lead,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N15711,Tall-i Mushki,Iran,N15711,holdout,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,unresolved,common_pass,unassessed
+N15730,Gilat,Israel,N15730,development,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N15757,Tepe Yahya,Iran,N15757,development,3,2,0,0,0,0,1,1,1,28,28,28,0,0,0,0,0,0,indexed,room_or_grid,indexed,lead,unresolved,lead,unresolved,lead,indexed,lead,common_pass,unassessed
+N15759,Tell al-Judaidah,Anatolia,N15759,holdout,2,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N15860,Godin Tepe,Iran,N15860,holdout,20,20,0,0,0,1,0,0,0,39,10,10,0,39,0,0,0,0,indexed,unresolved,indexed,lead,unresolved,lead,unresolved,lead,indexed,lead,common_pass,unassessed
+N15875,Tepe Ghabrestan,Iran,N15875,development,7,7,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N15876,Tepe Zagheh,Iran,N15875,development,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,unresolved,common_pass,unassessed
+N15877,Tepe Sagzabad,Iran,N15875,development,21,17,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N15883,Tureng Tepe,Iran,N15883,holdout,4,2,0,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0,indexed,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N15922,Tel Dan,Israel,N15922,development,22,22,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,lead,unresolved,indexed,lead,unresolved,lead,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N15936,Susa,Iran,N15936,development,2,0,0,0,0,1,2,2,0,4254,2006,1992,62,290,11,0,1,0,indexed,unresolved,indexed,lead,unresolved,lead,unresolved,lead,indexed,lead,common_pass,unassessed
+N15939,Jebel Aruda,Syria,N15939,development,1,1,0,0,0,0,0,0,0,13,13,13,12,13,0,0,0,0,indexed,unresolved,indexed,lead,unresolved,lead,unresolved,unresolved,indexed,lead,common_pass,unassessed
+N1595,Öküzini cave,Anatolia,N1595,development,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,unresolved,common_pass,unassessed
+N15956,Tal-i Iblis,Iran,N15936,development,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N15957,Tepe Sialk,Iran,N15957,development,7,7,0,0,0,0,0,0,0,23,22,19,0,23,13,0,0,0,indexed,unresolved,indexed,lead,unresolved,lead,unresolved,unresolved,indexed,lead,common_pass,unassessed
+N16144,Tell Ghanem al-Ali,Syria,N16144,holdout,31,31,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N16168,Tepe Shizar,Iran,N16168,holdout,11,11,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N16190,Tol-e Nurabad,Iran,N16190,holdout,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,unresolved,common_pass,unassessed
+N16191,Hasanlu Tepe,Iran,N16191,development,56,54,0,0,0,0,0,0,0,0,0,0,0,0,400,0,0,0,indexed,unresolved,indexed,lead,unresolved,lead,unresolved,lead,unresolved,lead,common_pass,unassessed
+N16192,Inandik,Anatolia,N16192,holdout,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,lead,unresolved,unresolved,unresolved,unresolved,common_pass,unassessed
+N16193,Nuzi,Iraq,N16193,holdout,1,1,0,0,0,1,0,0,0,2704,344,344,797,1,0,0,0,0,indexed,unresolved,indexed,lead,unresolved,lead,unresolved,lead,indexed,lead,common_pass,unassessed
+N16197,Geoy Tepe,Iran,N16197,development,1,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,indexed,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N16199,Tell es Sweyhat,Syria,N16199,holdout,2,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,lead,unresolved,indexed,lead,unresolved,lead,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N16206,Yarim Tepe,Iran,N16206,development,2,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N16248,Tell Shoqet,Israel,N16248,development,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N1724,Ras Shamra (Ugarit),Syria,N1724,development,3,3,0,0,0,0,0,0,0,2215,11,11,7,2121,0,0,0,0,indexed,unresolved,indexed,lead,unresolved,lead,unresolved,lead,indexed,lead,common_pass,unassessed
+N17540,Jerablus Tahtani,Syria,N17540,development,8,8,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N18255,Çamlibel Tarlasi,Anatolia,N18255,development,6,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,lead,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N18537,Horvat Haluqim,Israel,N18537,holdout,7,7,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,lead,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N18814,Bestansur,Iraq,N18814,holdout,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N18822,Tepe Pardis,Iran,N18822,development,16,16,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N18834,Tell Ziyadeh,Syria,N10106,development,4,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,lead,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N18849,Tell Ahmar (Til Barsip),Syria,N18849,development,9,0,0,0,0,0,0,0,0,31,2,2,22,22,0,0,0,1,indexed,mention,indexed,lead,unresolved,lead,unresolved,unresolved,indexed,lead,common_pass,unassessed
+N19352,Seyitömer Höyük,Anatolia,N19352,development,2,2,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,unresolved,mention,indexed,lead,unresolved,lead,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N19353,Titriş Höyük,Anatolia,N19353,development,21,15,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N20284,Acemhöyük,Anatolia,N20284,holdout,5,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,lead,unresolved,indexed,lead,unresolved,unresolved,unresolved,lead,unresolved,lead,common_pass,unassessed
+N20294,Topakli,Anatolia,N20294,holdout,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,unresolved,common_pass,unassessed
+N20296,Xanthos,Anatolia,N20296,holdout,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,unresolved,common_pass,unassessed
+N20298,Limantepe,Anatolia,N20298,development,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,unresolved,common_pass,unassessed
+N2494,Tell Brak,Syria,N2494,development,24,20,0,0,0,1,0,0,0,159,110,102,6,48,0,0,0,8,indexed,mention,indexed,lead,unresolved,lead,unresolved,lead,indexed,lead,common_pass,unassessed
+N256,Umm el-Marra,Syria,N256,development,27,27,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N25719,Tell Keisan,Israel,N25719,development,9,9,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N25720,Beth Shemesh,Israel,N12311,development,16,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N25721,Tel Zayit,Israel,N12944,development,6,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N25722,Tell Miqne (Ekron),Israel,N12944,development,16,16,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N25726,Qubur al-Walayida,Israel,N25726,holdout,21,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,lead,unresolved,unresolved,unresolved,unresolved,common_pass,unassessed
+N25728,Atar Haroa,Israel,N18537,holdout,15,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,lead,unresolved,unresolved,unresolved,unresolved,common_pass,unassessed
+N25735,Tel Dor,Israel,N10101,development,20,15,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N2657,Mari,Syria,N2657,development,12,12,0,0,0,0,0,0,0,9762,2133,2132,5,719,0,0,0,0,indexed,unresolved,indexed,lead,unresolved,lead,unresolved,lead,indexed,lead,common_pass,unassessed
+N2909,Ilipinar,Anatolia,N2909,holdout,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N2960,Hacilartepe,Anatolia,N2909,holdout,11,11,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N3010,Tell Nebi Mend,Syria,N10417,development,9,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,unresolved,common_pass,unassessed
+N303236,Yeni Yeldeğirmentepe,Anatolia,N303236,development,8,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,unresolved,common_pass,unassessed
+N303237,Arvalya Höyük,Anatolia,N1510,development,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,unresolved,common_pass,unassessed
+N303238,Tel Akko (Acre),Israel,N25719,development,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,unresolved,common_pass,unassessed
+N303241,Nahal Boqer 66,Israel,N18537,holdout,7,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,unresolved,common_pass,unassessed
+N303242,Samar East,Israel,N10142,development,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,unresolved,common_pass,unassessed
+N303243,Har Shahmon,Israel,N303243,holdout,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,unresolved,common_pass,unassessed
+N303246,Sa'sa',Israel,N303246,development,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,unresolved,common_pass,unassessed
+N303253,Nahal Te'enim,Israel,N303253,development,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,unresolved,common_pass,unassessed
+N303263,Hazeva,Israel,N303263,holdout,11,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,unresolved,common_pass,unassessed
+N303274,Tell Abu Hawam,Israel,N13167,development,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,unresolved,common_pass,unassessed
+N303280,Tel Harasim,Israel,N12944,development,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N303287,Tell Qubr Abu al-‘Atiq,Syria,N303287,holdout,9,9,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N303288,Hazor,Israel,N303288,development,27,23,0,0,0,0,0,0,0,3,0,0,0,0,0,0,0,0,indexed,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,lead,lead,common_pass,unassessed
+N303290,Pitam,Israel,N303290,holdout,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,unresolved,common_pass,unassessed
+N303297,Kul Tepe Jolfa (Hadishahr),Iran,N303297,holdout,5,5,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N303300,Dava Göz,Iran,N303300,development,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N303301,El-Ahwat,Israel,N303301,holdout,4,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N303304,Aphek,Israel,N12954,holdout,2,0,0,0,0,0,0,0,0,2,0,0,0,0,0,0,0,0,indexed,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,lead,unresolved,common_pass,unassessed
+N303305,Sulem,Israel,N303305,holdout,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,unresolved,common_pass,unassessed
+N303307,Hirbemerdon Tepe,Anatolia,N303307,development,6,6,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,lead,unresolved,lead,common_pass,unassessed
+N303308,Jaffa,Israel,N12954,holdout,21,21,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N303309,Khani Masi,Iraq,N303309,development,4,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N303310,Nineveh,Iraq,N303310,holdout,9,9,0,0,0,0,0,0,0,26418,2460,2393,297,4,14,0,4,23,indexed,mention,indexed,lead,unresolved,lead,unresolved,lead,indexed,lead,common_pass,unassessed
+N303311,Baba Jilan,Iran,N303311,development,3,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N303313,Tal-I Malyan,Iran,N303313,development,32,24,0,0,0,0,0,0,0,100,23,23,88,88,0,0,0,0,indexed,unresolved,indexed,lead,unresolved,lead,unresolved,unresolved,indexed,lead,common_pass,unassessed
+N303315,Tell Qraya,Syria,N303315,development,3,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N303316,Tell Sheikh Hassan,Syria,N303316,development,9,9,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,lead,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N303355,Gurga Chiya,Iraq,N303355,development,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,lead,unresolved,unresolved,unresolved,unresolved,common_pass,unassessed
+N303359,Tell Arbid,Syria,N303359,development,126,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,lead,unresolved,unresolved,unresolved,unresolved,common_pass,unassessed
+N303360,Tell Beydar,Syria,N303360,holdout,34,34,0,0,0,0,0,0,0,225,224,219,0,219,0,0,0,2,indexed,mention,indexed,lead,unresolved,lead,unresolved,lead,indexed,lead,common_pass,unassessed
+N303362,Tell Mozan,Syria,N303362,holdout,2,2,0,0,0,0,0,0,0,40,40,39,1,25,0,0,0,0,indexed,unresolved,indexed,lead,unresolved,lead,unresolved,lead,indexed,lead,common_pass,unassessed
+N303363,Tell al-Raqa'i,Syria,N10106,development,2,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N303380,Telloh (Girsu),Iraq,N303380,development,1,1,0,0,0,0,2,2,0,38153,25310,24969,7,454,14,0,10,0,indexed,unresolved,indexed,lead,unresolved,lead,unresolved,lead,indexed,lead,common_pass,unassessed
+N303382,Tal-e Kureh,Iran,N303382,development,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,unresolved,common_pass,unassessed
+N303383,Tell Fara (Shuruppak),Iraq,N303383,development,1,1,0,0,0,0,0,0,0,885,749,749,0,217,0,0,0,0,indexed,unresolved,indexed,lead,unresolved,lead,unresolved,unresolved,indexed,lead,common_pass,unassessed
+N303385,Qalat-i Dinka,Iraq,N303385,development,10,10,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,lead,mention,indexed,lead,unresolved,lead,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N303387,Gird-i Rostam,Iraq,N303387,development,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N303388,Kınık Höyük,Anatolia,N303388,holdout,3,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,lead,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N303390,Kish,Iraq,N303390,development,1,0,0,0,0,0,2,2,0,2302,347,296,21,130,1,0,1,0,indexed,unresolved,indexed,lead,unresolved,lead,unresolved,lead,indexed,lead,common_pass,unassessed
+N303397,Nahal Rut XVII,Israel,N303397,holdout,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,unresolved,common_pass,unassessed
+N303404,Bakla Tepe,Anatolia,N303404,development,3,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,lead,unresolved,unresolved,unresolved,unresolved,common_pass,unassessed
+N303405,Kaman-Kalehöyük,Anatolia,N303405,development,23,23,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,lead,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N303406,Büyüktepe Höyük,Anatolia,N303406,development,3,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N303408,Derekutuğun,Anatolia,N303408,development,19,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,lead,unresolved,indexed,lead,unresolved,lead,unresolved,unresolved,unresolved,unresolved,common_pass,unassessed
+N303409,Shahr-i Sokhta,Iran,N303409,holdout,29,18,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,lead,unresolved,indexed,lead,unresolved,lead,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N303410,Tepe Sharafabad,Iran,N303410,development,4,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N303413,Nimrud,Iraq,N303413,holdout,2,2,0,0,0,0,0,0,0,2595,274,267,462,1439,323,0,11,48,indexed,mention,indexed,lead,unresolved,lead,unresolved,lead,indexed,lead,common_pass,unassessed
+N303417,Hama,Syria,N303417,development,5,5,0,0,0,0,0,0,0,20,1,1,18,0,0,0,0,15,indexed,mention,indexed,lead,unresolved,lead,unresolved,lead,indexed,lead,common_pass,unassessed
+N303419,Dinkha Tepe,Iran,N303419,holdout,16,15,0,0,0,0,0,0,0,0,0,0,0,0,26,0,0,0,indexed,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N303422,Kordlar Tepe,Iran,N303422,holdout,2,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,unresolved,mention,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N303423,Tell ed-Der,Iraq,N303423,holdout,3,0,0,0,0,0,0,0,0,728,221,198,0,372,0,0,0,0,indexed,unresolved,indexed,lead,unresolved,lead,unresolved,lead,indexed,unresolved,common_pass,unassessed
+N303424,Tepe Hissar,Iran,N303424,development,25,11,0,0,0,0,0,0,0,1,1,1,0,0,8,0,0,0,indexed,unresolved,indexed,lead,unresolved,lead,unresolved,unresolved,indexed,lead,common_pass,unassessed
+N303425,Khirbet Khatuniyeh,Iraq,N303425,development,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N303441,Tell Taya,Iraq,N10662,holdout,3,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N303442,Aqar Quf (Dur-Kurigalzu),Iraq,N303442,holdout,2,2,0,0,0,0,0,0,0,18,4,3,0,0,0,0,0,0,indexed,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,indexed,lead,common_pass,unassessed
+N303444,Sirkeli Höyük,Anatolia,N303444,development,26,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,unresolved,common_pass,unassessed
+N303453,Bakr Awa,Iraq,N303355,development,2,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N303469,Tell Feres,Syria,N2494,development,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,unresolved,common_pass,unassessed
+N303475,Jemdet Nasr,Iraq,N303475,development,3,2,0,0,0,0,0,0,0,281,242,233,0,212,0,0,0,0,indexed,unresolved,indexed,lead,unresolved,lead,unresolved,lead,indexed,lead,common_pass,unassessed
+N303477,Jezla,Syria,N16144,holdout,4,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N303478,Beilune,Syria,N16144,holdout,2,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N303482,Rosh Zayit,Israel,N25719,development,5,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N303484,Agrab Tepe,Iran,N16191,development,3,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N303494,Uşaklı Höyük,Anatolia,N303494,holdout,3,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,unresolved,mention,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N303499,Tell Tayinat,Anatolia,N303499,holdout,49,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,unresolved,common_pass,unassessed
+N303501,Khirbat el-‘Alya,Israel,N12311,development,3,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N303503,Kfar Vradim,Israel,N303503,development,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,unresolved,common_pass,unassessed
+N303504,Hazorea,Israel,N10101,development,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,unresolved,common_pass,unassessed
+N303505,Horvat Qishron,Israel,N303505,development,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,unresolved,common_pass,unassessed
+N303517,Tappeh Sofalin,Iran,N303517,development,5,5,0,0,0,0,0,0,0,11,11,11,0,11,0,0,0,0,indexed,unresolved,indexed,lead,unresolved,lead,unresolved,unresolved,indexed,lead,common_pass,unassessed
+N3063,Korucutepe,Anatolia,N3063,holdout,19,14,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,lead,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N3067,Gedikli,Anatolia,N3067,development,6,5,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,lead,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N309,Göltepe,Anatolia,N309,development,15,15,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N316,Sos Höyük,Anatolia,N316,development,36,36,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N3305,Uruk,Iraq,N3305,development,21,2,0,0,0,0,0,0,0,14376,5248,5184,5499,6949,7,0,6,158,indexed,mention,indexed,lead,unresolved,lead,unresolved,lead,indexed,lead,common_pass,unassessed
+N333,Gritille,Anatolia,N19353,development,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N3347,Besik-Yassitepe,Anatolia,N3347,development,18,18,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N335,Çadir Höyük,Anatolia,N335,development,10,10,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N3366,Kuruçay Höyük,Anatolia,N3366,development,7,7,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N3382,Kumtepe,Anatolia,N3347,development,5,5,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N3385,Nevali Çori,Anatolia,N19353,development,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N3401,Yassi Höyük (Gordion),Anatolia,N3401,development,65,47,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,lead,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N3402,Bogazköy,Anatolia,N18255,development,60,59,0,0,0,1,0,0,0,14519,11,11,1,4,0,0,0,3,indexed,mention,indexed,lead,unresolved,lead,unresolved,unresolved,indexed,lead,common_pass,unassessed
+N3425,Eskiyapar,Anatolia,N3425,development,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N3444,Kazane Höyük,Anatolia,N3444,development,3,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,lead,unresolved,indexed,lead,unresolved,lead,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N3450,Tell Hammam et-Turkman,Syria,N3450,development,4,4,0,0,0,0,0,0,0,2,1,1,0,2,0,0,0,0,indexed,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,indexed,lead,common_pass,unassessed
+N348,Boztepe,Anatolia,N348,holdout,3,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N3497,Rakefet cave,Israel,N10101,development,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N355,Kenan Tepe,Anatolia,N348,holdout,14,8,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N3674,Tepe Guran,Iran,N3674,development,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N3868,Tell Amarna,Syria,N17540,development,7,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,unresolved,common_pass,unassessed
+N392,Ege Gübre,Anatolia,N392,development,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N448,Hacinebi,Anatolia,N448,development,26,26,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N4791,Pessinus,Anatolia,N4791,development,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,unresolved,common_pass,unassessed
+N5308,Porsuk Hüyük,Anatolia,N5308,holdout,6,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,lead,unresolved,unresolved,unresolved,unresolved,common_pass,unassessed
+N5627,Tepecik (Makaraz Tepe),Anatolia,N5627,development,22,16,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N5701,Ebla,Syria,N5701,development,42,22,0,0,0,0,0,0,0,6893,1394,1392,6885,6886,0,0,0,0,indexed,unresolved,indexed,lead,unresolved,lead,unresolved,lead,indexed,lead,common_pass,unassessed
+N5705,Qatna,Syria,N5705,holdout,35,12,0,0,0,0,0,0,0,0,0,0,0,0,2,0,0,0,indexed,unresolved,indexed,lead,unresolved,lead,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N58,Çatalhöyük East,Anatolia,N58,development,3,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N6606,Al Rawda,Syria,N6606,development,12,11,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,unresolved,mention,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N6928,Tell Ashara (Terqa),Syria,N303315,development,2,2,0,0,0,0,0,0,0,145,12,12,0,115,0,0,0,0,indexed,unresolved,indexed,lead,unresolved,lead,unresolved,lead,indexed,lead,common_pass,unassessed
+N6929,Tell Mabtouh Sharqui,Syria,N6929,development,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N72,Kestel / Sarituzla Madeni,Anatolia,N309,development,6,6,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N73,Tilbes Höyük,Anatolia,N73,development,3,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N7465,El Kowm 2,Syria,N7465,holdout,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N770,Hassek Höyük,Anatolia,N770,development,26,23,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,lead,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N789,Hisarlik (Troy),Anatolia,N3347,development,165,159,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,lead,unresolved,unresolved,lead,lead,common_pass,unassessed
+N881,Demircihöyük,Anatolia,N881,holdout,82,81,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,lead,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N897,Norsuntepe,Anatolia,N3063,holdout,43,43,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,unresolved,mention,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N916,Ikiztepe,Anatolia,N916,development,15,13,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,lead,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N9429,Tell Chuera,Syria,N9429,holdout,12,12,0,0,0,0,0,0,0,97,0,0,0,97,0,0,0,1,indexed,mention,indexed,lead,unresolved,lead,unresolved,unresolved,lead,lead,common_pass,unassessed
+N9608,Tepe Farukhabad,Iran,N9608,holdout,3,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,lead,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N9609,Pulur-Sakyol,Anatolia,N9609,development,5,5,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N9773,Arslantepe,Anatolia,N9773,development,196,188,0,0,0,0,0,0,0,4,0,0,0,0,0,0,0,19,indexed,mention,indexed,lead,unresolved,lead,unresolved,unresolved,lead,lead,common_pass,unassessed
+N9782,Aphrodisias-Pekmez,Anatolia,N9782,development,13,12,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N9783,Arad,Israel,N13160,development,33,9,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,lead,unresolved,indexed,lead,unresolved,lead,unresolved,unresolved,lead,lead,common_pass,unassessed
+N9833,Tülintepe,Anatolia,N3063,holdout,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N9846,Tel el-Ifshar,Israel,N303253,development,26,19,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,lead,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N9848,Tel Nami,Israel,N10101,development,8,6,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,unresolved,unresolved,indexed,lead,unresolved,lead,unresolved,unresolved,unresolved,lead,common_pass,unassessed
+N9942,Shiqmim,Israel,N11244,development,2,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,unresolved,mention,indexed,lead,unresolved,unresolved,unresolved,unresolved,unresolved,lead,common_pass,unassessed

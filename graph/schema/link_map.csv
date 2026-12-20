@@ -87,6 +87,7 @@ carries,record,comparison,membership,recorded
 carries,transcription,comparison,membership,recorded
 carries_legend,document,text,sequence_part,recorded
 case_document,context,document,subject,recorded
+case_inventory,context,dataset,subject,recorded
 case_observation,context,observation,annotation,reported
 case_site,context,place,find_context,reported
 catalog_identifier_match,record,record,cross_reference,recorded
@@ -412,6 +413,7 @@ inscription_comparison,record,record,compares,comparison
 inspects,study,transcription,evaluation,evaluation
 interpreted_contact,observation,descriptor,material_trace,derived
 interprets_observation,claim,observation,interpretation,proposal
+inventory_basis,dataset,observation,evidence,derived
 inventory_conflict,record,record,qualification,dispute
 known_example,test,text,evidence,derived
 lacks_edge_in_shorter,sequence,sequence,qualification,dispute

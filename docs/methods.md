@@ -854,3 +854,7 @@ Give each study its own numbered directory. Record what was already known at the
 ## Reproduce Study 151
 
 The [protocol](studies/151-evidence/plan.md) defines the case screen and three retrieval methods. See [reproduction commands and queries](studies/151-evidence/access.md) for checking stored logs or repeating local inference. Run `python3 tools/comparative_evidence.py` against the verified graph. The [post hoc rotation](studies/151-evidence/position_scores.csv) uses the same questions and permutes both the answer and citation menus. Repeated prompts are diagnostic checks. They do not increase the number of independent questions.
+
+## Reproduce Study 152
+
+The [common inventory](studies/152-inventories/) uses the frozen site membership for routing records. Its [collection and access procedure](studies/152-inventories/access.md) describes the release hashes, source-specific fields, ID groups, context matching and read-only MCP service. Every site receives the same collection pass. The earlier development-only analysis in Study 151 remains reproducible. Keep that analysis and additional judgment labels out of the reserved inventory.
