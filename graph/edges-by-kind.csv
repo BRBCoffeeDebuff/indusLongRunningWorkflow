@@ -1,7 +1,7 @@
 kind,count
 observed_sign,15061
-transcribed_sign,12925
-mentions_record,12717
+transcribed_sign,12941
+mentions_record,12747
 normalized_sign,10324
 attested_role_heuristic,7596
 observed_on,7003
@@ -12,7 +12,7 @@ carrier,5418
 shares_observed_neighbor,5051
 motif,4686
 contains_line,4321
-catalogue_cross_reference,2915
+catalogue_cross_reference,2919
 candidate_evidence,2565
 shape_comparison,2548
 first_stored,2529
@@ -20,7 +20,7 @@ second_stored,2529
 tested_by,2286
 catalogue_match,2272
 example,1934
-lists_reference,1854
+lists_reference,1884
 publication_evidence,1835
 indexed_picture,1712
 has_code,1264
@@ -38,13 +38,13 @@ catalogued_sign,594
 evaluated_position,594
 predicted_sign,594
 target,594
-publishes,559
+publishes,566
 transcribed_on,552
 example_attestation,485
 observed_exact_slot_substitution,477
 whole_main,473
 includes_form,452
-catalogued_as,408
+catalogued_as,410
 candidate_single,406
 candidate_span,406
 context_left,406
@@ -218,6 +218,7 @@ contains_printed_pair,28
 fragment_test,28
 possible_series_member,28
 attributed_stamp,27
+cites,27
 observed_in_export,27
 precedes_sign,27
 reported_same_stamp,27
@@ -230,6 +231,7 @@ one_person_difference,24
 reviewed_for_rings,24
 seal_form,24
 tested_under,24
+tested_with,24
 fork_frame_candidate,23
 candidate_face,22
 published_copy,22
@@ -259,7 +261,6 @@ catalog_series,18
 object_test,18
 same_text_except_outline,18
 shares_reverse_group,18
-tested_with,18
 wider_check,18
 analogy_only,17
 reported_in,17
@@ -282,6 +283,7 @@ paired_stroke_comparison,15
 reviews_reading,15
 rim_evidence,15
 whole_prefix,15
+compares_record,14
 context_test,14
 family_test,14
 site_omission_prediction,14
@@ -327,6 +329,7 @@ circle_comparison,9
 contextual_comparison_not_translation,9
 covers_group,9
 evidence_for_analogy,9
+examines_sign,9
 exploratory_sum_test,9
 hypothesis,9
 includes_group,9
@@ -438,6 +441,7 @@ measured,4
 model_of,4
 plate_review,4
 possible_parallel,4
+proposed_component,4
 reference_source,4
 reported_imprint_parallel,4
 reported_trace,4
@@ -455,6 +459,7 @@ attested_example,3
 candidate_tail_loss,3
 compare_inner_pair,3
 compared_forms,3
+compares_gesture,3
 compares_pattern,3
 comparison_drop,3
 digital_parallel,3
@@ -496,6 +501,7 @@ structural_comparison,3
 suspension_model,3
 tested_reconstruction,3
 tests,3
+tests_claim,3
 tests_header,3
 trench_context,3
 based_on_illustration,2
@@ -506,6 +512,7 @@ common_seal_ending,2
 compared_drawing_and_impression,2
 compared_for_shape,2
 compares_choice,2
+concerns_find,2
 conflicting_location,2
 contrast_quantity_variation,2
 contrast_with,2
@@ -566,6 +573,7 @@ associated_with,1
 candidate_extension,1
 candidate_match,1
 candidate_parallel_right,1
+candidate_restoration,1
 catalog_identifier_match,1
 catalogue_alignment,1
 catalogued_survival,1
@@ -604,6 +612,7 @@ disputed_inventory,1
 disputed_substitution,1
 doubtful_reading,1
 edition_parallel,1
+examines_find,1
 excavation_report,1
 exception_unknown_order,1
 excluded_field_identification,1
@@ -616,9 +625,11 @@ found_with_lid,1
 four_highlights_in_scan,1
 four_sign_parallel,1
 fragment_under_review,1
+functional_analogy,1
 gloss_references,1
 graphic_alternative,1
 graphical_analogy_only,1
+has_transcription,1
 human_variant,1
 inventory_conflict,1
 layout_evidence,1

@@ -6,14 +6,15 @@
 
 **The live graph is maintained in Neon.** This GitHub snapshot and viewer are dated exports. See [how to check a release against Neon](postgres.md).
 
-The snapshot contains **51,715 nodes and 167,097 links**. It preserves the historical research graph through Study 96 and adds an index of all 52 reports from Studies 93–144, 559 CSV tables and 1,854 source entries. Browse [node counts](nodes-by-kind.csv) and [link counts](edges-by-kind.csv) directly on GitHub.
+The snapshot contains **51,761 nodes and 167,258 links**. It preserves the historical research graph through Study 96 and adds an index of all 53 reports from Studies 93–145, 566 CSV tables and 1,884 source entries. Browse [node counts](nodes-by-kind.csv) and [link counts](edges-by-kind.csv) directly on GitHub.
 
-## Try five paths
+## Try six paths
 
 Choose a starting point or search by label, sign number, study number or node ID. Select a connected card to move to it. The arrows show the direction of the stored link. Use the dropdown to choose a relationship and expand the corresponding line below the diagram to inspect its evidence. **Back** restores the previous filters.
 
 | Start | Follow | What to check |
 |---|---|---|
+| **DK 5081** | Select the ivory rod and follow both **catalogued as** links. Follow **concerns find** back to the two claims. | [Study 145](../docs/studies/145-figures/) explains why one reading has 122 and the other has 095 and 550. The diamond at the damaged end remains a proposal. |
 | **Egyptian W021** | Follow **unicode entry** for the documented Egyptian function. Follow **visual candidate** back to Indus 798. | [Check what the wine jars mean in Egyptian](scripts/) and compare the other two Egyptian candidates. |
 | **Tamil match** | Follow Indus 311 to Old Tamil RRA, then follow **tamil counterpart** to ற. | [Inspect the 19 visual candidates and reflection control](scripts/). |
 | **Disc H-248** | Select the H-248 transcription record under **catalogue cross reference**. Look at the two fields, then follow **transcribed sign** to 798. | The disc has seven signs on one face and two codes on the other. Compare the [order test](../docs/studies/093-discs/) with the four **shape comparison** links on 798. The readings *ka* and *še* (barley) belong to the comparison scripts. [Study 100](../docs/studies/100-comparison/) tests what those resemblances predict. |

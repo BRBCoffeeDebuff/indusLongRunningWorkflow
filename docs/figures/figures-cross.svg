@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="904" height="448" viewBox="0 0 904 448" role="img" aria-labelledby="title desc">
+<title id="title">Three seals and two ways to divide the marks on one ivory rod</title>
+<desc id="desc">M-161 has five rows of cells per grid and a figure joined to a crossed sign. M-401 and H-49 have three rows and a crossed sign without the figure. On DK 5081 one catalogue entry groups the central marks and another divides them. The diagram shows coding choices, not the surface of the rod.</desc>
+<defs>
+<g id="grid"><path d="M0 0H28V60H0Z M14 0V60"/></g>
+<g id="six"><use xlink:href="#grid"/><path d="M0 20H28 M0 40H28"/></g>
+<g id="ten"><use xlink:href="#grid"/><path d="M0 12H28 M0 24H28 M0 36H28 M0 48H28"/></g>
+<path id="cross" d="M0 0V56L42 0L49 8 M0 0L42 56L49 48"/>
+<path id="short" d="M0 0V22 M12 0V22 M24 0V22"/>
+</defs>
+<rect width="904" height="448" rx="14" fill="#fbf6ec"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#263c44">
+<g font-size="17" font-weight="bold" letter-spacing="1.2"><text x="32" y="37">SEAL</text><text x="245" y="37">PANELS</text><text x="418" y="37">CENTRE</text><text x="607" y="37">STROKES</text><text x="754" y="37">CODES</text></g>
+<path d="M32 53H872M32 151H872" stroke="#cec8ba" stroke-width="1.5"/>
+<g font-size="21" font-weight="bold"><text x="32" y="98">M-161</text><text x="32" y="195">M-401 · H-49</text></g>
+<g font-size="15"><text x="32" y="122">Mohenjo-daro</text><text x="32" y="219">Mohenjo-daro · Harappa</text></g>
+<g fill="none" stroke="#263c44" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+<use xlink:href="#ten" x="244" y="71"/><use xlink:href="#ten" x="284" y="71"/>
+<use xlink:href="#six" x="244" y="170"/><use xlink:href="#six" x="284" y="170"/>
+<use xlink:href="#cross" x="474" y="73"/><use xlink:href="#cross" x="474" y="171"/>
+<path d="M434 71V104L418 131M434 104L448 131M417 103L434 85L452 103L474 73" stroke="#ac4928" stroke-width="5"/>
+<use xlink:href="#short" x="635" y="90"/><use xlink:href="#short" x="635" y="188"/>
+</g>
+<g font-family="DejaVu Sans Mono, monospace" font-size="17"><text x="742" y="107">617 <tspan fill="#a23f21" font-weight="bold">122</tspan> 003</text><text x="742" y="205">617 550 003</text></g>
+<rect x="20" y="252" width="864" height="149" rx="10" fill="#e8eee9"/>
+<text x="38" y="282" font-size="19" font-weight="bold">One ivory rod · DK 5081</text>
+<g font-size="17"><text x="38" y="326">Record 2301</text><text x="38" y="376">Record 4045</text></g>
+<g fill="#fffaf4" stroke="#a84929" stroke-width="1.8"><rect x="366" y="298" width="157" height="38" rx="6"/><rect x="366" y="349" width="74" height="38" rx="6"/><rect x="449" y="349" width="74" height="38" rx="6"/></g>
+<g font-size="19" font-family="DejaVu Sans Mono, monospace"><text x="254" y="324">?   ?</text><text x="254" y="375">?   ?</text><text x="427" y="324">122</text><text x="386" y="375">095</text><text x="469" y="375">550</text><text x="564" y="324">003   002   ?</text><text x="564" y="375">003   002   ?</text></g>
+<text x="32" y="431" font-size="15">Schematic in catalogue order. Codes identify shapes. Question marks represent uncertain positions.</text>
+</g></svg>

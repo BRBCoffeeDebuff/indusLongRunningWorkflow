@@ -95,6 +95,7 @@ The [baseline guide](docs/baseline.md) starts with one public transcription, 4,6
 | [142 · One fish, three counts](docs/studies/142-animals/) | Inspect the animals on Harappa tablets, match inscriptions across shapes and separate two prisms assigned the same field number. |
 | [143 · What came before four strokes?](docs/studies/143-four/) | Propose a missing sign on H-2106, compare stroke spacing on four prisms and check a disputed link to a stamped goblet. |
 | [144 · When does a gap divide the strokes?](docs/studies/144-gaps/) | Check the regional use of two stroke groups, compare two counts for H-2238 and test a match between finds from unit 6560. |
+| [145 · Does the person change the sign?](docs/studies/145-figures/) | Compare four human compounds. Follow one ivory rod through two transcriptions and the excavation register. |
 
 ## Repository guide
 
@@ -104,6 +105,8 @@ The [baseline guide](docs/baseline.md) starts with one public transcription, 4,6
 - [docs/figures/](docs/figures/) contains schematic drawings. [docs/](docs/) also holds illustrated PDFs and two interactive viewers. The large source archives, historical working files and private copies of scans stay outside the repository.
 
 ## Current work on tablets, seals and pottery
+
+**[Study 145](docs/studies/145-figures/) traces two readings to one ivory rod from Room 29 at Mohenjo-daro.** On M-161 a person appears beside a crossed shape where M-401 and H-49 show the crossing alone. The opening panels also differ. Tests of four proposed compounds find no whole-line match outside the selected contexts. The Egyptian gesture for “offer” remains an analogy.
 
 **[Study 144](docs/studies/144-gaps/) finds a distinctive two-line layout at Chanhu-daro.** In the digital catalogue, two strokes followed by one occupy an entire line on six of ten comparable seals there and zero of 50 elsewhere. Mahadevan classified the slanted group as a single sign. None of 17 measurable copies of a Harappa design shows as wide a relative gap as H-2207. On H-301 the clearest division is near the top of the marks. Keeping the count and the arrangement separately preserves both observations. [See the diagrams](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/gaps.pdf).
 
@@ -238,6 +241,7 @@ Can the signs labelled 176 and 178 be distinguished on the original surfaces? [T
 ## Downloads
 
 - [Knowledge graph viewer · ZIP](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/graph/explore.zip) · [SQLite database · gzip](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/graph/indus.sqlite.gz) · [Guide, example queries and CSV export](graph/)
+- [Does the person change the sign? · Three-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/figures.pdf) · [One rod, two readings · SVG](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/figures/figures-cross.svg) · [Compared objects · CSV](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/studies/145-figures/objects.csv)
 - [When does a gap matter? · Five-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/gaps.pdf) · [Stroke spacing · CSV](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/studies/144-gaps/spacing.csv)
 - [What came before four strokes? · Four-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/four.pdf) · [Finds by excavation unit · CSV](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/studies/143-four/objects.csv)
 - [One fish, three counts · Four-page PDF](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/animals.pdf) · [Illustration checks · CSV](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/studies/142-animals/observations.csv)

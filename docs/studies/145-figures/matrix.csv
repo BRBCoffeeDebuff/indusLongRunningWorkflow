@@ -1,0 +1,289 @@
+figures,view,selection,forms,base,proposed,figure_frames,base_frames,shared
+exact,line,all,125,892,1,44,38,0
+exact,line,all,125,415,0,44,86,0
+exact,line,all,125,550,0,44,70,0
+exact,line,all,125,700,0,44,56,0
+exact,line,all,130,892,0,9,38,0
+exact,line,all,130,415,1,9,86,0
+exact,line,all,130,550,0,9,70,0
+exact,line,all,130,700,0,9,56,0
+exact,line,all,122,892,0,1,38,0
+exact,line,all,122,415,0,1,86,0
+exact,line,all,122,550,1,1,70,1
+exact,line,all,122,700,0,1,56,0
+exact,line,all,111,892,0,8,38,1
+exact,line,all,111,415,0,8,86,0
+exact,line,all,111,550,0,8,70,0
+exact,line,all,111,700,1,8,56,1
+grouped,line,all,125 126,892,1,45,38,0
+grouped,line,all,125 126,415,0,45,86,0
+grouped,line,all,125 126,550,0,45,70,0
+grouped,line,all,125 126,700,0,45,56,0
+grouped,line,all,130,892,0,9,38,0
+grouped,line,all,130,415,1,9,86,0
+grouped,line,all,130,550,0,9,70,0
+grouped,line,all,130,700,0,9,56,0
+grouped,line,all,122,892,0,1,38,0
+grouped,line,all,122,415,0,1,86,0
+grouped,line,all,122,550,1,1,70,1
+grouped,line,all,122,700,0,1,56,0
+grouped,line,all,111 110 116,892,0,9,38,1
+grouped,line,all,111 110 116,415,0,9,86,0
+grouped,line,all,111 110 116,550,0,9,70,0
+grouped,line,all,111 110 116,700,1,9,56,2
+exact,line,filtered,125,892,1,35,35,0
+exact,line,filtered,125,415,0,35,83,0
+exact,line,filtered,125,550,0,35,65,0
+exact,line,filtered,125,700,0,35,46,0
+exact,line,filtered,130,892,0,6,35,0
+exact,line,filtered,130,415,1,6,83,0
+exact,line,filtered,130,550,0,6,65,0
+exact,line,filtered,130,700,0,6,46,0
+exact,line,filtered,122,892,0,0,35,0
+exact,line,filtered,122,415,0,0,83,0
+exact,line,filtered,122,550,1,0,65,0
+exact,line,filtered,122,700,0,0,46,0
+exact,line,filtered,111,892,0,7,35,0
+exact,line,filtered,111,415,0,7,83,0
+exact,line,filtered,111,550,0,7,65,0
+exact,line,filtered,111,700,1,7,46,0
+grouped,line,filtered,125 126,892,1,36,35,0
+grouped,line,filtered,125 126,415,0,36,83,0
+grouped,line,filtered,125 126,550,0,36,65,0
+grouped,line,filtered,125 126,700,0,36,46,0
+grouped,line,filtered,130,892,0,6,35,0
+grouped,line,filtered,130,415,1,6,83,0
+grouped,line,filtered,130,550,0,6,65,0
+grouped,line,filtered,130,700,0,6,46,0
+grouped,line,filtered,122,892,0,0,35,0
+grouped,line,filtered,122,415,0,0,83,0
+grouped,line,filtered,122,550,1,0,65,0
+grouped,line,filtered,122,700,0,0,46,0
+grouped,line,filtered,111 110 116,892,0,7,35,0
+grouped,line,filtered,111 110 116,415,0,7,83,0
+grouped,line,filtered,111 110 116,550,0,7,65,0
+grouped,line,filtered,111 110 116,700,1,7,46,0
+exact,line,fair+,125,892,1,30,26,0
+exact,line,fair+,125,415,0,30,66,0
+exact,line,fair+,125,550,0,30,51,0
+exact,line,fair+,125,700,0,30,47,0
+exact,line,fair+,130,892,0,5,26,0
+exact,line,fair+,130,415,1,5,66,0
+exact,line,fair+,130,550,0,5,51,0
+exact,line,fair+,130,700,0,5,47,0
+exact,line,fair+,122,892,0,1,26,0
+exact,line,fair+,122,415,0,1,66,0
+exact,line,fair+,122,550,1,1,51,1
+exact,line,fair+,122,700,0,1,47,0
+exact,line,fair+,111,892,0,4,26,0
+exact,line,fair+,111,415,0,4,66,0
+exact,line,fair+,111,550,0,4,51,0
+exact,line,fair+,111,700,1,4,47,0
+grouped,line,fair+,125 126,892,1,31,26,0
+grouped,line,fair+,125 126,415,0,31,66,0
+grouped,line,fair+,125 126,550,0,31,51,0
+grouped,line,fair+,125 126,700,0,31,47,0
+grouped,line,fair+,130,892,0,5,26,0
+grouped,line,fair+,130,415,1,5,66,0
+grouped,line,fair+,130,550,0,5,51,0
+grouped,line,fair+,130,700,0,5,47,0
+grouped,line,fair+,122,892,0,1,26,0
+grouped,line,fair+,122,415,0,1,66,0
+grouped,line,fair+,122,550,1,1,51,1
+grouped,line,fair+,122,700,0,1,47,0
+grouped,line,fair+,111 110 116,892,0,4,26,0
+grouped,line,fair+,111 110 116,415,0,4,66,0
+grouped,line,fair+,111 110 116,550,0,4,51,0
+grouped,line,fair+,111 110 116,700,1,4,47,0
+exact,neighbors,all,125,892,1,39,33,2
+exact,neighbors,all,125,415,0,39,43,2
+exact,neighbors,all,125,550,0,39,38,0
+exact,neighbors,all,125,700,0,39,40,1
+exact,neighbors,all,130,892,0,8,33,0
+exact,neighbors,all,130,415,1,8,43,0
+exact,neighbors,all,130,550,0,8,38,0
+exact,neighbors,all,130,700,0,8,40,1
+exact,neighbors,all,122,892,0,1,33,0
+exact,neighbors,all,122,415,0,1,43,0
+exact,neighbors,all,122,550,1,1,38,1
+exact,neighbors,all,122,700,0,1,40,0
+exact,neighbors,all,111,892,0,8,33,1
+exact,neighbors,all,111,415,0,8,43,0
+exact,neighbors,all,111,550,0,8,38,0
+exact,neighbors,all,111,700,1,8,40,1
+grouped,neighbors,all,125 126,892,1,40,33,2
+grouped,neighbors,all,125 126,415,0,40,43,2
+grouped,neighbors,all,125 126,550,0,40,38,0
+grouped,neighbors,all,125 126,700,0,40,40,1
+grouped,neighbors,all,130,892,0,8,33,0
+grouped,neighbors,all,130,415,1,8,43,0
+grouped,neighbors,all,130,550,0,8,38,0
+grouped,neighbors,all,130,700,0,8,40,1
+grouped,neighbors,all,122,892,0,1,33,0
+grouped,neighbors,all,122,415,0,1,43,0
+grouped,neighbors,all,122,550,1,1,38,1
+grouped,neighbors,all,122,700,0,1,40,0
+grouped,neighbors,all,111 110 116,892,0,9,33,1
+grouped,neighbors,all,111 110 116,415,0,9,43,0
+grouped,neighbors,all,111 110 116,550,0,9,38,0
+grouped,neighbors,all,111 110 116,700,1,9,40,2
+exact,neighbors,filtered,125,892,1,32,31,2
+exact,neighbors,filtered,125,415,0,32,40,1
+exact,neighbors,filtered,125,550,0,32,34,0
+exact,neighbors,filtered,125,700,0,32,36,1
+exact,neighbors,filtered,130,892,0,5,31,0
+exact,neighbors,filtered,130,415,1,5,40,0
+exact,neighbors,filtered,130,550,0,5,34,0
+exact,neighbors,filtered,130,700,0,5,36,1
+exact,neighbors,filtered,122,892,0,0,31,0
+exact,neighbors,filtered,122,415,0,0,40,0
+exact,neighbors,filtered,122,550,1,0,34,0
+exact,neighbors,filtered,122,700,0,0,36,0
+exact,neighbors,filtered,111,892,0,7,31,0
+exact,neighbors,filtered,111,415,0,7,40,0
+exact,neighbors,filtered,111,550,0,7,34,0
+exact,neighbors,filtered,111,700,1,7,36,0
+grouped,neighbors,filtered,125 126,892,1,33,31,2
+grouped,neighbors,filtered,125 126,415,0,33,40,1
+grouped,neighbors,filtered,125 126,550,0,33,34,0
+grouped,neighbors,filtered,125 126,700,0,33,36,1
+grouped,neighbors,filtered,130,892,0,5,31,0
+grouped,neighbors,filtered,130,415,1,5,40,0
+grouped,neighbors,filtered,130,550,0,5,34,0
+grouped,neighbors,filtered,130,700,0,5,36,1
+grouped,neighbors,filtered,122,892,0,0,31,0
+grouped,neighbors,filtered,122,415,0,0,40,0
+grouped,neighbors,filtered,122,550,1,0,34,0
+grouped,neighbors,filtered,122,700,0,0,36,0
+grouped,neighbors,filtered,111 110 116,892,0,7,31,0
+grouped,neighbors,filtered,111 110 116,415,0,7,40,0
+grouped,neighbors,filtered,111 110 116,550,0,7,34,0
+grouped,neighbors,filtered,111 110 116,700,1,7,36,0
+exact,neighbors,fair+,125,892,1,26,21,2
+exact,neighbors,fair+,125,415,0,26,37,2
+exact,neighbors,fair+,125,550,0,26,29,0
+exact,neighbors,fair+,125,700,0,26,35,0
+exact,neighbors,fair+,130,892,0,5,21,0
+exact,neighbors,fair+,130,415,1,5,37,0
+exact,neighbors,fair+,130,550,0,5,29,0
+exact,neighbors,fair+,130,700,0,5,35,1
+exact,neighbors,fair+,122,892,0,1,21,0
+exact,neighbors,fair+,122,415,0,1,37,0
+exact,neighbors,fair+,122,550,1,1,29,1
+exact,neighbors,fair+,122,700,0,1,35,0
+exact,neighbors,fair+,111,892,0,4,21,0
+exact,neighbors,fair+,111,415,0,4,37,0
+exact,neighbors,fair+,111,550,0,4,29,0
+exact,neighbors,fair+,111,700,1,4,35,0
+grouped,neighbors,fair+,125 126,892,1,27,21,2
+grouped,neighbors,fair+,125 126,415,0,27,37,2
+grouped,neighbors,fair+,125 126,550,0,27,29,0
+grouped,neighbors,fair+,125 126,700,0,27,35,0
+grouped,neighbors,fair+,130,892,0,5,21,0
+grouped,neighbors,fair+,130,415,1,5,37,0
+grouped,neighbors,fair+,130,550,0,5,29,0
+grouped,neighbors,fair+,130,700,0,5,35,1
+grouped,neighbors,fair+,122,892,0,1,21,0
+grouped,neighbors,fair+,122,415,0,1,37,0
+grouped,neighbors,fair+,122,550,1,1,29,1
+grouped,neighbors,fair+,122,700,0,1,35,0
+grouped,neighbors,fair+,111 110 116,892,0,4,21,0
+grouped,neighbors,fair+,111 110 116,415,0,4,37,0
+grouped,neighbors,fair+,111 110 116,550,0,4,29,0
+grouped,neighbors,fair+,111 110 116,700,1,4,35,0
+exact,flank,all,125,892,1,39,27,0
+exact,flank,all,125,415,0,39,81,2
+exact,flank,all,125,550,0,39,54,1
+exact,flank,all,125,700,0,39,36,0
+exact,flank,all,130,892,0,5,27,0
+exact,flank,all,130,415,1,5,81,1
+exact,flank,all,130,550,0,5,54,1
+exact,flank,all,130,700,0,5,36,0
+exact,flank,all,122,892,0,0,27,0
+exact,flank,all,122,415,0,0,81,0
+exact,flank,all,122,550,1,0,54,0
+exact,flank,all,122,700,0,0,36,0
+exact,flank,all,111,892,0,7,27,0
+exact,flank,all,111,415,0,7,81,1
+exact,flank,all,111,550,0,7,54,1
+exact,flank,all,111,700,1,7,36,0
+grouped,flank,all,125 126,892,1,40,27,0
+grouped,flank,all,125 126,415,0,40,81,2
+grouped,flank,all,125 126,550,0,40,54,1
+grouped,flank,all,125 126,700,0,40,36,0
+grouped,flank,all,130,892,0,5,27,0
+grouped,flank,all,130,415,1,5,81,1
+grouped,flank,all,130,550,0,5,54,1
+grouped,flank,all,130,700,0,5,36,0
+grouped,flank,all,122,892,0,0,27,0
+grouped,flank,all,122,415,0,0,81,0
+grouped,flank,all,122,550,1,0,54,0
+grouped,flank,all,122,700,0,0,36,0
+grouped,flank,all,111 110 116,892,0,7,27,0
+grouped,flank,all,111 110 116,415,0,7,81,1
+grouped,flank,all,111 110 116,550,0,7,54,1
+grouped,flank,all,111 110 116,700,1,7,36,0
+exact,flank,filtered,125,892,1,32,25,0
+exact,flank,filtered,125,415,0,32,79,2
+exact,flank,filtered,125,550,0,32,50,1
+exact,flank,filtered,125,700,0,32,35,0
+exact,flank,filtered,130,892,0,2,25,0
+exact,flank,filtered,130,415,1,2,79,0
+exact,flank,filtered,130,550,0,2,50,0
+exact,flank,filtered,130,700,0,2,35,0
+exact,flank,filtered,122,892,0,0,25,0
+exact,flank,filtered,122,415,0,0,79,0
+exact,flank,filtered,122,550,1,0,50,0
+exact,flank,filtered,122,700,0,0,35,0
+exact,flank,filtered,111,892,0,7,25,0
+exact,flank,filtered,111,415,0,7,79,1
+exact,flank,filtered,111,550,0,7,50,1
+exact,flank,filtered,111,700,1,7,35,0
+grouped,flank,filtered,125 126,892,1,33,25,0
+grouped,flank,filtered,125 126,415,0,33,79,2
+grouped,flank,filtered,125 126,550,0,33,50,1
+grouped,flank,filtered,125 126,700,0,33,35,0
+grouped,flank,filtered,130,892,0,2,25,0
+grouped,flank,filtered,130,415,1,2,79,0
+grouped,flank,filtered,130,550,0,2,50,0
+grouped,flank,filtered,130,700,0,2,35,0
+grouped,flank,filtered,122,892,0,0,25,0
+grouped,flank,filtered,122,415,0,0,79,0
+grouped,flank,filtered,122,550,1,0,50,0
+grouped,flank,filtered,122,700,0,0,35,0
+grouped,flank,filtered,111 110 116,892,0,7,25,0
+grouped,flank,filtered,111 110 116,415,0,7,79,1
+grouped,flank,filtered,111 110 116,550,0,7,50,1
+grouped,flank,filtered,111 110 116,700,1,7,35,0
+exact,flank,fair+,125,892,1,31,20,0
+exact,flank,fair+,125,415,0,31,64,2
+exact,flank,fair+,125,550,0,31,41,1
+exact,flank,fair+,125,700,0,31,31,0
+exact,flank,fair+,130,892,0,3,20,0
+exact,flank,fair+,130,415,1,3,64,1
+exact,flank,fair+,130,550,0,3,41,0
+exact,flank,fair+,130,700,0,3,31,0
+exact,flank,fair+,122,892,0,0,20,0
+exact,flank,fair+,122,415,0,0,64,0
+exact,flank,fair+,122,550,1,0,41,0
+exact,flank,fair+,122,700,0,0,31,0
+exact,flank,fair+,111,892,0,4,20,0
+exact,flank,fair+,111,415,0,4,64,1
+exact,flank,fair+,111,550,0,4,41,0
+exact,flank,fair+,111,700,1,4,31,0
+grouped,flank,fair+,125 126,892,1,32,20,0
+grouped,flank,fair+,125 126,415,0,32,64,2
+grouped,flank,fair+,125 126,550,0,32,41,1
+grouped,flank,fair+,125 126,700,0,32,31,0
+grouped,flank,fair+,130,892,0,3,20,0
+grouped,flank,fair+,130,415,1,3,64,1
+grouped,flank,fair+,130,550,0,3,41,0
+grouped,flank,fair+,130,700,0,3,31,0
+grouped,flank,fair+,122,892,0,0,20,0
+grouped,flank,fair+,122,415,0,0,64,0
+grouped,flank,fair+,122,550,1,0,41,0
+grouped,flank,fair+,122,700,0,0,31,0
+grouped,flank,fair+,111 110 116,892,0,4,20,0
+grouped,flank,fair+,111 110 116,415,0,4,64,1
+grouped,flank,fair+,111 110 116,550,0,4,41,0
+grouped,flank,fair+,111 110 116,700,1,4,31,0

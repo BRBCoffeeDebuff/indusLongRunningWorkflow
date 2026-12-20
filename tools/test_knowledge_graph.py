@@ -49,6 +49,21 @@ class GraphTests(unittest.TestCase):
         self.assertFalse(self.db.execute("""SELECT 1 FROM edges WHERE kind='transcribed_sign'
             AND dst IN ('Indus:000','Indus:999')""").fetchone())
 
+    def test_rod_retains_both_readings(self):
+        rows = self.db.execute('''SELECT e.dst, e.properties, n.properties
+            FROM edges e JOIN nodes n ON e.dst=n.id
+            WHERE src='kg:find:MD:DK5081' AND e.kind='catalogued_as' ORDER BY e.dst''')
+        self.assertEqual([(name, json.loads(edge)['central_codes'], json.loads(node)['excavation'])
+                          for name, edge, node in rows],
+                         [('artifact_record:2301', '122', 'DK5081'),
+                          ('artifact_record:4045', '095 550', 'DK5081')])
+        claim, props = self.db.execute('''SELECT n.properties, e.properties
+            FROM nodes n JOIN edges e ON e.src=n.id
+            WHERE n.id='kg:claim:145:gesture' AND e.kind='functional_analogy'
+            AND e.dst='kg:glyph:U+130A0' ''').fetchone()
+        self.assertFalse(json.loads(claim)['translation_established'])
+        self.assertTrue(json.loads(props)['not_semantic_equivalence'])
+
     def test_comparisons_keep_donor_and_warning(self):
         rows = self.db.execute("""SELECT n.properties,e.properties FROM edges e JOIN nodes n ON e.dst=n.id
             WHERE e.kind='shape_comparison' AND e.src='Indus:798'""").fetchall()

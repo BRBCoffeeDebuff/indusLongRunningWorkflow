@@ -27,6 +27,16 @@ FROM kg.manifest
 ORDER BY table_name;
 ```
 
+**Trace both catalogue records for the same find.** [Study 145](../docs/studies/145-figures/) connects two divisions of the central marks on a single ivory rod to the excavation register. The links preserve both transcriptions and the three citations on the find.
+
+```sql
+SELECT e.dst, e.properties->>'central_codes' AS division,
+       n.properties->>'text_code' AS field
+FROM kg.edges e JOIN kg.nodes n ON n.id = e.dst
+WHERE e.src = 'kg:find:MD:DK5081' AND e.kind = 'catalogued_as'
+ORDER BY e.dst;
+```
+
 **Follow the signs on seal C-54.** The [Study 144 table](../docs/studies/144-gaps/editions.csv) gives the transcription. The query returns 842, 032, 031, 592, 031, 060 and 920. Both occurrences of 031 have their own positions.
 
 ```sql
