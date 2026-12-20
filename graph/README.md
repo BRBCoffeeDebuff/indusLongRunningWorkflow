@@ -8,6 +8,10 @@
 
 The snapshot contains **54,686 nodes and 174,491 links**. It preserves the historical research graph through Study 96 and adds an index of all 61 reports from Studies 93–153, 641 CSV tables and 2,091 source entries. Browse [node counts](nodes-by-kind.csv) and [link counts](edges-by-kind.csv) directly on GitHub.
 
+## Ask a question
+
+The [evidence search pilot](search/) provides a command-line tool and read-only MCP server. Try `python3 tools/evidence_search.py --exact H-2186` from the repository root. The optional multilingual model runs locally. See [rankings](search/ranks.csv) and [Neon timing results](search/timing.json) for the development-only comparison.
+
 ## Try twelve paths
 
 The [type registry](schema/) groups the detailed labels under 28 entity types and 39 relationships. The dropdown filters these relationships. Each expandable line shows the original link label and evidence mode. Use the connection filter to find either name. The offline viewer and Neon use the same mapping.

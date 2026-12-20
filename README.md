@@ -4,6 +4,8 @@
 
 [Knowledge graph](graph/) · [Research baseline](docs/baseline.md) · [Earlier work](docs/history.md) · [Findings](docs/progress.md) · [Methods and code](docs/methods.md) · [Download the repository](https://github.com/BRBCoffeeDebuff/indusLongRunningWorkflow/archive/refs/heads/main.zip)
 
+**[Search the cited evidence](graph/search/)** by object ID, keyword or multilingual question. The [pilot](graph/search/ranks.csv) follows premises and conflicting reports from a verified Neon export. It covers 393 cited observations and interpretations across the 232 development sites.
+
 ## What can we read today?
 
 **We can identify some recurring groups, constrain their order and sometimes predict a damaged sign. No Indus word or sound value has been securely established here.** Consider two small faience discs from Harappa.

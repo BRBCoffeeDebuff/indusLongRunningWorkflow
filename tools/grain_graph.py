@@ -44,11 +44,13 @@ def proposed():
         edge(TABLE+'sources','lists_reference',uid,row=i)
 
     obs={}
+    observation_site={}
     def observe(key,title,limit,refs,ids=(),site='I19',**p):
         uid=node('kg:evidence:153:'+key,'context_observation',study=STUDY,split='development',
                  site_id=site,title=title,finding=title,role='observation',limit=limit,
                  time_link='see source and catalogue',glosses=[],**p)
         obs[key]=uid
+        observation_site[key]=site
         edge(STUDY,'includes_evidence',uid)
         edge(CASE+site,'case_observation',uid)
         for source in refs.split():
@@ -114,8 +116,9 @@ def proposed():
                 'cat atf '+ref+(' ban' if r['notation']=='ban2' else ''),site=r['site_id'],
                 table=TABLE+'witnesses',tradition='Ur III',language='sux',line=r,lexeme=label)
     def interpretation(name,title,refs,parents):
+        site,={observation_site[key] for key in parents}
         uid=node('kg:reading:153:'+name,'interpretation',study=STUDY,title=title,
-                 role='interpretation',site_id='I19',split='development')
+                 role='interpretation',site_id=site,split='development')
         edge(STUDY,'includes_evidence',uid)
         for source in refs.split():
             edge(uid,'cites',sources[source])
