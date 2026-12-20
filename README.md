@@ -101,6 +101,7 @@ The [baseline guide](docs/baseline.md) starts with one public transcription, 4,6
 | [148 · Which elephant tablet is text 3349?](docs/studies/148-register/) | Check a disputed museum link and test whether hare or elephant tablets cluster in one part of the city. |
 | [149 · Can tablet shape predict the other face?](docs/studies/149-crescent/) | Test a proposed link between a picture and a sign, and trace the sole format exception to two excavated rooms. |
 | [150 · Contexts at 332 archaeological sites](docs/studies/150-sites/) | Compare 232 development sites across seven regions and reserve 100 new sites for future tests. [Download the tables](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/site-cohort.zip). |
+| [151 · What can a sealing establish?](docs/studies/151-evidence/) | Review administrative evidence at three sites, inspect coverage at 232 and reproduce a three-way language model benchmark. |
 
 ## Repository guide
 
@@ -110,6 +111,8 @@ The [baseline guide](docs/baseline.md) starts with one public transcription, 4,6
 - [docs/figures/](docs/figures/) contains schematic drawings. [docs/](docs/) also holds illustrated PDFs and two interactive viewers. The large source archives, historical working files and private copies of scans stay outside the repository.
 
 ## Current work on tablets, seals and pottery
+
+**[Study 151](docs/studies/151-evidence/) asks whether seals authenticated trade.** A sealed gold account at Malyan provides direct evidence of accounting. At Ebla, a proposed official appears to have a name in common with a cylinder seal. The evidence reviewed does not establish a specific commercial transfer. [Query the evidence](docs/studies/151-evidence/access.md) or inspect the [language model experiment](docs/studies/151-evidence/scores.csv). The graph recovered an additional complete set of sources, but answer accuracy stayed at 4/12 and the model strongly favored the first option.
 
 **[Study 150](docs/studies/150-sites/) expands the archaeological comparison to 332 sites across seven regions.** We have 232 development sites and 100 held out in 75 geographic groups. The release connects dated samples, plant reports, Egyptian site descriptions and regional publications. Sixty-one development sites have links to the Indus field export or CDLI. Only two of six development sites with explicit storage terms have a grain identification on the same dated record. [Download the separated datasets](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/site-cohort.zip) or choose **332 sites** in the [offline graph](graph/).
 

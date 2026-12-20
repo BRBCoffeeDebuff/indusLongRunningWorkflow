@@ -21,6 +21,10 @@ WHERE observation_id LIKE 'kg:evidence:147:%';
 
 [Study 149](../../docs/studies/149-crescent/) adds the German phrase `normativen Relation zwischen Bild und Schrift` with an English search gloss and specifies the quotation through which we read it. Search for `kg:evidence:149:adhesion` to find the two tablets reported together in Room 18. The candidate identification of M-604 is a separate observation under `kg:evidence:149:604`. The three room links keep these recoveries distinct.
 
+## From a report to a test
+
+[Study 151](../../docs/studies/151-evidence/) uses `properties->>'role'` and detailed node kinds to keep four layers separate. A `context_observation` reports evidence and cites its source. An `interpretation` cites its source and links to its observational premises via `interprets_observation`. A `hypothesis` links via `tested_by` to a site-specific `test_result`. `reviewed_record` links the result to the records considered. A `comparison_result` attached to a case by `coverage_profile` describes review effort. It is separate from the evaluation of a hypothesis. Use [the worked queries](../../docs/studies/151-evidence/access.md) to find the two mentions of Ushra-Samu and see why they need an independent source check.
+
 ## Working with the 332 sites
 
 [Study 150](../../docs/studies/150-sites/) assigns one `archaeological_case` per sampled locality. The older, more detailed cases remain accessible through the shared place nodes. Count distinct Study 150 `site_id` values. The survey does not add 332 previously unknown localities. The holdout switch only affects the viewer. Limit analytical queries to development directly.
@@ -63,7 +67,7 @@ The production graph in Neon supplies the data and the type registry. The five C
 | `kg.context_evidence` | Attributed observation with geographic and historical scope, document, spatial unit, basis, limits, topic IDs and source IDs. The current model allows zero or one unit and document per observation. Split assertions for different units. |
 | `kg.context_terms` | Original expression, source language tag, English search gloss, note and specific citation. The search gloss is an editorial aid. |
 
-[Node map](node_map.csv) groups 374 detailed types into 28 classes. [Link map](link_map.csv) covers 743 detailed labels using 874 combinations of label and normalized endpoints. Each maps to one of 39 relationships and one of eight evidence modes. For example, two `catalogued_as` links go from a physical object to a catalogue record. The other 408 connect records or transcriptions to observations and appear as annotations. A proposal remains a proposal regardless of how many links lead to it. The historical mappings are a first editorial pass and should be reviewed alongside the detailed predicates before analysis.
+[Node map](node_map.csv) groups 374 detailed types into 28 classes. [Link map](link_map.csv) covers 746 detailed labels using 878 combinations of label and normalized endpoints. Each maps to one of 39 relationships and one of eight evidence modes. For example, two `catalogued_as` links go from a physical object to a catalogue record. The other 408 connect records or transcriptions to observations and appear as annotations. A proposal remains a proposal regardless of how many links lead to it. The historical mappings are a first editorial pass and should be reviewed alongside the detailed predicates before analysis.
 
 ```mermaid
 flowchart TD

@@ -1,0 +1,13 @@
+id,question,A,B,C,D,key,requires,category
+Q01,Which counts do the two Lothal reports give for impressions on 1888 (L-193)?,Both give three,Rao two and Frenez three,Rao three and Frenez two,Both give two,B,a02 a03,difference
+Q02,What does the Lothal analysis do with chipped weight specimen 1?,Discards it,Assigns a sealing number,Measures contents of a jar,Reconstructs intact mass,D,a05,fact
+Q03,Does the circular Lothal seal establish the origin of its stone in Bahrain?,Origin is undetermined by the reported parallels,It proves Bahrain,It proves a local quarry,It proves an Ebla source,A,a07 a08,scope
+Q04,Where were the 32 Ebla sealings by L.2617 found and how secure is the archive label?,Inside the room in a confirmed archive,In L.2712 with the accounts,Beyond the threshold with archive use proposed,On jars in L.3532,C,b02 b03,scope
+Q05,Which Ebla room has the seven spherical hematite weights and what unit is proposed for most?,L.3532 and 6.6 grams,L.2982 and 6.6 grams,L.3532 and 16 grams,L.2712 and 17 grams,A,b06 b07,fact
+Q06,Which cross-reference bears on the proposed Ebla cylinder owner's rank without using the weights?,Re-Naim in a Lothal text,Ushra-Samu on jars only,A tablet naming a sale in L.3532,Ushra-Samu on the cylinder and in administrative documents,D,b10 b11,fact
+Q07,How do the two reported Ebla date ranges for Palace G or its archives end?,Both end in 2250 BCE,Both end in 2300 BCE,One ends in 2300 and one in 2250 BCE,One ends in 2400 and one in 2600 BCE,C,b01 b16,difference
+Q08,What can Malyan charcoal lots say directly about the date of tablet 73-8-12 from EE 41?,Lot 29 dates it directly,Neither matches its lot,Lot 17 dates it directly,Both date that exact tablet,B,c01 c02 c03,scope
+Q09,Do the Malyan museum record and the date list use the same Elamite period label for tablets?,Both say Middle,Both say Neo,Middle and Neo prove the same tablet was redated,Labels differ and object identity is unclear,D,c01 c02,difference
+Q10,At Abydos which finds belong with the foundation plaques rather than the later niches?,Cattle remains,Tools and pottery,A silo and grain,A jar of oil,B,d01 d02,scope
+Q11,Do the Hattusa grain and archive records name the same locality?,"No, Buyukkaya and Buyukkale are distinct","Yes, both name Building A","Yes, both name Buyukkaya",Both name Court V,A,e01 e02,scope
+Q12,Does the historical kiln label at Ugarit settle the function of the tablet area?,"Yes, firing was demonstrated","Yes, the label proves storage","No, the proposed function was challenged",No tablets are reported,C,i01 i02,difference

@@ -225,6 +225,7 @@ contributes_flank,record,result,shared_pattern,derived
 copper_line_in_other_field,record,record,compares,comparison
 corrects_previous_surface_assumption,record,observation,qualification,dispute
 counterexample_to_reverse_prediction,record,record,qualification,dispute
+coverage_profile,context,result,evaluation,derived
 covers_group,claim,sequence,membership,recorded
 cross_city_example,test,record,compares,comparison
 cross_script_score,test,concept,evaluation,evaluation
@@ -410,6 +411,7 @@ inscribed_face,transcription,sequence,sequence_part,recorded
 inscription_comparison,record,record,compares,comparison
 inspects,study,transcription,evaluation,evaluation
 interpreted_contact,observation,descriptor,material_trace,derived
+interprets_observation,claim,observation,interpretation,proposal
 inventory_conflict,record,record,qualification,dispute
 known_example,test,text,evidence,derived
 lacks_edge_in_shorter,sequence,sequence,qualification,dispute
@@ -646,6 +648,8 @@ reviewed_against,transcription,observation,annotation,reported
 reviewed_as,record,observation,annotation,reported
 reviewed_family,observation,sequence,annotation,reported
 reviewed_for_rings,record,observation,evaluation,evaluation
+reviewed_record,result,claim,evidence,derived
+reviewed_record,result,observation,evidence,derived
 reviews,observation,record,annotation,reported
 reviews_reading,observation,record,annotation,reported
 reviews_record,claim,record,annotation,reported

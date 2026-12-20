@@ -850,3 +850,7 @@ python3 tools/site_comparison.py --cache /tmp/indus150
 ## Adding a study
 
 Give each study its own numbered directory. Record what was already known at the time of the prediction. Include the objects and source pages, the count of independent designs, alternative readings, the control, failed predictions and what would change the conclusion. Link corrections to the earlier study so readers can follow the change.
+
+## Reproduce Study 151
+
+The [protocol](studies/151-evidence/plan.md) defines the case screen and three retrieval methods. See [reproduction commands and queries](studies/151-evidence/access.md) for checking stored logs or repeating local inference. Run `python3 tools/comparative_evidence.py` against the verified graph. The [post hoc rotation](studies/151-evidence/position_scores.csv) uses the same questions and permutes both the answer and citation menus. Repeated prompts are diagnostic checks. They do not increase the number of independent questions.

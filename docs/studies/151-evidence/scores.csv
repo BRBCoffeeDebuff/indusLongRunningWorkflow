@@ -1,0 +1,4 @@
+arm,n,correct,relevant,both,covered,required,complete,difference_correct,difference_n,repeat_answer,repeat_citation,median_seconds
+text,12,4,5,1,22,24,10,1,4,12,12,3.27
+table,12,4,5,2,22,24,10,0,4,12,12,4.1
+graph,12,4,6,2,22,24,11,0,4,12,12,4.62

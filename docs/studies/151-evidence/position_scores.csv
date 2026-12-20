@@ -1,0 +1,5 @@
+arm,n,correct,relevant,answer_same_letter,answer_same_content,citation_same_letter,citation_same_content
+text,12,6,5,8,3,11,1
+table,12,6,4,8,3,12,0
+graph,12,5,5,9,2,11,1
+all,36,17,14,25,8,34,2

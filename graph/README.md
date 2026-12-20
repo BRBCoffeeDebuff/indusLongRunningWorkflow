@@ -6,7 +6,7 @@
 
 **The live graph is maintained in Neon.** This GitHub snapshot and viewer are dated exports. See [how to check a release against Neon](postgres.md).
 
-The snapshot contains **53,228 nodes and 171,382 links**. It preserves the historical research graph through Study 96 and adds an index of all 58 reports from Studies 93–150, 611 CSV tables and 2,030 source entries. Browse [node counts](nodes-by-kind.csv) and [link counts](edges-by-kind.csv) directly on GitHub.
+The snapshot contains **53,538 nodes and 171,903 links**. It preserves the historical research graph through Study 96 and adds an index of all 59 reports from Studies 93–151, 623 CSV tables and 2,037 source entries. Browse [node counts](nodes-by-kind.csv) and [link counts](edges-by-kind.csv) directly on GitHub.
 
 ## Try nine paths
 
@@ -16,6 +16,7 @@ Choose a starting point or search by label, sign number, study number or node ID
 
 | Start | Follow | What to check |
 |---|---|---|
+| **Evidence and inference** | Search for `kg:evidence:151:b12`. Follow the two observations and compare their source locators. | [Study 151](../docs/studies/151-evidence/) adds 232 coverage profiles, nine targeted reviews, [SQL and read-only MCP access](../docs/studies/151-evidence/access.md). |
 | **332 sites** | Choose **subject** and filter connections by region. Open an annotation and expand the source records. Search for `P-2060` or `kg:evidence:150:gold`. | [Study 150](../docs/studies/150-sites/) keeps 100 reserved sites hidden from navigation and search by default. The checkbox reveals them. The full public archive includes both groups. |
 | **Room 43** | Find `kg:unit:HR43` and follow links to the two seals and their find reports. Try `kg:claim:147:animal` for the elephant series. | [Study 147](../docs/studies/147-crossing/) checks conflicting depths and compares the animal faces. |
 | **Site contexts** | Choose **subject** and select a site case. Choose **annotation** for its observations. Try `kg:topic:barley` or search `bira ekmeği`. | [Study 146](../docs/studies/146-context/) distinguishes food recorded as an obligation, an allocation and a physical offering. |

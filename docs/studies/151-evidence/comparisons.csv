@@ -1,0 +1,12 @@
+first,second,issue,relation
+a02,a03,impression count,disagreement
+a01,a10,specimen identity,unresolved
+b01,b16,chronological range,different_scope
+b10,b11,personal name,correspondence
+b10,b13,named seal users,different_scope
+b04,b02,archive versus threshold,different_scope
+b06,b08,weight groups,different_scope
+c01,c02,period attribution,different_scope
+c01,c03,sample versus object,different_scope
+d01,d02,deposit and period,different_scope
+e01,e02,locality,different_scope
