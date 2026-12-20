@@ -97,6 +97,7 @@ The [baseline guide](docs/baseline.md) starts with one public transcription, 4,6
 | [144 · When does a gap divide the strokes?](docs/studies/144-gaps/) | Check the regional use of two stroke groups, compare two counts for H-2238 and test a match between finds from unit 6560. |
 | [145 · Does the person change the sign?](docs/studies/145-figures/) | Compare four human compounds. Follow one ivory rod through two transcriptions and the excavation register. |
 | [146 · Where the writing survived](docs/studies/146-context/) | Compare rooms, communities, food and trade across seven regions. Test a recurring stamp on 15 Lothal sealings. |
+| [147 · Do three strokes travel with the inscription?](docs/studies/147-crossing/) | Hide the count at six sites. Compare an elephant series on copper, two seals from Room 43 and the round tablets. |
 
 ## Repository guide
 
@@ -107,7 +108,9 @@ The [baseline guide](docs/baseline.md) starts with one public transcription, 4,6
 
 ## Current work on tablets, seals and pottery
 
-**[Study 146](docs/studies/146-context/) compares archaeological settings from Gujarat to Anatolia, Egypt, Syria, Iraq, Iran and Israel.** At Ebla, the food accounts and a cluster of sealings belonged to different parts of the palace. At Lothal, a recurring stamp crosses several kinds of closure. The [context graph](graph/schema/) connects sources in six languages to places, communities, documents and physical evidence. Open **Site contexts** in the viewer or search for `kg:topic:barley` to compare a debt, pay, expenditure and an offering.
+**[Study 147](docs/studies/147-crossing/) recovers a stroke count across sites.** Before sign 705, the most common number of long strokes at other sites gives the right answer in 57 of 60 cases. We also tested the four-sign ending on elephant tablets against seals and checked a possible link between two seals from one room. [See the five examples side by side.](docs/studies/147-crossing/lines.svg)
+
+**[Study 146](docs/studies/146-context/) compares archaeological settings from Gujarat to Anatolia, Egypt, Syria, Iraq, Iran and Israel.** At Ebla, the food accounts and a cluster of sealings belonged to different parts of the palace. At Lothal, a recurring stamp crosses several kinds of closure. The [context graph](graph/schema/) now connects sources in eight languages to places, communities, documents and physical evidence. Open **Site contexts** in the viewer or search for `kg:topic:barley` to compare a debt, pay, expenditure and an offering.
 
 **[Study 145](docs/studies/145-figures/) traces two readings to one ivory rod from Room 29 at Mohenjo-daro.** On M-161 a person appears beside a crossed shape where M-401 and H-49 show the crossing alone. The opening panels also differ. Tests of four proposed compounds find no whole-line match outside the selected contexts. The Egyptian gesture for “offer” remains an analogy.
 

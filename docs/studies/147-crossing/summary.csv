@@ -1,0 +1,9 @@
+quality,carriers,height,paired_designs,triples,inline_hits,matched_triples,unanimous_matches,stem_hits
+all,tablets,long,184,258,2,2,1,1
+all,tablets,short,184,258,1,1,0,0
+all,all,long,184,258,11,8,1,3
+all,all,short,184,258,26,17,3,3
+fair_plus,tablets,long,146,222,1,1,0,0
+fair_plus,tablets,short,146,222,1,1,0,0
+fair_plus,all,long,146,222,9,7,0,2
+fair_plus,all,short,146,222,18,13,2,3

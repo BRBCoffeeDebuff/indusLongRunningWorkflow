@@ -4,6 +4,19 @@
 
 **Start with the thing you want to compare.** In the viewer, search for `kg:topic:barley`. The four incoming observations distinguish pay, a debt, an administrative account and a food offering. Follow a source link for the paper, a document link for the writing, or a spatial unit link for the physical location. Search for `bira ekmeği`, `મણકા`, `مرسو`, `آرد` or `בית אלישיב` to retrieve the original expressions. The search accepts the English glosses too.
 
+[Study 147](../../docs/studies/147-crossing/) adds Mohenjo-daro and further Lothal observations. Search for `சிந்துவெளி வரிவடிவங்களில் எண்கள்` or `اعداد`. These are terms used in modern scholarship. The two publication observations carry no room assignment.
+
+```sql
+SELECT unit_title, witness, finding, qualification, source_ids
+FROM kg.context_evidence
+WHERE unit_id = 'kg:unit:HR43'
+ORDER BY observation_id;
+
+SELECT expression, english, lang, publication, url
+FROM kg.context_terms
+WHERE observation_id LIKE 'kg:evidence:147:%';
+```
+
 ## The public schema
 
 The production graph in Neon supplies the data and the type registry. The five CSVs in this directory match the five live registry tables by row count and SHA-256. They describe a searchable layer over the original assertions. A detailed label stays available even where the project now uses a broader type.
