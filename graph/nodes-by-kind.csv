@@ -5,18 +5,18 @@ sumerian_economic_line,4321
 sign,3559
 transcription_record,3009
 adjacent_pair,2529
-test_result,2241
-published_reference,2091
+test_result,2245
+published_reference,2118
 source_note,1974
 image_index,1712
 sequence_equivalence,1647
 transliterated_number,1487
 reference_character,1204
 inventory,1026
-published_table,641
+published_table,652
 heldout_score,594
+context_observation,591
 readable_example,575
-context_observation,541
 sumerian_seal,512
 readable_legend,452
 tablet_observation,408
@@ -72,10 +72,10 @@ sumerian_control,68
 cdli,67
 sumerian_shared_ending,67
 sign_span,63
+published_study,62
 prediction_check,61
-published_study,61
 stroke_position,60
-hypothesis,55
+hypothesis,58
 forecast,54
 single_position_variant,53
 two_number_test,53
@@ -129,6 +129,7 @@ stroke_replacement_frame,22
 adjacency_result,21
 conditional_comparison,21
 drawing_model,21
+interpretation,21
 source_discrepancy,21
 community,20
 context_document,20
@@ -137,7 +138,6 @@ copper_design,19
 excavated_find,19
 family_context_test,19
 diagnostic_test,18
-interpretation,18
 motif_result,18
 pair_prediction,18
 readable_control,18
@@ -185,6 +185,7 @@ test,10
 catalogue_only,9
 known_script_comparison,9
 research_source,9
+semantic_hypothesis,9
 spatial_test,9
 candidate_contrast,8
 candidate_restoration,8
@@ -197,7 +198,6 @@ observed_group,8
 ordered_overlap,8
 pairing_distribution,8
 period,8
-semantic_hypothesis,8
 sumerian_line,8
 terminal_structural_test,8
 adjacency_contrast,7

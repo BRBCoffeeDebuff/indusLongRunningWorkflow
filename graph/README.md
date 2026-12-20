@@ -6,13 +6,13 @@
 
 **The live graph is maintained in Neon.** This GitHub snapshot and viewer are dated exports. See [how to check a release against Neon](postgres.md).
 
-The snapshot contains **54,686 nodes and 174,491 links**. It preserves the historical research graph through Study 96 and adds an index of all 61 reports from Studies 93–153, 641 CSV tables and 2,091 source entries. Browse [node counts](nodes-by-kind.csv) and [link counts](edges-by-kind.csv) directly on GitHub.
+The snapshot contains **54,786 nodes and 174,907 links**. It preserves the historical research graph through Study 96 and adds an index of all 62 reports from Studies 93–154, 652 CSV tables and 2,118 source entries. Browse [node counts](nodes-by-kind.csv) and [link counts](edges-by-kind.csv) directly on GitHub.
 
 ## Ask a question
 
 The [evidence search pilot](search/) provides a command-line tool and read-only MCP server. Try `python3 tools/evidence_search.py --exact H-2186` from the repository root. The optional multilingual model runs locally. See [rankings](search/ranks.csv) and [Neon timing results](search/timing.json) for the development-only comparison.
 
-## Try twelve paths
+## Try thirteen paths
 
 The [type registry](schema/) groups the detailed labels under 28 entity types and 39 relationships. The dropdown filters these relationships. Each expandable line shows the original link label and evidence mode. Use the connection filter to find either name. The offline viewer and Neon use the same mapping.
 
@@ -20,6 +20,7 @@ Choose a starting point or search by label, sign number, study number or node ID
 
 | Start | Follow | What to check |
 |---|---|---|
+| **Proposed value of six** | Open `kg:hypothesis:154:six` and follow the result to H-904, H-930 and M-511. Try `kg:hypothesis:154:control` for the 33 Ur III accounts. | [Study 154](../docs/studies/154-totals/) compares the equations with a disputed count. |
 | **Two finds in Room 2** | Open `kg:evidence:153:H-2186`. Compare the two proposed divisions and follow the link to H-1681. Open `kg:hypothesis:153:grain` for the readable controls. | [Study 153](../docs/studies/153-grain/) keeps the gap on H-1681 and links two candidates. |
 | **Inventory by site** | Open `kg:inventory:152:N3305` and follow `supplement` to a catalogue section. The columns name the fields in each row. | [Study 152](../docs/studies/152-inventories/) has the same inventory structure for all 332 sites. Use [the query tools](../docs/studies/152-inventories/access.md) to look up P-numbers and editions. |
 | **Evidence and inference** | Search for `kg:evidence:151:b12`. Follow the two observations and compare their source locators. | [Study 151](../docs/studies/151-evidence/) adds 232 coverage profiles, nine targeted reviews, [SQL and read-only MCP access](../docs/studies/151-evidence/access.md). |

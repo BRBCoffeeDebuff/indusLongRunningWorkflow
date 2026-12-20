@@ -2,7 +2,7 @@ import csv
 import unittest
 
 from evidence_search import Search, corpus, fuse
-from search_pilot import DIR, questions
+from search_pilot import DIR, questions, pilot_docs
 
 
 class SearchTests(unittest.TestCase):
@@ -12,7 +12,7 @@ class SearchTests(unittest.TestCase):
 
     def test_scope(self):
         docs=self.search.docs
-        self.assertEqual(len(docs),393)
+        self.assertGreaterEqual(len(docs),446)
         self.assertEqual(len({r['site_id'] for r in docs.values()}),232)
         self.assertEqual(self.search.lookup('seal',site_id='E01')['results'],[])
         for row in docs.values():
@@ -35,13 +35,21 @@ class SearchTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             s.lookup(' ')
 
+    def test_alternate_reading(self):
+        hits=self.search.lookup('H-930',site_id='I19',exact=True)['results']
+        self.assertEqual({r['id'] for r in hits},{'kg:evidence:154:H-930','kg:reading:154:alternative'})
+        self.assertEqual(self.search.docs['kg:reading:154:alternative']['premises'],['kg:evidence:154:H-930'])
+        self.assertEqual(self.search.docs['kg:evidence:154:P137936']['site_id'],'N1167')
+        self.assertFalse(self.search.lookup('P137936',site_id='I19',exact=True)['results'])
+
     def test_competing_counts(self):
         ranks=self.search.lookup('L-193',expand=True)['results']
         self.assertTrue({'kg:evidence:151:a02','kg:evidence:151:a03'}<={d['id'] for d in ranks})
         self.assertEqual(fuse(['x','y'],['y','z'])[0],'y')
 
     def test_saved_ranks(self):
-        s=self.search
+        s=Search(pilot_docs())
+        self.assertEqual(len(s.docs),393)
         with (DIR/'ranks.csv').open(encoding='utf8') as f:
             results={(r['id'],r['language'],r['method']):r for r in csv.DictReader(f)}
         self.assertEqual(len(results),144)

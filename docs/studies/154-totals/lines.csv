@@ -1,0 +1,250 @@
+pid,site_id,url,atf_row,face,column,line,marker,expression,word,disz,u,gesz2
+P101585,N303380,https://cdli.earth/artifacts/101585,5,obverse,,1,,1(disz),gurusz,1,0,0
+P101585,N303380,https://cdli.earth/artifacts/101585,6,obverse,,2,,1(disz),gurusz,1,0,0
+P101585,N303380,https://cdli.earth/artifacts/101585,8,obverse,,3,szunigin,2(disz),gurusz,2,0,0
+P102666,N303380,https://cdli.earth/artifacts/102666,5,obverse,,1,,1(gesz2),gurusz,0,0,1
+P102666,N303380,https://cdli.earth/artifacts/102666,6,obverse,,2,,1(gesz2),lu2-{d}nin-gir2-su,0,0,1
+P102666,N303380,https://cdli.earth/artifacts/102666,8,obverse,,4,,2(u) 1(disz),gurusz,1,2,0
+P102666,N303380,https://cdli.earth/artifacts/102666,10,obverse,,6,szunigin,2(gesz2) 2(u) 1(disz),gurusz,1,2,2
+P102668,N303380,https://cdli.earth/artifacts/102668,5,obverse,,1,,1(gesz2),gurusz,0,0,1
+P102668,N303380,https://cdli.earth/artifacts/102668,6,obverse,,2,,1(gesz2),gurusz,0,0,1
+P102668,N303380,https://cdli.earth/artifacts/102668,7,obverse,,3,szunigin,2(gesz2),gurusz,0,0,2
+P102670,N303380,https://cdli.earth/artifacts/102670,5,obverse,,1,,1(gesz2),gurusz,0,0,1
+P102670,N303380,https://cdli.earth/artifacts/102670,6,obverse,,2,,1(gesz2),gurusz,0,0,1
+P102670,N303380,https://cdli.earth/artifacts/102670,7,obverse,,3,szunigin,2(gesz2),gurusz,0,0,2
+P102675,N303380,https://cdli.earth/artifacts/102675,5,obverse,,1,,2(u) 8(disz),gurusz,8,2,0
+P102675,N303380,https://cdli.earth/artifacts/102675,7,obverse,,3,,3(u) 8(disz),gurusz,8,3,0
+P102675,N303380,https://cdli.earth/artifacts/102675,9,obverse,,5,,1(gesz2) 6(disz),gurusz,6,0,1
+P102675,N303380,https://cdli.earth/artifacts/102675,11,obverse,,7,,1(u) 6(disz),e2-uz-ga,6,1,0
+P102675,N303380,https://cdli.earth/artifacts/102675,12,obverse,,8,,6(disz),e2-gu4-gaz,6,0,0
+P102675,N303380,https://cdli.earth/artifacts/102675,13,obverse,,9,,1(disz),e2,1,0,0
+P102675,N303380,https://cdli.earth/artifacts/102675,14,obverse,,10,,1(disz),e2,1,0,0
+P102675,N303380,https://cdli.earth/artifacts/102675,15,obverse,,11,,1(disz),e2,1,0,0
+P102675,N303380,https://cdli.earth/artifacts/102675,16,obverse,,12,,3(disz),sa2-du11,3,0,0
+P102675,N303380,https://cdli.earth/artifacts/102675,17,obverse,,13,,1(u) 5(disz),lugal-ra-us2-sa,5,1,0
+P102675,N303380,https://cdli.earth/artifacts/102675,19,reverse,,1,,2(disz),sipa,2,0,0
+P102675,N303380,https://cdli.earth/artifacts/102675,20,reverse,,2,,5(disz),{gesz}ma-nu-IL2,5,0,0
+P102675,N303380,https://cdli.earth/artifacts/102675,21,reverse,,3,,1(disz),in-bul5-bul5,1,0,0
+P102675,N303380,https://cdli.earth/artifacts/102675,22,reverse,,4,,1(disz),ku6,1,0,0
+P102675,N303380,https://cdli.earth/artifacts/102675,23,reverse,,5,,1(disz),i3,1,0,0
+P102675,N303380,https://cdli.earth/artifacts/102675,24,reverse,,6,,4(disz),zi3,4,0,0
+P102675,N303380,https://cdli.earth/artifacts/102675,25,reverse,,7,,4(disz),e2-kas4,4,0,0
+P102675,N303380,https://cdli.earth/artifacts/102675,26,reverse,,8,,4(disz),gu2-gir,4,0,0
+P102675,N303380,https://cdli.earth/artifacts/102675,27,reverse,,9,,1(disz),sza3,1,0,0
+P102675,N303380,https://cdli.earth/artifacts/102675,28,reverse,,10,szunigin,1(gesz2) 6(disz),gurusz,6,0,1
+P103178,N1190,https://cdli.earth/artifacts/103178,5,obverse,,1,,3(u) 5(disz),gurusz,5,3,0
+P103178,N1190,https://cdli.earth/artifacts/103178,7,obverse,,3,,2(u) 7(disz),sza3-gu2-bi,7,2,0
+P103178,N1190,https://cdli.earth/artifacts/103178,8,obverse,,4,,3(u),ur-kun,0,3,0
+P103178,N1190,https://cdli.earth/artifacts/103178,9,obverse,,5,,2(u) 2(disz),ma-an-szum2,2,2,0
+P103178,N1190,https://cdli.earth/artifacts/103178,10,obverse,,6,,2(u) 6(disz),ur-me-me,6,2,0
+P103178,N1190,https://cdli.earth/artifacts/103178,12,reverse,,1,szunigin,2(gesz2) 2(u),gurusz,0,2,2
+P107093,N303380,https://cdli.earth/artifacts/107093,5,obverse,,1,,4(disz),ma-na,4,0,0
+P107093,N303380,https://cdli.earth/artifacts/107093,7,obverse,,3,,4(disz),dingir-a2-dah,4,0,0
+P107093,N303380,https://cdli.earth/artifacts/107093,8,obverse,,4,,4(disz),{d}utu-bar-ra,4,0,0
+P107093,N303380,https://cdli.earth/artifacts/107093,9,obverse,,5,,4(disz),a2-dingir-ga2-ta,4,0,0
+P107093,N303380,https://cdli.earth/artifacts/107093,11,reverse,,1,szunigin,1(u) 6(disz),ma-na,6,1,0
+P108844,N303380,https://cdli.earth/artifacts/108844,5,obverse,,1,,1(gesz2),gurusz,0,0,1
+P108844,N303380,https://cdli.earth/artifacts/108844,6,obverse,,2,,1(gesz2),gurusz,0,0,1
+P108844,N303380,https://cdli.earth/artifacts/108844,8,obverse,,3,szunigin,2(gesz2),gurusz,0,0,2
+P110289,N303380,https://cdli.earth/artifacts/110289,5,obverse,,1,,1(disz),ur-e2-ku3-ga,1,0,0
+P110289,N303380,https://cdli.earth/artifacts/110289,6,obverse,,2,,1(disz),a-kal-la,1,0,0
+P110289,N303380,https://cdli.earth/artifacts/110289,7,obverse,,3,,1(disz),ur-{gesz}gigir,1,0,0
+P110289,N303380,https://cdli.earth/artifacts/110289,8,obverse,,4,,1(disz),lugal-inim-gi-na,1,0,0
+P110289,N303380,https://cdli.earth/artifacts/110289,12,obverse,,7,,1(disz),lugal-ki-gal-la,1,0,0
+P110289,N303380,https://cdli.earth/artifacts/110289,13,obverse,,8,,1(disz),ur-{d}su4-an-na,1,0,0
+P110289,N303380,https://cdli.earth/artifacts/110289,14,obverse,,9,,1(disz),ur-e2-an-na,1,0,0
+P110289,N303380,https://cdli.earth/artifacts/110289,17,obverse,,11,,1(disz),ur-lugal,1,0,0
+P110289,N303380,https://cdli.earth/artifacts/110289,18,obverse,,12,,1(disz),ur-{d}ba-ba6,1,0,0
+P110289,N303380,https://cdli.earth/artifacts/110289,21,reverse,,1,,1(disz),lu2-sa6-ga,1,0,0
+P110289,N303380,https://cdli.earth/artifacts/110289,23,reverse,,3,,1(disz),ARAD2,1,0,0
+P110289,N303380,https://cdli.earth/artifacts/110289,25,reverse,,5,,1(disz),lu2-sa6-i3-zu,1,0,0
+P110289,N303380,https://cdli.earth/artifacts/110289,26,reverse,,6,,1(disz),lu2-e2-sukud-ra2,1,0,0
+P110289,N303380,https://cdli.earth/artifacts/110289,27,reverse,,7,,1(disz),ad-da,1,0,0
+P110289,N303380,https://cdli.earth/artifacts/110289,28,reverse,,8,,1(disz),lu2-e2-gibil4-le-ka,1,0,0
+P110289,N303380,https://cdli.earth/artifacts/110289,32,reverse,,10,szunigin,1(u) 5(disz),gurusz,5,1,0
+P110492,N303380,https://cdli.earth/artifacts/110492,6,obverse,1,1,,2(gesz2) 2(u) 8(disz),u8,8,2,2
+P110492,N303380,https://cdli.earth/artifacts/110492,7,obverse,1,2,,4(gesz2) 1(u),udu-nita2,0,1,4
+P110492,N303380,https://cdli.earth/artifacts/110492,8,obverse,1,3,,3(u) 3(disz),kir11,3,3,0
+P110492,N303380,https://cdli.earth/artifacts/110492,9,obverse,1,4,,3(u) 4(disz),sila4-nita2,4,3,0
+P110492,N303380,https://cdli.earth/artifacts/110492,10,obverse,1,5,,1(u),masz2,0,1,0
+P110492,N303380,https://cdli.earth/artifacts/110492,11,obverse,1,6,szunigin,7(gesz2) 5(u) 5(disz),udu,5,5,7
+P110501,N303380,https://cdli.earth/artifacts/110501,6,obverse,1,1,,1(gesz2) 3(u) 2(disz),u8,2,3,1
+P110501,N303380,https://cdli.earth/artifacts/110501,7,obverse,1,2,,3(gesz2) 2(u) 8(disz),udu-nita2,8,2,3
+P110501,N303380,https://cdli.earth/artifacts/110501,8,obverse,1,3,,2(u) 6(disz),kir11,6,2,0
+P110501,N303380,https://cdli.earth/artifacts/110501,9,obverse,1,4,,2(u) 6(disz),sila4-nita2,6,2,0
+P110501,N303380,https://cdli.earth/artifacts/110501,10,obverse,1,5,,5(disz),masz2,5,0,0
+P110501,N303380,https://cdli.earth/artifacts/110501,11,obverse,1,6,szunigin,5(gesz2) 5(u) 7(disz),udu,7,5,5
+P110589,N303380,https://cdli.earth/artifacts/110589,6,obverse,1,1,,1(u) 2(disz),ud5,2,1,0
+P110589,N303380,https://cdli.earth/artifacts/110589,7,obverse,1,2,,3(disz),{munus}asz2-gar3,3,0,0
+P110589,N303380,https://cdli.earth/artifacts/110589,8,obverse,1,3,,1(disz),masz2-gal,1,0,0
+P110589,N303380,https://cdli.earth/artifacts/110589,9,obverse,1,4,,4(disz),masz2-nita2,4,0,0
+P110589,N303380,https://cdli.earth/artifacts/110589,10,obverse,1,5,,7(disz),masz2,7,0,0
+P110589,N303380,https://cdli.earth/artifacts/110589,11,obverse,1,6,,5(disz),masz2,5,0,0
+P110589,N303380,https://cdli.earth/artifacts/110589,13,obverse,1,8,szunigin,3(u) 2(disz),ud5,2,3,0
+P111170,N303380,https://cdli.earth/artifacts/111170,5,obverse,,1,,1(gesz2) 3(u) 7(disz),ad7,7,3,1
+P111170,N303380,https://cdli.earth/artifacts/111170,7,obverse,,3,,3(u) 3(disz),ad7,3,3,0
+P111170,N303380,https://cdli.earth/artifacts/111170,12,reverse,,1,szunigin,2(gesz2) 1(u),ad7,0,1,2
+P115940,N1190,https://cdli.earth/artifacts/115940,5,obverse,,1,,1(u) 4(disz),gurusz,4,1,0
+P115940,N1190,https://cdli.earth/artifacts/115940,7,obverse,,3,,6(disz),gurusz,6,0,0
+P115940,N1190,https://cdli.earth/artifacts/115940,8,obverse,,4,,2(u) 8(disz),gurusz,8,2,0
+P115940,N1190,https://cdli.earth/artifacts/115940,10,obverse,,6,,1(u) 5(disz),gurusz,5,1,0
+P115940,N1190,https://cdli.earth/artifacts/115940,13,reverse,,2,szunigin,1(gesz2) 3(disz),gurusz,3,0,1
+P120784,N1190,https://cdli.earth/artifacts/120784,5,obverse,,1,,4(disz),udu,4,0,0
+P120784,N1190,https://cdli.earth/artifacts/120784,6,obverse,,2,,1(disz),masz2,1,0,0
+P120784,N1190,https://cdli.earth/artifacts/120784,7,obverse,,3,,2(disz),udu,2,0,0
+P120784,N1190,https://cdli.earth/artifacts/120784,8,obverse,,4,,1(disz),masz2,1,0,0
+P120784,N1190,https://cdli.earth/artifacts/120784,9,obverse,,5,,2(disz),udu,2,0,0
+P120784,N1190,https://cdli.earth/artifacts/120784,10,obverse,,6,,1(disz),masz2,1,0,0
+P120784,N1190,https://cdli.earth/artifacts/120784,11,obverse,,7,,1(disz),udu,1,0,0
+P120784,N1190,https://cdli.earth/artifacts/120784,12,obverse,,8,,1(disz),masz2,1,0,0
+P120784,N1190,https://cdli.earth/artifacts/120784,13,obverse,,9,,2(disz),udu,2,0,0
+P120784,N1190,https://cdli.earth/artifacts/120784,14,obverse,,10,,1(disz),masz2,1,0,0
+P120784,N1190,https://cdli.earth/artifacts/120784,15,obverse,,11,,1(disz),udu,1,0,0
+P120784,N1190,https://cdli.earth/artifacts/120784,16,obverse,,12,,1(disz),masz2,1,0,0
+P120784,N1190,https://cdli.earth/artifacts/120784,17,obverse,,13,,1(disz),udu,1,0,0
+P120784,N1190,https://cdli.earth/artifacts/120784,18,obverse,,14,,1(disz),masz2,1,0,0
+P120784,N1190,https://cdli.earth/artifacts/120784,20,reverse,,1,,1(disz),udu,1,0,0
+P120784,N1190,https://cdli.earth/artifacts/120784,22,reverse,,3,,1(disz),udu,1,0,0
+P120784,N1190,https://cdli.earth/artifacts/120784,24,reverse,,5,,1(disz),masz2,1,0,0
+P120784,N1190,https://cdli.earth/artifacts/120784,25,reverse,,6,,1(disz),udu,1,0,0
+P120784,N1190,https://cdli.earth/artifacts/120784,28,reverse,,8,szunigin,1(u) 6(disz),udu,6,1,0
+P120824,N1190,https://cdli.earth/artifacts/120824,5,obverse,,1,,1(disz),masz2,1,0,0
+P120824,N1190,https://cdli.earth/artifacts/120824,7,obverse,,3,,1(disz),masz2,1,0,0
+P120824,N1190,https://cdli.earth/artifacts/120824,9,obverse,,5,,1(disz),masz2,1,0,0
+P120824,N1190,https://cdli.earth/artifacts/120824,10,obverse,,6,,1(disz),sila4,1,0,0
+P120824,N1190,https://cdli.earth/artifacts/120824,11,obverse,,7,,1(disz),udu,1,0,0
+P120824,N1190,https://cdli.earth/artifacts/120824,14,reverse,,1,,1(disz),masz2,1,0,0
+P120824,N1190,https://cdli.earth/artifacts/120824,15,reverse,,2,szunigin,2(disz),udu,2,0,0
+P121111,N1190,https://cdli.earth/artifacts/121111,5,obverse,,1,,1(disz),masz2,1,0,0
+P121111,N1190,https://cdli.earth/artifacts/121111,7,obverse,,3,,1(disz),masz2,1,0,0
+P121111,N1190,https://cdli.earth/artifacts/121111,9,reverse,,1,szunigin,2(disz),masz2,2,0,0
+P121127,N1190,https://cdli.earth/artifacts/121127,5,obverse,,1,,1(disz),ur5,1,0,0
+P121127,N1190,https://cdli.earth/artifacts/121127,6,obverse,,2,,1(disz),ur5,1,0,0
+P121127,N1190,https://cdli.earth/artifacts/121127,8,obverse,,4,,1(disz),ur5,1,0,0
+P121127,N1190,https://cdli.earth/artifacts/121127,10,obverse,,6,,1(disz),ur5,1,0,0
+P121127,N1190,https://cdli.earth/artifacts/121127,11,obverse,,7,,1(disz),ur5,1,0,0
+P121127,N1190,https://cdli.earth/artifacts/121127,13,reverse,,1,,1(disz),ur5,1,0,0
+P121127,N1190,https://cdli.earth/artifacts/121127,14,reverse,,2,,3(disz),A-KU,3,0,0
+P121127,N1190,https://cdli.earth/artifacts/121127,15,reverse,,3,,1(disz),ur5,1,0,0
+P121127,N1190,https://cdli.earth/artifacts/121127,17,reverse,,4,szunigin,7(disz),har,7,0,0
+P130301,N1167,https://cdli.earth/artifacts/130301,5,obverse,,1,,2(gesz2) 3(u) 1(disz),u8,1,3,2
+P130301,N1167,https://cdli.earth/artifacts/130301,6,obverse,,2,,6(disz),udu-nita2,6,0,0
+P130301,N1167,https://cdli.earth/artifacts/130301,7,obverse,,3,,2(u) 1(disz),masz2,1,2,0
+P130301,N1167,https://cdli.earth/artifacts/130301,10,obverse,,6,,1(u) 4(disz),u8,4,1,0
+P130301,N1167,https://cdli.earth/artifacts/130301,11,obverse,,7,,1(disz),masz2,1,0,0
+P130301,N1167,https://cdli.earth/artifacts/130301,14,obverse,,9,szunigin,2(gesz2) 1(u) 7(disz),u8,7,1,2
+P132644,N303380,https://cdli.earth/artifacts/132644,5,obverse,,1,,2(gesz2) 2(u) 5(disz),u8,5,2,2
+P132644,N303380,https://cdli.earth/artifacts/132644,6,obverse,,2,,4(gesz2) 6(disz),udu-nita2,6,0,4
+P132644,N303380,https://cdli.earth/artifacts/132644,7,obverse,,3,,3(u) 4(disz),kir11,4,3,0
+P132644,N303380,https://cdli.earth/artifacts/132644,8,obverse,,4,,3(u),sila4-nita2,0,3,0
+P132644,N303380,https://cdli.earth/artifacts/132644,13,reverse,,2,szunigin,7(gesz2) 3(u) 5(disz),udu,5,3,7
+P133786,N303380,https://cdli.earth/artifacts/133786,6,obverse,1,1,,1(gesz2) 1(u) 1(disz),u8,1,1,1
+P133786,N303380,https://cdli.earth/artifacts/133786,7,obverse,1,2,,2(gesz2) 2(disz),udu-nita2,2,0,2
+P133786,N303380,https://cdli.earth/artifacts/133786,8,obverse,1,3,,3(u) 2(disz),kir11,2,3,0
+P133786,N303380,https://cdli.earth/artifacts/133786,9,obverse,1,4,,2(u) 2(disz),sila4-nita2,2,2,0
+P133786,N303380,https://cdli.earth/artifacts/133786,11,obverse,1,5,szunigin,4(gesz2) 4(disz),udu,4,0,4
+P135767,N303380,https://cdli.earth/artifacts/135767,5,obverse,,1,,1(gesz2),gurusz,0,0,1
+P135767,N303380,https://cdli.earth/artifacts/135767,6,obverse,,2,,1(gesz2),gurusz,0,0,1
+P135767,N303380,https://cdli.earth/artifacts/135767,8,obverse,,3,szunigin,2(gesz2),gurusz,0,0,2
+P137936,N1167,https://cdli.earth/artifacts/137936,5,obverse,,1,,2(u),tug2,0,2,0
+P137936,N1167,https://cdli.earth/artifacts/137936,7,obverse,,3,,2(u),lugal-ezem,0,2,0
+P137936,N1167,https://cdli.earth/artifacts/137936,8,obverse,,4,,2(u),ARAD2-{d}nanna,0,2,0
+P137936,N1167,https://cdli.earth/artifacts/137936,9,obverse,,5,,2(u),ur-{d}szusz3-{d}ba-ba6,0,2,0
+P137936,N1167,https://cdli.earth/artifacts/137936,10,obverse,,6,,2(disz),ur-{d}ba-ba6,2,0,0
+P137936,N1167,https://cdli.earth/artifacts/137936,11,obverse,,7,szunigin,1(gesz2) 2(u) 2(disz),tug2,2,2,1
+P137945,N1167,https://cdli.earth/artifacts/137945,5,obverse,,1,,2(u),tug2,0,2,0
+P137945,N1167,https://cdli.earth/artifacts/137945,7,obverse,,3,,1(u),"ba-la-t,i3",0,1,0
+P137945,N1167,https://cdli.earth/artifacts/137945,8,obverse,,4,szunigin,3(u),tug2,0,3,0
+P137973,N1167,https://cdli.earth/artifacts/137973,5,obverse,,1,,1(disz),tug2,1,0,0
+P137973,N1167,https://cdli.earth/artifacts/137973,8,obverse,,4,,1(disz),tug2,1,0,0
+P137973,N1167,https://cdli.earth/artifacts/137973,10,obverse,,6,,1(disz),tug2,1,0,0
+P137973,N1167,https://cdli.earth/artifacts/137973,15,reverse,,2,szunigin,3(disz),tug2,3,0,0
+P141903,N303380,https://cdli.earth/artifacts/141903,5,obverse,,1,,1(gesz2),tug2,0,0,1
+P141903,N303380,https://cdli.earth/artifacts/141903,8,obverse,,4,,3(u) 5(disz),kiszib3,5,3,0
+P141903,N303380,https://cdli.earth/artifacts/141903,9,obverse,,5,,3(u),kiszib3,0,3,0
+P141903,N303380,https://cdli.earth/artifacts/141903,11,obverse,,7,,1(u) 5(disz),kiszib3,5,1,0
+P141903,N303380,https://cdli.earth/artifacts/141903,13,reverse,,1,,4(u) 6(disz),kiszib3,6,4,0
+P141903,N303380,https://cdli.earth/artifacts/141903,14,reverse,,2,szunigin,3(gesz2) 6(disz),tug2,6,0,3
+P145159,N1190,https://cdli.earth/artifacts/145159,5,obverse,,1,,4(u) 1(disz),gurusz,1,4,0
+P145159,N1190,https://cdli.earth/artifacts/145159,6,obverse,,2,,2(u) 5(disz),ma-an-szum2,5,2,0
+P145159,N1190,https://cdli.earth/artifacts/145159,7,obverse,,3,,1(u) 9(disz),sza3-gu2-bi,9,1,0
+P145159,N1190,https://cdli.earth/artifacts/145159,10,obverse,,6,szunigin,1(gesz2) 3(u) 8(disz),gurusz,8,3,1
+P145218,N1167,https://cdli.earth/artifacts/145218,5,obverse,,1,,1(u) 2(disz),tug2,2,1,0
+P145218,N1167,https://cdli.earth/artifacts/145218,7,obverse,,3,,8(disz),lu2-{d}nin-szubur,8,0,0
+P145218,N1167,https://cdli.earth/artifacts/145218,8,obverse,,4,,1(u),nam-zi-tar-ra,0,1,0
+P145218,N1167,https://cdli.earth/artifacts/145218,9,obverse,,5,,1(u),gu-za-num2,0,1,0
+P145218,N1167,https://cdli.earth/artifacts/145218,10,obverse,,6,,1(u),ur-{d}szul-pa-e3,0,1,0
+P145218,N1167,https://cdli.earth/artifacts/145218,11,obverse,,7,,5(disz),ur-{d}szusz3-{d}ba-ba6,5,0,0
+P145218,N1167,https://cdli.earth/artifacts/145218,12,obverse,,8,,4(disz),ur-{d}lamma,4,0,0
+P145218,N1167,https://cdli.earth/artifacts/145218,13,obverse,,9,,5(disz),a-bu-du10,5,0,0
+P145218,N1167,https://cdli.earth/artifacts/145218,15,reverse,,1,,9(disz),"{d}suen-na-s,i-ir",9,0,0
+P145218,N1167,https://cdli.earth/artifacts/145218,16,reverse,,2,szunigin,1(gesz2) 1(u) 3(disz),tug2,3,1,1
+P201219,N303380,https://cdli.earth/artifacts/201219,5,obverse,,1,,4(disz),{uruda}gur10,4,0,0
+P201219,N303380,https://cdli.earth/artifacts/201219,6,obverse,,2,,8(disz),{uruda}ha-bu3-da,8,0,0
+P201219,N303380,https://cdli.earth/artifacts/201219,8,obverse,,4,,1(u),{uruda}ha-bu3-da,0,1,0
+P201219,N303380,https://cdli.earth/artifacts/201219,11,obverse,,7,,2(u) 5(disz),{uruda}ha-bu3-da,5,2,0
+P201219,N303380,https://cdli.earth/artifacts/201219,14,obverse,,10,szunigin,4(u) 3(disz),{uruda}ha-bu3-da,3,4,0
+P205369,N303380,https://cdli.earth/artifacts/205369,6,obverse,1,1,,2(gesz2),u8,0,0,2
+P205369,N303380,https://cdli.earth/artifacts/205369,7,obverse,1,2,,3(gesz2) 4(u),udu-nita2,0,4,3
+P205369,N303380,https://cdli.earth/artifacts/205369,8,obverse,1,3,,3(u),kir11,0,3,0
+P205369,N303380,https://cdli.earth/artifacts/205369,9,obverse,1,4,,3(u),sila4-nita2,0,3,0
+P205369,N303380,https://cdli.earth/artifacts/205369,10,obverse,1,5,,1(u) 5(disz),masz2-sag,5,1,0
+P205369,N303380,https://cdli.earth/artifacts/205369,12,obverse,1,6,szu-nigin2,6(gesz2) 5(u) 5(disz),udu,5,5,6
+P206371,N303380,https://cdli.earth/artifacts/206371,6,obverse,1,1,,1(disz),ARAD2,1,0,0
+P206371,N303380,https://cdli.earth/artifacts/206371,7,obverse,1,2,,1(disz),ur-{d}nansze,1,0,0
+P206371,N303380,https://cdli.earth/artifacts/206371,8,obverse,1,3,,1(disz),{d}utu-bar-ra,1,0,0
+P206371,N303380,https://cdli.earth/artifacts/206371,9,obverse,1,4,,1(disz),{d}utu-mu,1,0,0
+P206371,N303380,https://cdli.earth/artifacts/206371,10,obverse,1,5,,1(disz),lu2-{d}nin-szubur,1,0,0
+P206371,N303380,https://cdli.earth/artifacts/206371,11,obverse,1,6,,1(disz),lu2-{d}utu,1,0,0
+P206371,N303380,https://cdli.earth/artifacts/206371,12,obverse,1,7,,1(disz),lugal-szesz,1,0,0
+P206371,N303380,https://cdli.earth/artifacts/206371,13,obverse,1,8,,1(disz),ur-{d}dumu-zi,1,0,0
+P206371,N303380,https://cdli.earth/artifacts/206371,14,obverse,1,9,,1(disz),lugal-du10-ga,1,0,0
+P206371,N303380,https://cdli.earth/artifacts/206371,15,obverse,1,10,,1(disz),ARAD2-dam,1,0,0
+P206371,N303380,https://cdli.earth/artifacts/206371,16,obverse,1,11,,1(disz),lu2-giri17-zal,1,0,0
+P206371,N303380,https://cdli.earth/artifacts/206371,17,obverse,1,12,,1(disz),{d}nin-mar{ki}-ka,1,0,0
+P206371,N303380,https://cdli.earth/artifacts/206371,18,obverse,1,13,,1(disz),szesz-kal-la,1,0,0
+P206371,N303380,https://cdli.earth/artifacts/206371,19,obverse,1,14,,1(disz),ur-{d}ba-ba6,1,0,0
+P206371,N303380,https://cdli.earth/artifacts/206371,21,obverse,1,16,,1(disz),da-ga,1,0,0
+P206371,N303380,https://cdli.earth/artifacts/206371,23,obverse,1,18,,1(disz),lu2-{d}suen,1,0,0
+P206371,N303380,https://cdli.earth/artifacts/206371,24,obverse,1,19,,1(disz),{d}utu-bar-ra,1,0,0
+P206371,N303380,https://cdli.earth/artifacts/206371,25,obverse,1,20,,1(disz),lu2-{d}utu,1,0,0
+P206371,N303380,https://cdli.earth/artifacts/206371,26,obverse,1,21,,1(disz),ha-ma-ti,1,0,0
+P206371,N303380,https://cdli.earth/artifacts/206371,27,obverse,1,22,,1(disz),ur-{d}dumu-zi,1,0,0
+P206371,N303380,https://cdli.earth/artifacts/206371,29,obverse,2,1,,1(disz),kur-ra-ni-sa6,1,0,0
+P206371,N303380,https://cdli.earth/artifacts/206371,30,obverse,2,2,,1(disz),ur-mes,1,0,0
+P206371,N303380,https://cdli.earth/artifacts/206371,32,obverse,2,4,,1(disz),ur-{d}utu,1,0,0
+P206371,N303380,https://cdli.earth/artifacts/206371,33,obverse,2,5,,1(disz),ulu3-di,1,0,0
+P206371,N303380,https://cdli.earth/artifacts/206371,35,obverse,2,7,,1(disz),ur-{d}nin-a-zu,1,0,0
+P206371,N303380,https://cdli.earth/artifacts/206371,37,obverse,2,9,,1(disz),lugal-he2-gal2,1,0,0
+P206371,N303380,https://cdli.earth/artifacts/206371,39,obverse,2,11,,1(disz),ur-{d}nin-gesz-zi-da,1,0,0
+P206371,N303380,https://cdli.earth/artifacts/206371,41,obverse,2,13,,1(disz),kas4,1,0,0
+P206371,N303380,https://cdli.earth/artifacts/206371,43,obverse,2,15,,1(disz),lu2-dingir-ra,1,0,0
+P206371,N303380,https://cdli.earth/artifacts/206371,45,obverse,2,17,,1(disz),ur-esz3-ku3-ga,1,0,0
+P206371,N303380,https://cdli.earth/artifacts/206371,46,obverse,2,18,,1(disz),szesz-kal-la,1,0,0
+P206371,N303380,https://cdli.earth/artifacts/206371,47,obverse,2,19,,1(disz),lu2-uru11{ki},1,0,0
+P206371,N303380,https://cdli.earth/artifacts/206371,49,obverse,2,21,,1(disz),ur-nigar{gar},1,0,0
+P206371,N303380,https://cdli.earth/artifacts/206371,53,reverse,1,2,,1(disz),a-kal-la,1,0,0
+P206371,N303380,https://cdli.earth/artifacts/206371,55,reverse,1,4,,1(disz),ab-ba-mu,1,0,0
+P206371,N303380,https://cdli.earth/artifacts/206371,57,reverse,1,6,,1(disz),ur-{gesz}gigir,1,0,0
+P206371,N303380,https://cdli.earth/artifacts/206371,58,reverse,1,7,,1(disz),nam-iri-na,1,0,0
+P206371,N303380,https://cdli.earth/artifacts/206371,60,reverse,1,9,,1(disz),ur-mes,1,0,0
+P206371,N303380,https://cdli.earth/artifacts/206371,62,reverse,1,11,,1(disz),lugal-sza3-la2,1,0,0
+P206371,N303380,https://cdli.earth/artifacts/206371,63,reverse,1,12,,1(disz),ur-{d}szul-pa-e3,1,0,0
+P206371,N303380,https://cdli.earth/artifacts/206371,65,reverse,1,14,,1(disz),ur-{d}nansze,1,0,0
+P206371,N303380,https://cdli.earth/artifacts/206371,67,reverse,1,16,,1(disz),ba-ag-gi,1,0,0
+P206371,N303380,https://cdli.earth/artifacts/206371,69,reverse,1,18,,1(disz),ma-an-szum2,1,0,0
+P206371,N303380,https://cdli.earth/artifacts/206371,71,reverse,1,20,,1(disz),ur-{d}ba-ba6,1,0,0
+P206371,N303380,https://cdli.earth/artifacts/206371,73,reverse,1,22,,1(disz),lu2-{d}nin-gir2-su,1,0,0
+P206371,N303380,https://cdli.earth/artifacts/206371,76,reverse,2,2,,1(disz),ur-{d}szul-pa-e3,1,0,0
+P206371,N303380,https://cdli.earth/artifacts/206371,78,reverse,2,4,,1(disz),gu3-de2-a,1,0,0
+P206371,N303380,https://cdli.earth/artifacts/206371,80,reverse,2,6,,1(disz),lugal-bara2-za3-ge-si,1,0,0
+P206371,N303380,https://cdli.earth/artifacts/206371,82,reverse,2,8,,1(disz),ur-nig2,1,0,0
+P206371,N303380,https://cdli.earth/artifacts/206371,84,reverse,2,10,,1(disz),ur-esz2-dam,1,0,0
+P206371,N303380,https://cdli.earth/artifacts/206371,86,reverse,2,12,,1(disz),sza3-da-mu-du10,1,0,0
+P206371,N303380,https://cdli.earth/artifacts/206371,88,reverse,2,14,szu-nigin2,1(u) 4(disz),gurusz,4,1,0
+P207923,N303380,https://cdli.earth/artifacts/207923,5,obverse,,1,,1(gesz2),gurusz,0,0,1
+P207923,N303380,https://cdli.earth/artifacts/207923,6,obverse,,2,,1(gesz2),gurusz,0,0,1
+P207923,N303380,https://cdli.earth/artifacts/207923,7,obverse,,3,szu-nigin2,2(gesz2),gurusz,0,0,2
+P315912,N303380,https://cdli.earth/artifacts/315912,5,obverse,,1,,1(gesz2),gurusz,0,0,1
+P315912,N303380,https://cdli.earth/artifacts/315912,6,obverse,,2,,1(gesz2),gurusz,0,0,1
+P315912,N303380,https://cdli.earth/artifacts/315912,7,obverse,,3,szunigin,2(gesz2),gurusz,0,0,2

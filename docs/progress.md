@@ -18,6 +18,8 @@ The diagrams simplify the shapes. Numbers identify catalogue signs. Brown marks 
 
 ## Where the evidence got stronger
 
+**Can we read a number?** [Study 154](studies/154-totals/) finds that the proposed six works for one Harappa tablet under selected values. A duplicate copper design from rooms 7 and 10 of House II at Mohenjo-daro defeats that rule. Changing a disputed Harappa reading rescues one pair of equations but leaves a third incompatible. In 33 Sumerian accounts with totals identified in writing, the same search for consistent values recovers ten and sixty even after leaving out each site. This is a test of the method. The Indus texts lack an independently verified total marker.
+
 **Can the signs name a commodity?** [Study 153](studies/153-grain/) groups the fork with four short strokes on H-2186 under either division of the last marks. The same numbers and measure apply to multiple goods in readable Ur III accounts. In the house where H-2186 was found, the Room 2 seal fragment has a different surviving text. A fish-shaped sign is a possible completion. Only one complete parallel remains outside Mohenjo-daro.
 
 **Will the reserve support the same questions?** [Study 152](studies/152-inventories/) collected inventories on both sides. The two groups now have original CDLI text extracts and matching context fields. Coverage is unequal. Only 11 reserved sites have literal room mentions and 19 have writing leads. Four have both an edition index and a room mention somewhere at the site. A documented same-room find still needs verification. The original split placed known Indus catalogue localities in development.

@@ -892,3 +892,16 @@ JOIN kg.nodes s ON s.id=c.dst
 WHERE h.id='kg:hypothesis:153:gap'
 ORDER BY item, citation;
 ```
+
+## Study 154
+
+[Report](studies/154-totals/) · [Definitions and selection](studies/154-totals/plan.md) · [Primary references](studies/154-totals/sources.csv)
+
+```sh
+python3 tools/totals.py
+python3 tools/totals_graph.py
+python3 tools/evidence_search.py --exact H-930
+python3 -m unittest discover -s tools -p test_totals.py
+```
+
+The first command recomputes ten result files from the local development inventory. Use `--write` to regenerate them. The source register and mark diagram are curated separately. The second checks the released graph records and edges. Run the Study 153 query above with `kg:hypothesis:154:six`, `kg:hypothesis:154:total`, `kg:hypothesis:154:frame` or `kg:hypothesis:154:control` to trace a result to its evidence. Neither script changes Neon.

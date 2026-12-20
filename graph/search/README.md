@@ -1,6 +1,6 @@
 # Finding evidence in the Indus graph
 
-**Start with a literal identifier for a known object. Use multilingual embeddings for a question in prose. Follow the resulting observations, comparisons and stated premises back to their sources.** For the current set of cited passages, an approximate nearest-neighbour index gave no measurable advantage in our small timing check.
+**Start with a literal identifier for a known object. Use multilingual embeddings for a question in prose. Follow the resulting observations, comparisons and stated premises back to their sources.** For the original set of 393 cited passages, an approximate nearest-neighbour index gave no measurable advantage in our small timing check.
 
 [Query tool](../../tools/evidence_search.py) · [Pilot choices](plan.md) · [Question pairs](queries.csv) · [All rankings and misses](ranks.csv) · [Neon plans and timings](timing.json)
 
@@ -21,9 +21,21 @@ For a persistent read-only MCP server, install `mcp==1.29.0` and run `python3 to
 
 ### Scope and safeguards
 
-* The pilot reads a checksum-verified export of the production Neon graph. It includes **380 context observations and 13 interpretations** across the 232 development sites. Each has a direct published citation and joins to its development case. A site-level summary can cover multiple deposits. An interpretation remains labelled as such.
+* The search tool reads a checksum-verified export of the production Neon graph. As of [Study 154](../../docs/studies/154-totals/) it includes **430 context observations and 16 interpretations** across the 232 development sites. Try `python3 tools/evidence_search.py --exact H-930` for the published count and alternative. To reproduce the pilot, `search_pilot.py` checks the original 380 observations and 13 interpretations from Studies 150, 151 and 153 against their original passage checksum. Each has a direct published citation and joins to its development case. A site-level summary can cover multiple deposits. An interpretation remains labelled as such.
 * Each passage includes the site, statement, available locus and phase, selected context and codes, and caveat. Results return graph IDs, citations, locators, edition links where available and the IDs of related evidence. Use `--kind context_observation` or `--kind interpretation` to filter. Same-site graph expansion follows the recorded premises first, then comparisons, including disagreements. It can displace another relevant result.
 * Only explicit development observations and interpretations enter the model. The reserve has no entries in this index. This is a workflow safeguard on public data. Raw ATF, unassigned legacy records, source scans, unreviewed inventory blocks, hypotheses and evaluations are outside this pilot. The tool always returns the nearest available dense hits even for a poor question. A rank does not indicate that an archaeological claim is true.
+
+### Spot checks after Study 154
+
+On the expanded 446 passages, the following exact vector searches used a site filter and no graph expansion. These questions were written after reviewing the evidence. They are outside the original benchmark.
+
+| Site | Question | Observed results |
+|---|---|---|
+| I42 | Deux tablettes en cuivre de la maison II, pièces 7 et 10 | M-511 and M-512 ranked first and second. |
+| I19 | Welche Tafel zeigt fünf kurze und drei lange Striche? | H-930's catalogue record ranked first. The conditional alternative with five and three ranked second. Keyword search had no hits. |
+| I42 | Quel sceau donne un total de 61 ? | The proposed reading of M-331 ranked first. [The calculation](../../docs/studies/154-totals/) depends on which signs count. |
+
+The German result illustrates a risk. The first match alone has four and two. Inspect the cited alternative before answering. Reproduce with `python3 tools/evidence_search.py --mode dense --site I19 "Welche Tafel zeigt fünf kurze und drei lange Striche?"` and substitute the other sites and questions as needed.
 
 ## Retrieval experiment
 

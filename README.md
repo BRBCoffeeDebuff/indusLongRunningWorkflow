@@ -4,7 +4,7 @@
 
 [Knowledge graph](graph/) · [Research baseline](docs/baseline.md) · [Earlier work](docs/history.md) · [Findings](docs/progress.md) · [Methods and code](docs/methods.md) · [Download the repository](https://github.com/BRBCoffeeDebuff/indusLongRunningWorkflow/archive/refs/heads/main.zip)
 
-**[Search the cited evidence](graph/search/)** by object ID, keyword or multilingual question. The [pilot](graph/search/ranks.csv) follows premises and conflicting reports from a verified Neon export. It covers 393 cited observations and interpretations across the 232 development sites.
+**[Search the cited evidence](graph/search/)** by object ID, keyword or multilingual question. The [pilot](graph/search/ranks.csv) follows premises and conflicting reports from a verified Neon export. The current search covers 446 cited observations and interpretations across the 232 development sites. The original comparison used 393.
 
 ## What can we read today?
 
@@ -106,6 +106,7 @@ The [baseline guide](docs/baseline.md) starts with one public transcription, 4,6
 | [151 · What can a sealing establish?](docs/studies/151-evidence/) | Review administrative evidence at three sites, inspect coverage at 232 and reproduce a three-way language model benchmark. |
 | [152 · Artifacts, rooms and writing](docs/studies/152-inventories/) | Search the same source collections in both groups, trace artifacts to their find contexts and retrieve original text editions. |
 | [153 · Can we read the fork as grain?](docs/studies/153-grain/) | Compare all eleven inscribed objects from one house with twelve readable Sumerian accounts and test a missing sign. |
+| [154 · Does the curve mean six?](docs/studies/154-totals/) | Check counts on both fields of incised and copper tablets and try to recover two known values from 33 Ur III accounts. |
 
 ## Repository guide
 
@@ -115,6 +116,8 @@ The [baseline guide](docs/baseline.md) starts with one public transcription, 4,6
 - [docs/figures/](docs/figures/) contains schematic drawings. [docs/](docs/) also holds illustrated PDFs and two interactive viewers. The large source archives, historical working files and private copies of scans stay outside the repository.
 
 ## Current work on tablets, seals and pottery
+
+**[Study 154](docs/studies/154-totals/) tests the proposed number six.** With short strokes worth eight and tall strokes ten, H-904 balances. Two copies of a copper design from different rooms in House II require a negative value for the same curve. [See the marks side by side](docs/studies/154-totals/marks.svg). The result limits one accounting interpretation. The curve remains unresolved.
 
 **[Study 153](docs/studies/153-grain/) follows one tablet and a broken seal plotted together in a house at Harappa.** The fork with four marks on H-2186 recurs in 19 other fields. At Girsu, the same measures vary from three to five with both barley and beer. A grain translation needs independent evidence about the contents. [Room diagram](docs/studies/153-grain/room.svg) · [Twelve readable examples](docs/studies/153-grain/witnesses.csv)
 

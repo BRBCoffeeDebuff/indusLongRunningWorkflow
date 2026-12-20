@@ -1,0 +1,36 @@
+first,second,short1,tall1,short2,tall2,ratio,status
+H-307,H-904,0,-4,-2,1,5 2 8,positive
+H-307,H-2131 H-927 H-928 H-929,0,-4,0,-3,1 0 0,no positive solution
+H-307,H-930,0,-4,4,-2,1 -2 -8,no positive solution
+H-307,M-509 M-510,0,-4,-2,0,2 1 4,positive
+H-307,M-511 M-512,0,-4,3,-2,2 -3 -12,no positive solution
+H-307,M-1458,0,-4,-5,0,4 5 20,positive
+H-307,H-2130,0,-4,0,-4,,same equation
+H-307,M77 4520,0,-4,5,-3,1 -5 -20,no positive solution
+H-904,H-2131 H-927 H-928 H-929,-2,1,0,-3,2 1 3,positive
+H-904,H-930,-2,1,4,-2,1 2 0,no positive solution
+H-904,M-509 M-510,-2,1,-2,0,1 0 2,no positive solution
+H-904,M-511 M-512,-2,1,3,-2,3 5 1,positive
+H-904,M-1458,-2,1,-5,0,1 -3 5,no positive solution
+H-904,H-2130,-2,1,0,-4,5 2 8,positive
+H-904,M77 4520,-2,1,5,-3,4 7 1,positive
+H-2131 H-927 H-928 H-929,H-930,0,-3,4,-2,1 -4 -12,no positive solution
+H-2131 H-927 H-928 H-929,M-509 M-510,0,-3,-2,0,3 2 6,positive
+H-2131 H-927 H-928 H-929,M-511 M-512,0,-3,3,-2,1 -3 -9,no positive solution
+H-2131 H-927 H-928 H-929,M-1458,0,-3,-5,0,3 5 15,positive
+H-2131 H-927 H-928 H-929,H-2130,0,-3,0,-4,1 0 0,no positive solution
+H-2131 H-927 H-928 H-929,M77 4520,0,-3,5,-3,0 1 3,no positive solution
+H-930,M-509 M-510,4,-2,-2,0,1 3 2,positive
+H-930,M-511 M-512,4,-2,3,-2,0 1 2,no positive solution
+H-930,M-1458,4,-2,-5,0,2 9 10,positive
+H-930,H-2130,4,-2,0,-4,1 -2 -8,no positive solution
+M-509 M-510,M-511 M-512,-2,0,3,-2,2 5 4,positive
+M-509 M-510,M-1458,-2,0,-5,0,0 1 0,no positive solution
+M-509 M-510,H-2130,-2,0,0,-4,2 1 4,positive
+M-509 M-510,M77 4520,-2,0,5,-3,3 7 6,positive
+M-511 M-512,M-1458,3,-2,-5,0,1 4 5,positive
+M-511 M-512,H-2130,3,-2,0,-4,2 -3 -12,no positive solution
+M-511 M-512,M77 4520,3,-2,5,-3,1 2 1,positive
+M-1458,H-2130,-5,0,0,-4,4 5 20,positive
+M-1458,M77 4520,-5,0,5,-3,3 10 15,positive
+H-2130,M77 4520,0,-4,5,-3,1 -5 -20,no positive solution

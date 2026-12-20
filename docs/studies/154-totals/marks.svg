@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 482" role="img" aria-labelledby="title desc">
+<title id="title">The curve and two kinds of stroke</title>
+<desc id="desc">Only selected marks are shown. H-904 compares two short and two tall strokes to three tall and a curve. H-930 compares four short and a curve to two tall. M-511 and M-512 have three short and a curve against two tall. Mahadevan 4520 compares five short and a curve with three tall.</desc>
+<rect width="940" height="482" fill="#f7f3e9"/>
+<g fill="#203034" font-family="DejaVu Sans, sans-serif">
+<text x="26" y="38" font-size="24" font-weight="bold">What would equal amounts require?</text>
+<text x="26" y="69" font-size="16">Selected marks only. Spacing and order are schematic. Other signs are omitted.</text>
+<g font-size="14" font-weight="bold" fill="#5c655e">
+<text x="26" y="108">RECORD</text><text x="247" y="108">ONE FIELD</text><text x="469" y="108">OTHER FIELD</text><text x="687" y="108">REQUIRED CURVE VALUE</text></g>
+<rect x="19" y="123" width="902" height="67" fill="#e7eeeb"/><text x="31" y="151" font-size="19" font-weight="bold">H-904</text><text x="31" y="173" font-size="14">Harappa · J213</text>
+<path d="M255 137v40" stroke="#243a49" stroke-width="5" fill="none" stroke-linecap="round"/>
+<path d="M277 137v40" stroke="#243a49" stroke-width="5" fill="none" stroke-linecap="round"/>
+<path d="M299 147v20" stroke="#116e76" stroke-width="5" fill="none" stroke-linecap="round"/>
+<path d="M321 147v20" stroke="#116e76" stroke-width="5" fill="none" stroke-linecap="round"/>
+<path d="M482 137v40" stroke="#243a49" stroke-width="5" fill="none" stroke-linecap="round"/>
+<path d="M504 137v40" stroke="#243a49" stroke-width="5" fill="none" stroke-linecap="round"/>
+<path d="M526 137v40" stroke="#243a49" stroke-width="5" fill="none" stroke-linecap="round"/>
+<path d="M544 136q20 20 0 40" stroke="#9a421b" stroke-width="5" fill="none" stroke-linecap="round"/>
+<text x="390" y="163" font-size="20">= ?</text><text x="700" y="165" font-size="24">2s − t</text>
+<rect x="19" y="196" width="902" height="67" fill="#e7eeeb"/><text x="31" y="224" font-size="19" font-weight="bold">H-930</text><text x="31" y="246" font-size="14">Harappa · disputed</text>
+<path d="M240 209q20 20 0 40" stroke="#9a421b" stroke-width="5" fill="none" stroke-linecap="round"/>
+<path d="M266 220v20" stroke="#116e76" stroke-width="5" fill="none" stroke-linecap="round"/>
+<path d="M288 220v20" stroke="#116e76" stroke-width="5" fill="none" stroke-linecap="round"/>
+<path d="M310 220v20" stroke="#116e76" stroke-width="5" fill="none" stroke-linecap="round"/>
+<path d="M332 220v20" stroke="#116e76" stroke-width="5" fill="none" stroke-linecap="round"/>
+<path d="M504 210v40" stroke="#243a49" stroke-width="5" fill="none" stroke-linecap="round"/>
+<path d="M526 210v40" stroke="#243a49" stroke-width="5" fill="none" stroke-linecap="round"/>
+<text x="390" y="236" font-size="20">= ?</text><text x="700" y="238" font-size="24">2t − 4s</text>
+<rect x="19" y="269" width="902" height="67" fill="#e7eeeb"/><text x="31" y="297" font-size="19" font-weight="bold">M-511 / M-512</text><text x="31" y="319" font-size="14">One copper design</text>
+<path d="M251 282q20 20 0 40" stroke="#9a421b" stroke-width="5" fill="none" stroke-linecap="round"/>
+<path d="M277 293v20" stroke="#116e76" stroke-width="5" fill="none" stroke-linecap="round"/>
+<path d="M299 293v20" stroke="#116e76" stroke-width="5" fill="none" stroke-linecap="round"/>
+<path d="M321 293v20" stroke="#116e76" stroke-width="5" fill="none" stroke-linecap="round"/>
+<path d="M504 283v40" stroke="#243a49" stroke-width="5" fill="none" stroke-linecap="round"/>
+<path d="M526 283v40" stroke="#243a49" stroke-width="5" fill="none" stroke-linecap="round"/>
+<text x="390" y="309" font-size="20">= ?</text><text x="700" y="311" font-size="24">2t − 3s</text>
+<rect x="19" y="342" width="902" height="67" fill="#f2e4d6"/><text x="31" y="370" font-size="19" font-weight="bold">Text 4520</text><text x="31" y="392" font-size="14">Alternative to H-930</text>
+<path d="M229 355q20 20 0 40" stroke="#9a421b" stroke-width="5" fill="none" stroke-linecap="round"/>
+<path d="M255 366v20" stroke="#116e76" stroke-width="5" fill="none" stroke-linecap="round"/>
+<path d="M277 366v20" stroke="#116e76" stroke-width="5" fill="none" stroke-linecap="round"/>
+<path d="M299 366v20" stroke="#116e76" stroke-width="5" fill="none" stroke-linecap="round"/>
+<path d="M321 366v20" stroke="#116e76" stroke-width="5" fill="none" stroke-linecap="round"/>
+<path d="M343 366v20" stroke="#116e76" stroke-width="5" fill="none" stroke-linecap="round"/>
+<path d="M493 356v40" stroke="#243a49" stroke-width="5" fill="none" stroke-linecap="round"/>
+<path d="M515 356v40" stroke="#243a49" stroke-width="5" fill="none" stroke-linecap="round"/>
+<path d="M537 356v40" stroke="#243a49" stroke-width="5" fill="none" stroke-linecap="round"/>
+<text x="390" y="382" font-size="20">= ?</text><text x="700" y="384" font-size="24">3t − 5s</text>
+<g font-size="17" font-weight="bold"><text x="31" y="454" fill="#116e76">s  ·  one short stroke</text><text x="321" y="454" fill="#243a49">t  ·  one tall stroke</text><text x="631" y="454" fill="#9a421b">c  ·  one curve</text></g></g></svg>

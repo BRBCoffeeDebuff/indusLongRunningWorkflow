@@ -1,0 +1,4 @@
+start,segment,mirror,field,cisi,carrier,material,area,block,room_grid,excavation,period,phase,depth,condition,complete,sequence,site_id,section
+2,900 482 484 900,899 484 482 899,1461.1,H-474,SEAL:S,Steatite,F-,--,--,1244188,-,Stratum I,-0.75 ft,Poor,Y,+740-900-482-484-900+,I19,kg:rows:152:I19:indus:11
+1,899 484 380 899,900 380 484 900,2849.3,M-331,SEAL:S,Steatite,HRA,2-,-37 W/24,HR 2240471/472/473,-,-,-9.0 ft,Fair,Y,+899-484-380-899+,I42,kg:rows:152:I42:indus:5
+5,900 380 484 900,899 484 380 899,42.1,B-24,TAB:B,-,--,--,--,-Figure 4.4,II,-,- -,Poor,N,]906-090-000-158-900-380-484-900+,I09,kg:rows:152:I09:indus:1

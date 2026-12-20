@@ -13,6 +13,16 @@ DIR=ROOT/'graph/search'
 ORIGINAL=ROOT/'docs/studies/151-evidence/questions.csv'
 
 
+def pilot_docs():
+    """Preserve the original comparison as new cited evidence enters the graph."""
+    keys=('kg:evidence:150:', 'kg:evidence:151:', 'kg:evidence:153:', 'kg:reading:153:')
+    docs=[d for d in corpus() if d['id'].startswith(keys)]
+    if sha256(json.dumps(docs,sort_keys=True).encode()).hexdigest()!=(
+            'e81fb05e7c7418385bfff7c16cf6dc8f7eb6a70cb4c07f0d108442930c427867'):
+        raise ValueError('The original search comparison passages have changed')
+    return docs
+
+
 def questions():
     with ORIGINAL.open(encoding='utf8') as f:
         english=list(csv.DictReader(f))
@@ -59,7 +69,7 @@ def main():
     p.add_argument('--model-dir',type=Path)
     p.add_argument('--vectors',type=Path,help='save local scratch input for database timing')
     args=p.parse_args()
-    docs=corpus()
+    docs=pilot_docs()
     qs=questions()
     print('passages',len(docs),sha256(json.dumps(docs,sort_keys=True).encode()).hexdigest())
     e=Encoder(args.model_dir)
