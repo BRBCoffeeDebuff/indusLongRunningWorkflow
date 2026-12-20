@@ -1,0 +1,33 @@
+grade,fork,marks,form,fields,lines,patterns,changing,substitutions
+all,390,after,pair,13,5,2,2,390 00? = 3 4 5 | 390 03? = 4 5
+all,390,after,longer,45,35,30,4,390 00? 002 817 = 3 4 5 | 390 00? 002 820 = 3 4 | 390 00? 002 861 = 3 4 | 390 00? 491 = 3 4
+all,390,before,pair,0,0,0,0,
+all,390,before,longer,14,14,14,0,
+all,405,after,pair,6,2,1,1,405 00? = 3 5
+all,405,after,longer,12,12,12,0,
+all,405,before,pair,0,0,0,0,
+all,405,before,longer,33,5,5,0,
+all,407,after,pair,3,3,1,1,407 00? = 3 4 5
+all,407,after,longer,21,13,13,0,
+all,407,before,pair,0,0,0,0,
+all,407,before,longer,3,3,3,0,
+all,408,after,pair,1,1,1,0,
+all,408,after,longer,1,1,1,0,
+all,408,before,pair,1,1,1,0,
+all,408,before,longer,1,1,1,0,
+fair_up,390,after,pair,9,4,2,1,390 00? = 3 4 5
+fair_up,390,after,longer,36,31,27,4,390 00? 002 817 = 3 5 | 390 00? 002 820 = 3 4 | 390 00? 002 861 = 3 4 | 390 00? 491 = 3 4
+fair_up,390,before,pair,0,0,0,0,
+fair_up,390,before,longer,11,11,11,0,
+fair_up,405,after,pair,5,2,1,1,405 00? = 3 5
+fair_up,405,after,longer,10,10,10,0,
+fair_up,405,before,pair,0,0,0,0,
+fair_up,405,before,longer,17,5,5,0,
+fair_up,407,after,pair,2,2,1,1,407 00? = 4 5
+fair_up,407,after,longer,12,10,10,0,
+fair_up,407,before,pair,0,0,0,0,
+fair_up,407,before,longer,2,2,2,0,
+fair_up,408,after,pair,1,1,1,0,
+fair_up,408,after,longer,1,1,1,0,
+fair_up,408,before,pair,1,1,1,0,
+fair_up,408,before,longer,0,0,0,0,

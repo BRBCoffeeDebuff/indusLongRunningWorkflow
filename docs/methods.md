@@ -858,3 +858,37 @@ The [protocol](studies/151-evidence/plan.md) defines the case screen and three r
 ## Reproduce Study 152
 
 The [common inventory](studies/152-inventories/) uses the frozen site membership for routing records. Its [collection and access procedure](studies/152-inventories/access.md) describes the release hashes, source-specific fields, ID groups, context matching and read-only MCP service. Every site receives the same collection pass. The earlier development-only analysis in Study 151 remains reproducible. Keep that analysis and additional judgment labels out of the reserved inventory.
+
+## Reproduce Study 153
+
+[Report](studies/153-grain/) · [Selection history](studies/153-grain/plan.md) · [Analysis](../tools/grain.py) · [Graph links](../tools/grain_graph.py)
+
+Run from the repository root against the verified Neon export for this release. Python 3.12 and the standard library suffice. The first command compares eleven calculated CSVs byte for byte. Add `--write` only to regenerate the local tables. The study’s source register, figure readings, lot numbers, room assignments and diagram are manual. Use the page links in [sources.csv](studies/153-grain/sources.csv) to review them. The second command checks the stored graph paths including that register.
+
+```sh
+python3 tools/grain.py
+python3 tools/grain_graph.py
+python3 -m unittest discover -s tools -p 'test_grain.py'
+```
+
+* **Sample.** Use `Inventory('development')` and the corresponding hashed ATF cache from [Study 152](studies/152-inventories/access.md). The 5,314 Indus fields omit unmatched sites, including Dholavira. Search all fields for figure 13.46 by H90 find number, and keep incomplete fields in that register. The positional test requires complete flag Y, one field bounded by plus signs and containing only hyphenated three-digit codes without 000 or 999. Strip outside whitespace. Fair, Good and Fine qualify for the stricter comparison. These are catalogue grades.
+* **Substitution.** A design is a different complete line, irrespective of copies or carrier. Test each matching position in each direction. Replace only the last digit of the mark code with a wildcard. Count different values once per pattern, keeping the height code. The tests of the two neighbours remove the entire H-2186 object. Without a second coding for the proposed complex, that alternative allows only the shared opening to be compared.
+* **Companion field.** The extension to the opposite side was prompted by H-777 and H-778. At Harappa, use two supplied fields, a complete line with at least three signs, Fair or better on both, and exactly 700 with one tall group on the companion field in either order. Within medium and main length count each main line once. If multiple counts are recorded for one main line, show it as ambiguous and exclude it from the denominator. The five-object listing retains unknowns.
+* **Readable controls.** Restrict to unqualified CDLI entries marked `lines` for Ur III (ca. 2100–2000 BC), Sumerian, Administrative, tablet, clay. The code checks the exact ASCII period string and omits duplicate edition blocks. Use simple numbered obverse and reverse lines beginning with a single-digit count from 1 to 9 followed immediately by a parenthesized notation and a separate selected word. Exclude seal legends, bracketed gaps, x placeholders and various editorial flags. See `lines()` for the literal filter. This is a restricted sample, not an exhaustive transliteration or normalization. Preserve every token after that initial number, normalizing spaces. For each notation and following word require at least two values and two IDs for a changing pattern. Triples require three distinct IDs with counts 3, 4 and 5. Pick short full-line examples by preferring Girsu, lower row number in the ATF block, then lower P-number. Different IDs need not represent unrelated transactions. Study 100 gives additional lexical checks for barley and sheep.
+* **Fragment test.** After inspecting H-1681, search all occurrences ending with one single-row group, 002, and a member of the set 817, 820, 861 from [Study 137](studies/137-spacing/). Preserve a preceding sign or unknown code. Only complete lines **ending** there count. Deduplicate full strings. The alternatives and grades are sensitivity checks within development. Fields marked `use=no` are retained for inspection. No accuracy estimate for unexamined sites is warranted.
+
+For a graph audit, start with `kg:hypothesis:153:grain` or `kg:hypothesis:153:gap`. This read-only query follows the evidence to its citations. A candidate restoration edge never edits the source transcription.
+
+```sql
+SELECT h.id, r.properties->>'outcome' AS evaluation,
+       x.properties->>'title' AS item, s.properties->>'url' AS citation
+FROM kg.nodes h
+JOIN kg.edges a ON a.src=h.id AND a.kind='tested_by'
+JOIN kg.nodes r ON r.id=a.dst
+JOIN kg.edges b ON b.src=r.id AND b.kind='reviewed_record'
+JOIN kg.nodes x ON x.id=b.dst
+JOIN kg.edges c ON c.src=x.id AND c.kind='cites'
+JOIN kg.nodes s ON s.id=c.dst
+WHERE h.id='kg:hypothesis:153:gap'
+ORDER BY item, citation;
+```

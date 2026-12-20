@@ -1,0 +1,79 @@
+previous,stroke,end,length,use,field,cisi,carrier,material,area,block,room_grid,excavation,period,phase,depth,condition,complete,sequence,site_id,section
+390,003,817,4,yes,61.1,C-66,SEAL:S,Steatite,--,--,loc. 199sq. 9/E,CH 2426Pl. LII:14,-,-,+9.0 ft,Fair,Y,+390-003-002-817+,I13,kg:rows:152:I13:indus:1
+220,032,861,,no,62.1,C-65,SEAL:S,Steatite,--,--,loc. 286sq. 9/D,CH 2428Pl. LII:19,-,-,+9.7 ft,Good,N,+000-100-240-220-032-002-861+,I13,kg:rows:152:I13:indus:1
+176,032,861,5,yes,69.1,C-60,SEAL:S,Steatite,--,--,loc. 159sq; 6/F,CH 2605Pl. LII:24,-,-,+8.4 ft,Good,Y,+740-176-032-002-861+,I13,kg:rows:152:I13:indus:1
+220,032,817,6,yes,98.1,C-10,SEAL:S,Steatite,--,--,loc. 174sq. 9/D,CH 2297Pl. LI:29,-,-,+10 ft,Poor,Y,+740-231-220-032-002-817+,I13,kg:rows:152:I13:indus:1
+000,031,817,,no,106.1,C-18,SEAL:S,Steatite,--,--,loc. 83sq. 8/F,CH 1393Pl. LII:16,-,-,+15.4 ft,Poor,N,]000-031-002-817+,I13,kg:rows:152:I13:indus:1
+900,005,820,5,yes,246.1,H-1045,SEAL:S,Steatite,FTrench VI,--,-P11/11,12251134,-,Stratum III,-7.33 ft,Poor,Y,+740-900-005-002-820+,I19,kg:rows:152:I19:indus:1
+390,003,817,4,yes,1412.1,H-407,SEAL:S,Steatite,J-,--,-Q30/14,J481126,-,Stratum III,-5..58 ft,Fair,Y,+390-003-002-817+,I19,kg:rows:152:I19:indus:11
+220,032,861,5,yes,1434.1,H-444,SEAL:S,-,--,--,--,13340,-,-,- -,Good,Y,+241-220-032-002-861+,I19,kg:rows:152:I19:indus:11
+000,032,820,,no,1485.1,H-507,SEAL:S,Steatite,FTrench III,--,-N9/9,2121159,-,Stratum VI,-15.0 ft,Poor,N,]000-032-002-820+,I19,kg:rows:152:I19:indus:11
+070,032,861,7,yes,1540.1,H-597,SEAL:S,Steatite,FGranery,--,-J9/23,2540075,-,Stratum IV,-12.0 ft,Fair,Y,+740-390-590-070-032-002-861+,I19,kg:rows:152:I19:indus:12
+070,032,861,7,yes,1540.2,H-597,SEAL:S,Steatite,FGranery,--,-J9/23,2540075,-,Stratum IV,-12.0 ft,Fair,Y,+740-390-590-070-032-002-861+,I19,kg:rows:152:I19:indus:12
+220,032,817,,no,1555.1,H-640,SEAL:R,-,--,--,--,H89-1477,-,-,- -,Poor,?,]220-032-002-817+,I19,kg:rows:152:I19:indus:12
+405,004,861,4,yes,1622.1,H-719,TAB:B,Faience,F-,--,--,94326,-,-,-5.67 ft,Fair,Y,+405-004-002-861+,I19,kg:rows:152:I19:indus:12
+220,003,861,6,yes,303.1,H-1043,SEAL:S,Steatite,AB-,--,-Q24/5,7006073,-,Stratum III,-7.5 ft,Poor,Y,+151-760-220-003-002-861+,I19,kg:rows:152:I19:indus:2
+390,004,817,4,yes,401.1,H-2003,TAB:B,Clay,ETrench 54,--,--,H2000-4441Figure 40.04,3,B/C,- -,Poor,Y,+390-004-002-817+,I19,kg:rows:152:I19:indus:2
+405,035,861,4,yes,409.2,H-1942,TAB:B,Faience,ETrench 54,--,--,H2000-4462Figure 39.04,3,B/C,- -,Good,Y,+405-035-002-861+,I19,kg:rows:152:I19:indus:2
+000,032,820,,no,507.1,H-1681,SEAL:S,Steatite,EC,--,2-,H90-1594Figure 13.46 (c),3,B,- -,Poor,N,]000-032-002-820+,I19,kg:rows:152:I19:indus:3
+390,003,820,4,yes,634.1,H-1680,SEAL:S,Steatite,E-ETTrench 10E,--,--,H95-2419Figure 25.09,3,B,- -,Poor,Y,+390-003-002-820+,I19,kg:rows:152:I19:indus:4
+407,004,861,4,yes,789.1,H-1785,TAB:B,Faience,ET-,--,--,H96-3118Figure 18.11,3,B/C,- -,Poor,Y,+407-004-002-861+,I19,kg:rows:152:I19:indus:6
+892,031,861,6,yes,1024.2,H-1851,TAB:B,Faience,ETrench 11W,--,--,H99-4073Figure 34.06,3,C,- -,Good,Y,+740-803-892-031-002-861+,I19,kg:rows:152:I19:indus:8
+220,032,820,,no,1078.1,H-18,SEAL:S,Steatite,FTrench IV+V,--,-I11/10,10142071,-,Stratum III,-18.0 ft,Poor,N,]000-220-032-002-820+,I19,kg:rows:152:I19:indus:8
+390,004,861,5,no,1114.1,H-55,SEAL:S,Steatite,FTrench I,--,-M12/16,3757107,-,Stratum V,-13.58 ft,Fair,Y,+390-004-002-861-125+,I19,kg:rows:152:I19:indus:9
+220,031,861,10,no,1170.1,H-129,SEAL:R,Steatite,F-,--,--,Ab130269,-,Stratum II,-3.0 ft,Good,Y,+409-061-740-235-220-031-002-861-244-165+,I19,kg:rows:152:I19:indus:9
+220,003,861,7,yes,1175.1,H-134,SEAL:R,Steatite,F-,--,--,5436264,-,Stratum III,-5.0 ft,Good,Y,+740-405-590-220-003-002-861+,I19,kg:rows:152:I19:indus:9
+384,032,817,5,yes,1181.1,H-140,SEAL:R,Steatite,FGranery,--,-K8/5,4058268,-,Stratum I,-3.0 ft,Fine,Y,+740-384-032-002-817+,I19,kg:rows:152:I19:indus:9
+706,031,817,7,yes,1211.1,H-177,TAB:B,Faience,G-,--,--,G107316,-,-,-3.5 ft,Fair,Y,+700-033-151-706-031-002-817+,I19,kg:rows:152:I19:indus:9
+000,003,820,,no,1887.1,K-12,SEAL:S,Steatite,KLB-1-,--,ZB11-,KBL1 18257(1),2,Late,- -,Poor,N,+000-003-002-820+,I22,kg:rows:152:I22:indus:1
+760,031,861,7,no,1908.1,K-40,SEAL:S,Steatite,KLB-2-,--,--,KLB2 21705,-,-,surface -,Fine,Y,+760-031-002-861-791-440-717+,I22,kg:rows:152:I22:indus:1
+390,003,861,4,yes,1938.1,K-82,TAG:L,-,KLB-1-,--,XA1-,KLB1 7295(3),2,Late,- -,Fair,Y,+390-003-002-861+,I22,kg:rows:152:I22:indus:1
+520,033,861,4,yes,1940.1,K-85,TAG:L,-,KLB-2-,--,XA5-,KLB2 11204,2,Late,- -,Fair,Y,+520-033-002-861+,I22,kg:rows:152:I22:indus:1
+220,032,820,7,yes,5273.1,K-145,SEAL:S,-,--,--,--,-,2,-,- -,Good,Y,+740-585-231-220-032-002-820+,I22,kg:rows:152:I22:indus:1
+415,031,820,4,yes,1996.1,L-18,SEAL:S,Steatite,SRG 58VIII-IX,--,--,16883(S030) CLVII-D1,Layer 4,III,-3.4 ft,Good,Y,+415-031-002-820+,I33,kg:rows:152:I33:indus:1
+390,003,861,4,yes,2228.1,M-1697,SEAL:S,Steatite,DKG. (S),8III,30-,DK1092380,Late,II,-5.6 ft,Good,Y,+390-003-002-861+,I42,kg:rows:152:I42:indus:1
+921,032,820,7,yes,2229.1,M-1737,SEAL:S,Steatite,DKG. (N),22-,3-,DK1097456,Late,I,-4.7 ft,Good,Y,+740-760-072-921-032-002-820+,I42,kg:rows:152:I42:indus:1
+382,032,820,8,no,2236.1,M-1677,SEAL:S,Steatite,DKG. (N),25I,6-,DK11358130,Late,II,-6.7 ft,Fair,Y,+520-382-032-002-820-001-440-012+,I42,kg:rows:152:I42:indus:1
+760,032,817,5,yes,3681.1,M-1385,TAG:P,Clay,--,--,--,-,-,-,- -,Poor,Y,+740-760-032-002-817+,I42,kg:rows:152:I42:indus:11
+760,032,817,,no,3681.2,M-1385,TAG:P,Clay,--,--,--,-,-,-,- -,Poor,?,+740-760-032-002-817[,I42,kg:rows:152:I42:indus:11
+760,032,817,5,yes,3681.3,M-1385,TAG:P,Clay,--,--,--,-,-,-,- -,Poor,Y,+740-760-032-002-817+,I42,kg:rows:152:I42:indus:11
+220,032,817,,no,3989.1,M-1788,SEAL:S,-,DK-,--,--,DK6600714,-,-,- -,Fair,N,+000-220-032-002-817+,I42,kg:rows:152:I42:indus:12
+390,003,820,4,yes,3990.1,M-1806,SEAL:S,-,DKB,--,-5 5,DK-B 1010689,-,-,-3.3 ft,Fair,Y,+390-003-002-820+,I42,kg:rows:152:I42:indus:12
+220,032,861,8,yes,2313.1,M-1763,SEAL:S,Faience,DKG. (S),1I,74-,DK5636552,Intermediate,III,-16.5 ft,Fair,Y,+416-001-565-740-220-032-002-861+,I42,kg:rows:152:I42:indus:2
+390,003,820,4,yes,2386.1,M-1729,SEAL:S,Faience,DKG,First Street-,6-,DK8212572,Intermediate,III,-17.0 ft,Good,Y,+390-003-002-820+,I42,kg:rows:152:I42:indus:2
+390,005,817,4,yes,2397.1,M-1927,SEAL:S,Steatite,DKG,First Street-,21-,DK8519636,Intermediate,III,-19.9 ft,Fair,Y,+390-005-002-817+,I42,kg:rows:152:I42:indus:2
+000,005,817,,no,2397.2,M-1927,SEAL:S,Steatite,DKG,First Street-,21-,DK8519636,Intermediate,III,-19.9 ft,Fair,N,]000-005-002-817+,I42,kg:rows:152:I42:indus:2
+220,032,820,7,yes,2417.1,M-1728,SEAL:S,Steatite,DKE,Trench EI,11012/1078,DK-E 1585079,-,-,-3.0 ft,Good,Y,+161-055-240-220-032-002-820+,I42,kg:rows:152:I42:indus:2
+390,004,817,4,yes,2418.1,M-1844,SEAL:S,Steatite,DKE,Trench E-,-1008/1150,DK-E 187229,-,-,-4.5 ft,Poor,Y,+390-004-002-817+,I42,kg:rows:152:I42:indus:2
+390,004,861,4,yes,2450.1,M-1750,SEAL:S,Steatite,HR-,Main street W.-,--,HR 3506246,-,-,-3.0 ft,Fair,Y,+390-004-002-861+,I42,kg:rows:152:I42:indus:3
+390,004,817,4,yes,2453.1,M-984,SEAL:S,Steatite,HR-,--,--,HR 4057143,-,-,- -,Poor,Y,+390-004-002-817+,I42,kg:rows:152:I42:indus:3
+390,005,861,7,no,2548.1,M-20,SEAL:S,Steatite,VSA,1VI,50-,VS 3594054,-,-,-5.0 ft,Good,Y,+390-005-002-861-036-460-513+,I42,kg:rows:152:I42:indus:3
+692,032,861,8,yes,2549.1,M-21,SEAL:S,Steatite,DKG. (S),9VIII,21-,DK7945103,Late,II,-6.1 ft,Good,Y,+350-001-740-362-692-032-002-861+,I42,kg:rows:152:I42:indus:3
+390,003,817,4,yes,2560.1,M-32,SEAL:S,Steatite,DKG. (S),7II,29-,DK7920180,Late,III,-7.9 ft,Good,Y,+390-003-002-817+,I42,kg:rows:152:I42:indus:3
+140,003,861,7,yes,2600.1,M-72,SEAL:S,Steatite,DKG. (N),14II,8-,DK1103085,Late,II,-5.9 ft,Poor,Y,+740-255-705-140-003-002-861+,I42,kg:rows:152:I42:indus:3
+220,004,817,5,yes,2603.1,M-75,SEAL:S,Steatite,VSA,Lane 3XXV,-29AA/05,VS 1799019,-,-,-5.0 ft,Good,Y,+520-220-004-002-817+,I42,kg:rows:152:I42:indus:3
+013,031,817,6,yes,2617.1,M-90,SEAL:S,Steatite,DK-,--,--,DK6331,-,-,- -,Good,Y,+740-840-013-031-002-817+,I42,kg:rows:152:I42:indus:4
+220,032,861,9,no,2618.1,M-91,SEAL:S,Steatite,DKG. (S),9VII,17-,DK6380429,Intermediate,I,-12.0 ft,Good,Y,+740-100-798-220-032-002-861-255-416+,I42,kg:rows:152:I42:indus:4
+390,004,820,4,yes,2630.1,M-103,SEAL:S,Steatite,DKC,2III,31310/0720,DK-C 3055076,-,-,-3.75 ft,Good,Y,+390-004-002-820+,I42,kg:rows:152:I42:indus:4
+243,031,820,6,no,2686.1,M-160,SEAL:S,Steatite,DKG. (S),8III,47-,DK12449286,Late,III,-9.6 ft,Good,Y,+151-243-031-002-820-741+,I42,kg:rows:152:I42:indus:4
+220,032,820,6,yes,2699.1,M-174,SEAL:S,Steatite,HRB,2XII,106-,HR 4965114,-,-,-6.0 ft,Poor,Y,+740-923-220-032-002-820+,I42,kg:rows:152:I42:indus:4
+220,032,820,7,yes,2745.1,M-221,SEAL:S,-,--,--,--,-,-,-,- -,Poor,Y,+740-760-335-220-032-002-820+,I42,kg:rows:152:I42:indus:4
+220,032,861,7,no,2763.1,M-240,SEAL:S,Steatite,HRB,5XXIX,37-,HR 4098324,-,-,-6.0 ft,Good,Y,+520-240-220-032-002-861-603+,I42,kg:rows:152:I42:indus:4
+390,004,817,5,yes,2799.1,M-278,SEAL:S,Steatite,DKG. (S),7I,19-,DK8473648,Intermediate,III,-20.4 ft,Good,Y,+621-390-004-002-817+,I42,kg:rows:152:I42:indus:5
+220,032,820,7,yes,2871.1,M-375,SEAL:R,Steatite,HR-,--,--,HR 4285468,-,-,-4.0 ft,Good,Y,+740-100-233-220-032-002-820+,I42,kg:rows:152:I42:indus:5
+407,004,820,4,yes,2881.1,M-385,SEAL:R,Steatite,DKG. (S),10IV,70-,DK6091387,Intermediate,I,-12.2 ft,Good,Y,+407-004-002-820+,I42,kg:rows:152:I42:indus:5
+070,002,817,,no,3099.1,M-658,SEAL:S,Steatite,VSA,Lane 2S of XXII,1330 Y/25,VS 349039,-,-,-2.08 ft,Poor,N,]000-003-070-002-002-817+,I42,kg:rows:152:I42:indus:7
+000,004,817,,no,3123.1,M-692,SEAL:S,Steatite,HRB,2IX,8537 Z/14,HR 5414031,-,-,-5.0 ft,Poor,N,+000-004-002-817-000[,I42,kg:rows:152:I42:indus:7
+390,003,861,4,yes,3137.1,M-712,SEAL:S,Steatite,DKB,4IX,3022 Q/22,DK-B 2147091,-,-,-5.5 ft,Poor,Y,+390-003-002-861+,I42,kg:rows:152:I42:indus:7
+220,032,817,,no,3144.1,M-720,SEAL:S,Steatite,HR-,--,-36 X/17,HR 2371082,-,-,-3.25 ft,Poor,N,+000-740-923-220-032-002-817+,I42,kg:rows:152:I42:indus:7
+220,032,817,7,yes,3146.1,M-722,SEAL:S,Steatite,DKC,9-,91460/0560,DK-C 315014,-,-,-3.0 ft,Poor,Y,+740-585-240-220-032-002-817+,I42,kg:rows:152:I42:indus:7
+220,032,861,8,yes,3147.1,M-723,SEAL:S,Steatite,DKG. (N),16II,11-,DK1164954,Late,I,-4.6 ft,Fair,Y,+740-460-510-235-220-032-002-861+,I42,kg:rows:152:I42:indus:7
+390,005,817,4,yes,3217.1,M-803,SEAL:S,Steatite,VSA,1III,4-,VS 3391131,-,-,-5.0 ft,Poor,Y,+390-005-002-817+,I42,kg:rows:152:I42:indus:8
+240,031,861,,no,3336.1,M-941,SEAL:S,Steatite,DKG. (N),17I,3-,DK12047256,Late,III,-9.0 ft,Good,N,+000-642-240-031-002-861+,I42,kg:rows:152:I42:indus:8
+220,032,861,5,yes,3421.1,M-1044,SEAL:S,Steatite,HRB,5XXIX,37-,HR 4399551,-,-,-3.0 ft,Poor,Y,+520-220-032-002-861+,I42,kg:rows:152:I42:indus:9
+070,032,820,,no,3422.1,M-1045,SEAL:S,Steatite,DKG. (S),7I,15-,DK6792447,Intermediate,II,-13.3 ft,Poor,N,+740-100-415-070-032-002-820-000+,I42,kg:rows:152:I42:indus:9
+407,004,861,4,yes,3437.1,M-1063,SEAL:S,Steatite,DKG. (S),1I,18-,DK5470357,Intermediate,I,-11.3 ft,Poor,Y,+407-004-002-861+,I42,kg:rows:152:I42:indus:9
+000,031,817,,no,3495.1,M-1126,SEAL:S,Steatite,DKG. (N),WestBet. Bls. 15(I)/18,--,DK12158332,Intermediate,I,-10.7 ft,Poor,N,+820/000-000-031-002-817+,I42,kg:rows:152:I42:indus:9
+136,031,861,,no,3520.1,M-1160,SEAL:S,Steatite,DKG,Central Street-,--,DK1036657,Late,IB,-4.7 ft,Fair,N,+000-136-031-002-861+,I42,kg:rows:152:I42:indus:9
+233,031,861,5,yes,3521.1,M-1161,SEAL:S,Steatite,DKG. (S),10I,5-,DK5925504,Intermediate,II,-15.0 ft,Good,Y,+520-233-031-002-861+,I42,kg:rows:152:I42:indus:9
+390,003,820,4,yes,3855.1,Ns-7,SEAL:S,Steatite,--,--,--,NS 87O6viii,3,B,- -,Fair,Y,+390-003-002-820+,I43,kg:rows:152:I43:indus:1

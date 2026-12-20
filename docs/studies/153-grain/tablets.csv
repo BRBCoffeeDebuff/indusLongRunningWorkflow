@@ -1,0 +1,6 @@
+field,cisi,carrier,material,area,block,room_grid,excavation,period,phase,depth,condition,complete,sequence,site_id,section,other,other_tall
+1668.2,H-777,TAB:B,-,--,--,--,H86-01,-,-,- -,Fair,Y,+390-004-104+,I19,kg:rows:152:I19:indus:13,+032-700+,2
+1669.2,H-778,TAB:B,-,--,--,--,12994,-,-,- -,Good,Y,+390-004-817+,I19,kg:rows:152:I19:indus:13,+700-032+,2
+394.2,H-1987,TAB:B,Clay,ETrench 54,--,--,H2000-4426Figure 39.07,3,B/C,- -,Fair,Y,+390-004-455-371-741-590+,I19,kg:rows:152:I19:indus:2,+700-034+,4
+401.1,H-2003,TAB:B,Clay,ETrench 54,--,--,H2000-4441Figure 40.04,3,B/C,- -,Poor,Y,+390-004-002-817+,I19,kg:rows:152:I19:indus:2,,unknown
+519.2,H-2186,TAB:I,Steatite,EC,--,2-,H90-1690,3,B,- -,Fair,Y,+390-004-155-390+,I19,kg:rows:152:I19:indus:3,+700-032+,2

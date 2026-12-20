@@ -103,6 +103,7 @@ The [baseline guide](docs/baseline.md) starts with one public transcription, 4,6
 | [150 · Contexts at 332 archaeological sites](docs/studies/150-sites/) | Compare 232 development sites across seven regions and reserve 100 new sites for future tests. [Download the tables](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/site-cohort.zip). |
 | [151 · What can a sealing establish?](docs/studies/151-evidence/) | Review administrative evidence at three sites, inspect coverage at 232 and reproduce a three-way language model benchmark. |
 | [152 · Artifacts, rooms and writing](docs/studies/152-inventories/) | Search the same source collections in both groups, trace artifacts to their find contexts and retrieve original text editions. |
+| [153 · Can we read the fork as grain?](docs/studies/153-grain/) | Compare all eleven inscribed objects from one house with twelve readable Sumerian accounts and test a missing sign. |
 
 ## Repository guide
 
@@ -112,6 +113,8 @@ The [baseline guide](docs/baseline.md) starts with one public transcription, 4,6
 - [docs/figures/](docs/figures/) contains schematic drawings. [docs/](docs/) also holds illustrated PDFs and two interactive viewers. The large source archives, historical working files and private copies of scans stay outside the repository.
 
 ## Current work on tablets, seals and pottery
+
+**[Study 153](docs/studies/153-grain/) follows one tablet and a broken seal plotted together in a house at Harappa.** The fork with four marks on H-2186 recurs in 19 other fields. At Girsu, the same measures vary from three to five with both barley and beer. A grain translation needs independent evidence about the contents. [Room diagram](docs/studies/153-grain/room.svg) · [Twelve readable examples](docs/studies/153-grain/witnesses.csv)
 
 **[Study 152](docs/studies/152-inventories/) applies the same inventory process to all 332 sites.** The 100 reserved sites have their own [records](docs/studies/152-inventories/holdout.jsonl.gz) and [CDLI text editions](docs/studies/152-inventories/holdout.atf.gz). They remain separate during discovery. The [coverage table](docs/studies/152-inventories/coverage.csv) exposes important gaps, including no matched fields for the reserved Indus sites in the pinned sign catalogue. [Query a single site, context or text](docs/studies/152-inventories/access.md).
 

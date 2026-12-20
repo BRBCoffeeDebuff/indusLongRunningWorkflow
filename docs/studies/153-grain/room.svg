@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 594" width="1080" height="594" role="img" aria-labelledby="title desc">
+<title id="title">Two pieces from Room 2 at Harappa</title>
+<desc id="desc">The pit with H-1664 is separate from the cone pit. H-1681 and H-2186 share a plan point. The tablet begins with a fork and four marks. The broken seal ends with two tall marks, two raised strokes and a divided oval. The proposed preceding fish is missing.</desc>
+<defs>
+
+<path id="fork" d="M0 36V-35M0-5L-20-34M0-5L20-34" stroke="#183b3f" stroke-width="4.6" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<g id="end" stroke="#183b3f" stroke-width="4.6" fill="none" stroke-linejoin="round" stroke-linecap="round"><path d="M-66-32v64m13-64v64M-27-32v18m13-18v18M38-35Q-6 0 38 35Q82 0 38-35V35M20-16L56 16M56-16L20 16"/></g>
+</defs>
+<rect width="1080" height="594" fill="#f9f6ee"/>
+<text font-family="Arial,sans-serif" font-size="28" font-weight="bold" fill="#19363b" x="36" y="48">Harappa  ·  Mound E, Area C</text>
+<text font-family="Arial,sans-serif" font-size="17" font-weight="normal" fill="#19363b" x="1044" y="48" text-anchor="end">Find locations from fig. 13.40  ·  diagram, no scale</text>
+<g stroke="#8b9184" stroke-width="2" fill="#efe9d9"><path d="M37 83H406V540H37Z"/><path fill="#dceee7" d="M406 83H609V265H406Z"/><path d="M406 265H609V540H406Z"/></g>
+<text font-family="Arial,sans-serif" font-size="21" font-weight="bold" fill="#19363b" x="60" y="118">Room 1</text><text font-family="Arial,sans-serif" font-size="21" font-weight="bold" fill="#19363b" x="426" y="118">Room 2</text><text font-family="Arial,sans-serif" font-size="21" font-weight="bold" fill="#19363b" x="426" y="301">Room 3</text>
+<g stroke="#b9a986" fill="#faf6e8" stroke-width="2"><ellipse cx="157" cy="203" rx="90" ry="56"/><ellipse cx="161" cy="427" rx="100" ry="74"/><circle cx="206" cy="300" r="42"/></g>
+<text font-family="Arial,sans-serif" font-size="21" font-weight="bold" fill="#19363b" x="157" y="199" text-anchor="middle">Cone</text><text font-family="Arial,sans-serif" font-size="21" font-weight="bold" fill="#19363b" x="157" y="225" text-anchor="middle">H-2559</text>
+<text font-family="Arial,sans-serif" font-size="21" font-weight="bold" fill="#19363b" x="206" y="295" text-anchor="middle">Oven</text><text font-family="Arial,sans-serif" font-size="21" font-weight="bold" fill="#19363b" x="206" y="317" text-anchor="middle">or kiln</text>
+<text font-family="Arial,sans-serif" font-size="21" font-weight="bold" fill="#19363b" x="161" y="417" text-anchor="middle">Seal</text><text font-family="Arial,sans-serif" font-size="21" font-weight="bold" fill="#19363b" x="161" y="445" text-anchor="middle">H-1664</text>
+<text font-family="Arial,sans-serif" font-size="17" font-weight="normal" fill="#19363b" x="277" y="177">North pit</text><text font-family="Arial,sans-serif" font-size="17" font-weight="normal" fill="#19363b" x="277" y="412">South pit</text>
+<text font-family="Arial,sans-serif" font-size="17" font-weight="normal" fill="#19363b" x="426" y="156">H-1681</text><text font-family="Arial,sans-serif" font-size="17" font-weight="normal" fill="#19363b" x="426" y="187">H-2186</text>
+<path d="M523 158l18 18m0-18l-18 18" stroke="#963d20" stroke-width="4"/>
+<text font-family="Arial,sans-serif" font-size="17" font-weight="normal" fill="#19363b" x="426" y="229">One plotted point</text>
+<text font-family="Arial,sans-serif" font-size="20" font-weight="normal" fill="#19363b" x="426" y="354">Seven tokens</text><text font-family="Arial,sans-serif" font-size="17" font-weight="normal" fill="#19363b" x="426" y="386">including three</text><text font-family="Arial,sans-serif" font-size="17" font-weight="normal" fill="#19363b" x="426" y="410">of one design</text>
+<path d="M636 83V540" stroke="#b6b4a8"/>
+<text font-family="Arial,sans-serif" font-size="21" font-weight="bold" fill="#19363b" x="663" y="109">H-2186  ·  tablet</text>
+<g transform="translate(705 190)"><use href="#fork"/><path d="M44-15V15m12-30v30m12-30v30m12-30v30" stroke="#183b3f" stroke-width="4.6" fill="none" stroke-linejoin="round" stroke-linecap="round"/><rect x="112" y="-43" width="210" height="86" rx="6" stroke="#a19c91" stroke-dasharray="5 4" fill="none"/><text font-family="Arial,sans-serif" font-size="21" font-weight="bold" fill="#19363b" x="217" y="-4" text-anchor="middle">Division of the</text><text font-family="Arial,sans-serif" font-size="21" font-weight="bold" fill="#19363b" x="217" y="19" text-anchor="middle">last marks disputed</text></g>
+<text font-family="Arial,sans-serif" font-size="17" font-weight="normal" fill="#19363b" x="663" y="270">390   004   ·   first pair recurs elsewhere</text>
+<path d="M663 299H1040" stroke="#b6b4a8"/>
+<text font-family="Arial,sans-serif" font-size="21" font-weight="bold" fill="#19363b" x="663" y="338">H-1681  ·  broken seal</text>
+<g transform="translate(911 411)"><use href="#end"/><path d="M-109-41l-8 25 9 16-11 21 8 19" fill="none" stroke="#963d20" stroke-width="3"/><text font-family="Arial,sans-serif" font-size="28" font-weight="bold" fill="#963d20" x="-174" y="8" text-anchor="middle">?</text></g>
+<text font-family="Arial,sans-serif" font-size="17" font-weight="normal" fill="#19363b" x="663" y="487">Gap   ·   032   002   820</text>
+<text font-family="Arial,sans-serif" font-size="17" font-weight="normal" fill="#19363b" x="663" y="526">No sign restored at the break.</text>
+<text font-family="Arial,sans-serif" font-size="17" font-weight="normal" fill="#19363b" x="36" y="574">Signs shown in catalogue order. The same room and lot number do not establish a transaction.</text>
+</svg>

@@ -1,0 +1,18 @@
+panel,find,lot_item,room,plan,reported,field,cisi,carrier,material,area,block,room_grid,excavation,period,phase,depth,condition,complete,sequence,site_id,section
+a,H90-1578,3038-1,1,south pit,steatite seal,502.1,H-1664,SEAL:S,Steatite,EC,--,1-,H90-1578Figure 13.46 (a),3,B,- -,Good,Y,+405-003+,I19,kg:rows:152:I19:indus:3
+b,H90-1672,3063-5,1,north pit,terracotta cone,5478.1,H-2559,MISC,Terracotta,E-,--,1-,H90-1672Figure 13.46 (b),-,-,- -,Poor,N,+301-354-000+,I19,kg:rows:152:I19:indus:16
+c,H90-1594,3064-10,2,seal and token point,steatite seal fragment,507.1,H-1681,SEAL:S,Steatite,EC,--,2-,H90-1594Figure 13.46 (c),3,B,- -,Poor,N,]000-032-002-820+,I19,kg:rows:152:I19:indus:3
+d,H90-1690,3064-11,2,seal and token point,steatite token,519.1,H-2186,TAB:I,Steatite,EC,--,2-,H90-1690,3,B,- -,Fair,Y,+700-032+,I19,kg:rows:152:I19:indus:3
+d,H90-1690,3064-11,2,seal and token point,steatite token,519.2,H-2186,TAB:I,Steatite,EC,--,2-,H90-1690,3,B,- -,Fair,Y,+390-004-155-390+,I19,kg:rows:152:I19:indus:3
+e,H90-1712,3255-4,3,east,steatite token,520.1,H-2034,TAB:I,Steatite,EC,--,3-,H90-1712Figure 13.46 (e),3,B,- -,Fair,Y,+400-098+,I19,kg:rows:152:I19:indus:3
+f,H90-1627,3255-1,3,south,faience token,515.1,H-1908,TAB:B,Faience,EC,--,3-,H90-1627Figure 13.46 (f),3,B/C,- -,Good,Y,+700-033+,I19,kg:rows:152:I19:indus:3
+f,H90-1627,3255-1,3,south,faience token,515.2,H-1908,TAB:B,Faience,EC,--,3-,H90-1627Figure 13.46 (f),3,B/C,- -,Good,Y,+520-240+,I19,kg:rows:152:I19:indus:3
+g,H90-1597,3157-1,3,west,faience token,510.1,H-1916,TAB:B,Faience,EC,--,3-,H90-1597Figure 13.46 (g),3,B,- -,Fair,Y,+700-004+,I19,kg:rows:152:I19:indus:3
+g,H90-1597,3157-1,3,west,faience token,510.2,H-1916,TAB:B,Faience,EC,--,3-,H90-1597Figure 13.46 (g),3,B,- -,Fair,Y,+520-070-255-832+,I19,kg:rows:152:I19:indus:3
+h,H90-1592,3042-4,3,west,faience token,505.1,H-1799,TAB:B,Faience,EC,--,3-,H90-1592Figure 13.46 (h),3,B/C,- -,Fair,?,+400-740-405-590-235-806[,I19,kg:rows:152:I19:indus:3
+i,H90-1595,3155-3,3,central cluster,faience token,508.1,H-1869,TAB:B,Faience,EC,--,3-,H90-1595Figure 13.46 (i),3,B,- -,Fair,Y,+700-034+,I19,kg:rows:152:I19:indus:3
+i,H90-1595,3155-3,3,central cluster,faience token,508.2,H-1869,TAB:B,Faience,EC,--,3-,H90-1595Figure 13.46 (i),3,B,- -,Fair,Y,+151-740-222+,I19,kg:rows:152:I19:indus:3
+j,H90-1596,3155-4,3,central cluster,faience token,509.1,H-1868,TAB:B,Faience,EC,--,3-,H90-1596Figure 13.46 (j),3,B,- -,Fair,Y,+700-034+,I19,kg:rows:152:I19:indus:3
+j,H90-1596,3155-4,3,central cluster,faience token,509.2,H-1868,TAB:B,Faience,EC,--,3-,H90-1596Figure 13.46 (j),3,B,- -,Fair,Y,+151-740-222+,I19,kg:rows:152:I19:indus:3
+k,H90-1593,3064-9,3,central cluster,faience token,506.1,H-1867,TAB:B,Faience,EC,--,3-,H90-1593Figure 13.46 (k),3,B,- -,Fair,Y,+700-034+,I19,kg:rows:152:I19:indus:3
+k,H90-1593,3064-9,3,central cluster,faience token,506.2,H-1867,TAB:B,Faience,EC,--,3-,H90-1593Figure 13.46 (k),3,B,- -,Fair,Y,+151-740-221+,I19,kg:rows:152:I19:indus:3

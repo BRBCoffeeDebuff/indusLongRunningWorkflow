@@ -18,6 +18,8 @@ The diagrams simplify the shapes. Numbers identify catalogue signs. Brown marks 
 
 ## Where the evidence got stronger
 
+**Can the signs name a commodity?** [Study 153](studies/153-grain/) groups the fork with four short strokes on H-2186 under either division of the last marks. The same numbers and measure apply to multiple goods in readable Ur III accounts. In the house where H-2186 was found, the Room 2 seal fragment has a different surviving text. A fish-shaped sign is a possible completion. Only one complete parallel remains outside Mohenjo-daro.
+
 **Will the reserve support the same questions?** [Study 152](studies/152-inventories/) collected inventories on both sides. The two groups now have original CDLI text extracts and matching context fields. Coverage is unequal. Only 11 reserved sites have literal room mentions and 19 have writing leads. Four have both an edition index and a room mention somewhere at the site. A documented same-room find still needs verification. The original split placed known Indus catalogue localities in development.
 
 **How much does a shared location tell us?** [Study 151](studies/151-evidence/) found two sites with a reported weight standard, seal evidence and an exchange argument. Only one joined these within a bounded phase. No reviewed case joined all three at room scale or finer. Malyan, outside the screen, offers a stronger clue about accounting because the seal and gold account share an object. A language model recovered no more correct answers with graph access than with text search. Moving the same options exposed strong position bias.

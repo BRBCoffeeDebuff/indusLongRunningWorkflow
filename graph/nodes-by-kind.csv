@@ -3,21 +3,21 @@ source_observation,6307
 catalog_record,5445
 sumerian_economic_line,4321
 sign,3559
-transcription_record,3008
+transcription_record,3009
 adjacent_pair,2529
-test_result,2237
-published_reference,2073
+test_result,2241
+published_reference,2091
 source_note,1974
 image_index,1712
 sequence_equivalence,1647
 transliterated_number,1487
 reference_character,1204
 inventory,1026
-published_table,629
+published_table,641
 heldout_score,594
 readable_example,575
+context_observation,541
 sumerian_seal,512
-context_observation,505
 readable_legend,452
 tablet_observation,408
 candidate_context,406
@@ -73,10 +73,10 @@ cdli,67
 sumerian_shared_ending,67
 sign_span,63
 prediction_check,61
-published_study,60
+published_study,61
 stroke_position,60
+hypothesis,55
 forecast,54
-hypothesis,53
 single_position_variant,53
 two_number_test,53
 attested_combination,51
@@ -137,6 +137,7 @@ copper_design,19
 excavated_find,19
 family_context_test,19
 diagnostic_test,18
+interpretation,18
 motif_result,18
 pair_prediction,18
 readable_control,18
@@ -160,7 +161,6 @@ ur_iii_record,15
 conditional_test,14
 descriptive_sample,14
 economic_concept,14
-interpretation,14
 candidate_role,13
 count_variation,13
 carrier,12
@@ -197,6 +197,7 @@ observed_group,8
 ordered_overlap,8
 pairing_distribution,8
 period,8
+semantic_hypothesis,8
 sumerian_line,8
 terminal_structural_test,8
 adjacency_contrast,7
@@ -213,7 +214,6 @@ provisional_quantity_test,7
 published_design_pair,7
 published_stamp_group,7
 recurring_scene,7
-semantic_hypothesis,7
 sequence_with_variable_count,7
 series_comparison,7
 supplementary_record,7
@@ -244,6 +244,7 @@ manual_layout_estimate,5
 ordered_sign_group,5
 pictographic_hypothesis_review,5
 pictographic_source,5
+restoration_hypothesis,5
 study,5
 catalogue_deletion_pair,4
 comparison_measure,4
@@ -257,7 +258,6 @@ group,4
 known_script_example,4
 pictographic_graphical_edit,4
 register_context,4
-restoration_hypothesis,4
 script_inventory,4
 sequence,4
 shape_sequence,4

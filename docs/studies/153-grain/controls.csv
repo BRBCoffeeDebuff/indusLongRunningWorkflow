@@ -1,0 +1,7 @@
+eligible,duplicate_ids_skipped,notation,next_word,lines,ids,sites,counts,patterns,changing,three_four_five,triple_examples
+18909,0,ban2,sze,197,175,3,1 2 3 4 5,69,7,2,sze | sze lugal
+18909,0,barig,sze,365,339,4,1 2 3 4,107,9,0,
+18909,0,ban2,kasz,797,535,4,1 2 3 4 5,259,27,5,kasz | kasz 3(ban2) | kasz du | kasz du lugal | kasz saga szar3
+18909,0,barig,kasz,277,180,2,1 2 3 4,119,9,0,
+18909,0,ban2,i3-gesz,51,45,3,1 2 3 4 5,8,2,1,i3-gesz
+18909,0,disz,udu,691,407,5,1 2 3 4 5 6 7 8 9,241,47,5,udu | udu 1(disz) masz2 | udu 4(disz) masz2 | udu ba-usz2 | udu zi-ga
