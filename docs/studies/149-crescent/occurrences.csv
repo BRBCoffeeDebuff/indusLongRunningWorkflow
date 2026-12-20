@@ -1,0 +1,70 @@
+code,field_id,tablet_key,cisi,site,material,type,motif,field,complete,grade,excavation,notes
+923,157.1,157,Grb-1,Gharo Bhiro,-,SEAL:R,None,+740-923-838+,Y,Fair,,
+923,223.1,223,H-1042,Harappa,Steatite,SEAL:S,Bull1,+740-923-000-220-002-817+,N,Poor,11359,
+923,675.2,675,H-1903,Harappa,Faience,TAB:B,None,+740-923-235+,Y,Good,H95-2516,
+923,792.1,792,H-1835,Harappa,Faience,TAB:B,None,]436-032-923[,?,Poor,H96-3123,
+923,956.1,956,H-2335,Harappa,Clay,POT:T:g,None,]740-000-000-923[,N,Poor,H98-4244,
+923,1092.1,1092,H-32,Harappa,Steatite,SEAL:S,Bull1:W,+740-923+,Y,Fair,5083,
+777,1541.2,1541,H-598,Harappa,-,SEAL:S,Bull1:W,+740-639-240-002-435-255-777+,Y,Good,13751,
+923,2198.1,2198,M-1895,Mohenjo-daro,Steatite,SEAL:S,Zebu,+740-923-000-002-285+,N,Poor,DKC606,
+782,2284.1,2284,M-2053,Mohenjo-daro,Copper,TAB:C,None,+782+,Y,Fair,DK3697,
+923,2285.1,2285,M-1760,Mohenjo-daro,Steatite,SEAL:S,Bull1:S,+740-923-240-235-060-820+,Y,Fair,DK3719,General Erosion.
+780,2287.1,2287,M-2054,Mohenjo-daro,Copper,TAB:C,None,+780+,Y,Fair,DK3850,
+923,2309.1,2309,M-1784,Mohenjo-daro,Steatite,SEAL:S,Bull1:W,+740-923-806+,Y,Good,DK5533,
+923,2385.1,2385,M-1715,Mohenjo-daro,Steatite,SEAL:S,Bull1:J,+740-923-033-705-060-692+,Y,Good,DK8204,Bottom left corner and left edge eroded.
+749,2465.2,2465,-,Mohenjo-daro,Copper,TAB:C,None,+749-479+,Y,Poor,HR4601a,"Text reconstructed from Parpola 1994:fig.7.14:p. 112:C3, but sign 2 seems to have more to it 419."
+923,2488.2,2488,-,Mohenjo-daro,Copper,TAB:C,Comp,+001-740-923-033-705+,Y,Fair,L461,
+923,2536.1,2536,M-7,Mohenjo-daro,Steatite,SEAL:S,Bull1:W,+407-845-140-740-101-923-240-002-861+,Y,Good,DKC194,
+923,2561.1,2561,M-33,Mohenjo-daro,Steatite,SEAL:S,Bull1:W,+740-032-923-382-233-002-112+,Y,Fair,HR4356,
+923,2651.1,2651,M-124,Mohenjo-daro,Clay,SEAL:S,Bull1:W,+740-923-220-032+,Y,Fair,HR4264,
+923,2655.1,2655,M-128,Mohenjo-daro,Steatite,SEAL:S,Bull1:J,+740-923-803-741-500-705+,Y,Good,DK8103,
+780,2692.1,2692,M-167,Mohenjo-daro,Steatite,SEAL:S,Bull1:S,+156-000-368-780+,N,Poor,BJ8,
+923,2695.1,2695,M-170,Mohenjo-daro,Steatite,SEAL:S,Bull1:W,+740-923-406-061-070-032-741-861+,Y,Fair,DK12689,Top right corner missing.
+923,2696.1,2696,M-171,Mohenjo-daro,Steatite,SEAL:S,Bull1:W,+407-061-740-923-233-806-060-692+,Y,Fair,HR4384,
+923,2699.1,2699,M-174,Mohenjo-daro,Steatite,SEAL:S,Bull1:T,+740-923-220-032-002-820+,Y,Poor,HR4965,
+923,2901.1,2901,M-405,Mohenjo-daro,Steatite,SEAL:R,None,+740-923-240-235-806+,Y,Good,DK5559,
+923,2903.1,2903,M-407,Mohenjo-daro,Steatite,SEAL:R,None,+740-923-235-742-380+,Y,Good,DK9255,
+341,2992.1,2992,M-516,Mohenjo-daro,Copper,TAB:C,None,+341+,Y,Good,VS2590,
+341,2993.1,2993,M-517,Mohenjo-daro,Copper,TAB:C,None,+341+,Y,Good,DK9015,Text reconstructed from M-0516
+923,3001.1,3001,M-527,Mohenjo-daro,Copper,TAB:C,Elep,+001-740-923-033-706+,Y,Fair,DK9169,
+923,3002.1,3002,M-528,Mohenjo-daro,Copper,TAB:C,Elep,+001-740-923-033-706+,Y,Poor,DKE2181,Text reconstructed from M-0527. Excavated in building at west-end of trench.
+923,3003.1,3003,M-529,Mohenjo-daro,Copper,TAB:C,Elep,+001-740-923-033-706+,Y,Poor,VS1900(1),Text reconstructed from M-0527.
+923,3004.1,3004,M-530,Mohenjo-daro,Copper,TAB:C,Elep,+001-740-923-033-706+,Y,Poor,DK12829,Text reconstructed from M-0527
+923,3005.1,3005,M-531,Mohenjo-daro,Copper,TAB:C,-,+000-923-000+,N,Poor,E1092,Maybe the same as M-0527
+753,3058.2,3058,M-593,Mohenjo-daro,Copper,TAB:C,None,+753+,Y,Poor,DK10045,
+749,3059.1,3059,M-597,Mohenjo-daro,Copper,TAB:C,None,+749+,Y,Poor,DK10425,text reconstructed from Parpola 1994:fig.7.14:112:C4a
+781,3061.1,3061,M-599,Mohenjo-daro,Copper,TAB:C,None,+781+,Y,Good,DK1726,Mahadevan (1977) lists DKi 726.
+781,3063.1,3063,M-602,Mohenjo-daro,Copper,TAB:C,None,+781+,Y,Poor,DK3447(2),Excavation number E214-215?
+777,3064.2,3064,M-603,Mohenjo-daro,Copper,TAB:C,None,+777+,Y,Poor,HR3504,Not listed in field register.
+777,3065.2,3065,M-604,Mohenjo-daro,Copper,TAB:C,None,+777+,Y,Good,DK4807,
+923,3115.1,3115,M-677,Mohenjo-daro,-,SEAL:S,Bull1:L,+740-923-070-032-033-706-231-242-002-861-901+,Y,Fair,DK-i563,
+923,3144.1,3144,M-720,Mohenjo-daro,Steatite,SEAL:S,Bull1,+000-740-923-220-032-002-817+,N,Poor,HR2371,
+923,3258.1,3258,M-846,Mohenjo-daro,Steatite,SEAL:S,Bull1,+740-923+,Y,Poor,HR3336,
+923,3314.1,3314,M-917,Mohenjo-daro,Steatite,SEAL:S,Bull1:W,+740-923-803+,Y,Fair,HR1951,
+923,3340.1,3340,M-945,Mohenjo-daro,Steatite,SEAL:S,Bull1:S,+740-923-233+,Y,Poor,HR5597,
+923,3361.1,3361,M-968,Mohenjo-daro,Steatite,SEAL:S,Bull1:J,+740-923-741-390-590+,Y,Fair,DK12323,Bottom right corner missing.
+923,3514.1,3514,M-1153,Mohenjo-daro,Steatite,SEAL:S,Elep,+740-923-877-032-803-000-000+,N,Fair,DK5439,Top right and bottom corners missing.
+923,3526.1,3526,M-1166,Mohenjo-daro,Steatite,SEAL:S,Tigr,+740-923-240-002-817+,Y,Good,DKC427,
+923,3619.1,3619,M-1314,Mohenjo-daro,Steatite,SEAL:R,None,+407-016-001-740-923+,Y,Good,DKC1618,Missidentified in CISI as DK1638.
+923,3663.2,3663,M-1364,Mohenjo-daro,Steatite,SEAL:R,None,+740-923-033-705-000[,N,Poor,DK7269,Fragment of a larger object.
+923,3719.1,3719,M-1438,Mohenjo-daro,-,SEAL:R,None,+400-740-923-226-032+,Y,Poor,DK-i 89,
+923,3747.1,3747,M-1482,Mohenjo-daro,Copper,TAB:C,Elep,+740-923-033-706+,Y,Fair,DK-i 167,Mahadevan (1977) lists DK 11146.
+923,3748.1,3748,M-1483,Mohenjo-daro,Copper,TAB:C,Elep,+740-923-033-706+,Y,Fair,DK11127,
+923,3749.1,3749,M-1484,Mohenjo-daro,Copper,TAB:C,Elep,+740-923-033-706+,Y,Poor,VS888,Found at door sill.
+923,3750.1,3750,M-1485,Mohenjo-daro,Copper,TAB:C,Elep,+740-923-033-706+,Y,Poor,DK-i 838,
+923,3751.1,3751,M-1486,Mohenjo-daro,Copper,TAB:C,Elep,+740-923-033-706+,Y,Poor,VS2028,Excavated in old room no. 61?
+923,3752.1,3752,M-1488,Mohenjo-daro,Copper,TAB:C,Elep,+740-923-033-706+,Y,Poor,DK5693,
+753,3787.2,3787,M-1547,Mohenjo-daro,Copper,TAB:C,None,+753+,Y,Poor,,
+749,3788.2,3788,M-1548,Mohenjo-daro,Copper,TAB:C,None,+749-479+,Y,Fair,,Maybe identical with ID 2465; Parpola 1993 lists 3 examples in Fig. 7.14 (C3)
+749,3789.2,3789,M-1549,Mohenjo-daro,Copper,TAB:C,None,]749[,?,Poor,,Mostlikely a fragment.
+749,3790.2,3790,M-1550,Mohenjo-daro,Copper,TAB:C,None,+749+,Y,Poor,,
+777,3791.2,3791,M-1555,Mohenjo-daro,Copper,TAB:C,None,+777+,Y,Poor,,
+777,3792.2,3792,M-1556,Mohenjo-daro,Copper,TAB:C,None,+777+,Y,Poor,SD2051,
+777,3793.2,3793,M-1557,Mohenjo-daro,Copper,TAB:C,None,+777+,Y,Poor,,
+777,3794.2,3794,M-1558,Mohenjo-daro,Copper,TAB:C,None,+777+,Y,Poor,,
+782,3796.1,3796,M-1563,Mohenjo-daro,Copper,TAB:C,None,+782+,Y,Fair,,
+923,4011.1,4011,M-1979,Mohenjo-daro,-,SEAL:R,None,+740-923-013-820+,Y,Good,DK6817,new in CISI 3.1
+923,4023.1,4023,M-2042,Mohenjo-daro,Copper,TAB:C,Elep,+740-923-033-706+,Y,Good,DK5576,CISI vol. 3.1
+923,4300.1,4300,-,Dholavira,-,TAG,-,]923+,?,Fair,,Photo doesn't match the description of ASI 50395 but ASI 35028.
+749,5512.2,5512,M-596,Mohenjo-daro,Copper,TAB:C,None,+749+,Y,Poor,,
+782,5522.1,5522,M-1566,Mohenjo-daro,Copper,TAB:C,None,+782+,Y,Poor,,

@@ -6,7 +6,7 @@
 
 **The live graph is maintained in Neon.** This GitHub snapshot and viewer are dated exports. See [how to check a release against Neon](postgres.md).
 
-The snapshot contains **52,066 nodes and 168,117 links**. It preserves the historical research graph through Study 96 and adds an index of all 56 reports from Studies 93–148, 589 CSV tables and 1,979 source entries. Browse [node counts](nodes-by-kind.csv) and [link counts](edges-by-kind.csv) directly on GitHub.
+The snapshot contains **52,122 nodes and 168,330 links**. It preserves the historical research graph through Study 96 and adds an index of all 57 reports from Studies 93–149, 599 CSV tables and 2,008 source entries. Browse [node counts](nodes-by-kind.csv) and [link counts](edges-by-kind.csv) directly on GitHub.
 
 ## Try eight paths
 

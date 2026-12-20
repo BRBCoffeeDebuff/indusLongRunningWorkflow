@@ -1,0 +1,11 @@
+key,cisi,digital_excavation,digital_m77,comparison,block,house,locus,level_ft,long_in,short_in,evidence,limit,sources
+3065,M-604,DK4807,2914,DK 3447 smaller tablet,9,VII,Room 18,-2.8,1.3,0.6,"CISI I lists DK 3447 and ASI 63.10.241. Mahadevan 3315 lists DK 3447(2) with this accession. The photo is narrow.","Candidate for the smaller tablet. The digital dimensions fit DK 4807. No reassignment of sign code.",strip reg r1 pair
+3031,M-559,DK3447(1),0,DK 3447 larger tablet,9,VII,Room 18,-2.8,1.38,1.03,"Mackay describes a larger headless animal tablet with a smaller strip adhering to it.","Field and format candidate. Key 2275 also has DK3447. Adhesion cannot establish use together.",pair xc
+180,M-584,DK4807,0,DK 4807,10,I,Room 13,-8.5,1.35,1.03,"CISI I associates M-584 with DK 4807. Mackay depicts an archer. Dimensions in mm round to 34.3 by 26.2.","Key 4029 also has DK4807. The entry for M-584 has a broken field.",ireg dk pair arch xc ma
+4029,M-2050,DK4807,0,DK 4807,10,I,Room 13,-8.5,1.35,1.03,"Digital record with an archer and full text.","Same field number as M-584. Count only one DK 4807 in the excavation evidence.",pair arch xc
+3063,M-602,DK3447(2),3315,ASI 63.10.422,,,,,,,"CISI I accession instead matches Mahadevan 3414.","Identifier comparison only. No confident room assigned.",prev ireg r2
+3796,M-1563,,3414,MD MM 555,,,,,,,"Printed register in CISI II gives an uncertain field number and a different museum reference.","Leave the digital link contested.",preg strips r2
+2284,M-2053,DK3697,2901,DK 3697,2,IV,Court 15,-6.1,1.31,0.62,"Mackay explicitly pairs no. 1 with no. 11.","Last sign differs in the pinned export.",short pair xc ma
+3019,M-547,DK4672,2911,DK 4672,9,VII,Room 51,-4,1.45,0.93,"Mackay tentatively calls the animal a goat. Figure on the animal. Digital motif Othr.","Different room and level from DK 3447. No common use inferred.",goat pair xc ma
+2287,M-2054,DK3850,2903,DK 3850,6,II,Room 11,-10,1.32,0.53,"Mackay compares the smaller DK 3447 to no. 3.","A comparison in the report cannot supply a missing stroke.",short pair xc
+3734,M-1457,DK3696,2904,DK 3696,,,First Street (II),-8,1.12,1.08,"Mackay suggests the upper line was added.","No dating of the marks. The digital catalogue flags a drawing error.",short pan

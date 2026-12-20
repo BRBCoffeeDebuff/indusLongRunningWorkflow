@@ -1,0 +1,161 @@
+tablet_key,cisi,volume,line,mode,motif,reverse_sign,short_mm,long_mm,ratio,excavation,shared,reconstructed,preservation,grade,strict
+2275,-,other,740 752 615 503,image,Othr,,26.2,35.1,1.339695,DK3447,0,0,complete,Good,1
+2284,M-2053,other,407 032 520 095 585 017 220,sign,None,782,15.7,33.3,2.121019,DK3697,0,0,complete,Fair,1
+2287,M-2054,other,740 900 850 407 061 845 806,sign,None,780,13.5,33.5,2.481481,DK3850,0,0,complete,Fair,1
+2308,-,other,740 752 615 503,image,Othr,,25.4,35.8,1.409449,DK5444,1,0,complete,Fair,0
+2458,-,other,740 752 615 503,image,Othr,,0.0,20.0,,HR4337b,0,0,fragment,Poor,0
+2465,-,other,740 690 435 255 231,unknown,None,,0.0,0.0,,HR4601a,0,1,fragment,Poor,0
+2481,-,other,407 063 845 240 798,unknown,Unknown,,22.0,29.0,1.318182,HR5816,0,0,chipped,Poor,0
+2488,-,other,001 740 923 033 705,image,Comp,,19.0,25.0,1.315789,L461,1,0,complete,Fair,0
+2520,-,other,740 752 615 503,image,Othr,,26.0,37.0,1.423077,VS3320,0,0,complete,Good,1
+2522,-,other,740 615 503,image,Rhin,,31.0,35.0,1.129032,VS3500,0,0,complete,Poor,1
+2523,-,other,407 585 033 705 233 235 806,image,Comp,,21.0,35.0,1.666667,VS3590,0,0,complete,Good,1
+2980,M-503,I,740 176 233 806,unknown,None,,22.5,24.0,1.066667,DK10695,0,0,complete,Poor,1
+2981,M-504,I,740 384 233 806,image,Othr,,23.0,23.5,1.021739,DK4318,0,0,complete,Poor,1
+2983,M-507,I,407 845 220 415,image,Loop,,28.0,28.0,1.0,DK11287,0,1,complete,Fair,0
+2984,M-508,I,407 845 220 415,image,Loop,,26.0,29.5,1.134615,DK11499,0,1,complete,Poor,0
+2985,M-509,I,405 240 740 176 002 326,unknown,None,,24.0,25.0,1.041667,DK4069,0,1,complete,Poor,0
+2986,M-510,I,405 240 740 176 002 326,unknown,None,,25.0,25.0,1.0,DK4067,0,1,complete,Poor,0
+2987,M-511,I,165 900 700 003,unknown,None,,22.4,23.4,1.044643,DK4143,0,0,complete,Good,1
+2987,M-511,I,740 176 220 032,unknown,None,,22.4,23.4,1.044643,DK4143,0,0,complete,Good,1
+2988,M-512,I,165 900 700 003,unknown,None,,22.9,22.9,1.0,DK3962,0,0,complete,Good,1
+2988,M-512,I,740 176 220 032,unknown,None,,22.9,22.9,1.0,DK3962,0,0,complete,Good,1
+2989,M-513,I,407 585 233,unknown,None,,22.0,23.0,1.045455,DKE814,0,0,complete,Poor,1
+2990,M-514,I,407 585 233,unknown,None,,22.0,23.0,1.045455,C2248,0,0,complete,Fair,1
+2991,M-515,I,407 585 233,unknown,None,,23.0,23.0,1.0,DK9152,0,0,complete,Poor,1
+2992,M-516,I,740 615 503,sign,None,341,22.0,23.0,1.045455,VS2590,0,0,complete,Good,1
+2993,M-517,I,740 615 503,sign,None,341,22.0,22.0,1.0,DK9015,0,1,complete,Good,0
+2994,M-519,I,617 142 001 595 095 760 744,image,Bull1:W,,24.0,36.0,1.5,HR2984,0,0,complete,Fair,1
+2995,M-520,I,617 142 001 595 095 760 744,image,Bull1:W,,24.6,36.8,1.495935,DK4235,0,0,complete,Fair,1
+2997,M-522,I,595 343 615,image,Gaur,,20.5,33.0,1.609756,HR4615,0,0,complete,Fair,1
+2998,M-523,I,407 071 032,image,Gaur,,19.0,28.0,1.473684,HR4573,0,0,partly damaged,Poor,0
+2999,M-524,I,407 071 032,image,Gaur,,0.0,0.0,,VS1104,0,1,slightly chipped,Poor,0
+3000,M-525,I,423 003 001 900 740 690 435 255,image,Gaur,,22.5,34.0,1.511111,L982,0,0,complete,Good,1
+3001,M-527,I,001 740 923 033 706,image,Elep,,21.0,35.5,1.690476,DK9169,0,0,complete,Fair,1
+3002,M-528,I,001 740 923 033 706,image,Elep,,24.0,36.0,1.5,DKE2181,1,1,complete,Poor,0
+3003,M-529,I,001 740 923 033 706,image,Elep,,20.5,37.0,1.804878,VS1900(1),0,1,complete,Poor,0
+3004,M-530,I,001 740 923 033 706,image,Elep,,21.0,36.0,1.714286,DK12829,0,1,complete,Poor,0
+3006,M-534,I,407 321 407 845 033 705 235,image,Hare,,26.5,33.0,1.245283,DK151,0,0,complete,Good,1
+3007,M-535,I,407 321 407 845 033 705 235,image,Hare,,26.0,34.0,1.307692,DK12514,0,0,complete,Good,1
+3008,M-536,I,407 321 407 845 033 705 235,image,Hare,,25.0,32.0,1.28,DK3334,0,0,complete,Good,1
+3009,M-537,I,407 321 407 845 033 705 235,image,Hare,,23.0,34.5,1.5,DKC1606,0,0,chipped,Poor,0
+3010,M-538,I,407 321 407 845 033 705 235,image,Hare,,23.5,33.0,1.404255,SD1758,0,0,complete,Good,1
+3011,M-539,I,407 321 407 845 033 705 235,image,Hare,,27.0,33.0,1.222222,DK12223,0,0,complete,Good,1
+3013,M-541,I,407 321 407 845 033 705 235,image,Hare,,25.0,33.0,1.32,DK7871,0,0,complete,Good,1
+3014,M-542,I,407 321 407 845 033 705 235,image,Hare,,0.0,0.0,,DK5440,0,0,slightly chipped,Good,0
+3015,M-543,I,790 740 100 176 421 003,image,Goat:8,,25.0,36.0,1.44,DK1838,0,0,complete,Good,1
+3016,M-544,I,790 740 100 176 421 003,image,Goat:8,,25.5,38.0,1.490196,DK-c 153,0,1,complete,Good,0
+3017,M-545,I,790 740 100 176 421 003,image,Goat:8,,0.0,25.5,,DKB103,0,1,complete,Good,0
+3019,M-547,I,407 032 520 095 585 017 231,image,Othr,,23.6,36.8,1.559322,DK4672,0,0,slightly chipped,Fair,0
+3020,M-548,I,407 032 520 095 585 017 231,image,Goat:8,,25.0,37.0,1.48,DK501,0,1,slightly chipped,Good,0
+3021,M-549,I,407 032 520 095 585 017 231,unknown,-,,22.0,32.0,1.454545,HR2676,0,1,complete,Poor,0
+3022,M-550,I,740 100 233 003,image,Comp,,29.0,38.0,1.310345,DK11307,0,0,complete,Poor,1
+3023,M-551,I,740 752 615 503,image,Othr,,26.0,36.0,1.384615,VS1988,0,0,complete,Poor,1
+3024,M-552,I,740 752 615 503,image,Othr,,24.0,35.0,1.458333,DK1023,0,0,complete,Fair,1
+3025,M-553,I,740 752 615 503,image,Othr,,25.0,34.0,1.36,DK12001,0,0,slightly chipped,Fair,0
+3026,M-554,I,740 752 615 503,image,Othr,,22.0,32.0,1.454545,HR4337a,1,0,complete,Fair,0
+3027,M-555,I,740 752 615 503,image,Othr,,26.0,33.0,1.269231,DK3409,0,0,complete,Fair,1
+3028,M-556,I,740 752 615 503,image,Othr,,26.0,35.0,1.346154,,0,0,complete,Fair,1
+3029,M-557,I,740 752 615 503,image,Othr,,23.5,31.0,1.319149,DK10146,0,0,complete,Fair,1
+3030,M-558,I,740 752 615 503,image,Othr,,22.0,33.0,1.5,DK10175,0,0,complete,Fair,1
+3031,M-559,I,740 752 615 503,image,Othr,,25.0,35.0,1.4,DK3447(1),0,0,complete,Fair,1
+3032,M-560,I,740 752 615 503,image,Othr,,24.5,33.0,1.346939,SD3009,0,0,complete,Fair,1
+3033,M-561,I,740 752 615 503,image,Othr,,26.0,34.0,1.307692,DK10141,0,0,complete,Fair,1
+3034,M-562,I,740 752 615 503,image,Othr,,25.0,34.0,1.36,DK1798,0,0,complete,Fair,1
+3035,M-563,I,740 752 615 503,image,Othr,,26.0,34.0,1.307692,HR5549,0,0,complete,Fair,1
+3036,M-564,I,740 752 615 503,image,Othr,,25.4,38.1,1.5,HR723,0,0,complete,Fair,1
+3037,M-565,I,740 752 615 503,image,Othr,,23.5,34.0,1.446809,HR6058,0,0,complete,Poor,1
+3038,M-567,I,407 061 845 240 798,image,Gaur,,21.0,31.0,1.47619,DK4225,0,0,complete,Poor,1
+3039,M-568,I,407 061 845 240 798,image,Tigr,,23.0,35.0,1.521739,DK7874,0,0,complete,Poor,1
+3040,M-569,I,407 061 845 240 798,unknown,-,,22.2,31.8,1.432432,HR1401,0,0,complete,Poor,1
+3041,M-571,I,740 773 220 032,image,Comp,,22.6,29.5,1.30531,DK4408,1,0,complete,Good,0
+3042,M-572,I,740 222 233 235,image,Othr,,20.0,37.0,1.85,DK3694,0,0,complete,Fair,1
+3044,M-574,I,617 142 001 368 861,image,Othr,,21.0,38.5,1.833333,DK3931,0,0,complete,Fair,1
+3044,M-574,I,740 222 233 235,image,Othr,,21.0,38.5,1.833333,DK3931,0,0,complete,Fair,1
+3045,M-575,I,617 142 597 032 905,image,Othr,,23.0,32.5,1.413043,DK3577,0,0,complete,Fair,1
+3046,M-576,I,617 142 597 032 905,image,Othr,,23.0,23.0,1.0,DK10596,0,0,complete,Fair,1
+3048,M-578,I,740 388 585 017,image,Comp,,24.1,34.8,1.443983,DK4209,0,0,complete,Good,1
+3050,M-580,I,740 388 585 017,image,Othr,,21.0,34.0,1.619048,DK4089,0,0,complete,Good,1
+3051,M-581,I,740 388 585 017,image,Othr,,23.0,36.0,1.565217,DK10142,0,0,complete,Good,1
+3052,M-582,I,740 900 850 407 061 845 806,image,Anth,,23.0,36.0,1.565217,DK1488,0,0,complete,Fair,1
+3053,M-583,I,740 900 850 407 061 845 806,image,Anth,,24.5,34.0,1.387755,SD3032,0,0,complete,Fair,1
+3054,M-585,I,740 900 850 407 061 845 806,image,Anth,,26.0,34.0,1.307692,DKE2215,0,0,complete,Fair,1
+3055,M-586,I,740 900 850 407 061 845 806,image,Anth,,24.0,32.0,1.333333,,0,1,slightly chipped,Fair,0
+3056,M-587,I,740 900 850 407 061 845 806,image,Anth,,26.0,37.5,1.442308,DKE825,0,0,slightly chipped,Fair,0
+3057,M-588,I,740 900 850 407 061 845 806,image,Anth,,24.0,36.5,1.520833,VS1406,0,0,complete,Poor,1
+3058,M-593,I,407 321 407 845 033 705 235,sign,None,753,16.0,31.0,1.9375,DK10045,0,0,complete,Poor,1
+3059,M-597,I,740 384 233 806,sign,None,749,15.0,33.0,2.2,DK10425,0,1,complete,Poor,0
+3061,M-599,I,408 032 520 095 585 017 220,sign,None,781,14.0,31.0,2.214286,DK1726,0,0,complete,Good,1
+3063,M-602,I,740 900 850 407 061 845 806,sign,None,781,14.0,31.5,2.25,DK3447(2),0,0,complete,Poor,1
+3064,M-603,I,740 900 850 407 845 806,sign,None,777,16.0,32.5,2.03125,HR3504,0,0,complete,Poor,1
+3065,M-604,I,740 900 850 407 061 845 806,sign,None,777,26.2,34.3,1.30916,DK4807,1,0,complete,Good,0
+3066,M-605,I,740 405 590 220 003,sign,None,841,14.0,29.7,2.121429,DK4346,0,0,complete,Fair,1
+3067,M-606,I,740 100 904 033 705 231 798,sign,None,957,14.0,36.8,2.628571,DK5421,0,0,complete,Good,1
+3727,M-1448,II,740 176 233 831,image,Othr,,24.0,24.0,1.0,,0,0,complete,Poor,1
+3728,M-1449,II,740 176 233 806,image,Othr,,24.0,24.0,1.0,HR2743,0,0,complete,Poor,1
+3730,M-1452,II,740 176 231 806,image,Othr,,23.4,23.4,1.0,DK3817,0,0,complete,Poor,1
+3730,M-1452,II,740 407 590,image,Othr,,23.4,23.4,1.0,DK3817,0,0,complete,Poor,1
+3733,M-1456,II,407 845 220 415,image,Loop,,25.0,27.0,1.08,VS3526,0,0,slightly chipped,Good,0
+3734,M-1457,II,407 845 220 415,image,Loop,,27.4,28.4,1.036496,DK3696,0,0,complete,Fair,1
+3734,M-1457,II,790 740 100 405 590,image,Loop,,27.4,28.4,1.036496,DK3696,0,0,complete,Fair,1
+3735,M-1458,II,407 004 001 617 142,unknown,-,,25.0,25.0,1.0,,0,0,complete,Poor,1
+3736,M-1461,II,740 798 233,unknown,-,,21.0,22.0,1.047619,,0,0,complete,Poor,1
+3738,M-1470,II,617 142 001 595 095 717 747,image,Bull1:W,,23.5,37.0,1.574468,DKi 803,0,0,complete,Poor,1
+3741,M-1475,II,424 003 001 900 740 690 435 255,image,Buff,,22.0,36.0,1.636364,HR4337a,1,0,complete,Fair,0
+3742,M-1476,II,422 003 900 740 690 435 255,image,Buff,,22.8,31.0,1.359649,DK10311,0,0,complete,Poor,1
+3745,M-1479,II,422 003 900 740 690 435 255,unknown,-,,23.0,37.0,1.608696,,0,0,slightly chipped,Poor,0
+3746,M-1480,II,422 003 900 740 690 435 255,unknown,-,,23.0,35.0,1.521739,,0,0,complete,Poor,1
+3747,M-1482,II,740 923 033 706,image,Elep,,22.5,32.5,1.444444,DK-i 167,0,0,complete,Fair,1
+3748,M-1483,II,740 923 033 706,image,Elep,,22.5,35.5,1.577778,DK11127,0,0,complete,Fair,1
+3749,M-1484,II,740 923 033 706,image,Elep,,22.0,35.0,1.590909,VS888,0,0,complete,Poor,1
+3750,M-1485,II,740 923 033 706,image,Elep,,25.0,36.0,1.44,DK-i 838,0,0,chipped,Poor,0
+3751,M-1486,II,740 923 033 706,image,Elep,,20.0,32.0,1.6,VS2028,0,0,chipped,Poor,0
+3752,M-1488,II,740 923 033 706,image,Elep,,0.0,26.0,,DK5693,0,0,partly damaged,Poor,0
+3753,M-1491,II,407 321 407 845 033 705 235,image,Hare,,25.5,32.5,1.27451,,0,0,complete,Poor,1
+3754,M-1492,II,407 321 407 845 033 705 235,image,Hare,,25.5,34.0,1.333333,,0,0,slightly chipped,Poor,0
+3755,M-1493,II,407 321 407 845 033 705 235,image,Hare,,25.0,32.0,1.28,DK-i 854,0,0,complete,Poor,1
+3756,M-1494,II,407 321 407 845 033 705 235,image,Hare,,0.0,23.0,,VS2109,0,0,fragment,Poor,0
+3757,M-1497,II,740 100 176 422 003,unknown,-,,26.0,38.0,1.461538,DK-i 536,0,0,complete,Poor,1
+3759,M-1499,II,740 100 176 422 003,image,Othr,,23.0,37.0,1.608696,,0,0,slightly chipped,Poor,0
+3760,M-1503,II,740 752 615 503,image,Othr,,22.0,32.0,1.454545,L456,1,0,complete,Poor,0
+3761,M-1504,II,740 752 615 503,image,Othr,,21.5,32.5,1.511628,,0,0,complete,Poor,1
+3762,M-1505,II,740 752 615 503,image,Othr,,24.0,32.0,1.333333,,0,0,slightly chipped,Poor,0
+3763,M-1506,II,740 752 615 503,image,Othr,,25.0,35.0,1.4,DK,0,0,complete,Poor,1
+3764,M-1507,II,740 752 615 503,image,Othr,,24.0,32.5,1.354167,DK10213,0,0,complete,Poor,1
+3765,M-1508,II,740 752 615 503,image,Othr,,24.0,34.0,1.416667,,0,0,slightly chipped,Poor,0
+3766,M-1509,II,740 752 615 503,image,Othr,,26.0,32.0,1.230769,,0,0,complete,Poor,1
+3767,M-1512,II,740 752 615 503,image,Othr,,25.0,34.0,1.36,SD1517,1,0,complete,Poor,0
+3768,M-1513,II,740 752 615 503,image,Othr,,28.6,28.6,1.0,HR2081,0,0,slightly chipped,Poor,0
+3770,M-1515,II,407 061 845 240 798,image,Othr,,24.0,34.0,1.416667,DK-i 688,0,0,complete,Poor,1
+3771,M-1516,II,407 061 845 240 798,image,Othr,,22.0,32.0,1.454545,,0,0,complete,Poor,1
+3772,M-1517,II,407 061 845 240 798,image,Tigr,,22.9,31.8,1.388646,DK3811,0,0,complete,Fair,1
+3773,M-1520,II,740 222 220 235,image,Othr,,20.3,38.1,1.876847,DK4532,0,0,complete,Good,1
+3774,M-1521,II,740 222 233 235,image,Rhin,,21.0,36.0,1.714286,,0,0,slightly chipped,Fair,0
+3775,M-1522,II,740 222 233 235,image,Rhin,,22.0,37.0,1.681818,MD-SE,0,0,chipped,Fair,0
+3776,M-1523,II,407 585 033 705 233 235 806,image,Comp,,22.0,35.0,1.590909,,0,0,complete,Poor,1
+3777,M-1524,II,407 585 033 705 233 235 806,unknown,-,,24.0,39.5,1.645833,VS2432,0,0,complete,Poor,1
+3778,M-1528,II,617 142 597 032 905,unknown,-,,23.0,30.0,1.304348,DK-i 417,0,0,slightly chipped,Poor,0
+3779,M-1529,II,617 142 597 032 904,image,Comp,,22.9,29.0,1.266376,DK4157,0,0,complete,Poor,1
+3780,M-1530,II,617 142 597 032 905,image,Othr,,23.0,30.5,1.326087,VS 3504,0,0,complete,Poor,1
+3781,M-1531,II,617 142 597 032 905,image,Othr,,22.0,32.0,1.454545,,0,0,complete,Poor,1
+3782,M-1532,II,407 004 002 365 460 495,image,Othr,,22.0,32.0,1.454545,,0,0,complete,Poor   ,1
+3782,M-1532,II,617 142 597 032 905,image,Othr,,22.0,32.0,1.454545,,0,0,complete,Poor   ,1
+3783,M-1534,II,740 388 585 017,image,Othr,,21.0,35.0,1.666667,VS983,0,0,complete,Fair,1
+3784,M-1535,II,740 900 850 407 061 845 806,image,Anth,,25.0,35.0,1.4,,0,1,complete,Poor,0
+3785,M-1536,II,740 900 850 407 061 845 806,image,Anth,,23.0,33.0,1.434783,SD2554,0,0,complete,Poor,1
+3786,M-1540,II,740 900 850 407 061 845 806,image,Anth,,25.0,31.0,1.24,DK10076,0,0,complete,Poor,1
+3787,M-1547,II,407 321 407 845 033 705 235,sign,None,753,15.0,31.0,2.066667,,0,0,complete,Poor,1
+3788,M-1548,II,740 690 435 255 231,unknown,None,,13.0,30.5,2.346154,,0,0,complete,Fair,1
+3790,M-1550,II,740 384 233 806,sign,None,749,16.0,31.0,1.9375,,0,0,complete,Poor,1
+3791,M-1555,II,407 032 520 095 585 017 231,sign,None,777,14.0,32.0,2.285714,,0,0,complete,Poor,1
+3792,M-1556,II,407 032 520 095 585 017 231,sign,None,777,13.0,28.0,2.153846,SD2051,0,0,complete,Poor,1
+3793,M-1557,II,407 032 520 095 585 017 231,sign,None,777,14.0,33.0,2.357143,,0,0,complete,Poor,1
+3794,M-1558,II,407 032 520 095 585 017 231,sign,None,777,15.0,32.5,2.166667,,0,0,chipped,Poor,0
+3796,M-1563,II,740 900 850 407 061 845 806,sign,None,782,14.5,30.0,2.068966,,0,0,complete,Fair,1
+3797,M-1568,II,740 100 904 033 705 231 798,sign,None,957,15.0,37.5,2.5,DK-i 412,0,0,complete,Fair,1
+3798,M-1569,II,904 032 904,unknown,-,,15.0,32.0,2.133333,DK8044,0,0,complete,Poor,1
+4023,M-2042,other,740 923 033 706,image,Elep,,20.0,34.0,1.7,DK5576,0,0,slightly chipped,Good,0
+4025,M-2046,other,740 752 615 503,image,Gaur,,0.0,0.0,,DK3730,0,0,complete,Fair,1
+4029,M-2050,other,740 900 850 407 061 845 806,image,Anth,,26.0,34.0,1.307692,DK4807,1,0,complete,Fair,0
+4030,M-2055,other,002 407 125 590 831,unknown,None,,0.0,0.0,,,0,0,complete,Good,1
+5587,-,other,407 032 520 095 585 017 231,image,Buff,,0.0,0.0,,,0,0,complete,Fair,1

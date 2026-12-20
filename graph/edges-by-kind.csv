@@ -1,7 +1,7 @@
 kind,count
 observed_sign,15061
 transcribed_sign,12969
-mentions_record,12786
+mentions_record,12796
 normalized_sign,10324
 attested_role_heuristic,7596
 observed_on,7003
@@ -19,7 +19,7 @@ first_stored,2529
 second_stored,2529
 tested_by,2286
 catalogue_match,2272
-lists_reference,1979
+lists_reference,2008
 example,1934
 publication_evidence,1835
 indexed_picture,1712
@@ -34,11 +34,11 @@ readable_comparison,827
 attested_on,676
 inscribed_face,668
 examined,619
+publishes,599
 catalogued_sign,594
 evaluated_position,594
 predicted_sign,594
 target,594
-publishes,589
 transcribed_on,552
 example_attestation,485
 observed_exact_slot_substitution,477
@@ -55,6 +55,7 @@ has_observed_beginning,378
 has_observed_ending,378
 derived_from,371
 member,361
+cites,353
 target_record,346
 contains_code,338
 at_end,319
@@ -62,7 +63,6 @@ carries_legend,315
 one_target_example,309
 includes_reference_glyph,307
 reversal_key,292
-cites,291
 includes,289
 recorded_as,277
 tested_for,277
@@ -77,6 +77,7 @@ carries,203
 describes_reference_sign,187
 paired_surface_control,184
 observed_in,180
+reviews_record,180
 tested_second_class,173
 contains_sequence,172
 assessed_against,171
@@ -88,7 +89,6 @@ scenario_match,156
 in_screen,153
 compared_within_line,148
 inspects,146
-reviews_record,137
 model_test,136
 span_component,135
 catalogue_window,133
@@ -148,8 +148,10 @@ tests_product,67
 test_case,66
 same_catalogue_seal_text,65
 assessed,61
+case_observation,61
 discusses_record,61
 embedded_group,61
+examines_sign,61
 comparison,60
 contributes_flank,60
 tests_arithmetic,59
@@ -158,7 +160,7 @@ compares_record,56
 comparison_replace,56
 has_strokes,56
 reported_stamp,56
-case_observation,54
+tested_with,56
 contains_in_export,54
 supports_whole,54
 compared_positions,53
@@ -188,7 +190,6 @@ face_up_to_reversal,44
 recorded_on,44
 same_id_name_site,44
 screen_candidate,44
-tested_with,43
 two_stroke_fields,43
 also_found_in,42
 checks_order,42
@@ -196,15 +197,14 @@ ends_with,39
 qualifying_row,39
 has_sign,38
 based_on,37
-examines_sign,37
 potential_other_face,37
+observation_unit,36
 related_stroke_test,36
 same_other_face_up_to_reversal,36
 attested_line,35
 candidate_headcount,35
 long_doc,34
 short_doc,34
-observation_unit,33
 short_form,33
 tested_at_position,33
 extension_test,32
@@ -232,6 +232,7 @@ tested_against,27
 structural_comparison_only,26
 digital_match,25
 inscription_comparison,25
+located_in,25
 observation_document,25
 accompanies,24
 one_person_difference,24
@@ -251,7 +252,6 @@ illustrated_by,21
 review_required,21
 comparative_context,20
 compared_with,20
-located_in,20
 occurs_in,20
 reported_setting,20
 two_code_fork_series,20
@@ -290,7 +290,9 @@ observed_window,15
 paired_stroke_comparison,15
 reviews_reading,15
 rim_evidence,15
+tests_claim,15
 whole_prefix,15
+candidate_field_match,14
 context_test,14
 family_test,14
 site_omission_prediction,14
@@ -306,21 +308,19 @@ reported_find_unit,13
 source_location,13
 takes_counts,13
 attributed_to,12
-candidate_field_match,12
 entire_stored_sequence,12
 measured_on,12
 method_comparison,12
 tests_association,12
 uses_view,12
+context_case,11
 image_comparison,11
 parallel_to_review,11
 reviewed_family,11
 shift_check,11
-tests_claim,11
 catalogued_in_building,10
 compare_with_type,10
 comparison_only,10
-context_case,10
 informed_by_source,10
 informed_by_test,10
 photo_comparison,10
