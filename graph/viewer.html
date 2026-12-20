@@ -72,10 +72,13 @@ details[open]{border-bottom:1px solid var(--line)}
 <div class="bar">
 <div class="search"><input id="query" aria-label="Search all nodes" autocomplete="off" placeholder="Search Lothal, إبلا, barley, sign 798…" dir="auto"><div id="results" hidden></div></div>
 <button id="jump">Search</button>
-<button data-id="kg:study:146">Site contexts</button><button data-id="artifact_record:1273">Disc H-248</button><button data-id="Indus:798">Sign 798</button>
+<button data-id="kg:study:150">332 sites</button><button data-id="kg:study:146">Site contexts</button><button data-id="artifact_record:1273">Disc H-248</button><button data-id="Indus:798">Sign 798</button>
 <button data-id="Egyptian:W021">Egyptian W021</button><button data-id="Indus:311">Tamil match</button>
 <button data-id="kg:study:122">Landscape</button><button data-id="kg:study:144">Stroke groups</button>
 </div>
+<div class="spread" style="margin:0 0 14px">
+<label><input type="checkbox" id="reserved" autocomplete="off"> Include 100 reserved sites from Study 150</label>
+<small id="cohort" aria-live="polite"></small></div>
 <div class="columns">
 <section aria-label="Connected records">
 <div id="controls"><select id="kind" aria-label="Relationship type"></select><input id="filter" aria-label="Filter neighbors" placeholder="Filter connections"></div>
@@ -122,17 +125,27 @@ function title([id,kind,p]){
 const fold=s=>s.normalize('NFC').toLowerCase().replaceAll('i\u0307','i');
 const rules=new Map(vocabulary.links.map(([detail,src,dst,kind,mode])=>[JSON.stringify([detail,src,dst]),[kind,mode]]));
 const byId=new Map(), index=[], adj=new Map(), trail=[];
+function rebuild(){
+ const all=$('reserved').checked;
+ byId.clear();index.length=0;adj.clear();trail.length=0;
+ $('cohort').textContent=all?'All 332 sites visible. Keep reserved evidence out of model fitting.':'232 development sites visible. Reserved sites are hidden from navigation and search.';
 for(const node of nodes){
+ if(!all && node[2].split==='holdout')continue;
  const [id,detail,p]=node, name=title(node), kind=vocabulary.nodes[detail];
  byId.set(id,{kind,detail,p,name});adj.set(id,[]);
  index.push({id,kind,name,head:fold([id,name,words(kind),detail,words(detail)].join(' ')),body:fold(JSON.stringify(p))});
 }
 for(const edge of edges){
  const [src,dst,detail,p]=edge;
+ if(!byId.has(src)||!byId.has(dst))continue;
  const [kind,mode]=rules.get(JSON.stringify([detail,byId.get(src).kind,byId.get(dst).kind]));
  adj.get(src).push([dst,detail,p,'→',kind,mode]);
  if(src!==dst)adj.get(dst).push([src,detail,p,'←',kind,mode]);
 }
+}
+$('reserved').checked=false;
+rebuild();
+$('reserved').onchange=()=>{rebuild();visit('kg:study:150',false)};
 let active='', links=[], page=0, timer;
 const safeLink=(s,caption)=>{
  const a=el('a',caption||s);a.href=s;a.target='_blank';a.rel='noopener noreferrer';return a
@@ -141,6 +154,19 @@ function properties(dl,p){
  dl.replaceChildren();
  for(const [key,v] of Object.entries(p)){
   if(v===''||v==null)continue;
+  if(key==='columns' && Array.isArray(p.records))continue;
+  if(key==='records' && Array.isArray(v) && Array.isArray(p.columns)){
+   const body=el('dd');
+   for(const values of v){
+    const rec=Object.fromEntries(p.columns.map((c,i)=>[c,values[i]]));
+    const more=el('details'),list=el('dl');
+    const name=[rec.LabID||rec.site,rec.phase,rec.Material,rec.Species,rec.SiteContext].filter(Boolean).join(' · ');
+    more.append(el('summary',show(name,90)),list);
+    more.ontoggle=()=>{if(more.open)properties(list,rec)};
+    body.append(more)
+   }
+   dl.append(el('dt','Source records ('+v.length+')'),body);continue
+  }
   const dd=el('dd'), value=typeof v==='object'?JSON.stringify(v,null,2):String(v);
   dd.dir='auto';
   if(/^https?:\/\/[^\s]+$/i.test(value))dd.append(safeLink(value));

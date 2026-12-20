@@ -2,7 +2,7 @@
 
 [Study 146](../../docs/studies/146-context/) · [Offline viewer](../) · [Neon workflow](../postgres.md) · [SQL definitions](structure.sql)
 
-**Start with the thing you want to compare.** In the viewer, search for `kg:topic:barley`. The four incoming observations distinguish pay, a debt, an administrative account and a food offering. Follow a source link for the paper, a document link for the writing, or a spatial unit link for the physical location. Search for `bira ekmeği`, `મણકા`, `مرسو`, `آرد` or `בית אלישיב` to retrieve the original expressions. The search accepts the English glosses too.
+**Start with the thing you want to compare.** In the viewer, search for `kg:topic:barley`. Four observations from Study 146 distinguish pay, a debt, an administrative account and a food offering. Plant reports from Study 150 are indexed separately by site. Follow a source link for the paper, a document link for the writing, or a spatial unit link for the physical location. Search for `bira ekmeği`, `મણકા`, `مرسو`, `آرد` or `בית אלישיב` to retrieve the original expressions. The search accepts the English glosses too.
 
 [Study 147](../../docs/studies/147-crossing/) adds Mohenjo-daro and further Lothal observations. Search for `சிந்துவெளி வரிவடிவங்களில் எண்கள்` or `اعداد`. These are terms used in modern scholarship. The two publication observations carry no room assignment.
 
@@ -20,6 +20,35 @@ WHERE observation_id LIKE 'kg:evidence:147:%';
 [Study 148](../../docs/studies/148-register/) links the Russian expression `в одном и том же районе` to its English gloss. Inspect `kg:evidence:148:3349` for the proposed field match and both original catalogue records. Identifier conflicts remain in the evidence even where the newer review prefers one link.
 
 [Study 149](../../docs/studies/149-crescent/) adds the German phrase `normativen Relation zwischen Bild und Schrift` with an English search gloss and specifies the quotation through which we read it. Search for `kg:evidence:149:adhesion` to find the two tablets reported together in Room 18. The candidate identification of M-604 is a separate observation under `kg:evidence:149:604`. The three room links keep these recoveries distinct.
+
+## Working with the 332 sites
+
+[Study 150](../../docs/studies/150-sites/) assigns one `archaeological_case` per sampled locality. The older, more detailed cases remain accessible through the shared place nodes. Count distinct Study 150 `site_id` values. The survey does not add 332 previously unknown localities. The holdout switch only affects the viewer. Limit analytical queries to development directly.
+
+```sql
+SELECT properties->>'region' AS region, properties->>'split' AS sample,
+       count(*) AS sites, count(DISTINCT properties->>'block') AS blocks
+FROM kg.nodes
+WHERE kind='archaeological_case' AND properties->>'study'='kg:study:150'
+GROUP BY 1,2 ORDER BY 1,2;
+```
+
+Each base observation keeps its input columns and values together. Reconstruct a row by ordinal position. For example, these samples concern the Malyan building. Compare the result to `kg:evidence:150:gold` to check the different lot.
+
+```sql
+WITH evidence AS (
+  SELECT properties AS p FROM kg.nodes
+  WHERE id='kg:evidence:150:N303313' AND properties->>'split'='development'
+), samples AS (
+  SELECT (SELECT jsonb_object_agg(col, vals->>(ord::int-1))
+          FROM json_array_elements_text(p->'columns') WITH ORDINALITY AS c(col,ord)) AS r
+  FROM evidence CROSS JOIN LATERAL json_array_elements(p->'records') AS src(vals)
+)
+SELECT r->>'LabID' AS lab, r->>'SiteContext' AS context, r->>'Source' AS source
+FROM samples WHERE r->>'LabID' IN ('P-2060','P-2061') ORDER BY 1;
+```
+
+The context display joins observations at their stated scope. A site's material topics can refer to different samples and phases. Use the source row for a sample-level association.
 
 ## The public schema
 

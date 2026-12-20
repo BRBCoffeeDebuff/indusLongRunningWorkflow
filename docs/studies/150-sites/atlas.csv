@@ -1,0 +1,9 @@
+site_id,site,atlas_id,atlas_name,district,province,periods,categories,reference_rows,url
+N10704,Beycesultan,22,Beycesultan,Kavakköy,Denizli,Ch / EBA / MBA / LBA,2 3 4,68 135 242 245 246 247,https://luwianstudies.org/sites/beycesultan
+N19352,Seyitömer Höyük,93,Seyitömer Höyük,Bozcahöyük,Kütahya,LCh / EBA / MBA / IA / HL / R,4,152,https://luwianstudies.org/sites/seyitomer-hoyuk
+N20298,Limantepe,19,Liman Tepe,İskele,İzmir,Ch / EBA / MBA / LBA,2 3 4,187 189 190 205 243,https://luwianstudies.org/sites/liman-tepe
+N303404,Bakla Tepe,82,Bakla Tepe,Değirmendere,İzmir,Ch / EBA / MBA / LBA / R / Byz,4 5,172 175 176 177 188,https://luwianstudies.org/sites/bakla-tepe
+N3347,Besik-Yassitepe,80,Beşiktepe-Yassıtepe,Ezine,Çanakkale,EBA / MBA / LBA,4 5,87 232 233 234,https://luwianstudies.org/sites/besiktepe-yassitepe
+N3382,Kumtepe,85,Kumtepe,Çanakkale,Çanakkale,Ch / EBA / LBA / R / Byz,4,95 238 292,https://luwianstudies.org/sites/kumtepe
+N789,Hisarlik (Troy),1,Hisarlık (Troy),Tevfikiye,Çanakkale,EBA / MBA / LBA / PG / G / C / HL / R,1 2 3 4 5,12 13 14 110 227,https://luwianstudies.org/sites/hisarlik-troy
+N9782,Aphrodisias-Pekmez,21,Aphrodisias,Geyre,Aydın,LN / LCh / EBA / MBA / LBA / IA / A / C / HL / R / Byz / IP,2 3 4,1 17 37 40 42 43 228 244,https://luwianstudies.org/sites/aphrodisias

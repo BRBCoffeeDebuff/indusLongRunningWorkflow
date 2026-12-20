@@ -1,0 +1,41 @@
+site_id,site,sector,phase,setting,observation,source
+E01,Abusir el-Meleq,Faiyum approach,Late Predynastic,cemetery,A cemetery predates the dynastic period.,u0
+E02,Abydos,Abydos,Naqada and Middle Kingdom,mortuary and cult,Tomb U-j belongs to the early cemetery. Stelae at the later cult centre are a distinct body of evidence.,u0 u4
+E03,El Adaima,Upper Nile south,Naqada,settlement and cemetery,Excavation covered both habitation and mortuary areas.,u0
+E04,Armant,Theban region,Naqada,cemetery,The grave assemblages helped define the Naqada sequence.,u0
+E05,Buto,North Delta,Predynastic to Old Kingdom,site sequence,The published ceramic study covers a long sequence.,u0 u1
+E06,Elkab,Upper Nile south,Naqada III and Old Kingdom,settlement and cemetery,East bank town and burial grounds with Naqada III burials.,u0 u2
+E07,Harageh,Faiyum approach,Naqada to Middle Kingdom,cemetery,Separate phases of burial activity include late Twelfth Dynasty material.,u0 u2 u4
+E08,Heliopolis,Cairo,Predynastic,cemetery,The early cemetery is associated with the Maadi archaeological tradition.,u0
+E09,Maadi,Cairo,Predynastic,settlement and cemetery,Occupation and burial assemblages near Cairo.,u0
+E10,Mahasna,Abydos,Naqada to Early Dynastic,cemetery,Burial sequence spans the dynastic transition.,u0
+E11,Matmar,Middle Nile north,Naqada,cemetery,Central Egyptian burial assemblages.,u0
+E12,Minshat Abu Omar,East Delta,Naqada to Early Dynastic,cemetery,Cosmetic palettes figure in the grave studies.,u0 u1
+E13,Naga ed-Deir,Abydos,Early Dynastic,cemetery,Several burial grounds include Early Dynastic tombs.,u0 u1
+E14,Qustul,Lower Nubia,Predynastic horizon,cemetery,Elite status has been proposed for some burials. Political identity remains open.,u0
+E15,Turah,Cairo,Naqada,cemetery,Naqada burials near Cairo.,u0
+E16,Wadi Digla,Cairo,Predynastic,cemetery,Small burial ground linked to the Maadi period.,u0
+E17,Abu Rowash,Memphite region,First and Fourth Dynasties,cemetery,Architecture and finds were published separately for the earliest graves.,u1
+E18,Abusir,Memphite region,First Dynasty,cemetery,One tomb was assigned to the late First Dynasty.,u1
+E19,Elephantine,Aswan,Early Dynastic,fortified settlement and temple,Island fortifications and a sanctuary of Satet are distinct contexts.,u1
+E20,Helwan,Cairo,First to Third Dynasties,cemetery,Large burial complex with stone-built tombs.,u1
+E21,Memphis,Memphite region,Early Dynastic,administrative centre,City with administrative functions from the First Dynasty in this account.,u1
+E22,Old Cairo,Cairo,Second Dynasty,tomb,A large tomb is the cited evidence.,u1
+E23,Saqqara,Memphite region,Early Dynastic and Old Kingdom,cemetery,Elite and royal tombs in the necropolis serving Memphis.,u1 u2
+E24,Tell Ibrahim Awad,East Delta,First Dynasty,tomb,An early tomb is reported in the eastern Delta.,u1
+E25,Zawiyet el-Aryan,Memphite region,First and Third Dynasties,cemetery,The early cemetery adjoins the later pyramid.,u1
+E26,Abu Ghurab,Memphite region,Old Kingdom,temple,Solar cult building.,u2
+E27,Badari,Middle Nile north,Old Kingdom and Middle Kingdom,cemetery,Burials include an early Middle Kingdom phase.,u2 u4
+E28,Bet Khallaf,Abydos,Old Kingdom classification in index,cemetery,Large mastaba tombs. The index grouping is a guide to the literature.,u2
+E29,Denderah,Upper Nile central,Old Kingdom,cemetery,Provincial mortuary context.,u2
+E30,Koptos,Upper Nile central,Old Kingdom and Middle Kingdom,temple,The temple of Min includes royal reliefs.,u2 u4
+E31,Kafr Ammar,Faiyum approach,Old Kingdom and Middle Kingdom,cemetery,One burial is assigned to the end of Dynasty 12.,u2 u4
+E32,Meydum,Faiyum approach,Old Kingdom,pyramid complex,Pyramid architecture.,u2
+E33,Qau,Middle Nile north,Old Kingdom and Middle Kingdom,cemetery,Later tombs of provincial officials were cut into rock.,u2 u4
+E34,Sedment,Faiyum approach,Old Kingdom and Middle Kingdom,cemetery,Early Middle Kingdom burials are among the assemblages.,u2 u4
+E35,Asyut,Middle Nile north,Middle Kingdom,tomb,The cited group of objects comes from a mayor’s burial.,u4
+E36,Hawara,Faiyum approach,Middle Kingdom,cemetery,Burial ground associated with the residence of Amenemhat III.,u4
+E37,Lahun,Faiyum approach,Middle Kingdom,cemetery,Residential burial ground associated with Senusret II.,u4
+E38,Naqada,Upper Nile central,Middle Kingdom,settlement,An urban context is reported at Nubt.,u4
+E39,Rifeh,Middle Nile north,Middle Kingdom,cemetery,Provincial mortuary material.,u4
+E40,Serabit el-Khadim,Sinai,Middle Kingdom,mining,Sinai extraction site. The index associates the site with copper.,u4

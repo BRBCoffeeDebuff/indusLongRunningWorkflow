@@ -100,6 +100,7 @@ The [baseline guide](docs/baseline.md) starts with one public transcription, 4,6
 | [147 · Do three strokes travel with the inscription?](docs/studies/147-crossing/) | Hide the count at six sites. Compare an elephant series on copper, two seals from Room 43 and the round tablets. |
 | [148 · Which elephant tablet is text 3349?](docs/studies/148-register/) | Check a disputed museum link and test whether hare or elephant tablets cluster in one part of the city. |
 | [149 · Can tablet shape predict the other face?](docs/studies/149-crescent/) | Test a proposed link between a picture and a sign, and trace the sole format exception to two excavated rooms. |
+| [150 · Contexts at 332 archaeological sites](docs/studies/150-sites/) | Compare 232 development sites across seven regions and reserve 100 new sites for future tests. [Download the tables](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/site-cohort.zip). |
 
 ## Repository guide
 
@@ -110,13 +111,15 @@ The [baseline guide](docs/baseline.md) starts with one public transcription, 4,6
 
 ## Current work on tablets, seals and pottery
 
+**[Study 150](docs/studies/150-sites/) expands the archaeological comparison to 332 sites across seven regions.** We have 232 development sites and 100 held out in 75 geographic groups. The release connects dated samples, plant reports, Egyptian site descriptions and regional publications. Sixty-one development sites have links to the Indus field export or CDLI. Only two of six development sites with explicit storage terms have a grain identification on the same dated record. [Download the separated datasets](https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/docs/site-cohort.zip) or choose **332 sites** in the [offline graph](graph/).
+
 **[Study 149](docs/studies/149-crescent/) tests whether a sign stands for a pictured animal.** For three recurring seven-sign inscriptions on copper, tablet shape predicts a picture or an isolated sign on 31 of 32 measured records. The one sign we can follow across two such texts leads to different pictures. [Compare the tablets at one scale.](docs/studies/149-crescent/format.svg)
 
 **[Study 148](docs/studies/148-register/) finds a conflict between two elephant tablets.** Both the museum accession and excavation number link text 3349 to M-532. The clearer tablet M-1482 has different numbers. We also tested whether find locations support a local origin for repeated animal designs on copper tablets.
 
 **[Study 147](docs/studies/147-crossing/) recovers a stroke count across sites.** Before sign 705, the most common number of long strokes at other sites gives the right answer in 57 of 60 cases. We also tested the four-sign ending on elephant tablets against seals and checked a possible link between two seals from one room. [See the five examples side by side.](docs/studies/147-crossing/lines.svg)
 
-**[Study 146](docs/studies/146-context/) compares archaeological settings from Gujarat to Anatolia, Egypt, Syria, Iraq, Iran and Israel.** At Ebla, the food accounts and a cluster of sealings belonged to different parts of the palace. At Lothal, a recurring stamp crosses several kinds of closure. The [context graph](graph/schema/) now connects sources in ten languages to places, communities, documents and physical evidence. Open **Site contexts** in the viewer or search for `kg:topic:barley` to compare a debt, pay, expenditure and an offering.
+**[Study 146](docs/studies/146-context/) compares archaeological settings from Gujarat to Anatolia, Egypt, Syria, Iraq, Iran and Israel.** At Ebla, the food accounts and a cluster of sealings belonged to different parts of the palace. At Lothal, a recurring stamp crosses several kinds of closure. The [context graph](graph/schema/) now connects sources in eleven languages to places, communities, documents and physical evidence. Open **Site contexts** in the viewer or search for `kg:topic:barley` to compare a debt, pay, expenditure and an offering.
 
 **[Study 145](docs/studies/145-figures/) traces two readings to one ivory rod from Room 29 at Mohenjo-daro.** On M-161 a person appears beside a crossed shape where M-401 and H-49 show the crossing alone. The opening panels also differ. Tests of four proposed compounds find no whole-line match outside the selected contexts. The Egyptian gesture for “offer” remains an analogy.
 

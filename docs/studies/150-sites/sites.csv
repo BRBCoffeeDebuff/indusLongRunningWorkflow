@@ -1,0 +1,333 @@
+site_id,site,region,setting,period,source,sector,aliases,prior_site,block,lat_cell,lon_cell,split
+E01,Abusir el-Meleq,Egypt,cemetery,Late Predynastic,u0,Faiyum approach,,,E01,,,holdout
+E02,Abydos,Egypt,mortuary and cult,Naqada and Middle Kingdom,u0 u4,Abydos,,,E02,,,development
+E03,El Adaima,Egypt,settlement and cemetery,Naqada,u0,Upper Nile south,,,E03,,,development
+E04,Armant,Egypt,cemetery,Naqada,u0,Theban region,,,E04,,,development
+E05,Buto,Egypt,site sequence,Predynastic to Old Kingdom,u0 u1,North Delta,,,E05,,,development
+E06,Elkab,Egypt,settlement and cemetery,Naqada III and Old Kingdom,u0 u2,Upper Nile south,,,E03,,,development
+E07,Harageh,Egypt,cemetery,Naqada to Middle Kingdom,u0 u2 u4,Faiyum approach,,,E01,,,holdout
+E08,Heliopolis,Egypt,cemetery,Predynastic,u0,Cairo,,,E08,,,development
+E09,Maadi,Egypt,settlement and cemetery,Predynastic,u0,Cairo,,,E08,,,development
+E10,Mahasna,Egypt,cemetery,Naqada to Early Dynastic,u0,Abydos,,,E02,,,development
+E11,Matmar,Egypt,cemetery,Naqada,u0,Middle Nile north,,,E11,,,holdout
+E12,Minshat Abu Omar,Egypt,cemetery,Naqada to Early Dynastic,u0 u1,East Delta,,,E12,,,development
+E13,Naga ed-Deir,Egypt,cemetery,Early Dynastic,u0 u1,Abydos,,,E02,,,development
+E14,Qustul,Egypt,cemetery,Predynastic horizon,u0,Lower Nubia,,,E14,,,development
+E15,Turah,Egypt,cemetery,Naqada,u0,Cairo,,,E08,,,development
+E16,Wadi Digla,Egypt,cemetery,Predynastic,u0,Cairo,,,E08,,,development
+E17,Abu Rowash,Egypt,cemetery,First and Fourth Dynasties,u1,Memphite region,,,E08,,,development
+E18,Abusir,Egypt,cemetery,First Dynasty,u1,Memphite region,,,E08,,,development
+E19,Elephantine,Egypt,fortified settlement and temple,Early Dynastic,u1,Aswan,,,E19,,,development
+E20,Helwan,Egypt,cemetery,First to Third Dynasties,u1,Cairo,,,E08,,,development
+E21,Memphis,Egypt,administrative centre,Early Dynastic,u1,Memphite region,,,E08,,,development
+E22,Old Cairo,Egypt,tomb,Second Dynasty,u1,Cairo,,,E08,,,development
+E23,Saqqara,Egypt,cemetery,Early Dynastic and Old Kingdom,u1 u2,Memphite region,,,E08,,,development
+E24,Tell Ibrahim Awad,Egypt,tomb,First Dynasty,u1,East Delta,,,E12,,,development
+E25,Zawiyet el-Aryan,Egypt,cemetery,First and Third Dynasties,u1,Memphite region,,,E08,,,development
+E26,Abu Ghurab,Egypt,temple,Old Kingdom,u2,Memphite region,,,E08,,,development
+E27,Badari,Egypt,cemetery,Old Kingdom and Middle Kingdom,u2 u4,Middle Nile north,,,E11,,,holdout
+E28,Bet Khallaf,Egypt,cemetery,Old Kingdom classification in index,u2,Abydos,,,E02,,,development
+E29,Denderah,Egypt,cemetery,Old Kingdom,u2,Upper Nile central,,,E29,,,development
+E30,Koptos,Egypt,temple,Old Kingdom and Middle Kingdom,u2 u4,Upper Nile central,,,E29,,,development
+E31,Kafr Ammar,Egypt,cemetery,Old Kingdom and Middle Kingdom,u2 u4,Faiyum approach,,,E01,,,holdout
+E32,Meydum,Egypt,pyramid complex,Old Kingdom,u2,Faiyum approach,,,E01,,,holdout
+E33,Qau,Egypt,cemetery,Old Kingdom and Middle Kingdom,u2 u4,Middle Nile north,,,E11,,,holdout
+E34,Sedment,Egypt,cemetery,Old Kingdom and Middle Kingdom,u2 u4,Faiyum approach,,,E01,,,holdout
+E35,Asyut,Egypt,tomb,Middle Kingdom,u4,Middle Nile north,,,E11,,,holdout
+E36,Hawara,Egypt,cemetery,Middle Kingdom,u4,Faiyum approach,,,E01,,,holdout
+E37,Lahun,Egypt,cemetery,Middle Kingdom,u4,Faiyum approach,,,E01,,,holdout
+E38,Naqada,Egypt,settlement,Middle Kingdom,u4,Upper Nile central,,,E29,,,development
+E39,Rifeh,Egypt,cemetery,Middle Kingdom,u4,Middle Nile north,,,E11,,,holdout
+E40,Serabit el-Khadim,Egypt,mining,Middle Kingdom,u4,Sinai,,,E40,,,development
+I01,Alamgirpur,Indus,archaeobotanical assemblage,MH / H,bates,,,Alamgirpur,I01,29.00,77.50,development
+I03,Babar Kot,Indus,archaeobotanical assemblage,H / EH / MH / Late MH / LH,bates,,,,I03,22.25,71.50,development
+I04,Bagasra,Indus,archaeobotanical assemblage,MH,bates,,,Gola Dhoro (Bagasra),I04,23.00,70.50,development
+I05,Bahola,Indus,archaeobotanical assemblage,LH,bates,,,,I05,29.75,76.75,holdout
+I06,Balakot,Indus,archaeobotanical assemblage,EH / MH,bates,,,Bala-kot,I06,25.50,66.75,development
+I08,Balu,Indus,archaeobotanical assemblage,EH / MH,bates,,,,I08,29.75,76.50,development
+I09,Banawali,Indus,archaeobotanical assemblage,EH / MH,bates,,,Banawali,I09,29.50,75.50,development
+I10,Bhirrana,Indus,archaeobotanical assemblage,H,bates,,,Bhirrana,I10,29.50,75.50,development
+I11,Burj,Indus,archaeobotanical assemblage,EH,bates,,,,I11,29.75,75.75,development
+I12,Burthana-Tigrana,Indus,archaeobotanical assemblage,2000-2500BC,bates,,,,I12,29.00,76.25,development
+I13,Chanhu-Daro,Indus,archaeobotanical assemblage,H,bates,,,Chanhujo-daro,I13,26.25,68.25,development
+I14,Dabli vas Chugta,Indus,archaeobotanical assemblage,MH,bates,,,,I14,29.50,74.25,development
+I15,Daimabad,Indus,archaeobotanical assemblage,H?,bates,,,Daimabad,I15,19.50,74.50,development
+I16,Datrana,Indus,archaeobotanical assemblage,EH,bates,,,,I16,23.75,71.00,holdout
+I17,Daulatpur,Indus,archaeobotanical assemblage,LH,bates,,,,I17,30.00,77.00,holdout
+I18,Farmana,Indus,archaeobotanical assemblage,H,bates,,,Farmana,I18,29.00,76.25,development
+I19,Harappa,Indus,archaeobotanical assemblage,EH / MH / LH / H,bates,,,Harappa,I19,30.75,72.75,development
+I20,Hulas,Indus,archaeobotanical assemblage,H / LH,bates,,,Hulas,I20,29.75,77.25,development
+I21,Juni Kuran,Indus,archaeobotanical assemblage,H,bates,,,,I21,24.00,69.75,holdout
+I22,Kalibangan,Indus,archaeobotanical assemblage,MH / H,bates,,,Kalibangan,I14,29.50,74.25,development
+I23,Kanmer,Indus,archaeobotanical assemblage,EH / MH / LH / H / 2800-1500BC,bates,,,Kanmer,I23,23.50,70.75,development
+I25,Khirsara,Indus,archaeobotanical assemblage,MH / 2800-2000BC,bates,,,Khirsara,I25,23.50,69.00,development
+I26,Kot Diji,Indus,archaeobotanical assemblage,H / MH,bates,,,Kot-Diji,I26,27.25,68.75,development
+I27,Kunal,Indus,archaeobotanical assemblage,EH / LH,bates,,,Kunal,I11,29.50,75.75,development
+I28,Kuntasi,Indus,archaeobotanical assemblage,H,bates,,,,I28,23.00,70.50,development
+I29,Laduwala,Indus,archaeobotanical assemblage,2300-2800BC,bates,,,,I29,29.00,75.50,holdout
+I30,Lak Largai,Indus,archaeobotanical assemblage,EH,bates,,,,I30,32.75,70.50,holdout
+I32,Loteshwar,Indus,archaeobotanical assemblage,EH,bates,,,,I32,23.50,71.75,holdout
+I33,Lothal,Indus,archaeobotanical assemblage,MH / LH,bates,,,Lothal,I33,22.50,72.25,development
+I35,Mahorana,Indus,archaeobotanical assemblage,2100-1900BC (Bara),bates,,,,I35,30.50,76.00,development
+I37,MSD I,Indus,archaeobotanical assemblage,MH,bates,,,,I37,29.50,76.25,development
+I38,MSD VII,Indus,archaeobotanical assemblage,EH / MH / LH,bates,,,,I38,29.25,76.00,holdout
+I39,Mehrgarh VII,Indus,archaeobotanical assemblage,H,bates,,,,I39,29.50,67.50,development
+I40,Miri Qalat,Indus,archaeobotanical assemblage,EH / MH,bates,,,Miri Qalat,I40,26.00,63.00,development
+I41,Mitathal,Indus,archaeobotanical assemblage,2000-1400BC,bates,,,,I12,29.00,76.25,development
+I42,Mohenjo-Daro,Indus,archaeobotanical assemblage,H,bates,,,Mohenjo-daro,I42,27.25,68.00,development
+I43,Nausharo,Indus,archaeobotanical assemblage,H,bates,,,Nausharo,I39,29.25,67.50,development
+I44,Nindowari,Indus,archaeobotanical assemblage,MH,bates,,,Nindowari-damb,I44,27.00,66.00,development
+I45,Oriyo Timbo,Indus,archaeobotanical assemblage,MH / LH,bates,,,,I45,22.00,71.50,holdout
+I46,Padri,Indus,archaeobotanical assemblage,EH,bates,,,,I46,21.25,72.00,holdout
+I47,Pirak,Indus,archaeobotanical assemblage,H / I / II,bates,,,Pirak,I47,29.25,67.50,development
+I49,Prabhas Pathan,Indus,archaeobotanical assemblage,H,bates,,,,I49,20.75,70.50,holdout
+I50,Rakhigarhi,Indus,archaeobotanical assemblage,MH / H,bates,,,Rakhigarhi,I50,29.25,76.00,development
+I51,Rangpur,Indus,archaeobotanical assemblage,MH / LH,bates,,,,I51,22.50,72.00,holdout
+I52,Rehman Dheri,Indus,archaeobotanical assemblage,EH / MH,bates,,,Rahman-deri,I52,32.00,70.75,development
+I53,Rohira,Indus,archaeobotanical assemblage,EH / MH,bates,,,Rohira,I53,30.75,75.75,development
+I54,Rojdi,Indus,archaeobotanical assemblage,H / H (A) / H (B) / LH (C ),bates,,,Rodji,I54,21.75,71.00,development
+I55,Rupar,Indus,archaeobotanical assemblage,H,bates,,,Rupar,I55,31.00,76.50,development
+I56,Sanghol,Indus,archaeobotanical assemblage,LH,bates,,,,I56,30.75,76.50,holdout
+I57,Sanauli,Indus,archaeobotanical assemblage,LH,bates,,,,I57,29.25,77.25,holdout
+I58,Shikarpur,Indus,archaeobotanical assemblage,MH,bates,,,,I58,23.25,70.75,development
+I59,Shortughai,Indus,archaeobotanical assemblage,MH / MH-LH / LH,bates,,,Shortughai,I59,37.25,69.50,development
+I60,Surkotada,Indus,archaeobotanical assemblage,MH / LH,bates,,,Surkotada,I60,23.50,71.00,development
+I61,Tarakai Qila,Indus,archaeobotanical assemblage,EH,bates,,,,I61,33.00,70.50,holdout
+I62,Un,Indus,archaeobotanical assemblage,LH,bates,,,,I62,29.50,77.25,development
+I63,Vaharvo Timbo,Indus,archaeobotanical assemblage,EH,bates,,,,I63,23.75,71.25,holdout
+N10082,Gesher,Israel,settlement,3300–1300 BCE overlap,nerd intcal,,,,N10082,32.50,35.50,development
+N10101,Nahal Zehora,Israel,settlement,3300–1300 BCE overlap,nerd intcal,,,,N10101,32.75,35.00,development
+N10106,Tell Kerma North,Syria,settlement,3300–1300 BCE overlap,nerd intcal,,,,N10106,36.50,40.75,development
+N10128,Kilise Tepe,Anatolia,settlement,3300–1300 BCE overlap,nerd intcal,,,,N10128,36.50,33.50,holdout
+N10132,Ein Gedi,Israel,settlement,3800–550 BCE screen only,nerd intcal,,,,N10132,31.50,35.50,holdout
+N10142,Timna,Israel,smelting site,3300–1300 BCE overlap,nerd intcal,,,,N10142,29.75,35.00,development
+N10159,Alanya,Anatolia,settlement,3800–550 BCE screen only,nerd intcal,,,,N10159,36.50,32.00,development
+N10171,Lidar Höyük,Anatolia,settlement,3300–1300 BCE overlap,nerd intcal,,,,N10171,37.50,38.50,holdout
+N10232,Tell Yaqush,Israel,settlement,3300–1300 BCE overlap,nerd intcal,,,,N10082,32.50,35.50,development
+N10262,Sataf,Israel,settlement,3800–550 BCE screen only,nerd intcal,,,,N10262,31.75,35.00,development
+N1037,Cape Gelidonya,Anatolia,shipwreck,3800–550 BCE screen only,nerd intcal,,,,N1037,36.25,30.50,development
+N10399,Pinarbasi,Anatolia,cave,3800–550 BCE screen only,nerd intcal,,,,N10399,37.50,33.00,development
+N10417,Arjoune,Syria,settlement,3800–550 BCE screen only,nerd intcal,,,,N10417,34.50,36.50,development
+N10516,Ashkelon,Israel,settlement,3300–1300 BCE overlap,nerd intcal,,,,N10516,31.75,34.50,development
+N10529,Al-Hadithah,Iraq,unknown,3300–1300 BCE overlap,nerd intcal,,,,N10529,34.25,42.50,development
+N10662,Tell al Rimah,Iraq,settlement,3300–1300 BCE overlap,nerd intcal,,,,N10662,36.25,42.50,holdout
+N10664,Yanik Tepe,Iran,settlement,3300–1300 BCE overlap,nerd intcal,,,,N10664,38.00,46.00,holdout
+N10674,Chagar Bazar,Syria,settlement,3300–1300 BCE overlap,nerd intcal,,,,N10674,37.00,41.00,development
+N1068,Abu Salabikh,Iraq,settlement,3300–1300 BCE overlap,nerd intcal,,,,N1068,32.25,45.00,development
+N10684,Selenkahiye,Syria,settlement,3300–1300 BCE overlap,nerd intcal,,,,N10684,36.00,38.00,development
+N10691,Karatas Semayük,Anatolia,settlement,3300–1300 BCE overlap,nerd intcal,,,,N10691,36.75,30.00,development
+N10704,Beycesultan,Anatolia,settlement,3800–550 BCE screen only,nerd intcal,,,,N10704,38.25,29.75,development
+N10750,Tell Tweini,Syria,settlement,3300–1300 BCE overlap,nerd intcal,,,,N10750,35.25,36.00,holdout
+N10793,al-Wad Terrace,Israel,unknown,3300–1300 BCE overlap,nerd intcal,,,,N10101,32.75,35.00,development
+N10806,Shunera 7,Israel,camp site,3300–1300 BCE overlap,nerd intcal,,,,N10806,31.00,34.50,development
+N10938,Nahal Mishmar,Israel,cave,3800–550 BCE screen only,nerd intcal,,,,N10132,31.50,35.25,holdout
+N11039,Telul eth-Thalathat II,Iraq,settlement,3300–1300 BCE overlap,nerd intcal,,,,N11039,36.50,42.50,development
+N1108,Miletos,Anatolia,settlement,3300–1300 BCE overlap,nerd intcal,,,,N1108,37.50,27.25,holdout
+N11244,Tel Bet Yerah,Israel,settlement,3300–1300 BCE overlap,nerd intcal,,,,N11244,32.75,35.50,development
+N11249,Motza,Israel,settlement,3800–550 BCE screen only,nerd intcal,,,,N10262,31.75,35.25,development
+N11326,Tell Leilan,Syria,settlement,3300–1300 BCE overlap,nerd intcal,,,,N11326,37.00,41.50,holdout
+N11594,Hassuna,Iraq,settlement,3800–550 BCE screen only,nerd intcal,,,,N11594,36.00,43.25,development
+N1167,Ur,Iraq,settlement,3300–1300 BCE overlap,nerd intcal,,,Ur,N1167,31.00,46.00,development
+N1168,Nahal Oren,Israel,cave,3300–1300 BCE overlap,nerd intcal,,,,N10101,32.75,35.00,development
+N1190,Nippur,Iraq,settlement,3300–1300 BCE overlap,nerd intcal,,,Nippur,N1190,32.25,45.25,development
+N12205,Tel Rehov,Israel,settlement,3300–1300 BCE overlap,nerd intcal,,,,N12205,32.50,35.50,holdout
+N12311,Khirbet Qeiyafa,Israel,settlement,3300–1300 BCE overlap,nerd intcal,,,,N12311,31.75,35.00,development
+N12944,Tell el-Hesi,Israel,settlement,3300–1300 BCE overlap,nerd intcal,,,,N12944,31.50,34.75,development
+N12947,Tel Erani,Israel,settlement,3300–1300 BCE overlap,nerd intcal,,Tell Areini / Tell Erani,,N12944,31.50,34.75,development
+N12954,Tel Bareket,Israel,settlement,3300–1300 BCE overlap,nerd intcal,,,,N12954,32.00,35.00,holdout
+N12956,Kabri,Israel,settlement,3300–1300 BCE overlap,nerd intcal,,Tel Kabri,,N12956,33.00,35.25,development
+N13042,‘Uvda 9,Israel,habitation,3300–1300 BCE overlap,nerd intcal,,Uvda 9,,N10142,30.00,35.00,development
+N13045,Yotvata Hill,Israel,settlement,3800–550 BCE screen only,nerd intcal,,,,N10142,30.00,35.00,development
+N13046,Har Dimon,Israel,settlement,3300–1300 BCE overlap,nerd intcal,,,,N13046,31.00,35.00,holdout
+N13047,Horvat 'Illin Tahtit,Israel,settlement,3300–1300 BCE overlap,nerd intcal,,,,N12311,31.75,35.00,development
+N13048,Nahal Refaim (Manahat),Israel,settlement,3300–1300 BCE overlap,nerd intcal,,,,N10262,31.75,35.25,development
+N13050,Beth Shean,Israel,settlement,3300–1300 BCE overlap,nerd intcal,,,,N12205,32.50,35.50,holdout
+N13055,Beer Resisim,Israel,settlement,3300–1300 BCE overlap,nerd intcal,,,,N13055,30.75,34.50,development
+N13056,Khirbet Hani (west),Israel,settlement,3300–1300 BCE overlap,nerd intcal,,,,N12954,32.00,35.00,holdout
+N13058,Ein-Ziq,Israel,settlement,3300–1300 BCE overlap,nerd intcal,,,,N13058,30.75,34.75,development
+N13059,Be'er Ora,Israel,settlement,3300–1300 BCE overlap,nerd intcal,,,,N10142,29.75,35.00,development
+N13061,Palmahim Quarry,Israel,cemetery,3300–1300 BCE overlap,nerd intcal,,,,N13061,32.00,34.75,development
+N13062,Megiddo (Tell al-Mutesellim),Israel,settlement,3300–1300 BCE overlap,nerd intcal,,,,N10101,32.50,35.25,development
+N13063,Tel Yarmuth,Israel,settlement,3300–1300 BCE overlap,nerd intcal,,,,N12311,31.75,35.00,development
+N13069,Shaharut IV,Israel,settlement,3300–1300 BCE overlap,nerd intcal,,,,N10142,30.00,35.00,development
+N13070,Hartuv,Israel,settlement,3300–1300 BCE overlap,nerd intcal,,,,N12311,31.75,35.00,development
+N13137,Tell Yokneam,Israel,settlement,3800–550 BCE screen only,nerd intcal,,,,N10101,32.75,35.00,development
+N13160,Nahal Lahat,Israel,cave,3300–1300 BCE overlap,nerd intcal,,,,N13160,31.25,35.25,development
+N13166,Tel Qasile,Israel,settlement,3800–550 BCE screen only,nerd intcal,,,,N12954,32.00,34.75,holdout
+N13167,Kfar Samir,Israel,settlement,3800–550 BCE screen only,nerd intcal,,,,N13167,32.75,35.00,development
+N13316,Tell es-Safi,Israel,settlement,3300–1300 BCE overlap,nerd intcal,,,,N12944,31.75,34.75,development
+N14206,Lachish,Israel,settlement,3300–1300 BCE overlap,nerd intcal,,,,N12944,31.50,34.75,development
+N1510,Çukuriçi Höyük,Anatolia,settlement,3300–1300 BCE overlap,nerd intcal,,,,N1510,38.00,27.25,development
+N1537,Alacahöyük,Anatolia,settlement,3300–1300 BCE overlap,nerd intcal,,,,N1537,40.25,34.75,holdout
+N15711,Tall-i Mushki,Iran,settlement,3300–1300 BCE overlap,nerd intcal,,,,N15711,29.75,53.00,holdout
+N15730,Gilat,Israel,settlement,3800–550 BCE screen only,nerd intcal,,,,N15730,31.25,34.75,development
+N15757,Tepe Yahya,Iran,settlement,3300–1300 BCE overlap,nerd intcal,,,Tepe Yahya,N15757,28.25,56.75,development
+N15759,Tell al-Judaidah,Anatolia,settlement,3300–1300 BCE overlap,nerd intcal,,Tell el Cüdeyde,,N15759,36.25,36.50,holdout
+N15860,Godin Tepe,Iran,settlement,3300–1300 BCE overlap,nerd intcal,,,,N15860,34.50,48.00,holdout
+N15875,Tepe Ghabrestan,Iran,settlement,3300–1300 BCE overlap,nerd intcal,,,,N15875,35.75,49.75,development
+N15876,Tepe Zagheh,Iran,settlement,3800–550 BCE screen only,nerd intcal,,,,N15875,35.75,50.00,development
+N15877,Tepe Sagzabad,Iran,settlement,3300–1300 BCE overlap,nerd intcal,,,,N15875,35.75,50.00,development
+N15883,Tureng Tepe,Iran,settlement,3300–1300 BCE overlap,nerd intcal,,,,N15883,37.00,54.50,holdout
+N15922,Tel Dan,Israel,settlement,3300–1300 BCE overlap,nerd intcal,,,,N15922,33.25,35.75,development
+N15936,Susa,Iran,settlement,3300–1300 BCE overlap,nerd intcal,,,Susa,N15936,32.25,48.25,development
+N15939,Jebel Aruda,Syria,settlement,3300–1300 BCE overlap,nerd intcal,,,,N15939,36.25,38.00,development
+N1595,Öküzini cave,Anatolia,cave,3300–1300 BCE overlap,nerd intcal,,,,N1595,37.00,30.50,development
+N15956,Tal-i Iblis,Iran,settlement,3800–550 BCE screen only,nerd intcal,,,,N15936,32.25,48.25,development
+N15957,Tepe Sialk,Iran,settlement,3300–1300 BCE overlap,nerd intcal,,,,N15957,34.00,51.50,development
+N16144,Tell Ghanem al-Ali,Syria,settlement,3300–1300 BCE overlap,nerd intcal,,,,N16144,35.75,39.50,holdout
+N16168,Tepe Shizar,Iran,settlement,3300–1300 BCE overlap,nerd intcal,,,,N16168,35.75,49.75,holdout
+N16190,Tol-e Nurabad,Iran,settlement,3800–550 BCE screen only,nerd intcal,,,,N16190,30.00,51.50,holdout
+N16191,Hasanlu Tepe,Iran,settlement,3300–1300 BCE overlap,nerd intcal,,,,N16191,37.00,45.50,development
+N16192,Inandik,Anatolia,settlement,3300–1300 BCE overlap,nerd intcal,,,,N16192,40.50,33.75,holdout
+N16193,Nuzi,Iraq,settlement,3300–1300 BCE overlap,nerd intcal,,,,N16193,35.25,44.25,holdout
+N16197,Geoy Tepe,Iran,settlement,3300–1300 BCE overlap,nerd intcal,,,,N16197,37.50,45.25,development
+N16199,Tell es Sweyhat,Syria,settlement,3300–1300 BCE overlap,nerd intcal,,,,N16199,36.25,38.25,holdout
+N16206,Yarim Tepe,Iran,settlement,3300–1300 BCE overlap,nerd intcal,,,,N16206,37.25,55.25,development
+N16248,Tell Shoqet,Israel,settlement,3800–550 BCE screen only,nerd intcal,,,,N16248,31.25,35.00,development
+N1724,Ras Shamra (Ugarit),Syria,settlement,3300–1300 BCE overlap,nerd intcal,,,,N1724,35.50,35.75,development
+N17540,Jerablus Tahtani,Syria,settlement,3300–1300 BCE overlap,nerd intcal,,,,N17540,36.75,38.00,development
+N18255,Çamlibel Tarlasi,Anatolia,settlement,3800–550 BCE screen only,nerd intcal,,,,N18255,40.00,34.50,development
+N18537,Horvat Haluqim,Israel,settlement,3300–1300 BCE overlap,nerd intcal,,,,N18537,31.00,34.75,holdout
+N18814,Bestansur,Iraq,settlement,3800–550 BCE screen only,nerd intcal,,,,N18814,35.50,45.25,holdout
+N18822,Tepe Pardis,Iran,settlement,3300–1300 BCE overlap,nerd intcal,,,,N18822,35.50,51.50,development
+N18834,Tell Ziyadeh,Syria,settlement,3300–1300 BCE overlap,nerd intcal,,,,N10106,36.50,40.75,development
+N18849,Tell Ahmar (Til Barsip),Syria,settlement,3300–1300 BCE overlap,nerd intcal,,,,N18849,36.75,38.00,development
+N19352,Seyitömer Höyük,Anatolia,settlement,3300–1300 BCE overlap,nerd intcal,,,,N19352,39.50,29.75,development
+N19353,Titriş Höyük,Anatolia,settlement,3300–1300 BCE overlap,nerd intcal,,Titris Höyük,,N19353,37.50,38.75,development
+N20284,Acemhöyük,Anatolia,settlement,3300–1300 BCE overlap,nerd intcal,,,,N20284,38.50,33.75,holdout
+N20294,Topakli,Anatolia,settlement,3800–550 BCE screen only,nerd intcal,,,,N20294,39.00,34.75,holdout
+N20296,Xanthos,Anatolia,settlement,3800–550 BCE screen only,nerd intcal,,,,N20296,37.50,31.00,holdout
+N20298,Limantepe,Anatolia,settlement,3300–1300 BCE overlap,nerd intcal,,,,N20298,38.25,26.75,development
+N2494,Tell Brak,Syria,settlement,3300–1300 BCE overlap,nerd intcal,,,,N2494,36.75,41.00,development
+N256,Umm el-Marra,Syria,settlement,3300–1300 BCE overlap,nerd intcal,,,,N256,36.25,37.75,development
+N25719,Tell Keisan,Israel,settlement,3800–550 BCE screen only,nerd intcal,,,,N25719,32.75,35.25,development
+N25720,Beth Shemesh,Israel,settlement,3800–550 BCE screen only,nerd intcal,,,,N12311,31.75,35.00,development
+N25721,Tel Zayit,Israel,settlement,3800–550 BCE screen only,nerd intcal,,,,N12944,31.75,34.75,development
+N25722,Tell Miqne (Ekron),Israel,settlement,3800–550 BCE screen only,nerd intcal,,,,N12944,31.75,34.75,development
+N25726,Qubur al-Walayida,Israel,settlement,3300–1300 BCE overlap,nerd intcal,,,,N25726,31.50,34.50,holdout
+N25728,Atar Haroa,Israel,settlement,3800–550 BCE screen only,nerd intcal,,,,N18537,31.00,34.75,holdout
+N25735,Tel Dor,Israel,settlement,3800–550 BCE screen only,nerd intcal,,,,N10101,32.50,35.00,development
+N2657,Mari,Syria,settlement,3300–1300 BCE overlap,nerd intcal,,,,N2657,34.50,41.00,development
+N2909,Ilipinar,Anatolia,settlement,3800–550 BCE screen only,nerd intcal,,,,N2909,40.50,29.25,holdout
+N2960,Hacilartepe,Anatolia,settlement,3300–1300 BCE overlap,nerd intcal,,,,N2909,40.50,29.25,holdout
+N3010,Tell Nebi Mend,Syria,settlement,3300–1300 BCE overlap,nerd intcal,,,,N10417,34.50,36.50,development
+N303236,Yeni Yeldeğirmentepe,Anatolia,settlement,3300–1300 BCE overlap,nerd intcal,,,,N303236,39.00,27.00,development
+N303237,Arvalya Höyük,Anatolia,settlement,3300–1300 BCE overlap,nerd intcal,,,,N1510,38.00,27.25,development
+N303238,Tel Akko (Acre),Israel,settlement,3800–550 BCE screen only,nerd intcal,,,,N25719,33.00,35.00,development
+N303241,Nahal Boqer 66,Israel,settlement,3300–1300 BCE overlap,nerd intcal,,,,N18537,31.00,34.75,holdout
+N303242,Samar East,Israel,desert kite,3300–1300 BCE overlap,nerd intcal,,,,N10142,29.75,35.00,development
+N303243,Har Shahmon,Israel,desert kite,3300–1300 BCE overlap,nerd intcal,,,,N303243,29.50,35.00,holdout
+N303246,Sa'sa',Israel,settlement,3800–550 BCE screen only,nerd intcal,,,,N303246,33.00,35.50,development
+N303253,Nahal Te'enim,Israel,settlement,3300–1300 BCE overlap,nerd intcal,,,,N303253,32.25,35.00,development
+N303263,Hazeva,Israel,settlement,3800–550 BCE screen only,nerd intcal,,,,N303263,30.75,35.25,holdout
+N303274,Tell Abu Hawam,Israel,settlement,3800–550 BCE screen only,nerd intcal,,,,N13167,32.75,35.00,development
+N303280,Tel Harasim,Israel,settlement,3800–550 BCE screen only,nerd intcal,,,,N12944,31.75,34.75,development
+N303287,Tell Qubr Abu al-‘Atiq,Syria,settlement,3300–1300 BCE overlap,nerd intcal,,,,N303287,35.75,39.75,holdout
+N303288,Hazor,Israel,settlement,3300–1300 BCE overlap,nerd intcal,,,,N303288,33.00,35.50,development
+N303290,Pitam,Israel,desert kite,3300–1300 BCE overlap,nerd intcal,,,,N303290,30.50,34.75,holdout
+N303297,Kul Tepe Jolfa (Hadishahr),Iran,settlement,3300–1300 BCE overlap,nerd intcal,,,,N303297,38.75,45.75,holdout
+N303300,Dava Göz,Iran,settlement,3800–550 BCE screen only,nerd intcal,,,,N303300,38.50,45.00,development
+N303301,El-Ahwat,Israel,settlement,3800–550 BCE screen only,nerd intcal,,,,N303301,32.50,35.00,holdout
+N303304,Aphek,Israel,settlement,3800–550 BCE screen only,nerd intcal,,,,N12954,32.00,35.00,holdout
+N303305,Sulem,Israel,settlement,3800–550 BCE screen only,nerd intcal,,,,N303305,32.50,35.25,holdout
+N303307,Hirbemerdon Tepe,Anatolia,settlement,3300–1300 BCE overlap,nerd intcal,,,,N303307,37.75,37.75,development
+N303308,Jaffa,Israel,settlement,3800–550 BCE screen only,nerd intcal,,,,N12954,32.00,34.75,holdout
+N303309,Khani Masi,Iraq,settlement,3300–1300 BCE overlap,nerd intcal,,,,N303309,34.50,45.25,development
+N303310,Nineveh,Iraq,settlement,3800–550 BCE screen only,nerd intcal,,,,N303310,36.25,43.25,holdout
+N303311,Baba Jilan,Iran,cemetery,3800–550 BCE screen only,nerd intcal,,,,N303311,34.00,47.75,development
+N303313,Tal-I Malyan,Iran,settlement,3300–1300 BCE overlap,nerd intcal,,,,N303313,30.00,52.50,development
+N303315,Tell Qraya,Syria,settlement,3800–550 BCE screen only,nerd intcal,,,,N303315,35.00,40.50,development
+N303316,Tell Sheikh Hassan,Syria,settlement,3300–1300 BCE overlap,nerd intcal,,,,N303316,36.25,39.00,development
+N303355,Gurga Chiya,Iraq,settlement,3300–1300 BCE overlap,nerd intcal,,,,N303355,35.25,46.00,development
+N303359,Tell Arbid,Syria,settlement,3300–1300 BCE overlap,nerd intcal,,,,N303359,36.75,41.00,development
+N303360,Tell Beydar,Syria,settlement,3300–1300 BCE overlap,nerd intcal,,,,N303360,36.75,40.50,holdout
+N303362,Tell Mozan,Syria,settlement,3300–1300 BCE overlap,nerd intcal,,,,N303362,37.00,41.00,holdout
+N303363,Tell al-Raqa'i,Syria,settlement,3300–1300 BCE overlap,nerd intcal,,,,N10106,36.50,40.75,development
+N303380,Telloh (Girsu),Iraq,settlement,3300–1300 BCE overlap,nerd intcal,,,Girsu,N303380,31.50,46.25,development
+N303382,Tal-e Kureh,Iran,settlement,3300–1300 BCE overlap,nerd intcal,,,,N303382,30.25,52.25,development
+N303383,Tell Fara (Shuruppak),Iraq,settlement,3300–1300 BCE overlap,nerd intcal,,,,N303383,31.75,45.50,development
+N303385,Qalat-i Dinka,Iraq,settlement,3800–550 BCE screen only,nerd intcal,,,,N303385,36.25,45.25,development
+N303387,Gird-i Rostam,Iraq,settlement,3300–1300 BCE overlap,nerd intcal,,,,N303387,35.75,46.00,development
+N303388,Kınık Höyük,Anatolia,settlement,3800–550 BCE screen only,nerd intcal,,,,N303388,38.00,34.50,holdout
+N303390,Kish,Iraq,settlement,3300–1300 BCE overlap,nerd intcal,,,Kish,N303390,32.50,44.50,development
+N303397,Nahal Rut XVII,Israel,settlement,3800–550 BCE screen only,nerd intcal,,,,N303397,31.00,34.50,holdout
+N303404,Bakla Tepe,Anatolia,settlement,3300–1300 BCE overlap,nerd intcal,,,,N303404,38.25,27.25,development
+N303405,Kaman-Kalehöyük,Anatolia,settlement,3300–1300 BCE overlap,nerd intcal,,,,N303405,39.25,33.75,development
+N303406,Büyüktepe Höyük,Anatolia,settlement,3300–1300 BCE overlap,nerd intcal,,,,N303406,40.25,40.00,development
+N303408,Derekutuğun,Anatolia,mine,3300–1300 BCE overlap,nerd intcal,,,,N303408,40.75,34.25,development
+N303409,Shahr-i Sokhta,Iran,settlement,3300–1300 BCE overlap,nerd intcal,,,,N303409,30.50,61.25,holdout
+N303410,Tepe Sharafabad,Iran,settlement,3300–1300 BCE overlap,nerd intcal,,,,N303410,32.00,48.25,development
+N303413,Nimrud,Iraq,settlement,3800–550 BCE screen only,nerd intcal,,,,N303413,36.00,43.25,holdout
+N303417,Hama,Syria,settlement,3300–1300 BCE overlap,nerd intcal,,,Hama,N303417,35.25,36.75,development
+N303419,Dinkha Tepe,Iran,settlement,3300–1300 BCE overlap,nerd intcal,,,,N303419,37.00,45.25,holdout
+N303422,Kordlar Tepe,Iran,settlement,3800–550 BCE screen only,nerd intcal,,,,N303422,37.50,45.25,holdout
+N303423,Tell ed-Der,Iraq,settlement,3300–1300 BCE overlap,nerd intcal,,,,N303423,33.00,44.25,holdout
+N303424,Tepe Hissar,Iran,settlement,3300–1300 BCE overlap,nerd intcal,,,,N303424,36.25,54.50,development
+N303425,Khirbet Khatuniyeh,Iraq,settlement,3800–550 BCE screen only,nerd intcal,,,,N303425,36.75,42.75,development
+N303441,Tell Taya,Iraq,settlement,3300–1300 BCE overlap,nerd intcal,,,,N10662,36.25,42.50,holdout
+N303442,Aqar Quf (Dur-Kurigalzu),Iraq,settlement,3300–1300 BCE overlap,nerd intcal,,,,N303442,33.25,44.25,holdout
+N303444,Sirkeli Höyük,Anatolia,settlement,3300–1300 BCE overlap,nerd intcal,,,,N303444,37.00,35.75,development
+N303453,Bakr Awa,Iraq,settlement,3300–1300 BCE overlap,nerd intcal,,,,N303355,35.25,46.00,development
+N303469,Tell Feres,Syria,settlement,3800–550 BCE screen only,nerd intcal,,,,N2494,36.75,41.00,development
+N303475,Jemdet Nasr,Iraq,settlement,3300–1300 BCE overlap,nerd intcal,,,,N303475,32.75,44.75,development
+N303477,Jezla,Syria,settlement,3300–1300 BCE overlap,nerd intcal,,,,N16144,35.75,39.50,holdout
+N303478,Beilune,Syria,cemetery,3300–1300 BCE overlap,nerd intcal,,,,N16144,35.75,39.50,holdout
+N303482,Rosh Zayit,Israel,settlement,3800–550 BCE screen only,nerd intcal,,,,N25719,33.00,35.25,development
+N303484,Agrab Tepe,Iran,settlement,3800–550 BCE screen only,nerd intcal,,,,N16191,37.00,45.50,development
+N303494,Uşaklı Höyük,Anatolia,settlement,3300–1300 BCE overlap,nerd intcal,,,,N303494,39.75,35.00,holdout
+N303499,Tell Tayinat,Anatolia,settlement,3300–1300 BCE overlap,nerd intcal,,,,N303499,36.25,36.50,holdout
+N303501,Khirbat el-‘Alya,Israel,settlement,3300–1300 BCE overlap,nerd intcal,,,,N12311,31.75,35.00,development
+N303503,Kfar Vradim,Israel,settlement,3300–1300 BCE overlap,nerd intcal,,,,N303503,33.00,35.25,development
+N303504,Hazorea,Israel,settlement,3300–1300 BCE overlap,nerd intcal,,,,N10101,32.75,35.00,development
+N303505,Horvat Qishron,Israel,settlement,3300–1300 BCE overlap,nerd intcal,,,,N303505,32.75,35.50,development
+N303517,Tappeh Sofalin,Iran,settlement,3300–1300 BCE overlap,nerd intcal,,,,N303517,35.25,51.75,development
+N3063,Korucutepe,Anatolia,settlement,3300–1300 BCE overlap,nerd intcal,,,,N3063,38.75,39.50,holdout
+N3067,Gedikli,Anatolia,settlement,3300–1300 BCE overlap,nerd intcal,,,,N3067,37.25,36.75,development
+N309,Göltepe,Anatolia,settlement,3300–1300 BCE overlap,nerd intcal,,,,N309,37.75,35.00,development
+N316,Sos Höyük,Anatolia,settlement,3300–1300 BCE overlap,nerd intcal,,,,N316,40.00,41.50,development
+N3305,Uruk,Iraq,settlement,3300–1300 BCE overlap,nerd intcal,,,,N3305,31.25,45.75,development
+N333,Gritille,Anatolia,settlement,3300–1300 BCE overlap,nerd intcal,,,,N19353,37.50,38.50,development
+N3347,Besik-Yassitepe,Anatolia,settlement,3300–1300 BCE overlap,nerd intcal,,,,N3347,40.00,26.25,development
+N335,Çadir Höyük,Anatolia,settlement,3300–1300 BCE overlap,nerd intcal,,,,N335,39.75,35.25,development
+N3366,Kuruçay Höyük,Anatolia,settlement,3800–550 BCE screen only,nerd intcal,,,,N3366,37.75,30.25,development
+N3382,Kumtepe,Anatolia,settlement,3300–1300 BCE overlap,nerd intcal,,,,N3347,40.00,26.25,development
+N3385,Nevali Çori,Anatolia,settlement,3300–1300 BCE overlap,nerd intcal,,,,N19353,37.50,38.50,development
+N3401,Yassi Höyük (Gordion),Anatolia,settlement,3300–1300 BCE overlap,nerd intcal,,,,N3401,39.75,32.00,development
+N3402,Bogazköy,Anatolia,settlement,3300–1300 BCE overlap,nerd intcal,,,,N18255,40.00,34.50,development
+N3425,Eskiyapar,Anatolia,settlement,3300–1300 BCE overlap,nerd intcal,,,,N3425,40.25,34.75,development
+N3444,Kazane Höyük,Anatolia,settlement,3300–1300 BCE overlap,nerd intcal,,,,N3444,37.00,38.75,development
+N3450,Tell Hammam et-Turkman,Syria,settlement,3300–1300 BCE overlap,nerd intcal,,,,N3450,36.50,39.00,development
+N348,Boztepe,Anatolia,settlement,3800–550 BCE screen only,nerd intcal,,,,N348,37.75,40.75,holdout
+N3497,Rakefet cave,Israel,cave,3800–550 BCE screen only,nerd intcal,,,,N10101,32.75,35.00,development
+N355,Kenan Tepe,Anatolia,settlement,3300–1300 BCE overlap,nerd intcal,,,,N348,37.75,40.75,holdout
+N3674,Tepe Guran,Iran,settlement,3300–1300 BCE overlap,nerd intcal,,,,N3674,34.00,47.00,development
+N3868,Tell Amarna,Syria,settlement,3300–1300 BCE overlap,nerd intcal,,,,N17540,36.75,38.00,development
+N392,Ege Gübre,Anatolia,settlement,3800–550 BCE screen only,nerd intcal,,,,N392,38.75,27.00,development
+N448,Hacinebi,Anatolia,settlement,3300–1300 BCE overlap,nerd intcal,,,,N448,37.00,38.00,development
+N4791,Pessinus,Anatolia,settlement,3300–1300 BCE overlap,nerd intcal,,,,N4791,39.25,31.50,development
+N5308,Porsuk Hüyük,Anatolia,settlement,3300–1300 BCE overlap,nerd intcal,,,,N5308,37.50,34.50,holdout
+N5627,Tepecik (Makaraz Tepe),Anatolia,settlement,3300–1300 BCE overlap,nerd intcal,,,,N5627,38.25,34.50,development
+N5701,Ebla,Syria,settlement,3300–1300 BCE overlap,nerd intcal,,,Ebla,N5701,35.75,36.75,development
+N5705,Qatna,Syria,settlement,3300–1300 BCE overlap,nerd intcal,,,,N5705,34.75,36.75,holdout
+N58,Çatalhöyük East,Anatolia,settlement,3300–1300 BCE overlap,nerd intcal,,,,N58,37.75,32.75,development
+N6606,Al Rawda,Syria,settlement,3300–1300 BCE overlap,nerd intcal,,,,N6606,35.25,37.75,development
+N6928,Tell Ashara (Terqa),Syria,settlement,3300–1300 BCE overlap,nerd intcal,,,,N303315,35.00,40.50,development
+N6929,Tell Mabtouh Sharqui,Syria,settlement,3300–1300 BCE overlap,nerd intcal,,,,N6929,36.50,40.50,development
+N72,Kestel / Sarituzla Madeni,Anatolia,mine/workshop,3300–1300 BCE overlap,nerd intcal,,,,N309,37.75,35.00,development
+N73,Tilbes Höyük,Anatolia,settlement,3300–1300 BCE overlap,nerd intcal,,,,N73,37.00,37.75,development
+N7465,El Kowm 2,Syria,settlement,3300–1300 BCE overlap,nerd intcal,,,,N7465,35.25,38.75,holdout
+N770,Hassek Höyük,Anatolia,settlement,3300–1300 BCE overlap,nerd intcal,,,,N770,37.75,39.00,development
+N789,Hisarlik (Troy),Anatolia,settlement,3300–1300 BCE overlap,nerd intcal,,,,N3347,40.00,26.25,development
+N881,Demircihöyük,Anatolia,settlement,3300–1300 BCE overlap,nerd intcal,,,,N881,39.75,30.25,holdout
+N897,Norsuntepe,Anatolia,settlement,3300–1300 BCE overlap,nerd intcal,,,,N3063,38.50,39.50,holdout
+N916,Ikiztepe,Anatolia,settlement,3300–1300 BCE overlap,nerd intcal,,,,N916,41.50,35.75,development
+N9429,Tell Chuera,Syria,settlement,3300–1300 BCE overlap,nerd intcal,,,,N9429,36.75,39.50,holdout
+N9608,Tepe Farukhabad,Iran,settlement,3300–1300 BCE overlap,nerd intcal,,,,N9608,32.50,47.25,holdout
+N9609,Pulur-Sakyol,Anatolia,settlement,3300–1300 BCE overlap,nerd intcal,,,,N9609,39.00,38.75,development
+N9773,Arslantepe,Anatolia,settlement,3300–1300 BCE overlap,nerd intcal,,,,N9773,38.50,38.25,development
+N9782,Aphrodisias-Pekmez,Anatolia,settlement,3300–1300 BCE overlap,nerd intcal,,,,N9782,37.75,28.75,development
+N9783,Arad,Israel,settlement,3300–1300 BCE overlap,nerd intcal,,,Tel Arad,N13160,31.25,35.25,development
+N9833,Tülintepe,Anatolia,settlement,3300–1300 BCE overlap,nerd intcal,,,,N3063,38.75,39.50,holdout
+N9846,Tel el-Ifshar,Israel,settlement,3300–1300 BCE overlap,nerd intcal,,,,N303253,32.25,35.00,development
+N9848,Tel Nami,Israel,settlement,3300–1300 BCE overlap,nerd intcal,,,,N10101,32.75,35.00,development
+N9942,Shiqmim,Israel,settlement,3300–1300 BCE overlap,nerd intcal,,,,N11244,32.75,35.50,development

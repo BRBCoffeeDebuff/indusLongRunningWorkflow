@@ -1,0 +1,7 @@
+site_id,site,region,dates,store_rows,grain_rows,same_row,store_date_ids,same_date_ids
+N11039,Telul eth-Thalathat II,Iraq,1,1,1,1,10000,10000
+N13062,Megiddo (Tell al-Mutesellim),Israel,123,1,9,0,9361,
+N18834,Tell Ziyadeh,Syria,4,4,0,0,181 182 183 184,
+N303424,Tepe Hissar,Iran,25,1,0,0,7476,
+N3402,Bogazköy,Anatolia,60,14,8,8,4181 4182 4183 4184 4185 4186 4187 4188 4189 4583 4584 4780 4783 4784,4181 4182 4183 4185 4186 4187 4188 4189
+N3444,Kazane Höyük,Anatolia,3,1,0,0,462,

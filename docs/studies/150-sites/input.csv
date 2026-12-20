@@ -1,0 +1,11 @@
+file,source,url,sha256
+NERD-v6.0.zip,nerd,https://zenodo.org/api/records/7107507/files/apalmisano82/NERD-v6.0.zip/content,6e04c8757161637fb877b825f3af7d1331e217e6edaa0f082251efdcfa8592d2
+intcal5,intcal,https://raw.githubusercontent.com/cran/rintcal/master/inst/extdata/intcal20.14c,974a66649f2ac8a53e6c99e256b019ac6982f999b12dcf7193162d4c1c09168e
+ic3478299,bates,https://dataverse.harvard.edu/api/access/datafile/3478299?format=original,4d4c6e1a68b9d1deb77af87ccfe04ac4541d259c93904d517f077c6880eec8ac
+ic3478298,bates,https://dataverse.harvard.edu/api/access/datafile/3478298?format=original,942655af974330e01056a5c034aed7cba17826767c5e1f01825338d009524879
+ic3404479,bates,https://dataverse.harvard.edu/api/access/datafile/3404479?format=original,6f743b1db0c9a02b812f9184072818db3a1ef91e5c591c6bf468afafb55cfd17
+ic3404478,bates,https://dataverse.harvard.edu/api/access/datafile/3404478?format=original,3843b283240bf721fe90bf6c948dec1dc5adfb051c0bd51b3508a0da9cc0ad3d
+sites.json,atlas,https://zenodo.org/api/records/17128262/files/sites.json/content,6264e0cd5b71fec02ac70b10cf481436f32fc8c2ac1da2979ea94e5b883092ed
+site_periods.json,atlas,https://zenodo.org/api/records/17128262/files/site_periods.json/content,106ebb7405838cab3a842f785a731b2ed999908679a26bddef79ddb86858ecf2
+site_categories.json,atlas,https://zenodo.org/api/records/17128262/files/site_categories.json/content,8c63e1f0f383c3f8d4e6ce2c601db046654d85dad60e53976a5ce43365eb8f64
+site_references.json,atlas,https://zenodo.org/api/records/17128262/files/site_references.json/content,24f2fc8aab0ad76a670848527425c07c648c3b9c22c7ff41f7ec3e4d0285c8d6

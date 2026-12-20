@@ -18,6 +18,8 @@ The diagrams simplify the shapes. Numbers identify catalogue signs. Brown marks 
 
 ## Where the evidence got stronger
 
+**Can a site tell us what was inside a container?** [Study 150](studies/150-sites/) joins samples to contexts across seven regions. At Megiddo a grain bin yielded an olive stone for dating. At Malyan the gold account and the two charcoal samples share an excavation area but have three different lot numbers. We separated 232 development sites from 100 reserved sites. The reserved sites are for future outcomes. Neither a site match nor a room label establishes what a sign means.
+
 **Can we read the name of an animal off the other face?** [Study 149](studies/149-crescent/) tests five inscriptions found with both pictures and single signs. For the three seven-sign designs, narrow strips tend to carry the isolated sign. The format rule gets 31/32 and also predicts 10 additional examples. For other lengths it does worse than guessing a picture. Sign 753 occurs twice opposite the hare group's line, both times on worn strips. We have no second line on which to test the proposed meaning. The apparent exception M-604 leads to two tablets found stuck together in Room 18.
 
 **What happened when we looked for another elephant?** [Study 148](studies/148-register/) found an extra record outside the transcription export. Two registers associate text 3349 with M-532. Three strokes are visible in the old drawing. The gap where we expected a crescent remains unresolved. The clearer photograph belongs to M-1482. Area-level grouping of elephant tablets tracks where most copper tablets were recovered.
