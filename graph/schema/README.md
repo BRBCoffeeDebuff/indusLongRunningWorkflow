@@ -17,6 +17,8 @@ FROM kg.context_terms
 WHERE observation_id LIKE 'kg:evidence:147:%';
 ```
 
+[Study 148](../../docs/studies/148-register/) links the Russian expression `в одном и том же районе` to its English gloss. Inspect `kg:evidence:148:3349` for the proposed field match and both original catalogue records. Identifier conflicts remain in the evidence even where the newer review prefers one link.
+
 ## The public schema
 
 The production graph in Neon supplies the data and the type registry. The five CSVs in this directory match the five live registry tables by row count and SHA-256. They describe a searchable layer over the original assertions. A detailed label stays available even where the project now uses a broader type.

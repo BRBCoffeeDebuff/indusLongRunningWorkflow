@@ -1,0 +1,12 @@
+object,source,identifier,field,accession,reading,qualification
+M-532,ireg,CISI I 0306,DK 11146,ASI 63.10.264,,Register image controls over the shortened search extract.
+M-532,ind,M-532 A and B,,63.10/264,,A is abraded. No verified crescent.
+M-532,reg,3349,DK 11146,ASI 63.10.264,,Join by excavation and accession.
+M-532,ma,3349,,,740 [gap] 033 [marked vessel],Interpretation of the 1977 typography. Gap length and final variant unresolved.
+M-532,alt,list 45,DK 11146,SC 63-10/246,,Conflicting digits in indexed list. Retain as a weaker report.
+M-532,texts.js,5043,DK11146,,,No digital transcription.
+M-1482,preg,CISI II 0311,DK-i 167,NMP 50.461,,Different identifiers in the Pakistan volume.
+M-1482,pak,M-1482 A and B,,,740 923 033 706,The current catalogue sequence fits this photograph.
+M-1482,texts.js,3747,DK-i 167,ASI 63.10.264,740 923 033 706,Reference column and link to 3349 conflict with the printed registers. Do not copy to M-532.
+M-538,ireg,CISI I 0345,SD 1758,ASI 63.10.307,,Digital area DK.
+M-539,ireg,CISI I 0346,DK 12223,IM A 21275,,Digital area SD. Check additional number IM 10392.
