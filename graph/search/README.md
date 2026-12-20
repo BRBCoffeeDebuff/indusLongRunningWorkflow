@@ -21,13 +21,26 @@ For a persistent read-only MCP server, install `mcp==1.29.0` and run `python3 to
 
 ### Scope and safeguards
 
-* The search tool reads a checksum-verified export of the production Neon graph. As of [Study 154](../../docs/studies/154-totals/) it includes **430 context observations and 16 interpretations** across the 232 development sites. Try `python3 tools/evidence_search.py --exact H-930` for the published count and alternative. To reproduce the pilot, `search_pilot.py` checks the original 380 observations and 13 interpretations from Studies 150, 151 and 153 against their original passage checksum. Each has a direct published citation and joins to its development case. A site-level summary can cover multiple deposits. An interpretation remains labelled as such.
+* The search tool reads a checksum-verified export of the production Neon graph. As of [Study 155](../../docs/studies/155-environment/) it includes **452 context observations and 27 interpretations** across the 232 development sites. Try `python3 tools/evidence_search.py --exact H-930` for the published count and alternative. To reproduce the pilot, `search_pilot.py` checks the original 380 observations and 13 interpretations from Studies 150, 151 and 153 against their original passage checksum. Each has a direct published citation and joins to its development case. A site-level summary can cover multiple deposits. An interpretation remains labelled as such.
 * Each passage includes the site, statement, available locus and phase, selected context and codes, and caveat. Results return graph IDs, citations, locators, edition links where available and the IDs of related evidence. Use `--kind context_observation` or `--kind interpretation` to filter. Same-site graph expansion follows the recorded premises first, then comparisons, including disagreements. It can displace another relevant result.
 * Only explicit development observations and interpretations enter the model. The reserve has no entries in this index. This is a workflow safeguard on public data. Raw ATF, unassigned legacy records, source scans, unreviewed inventory blocks, hypotheses and evaluations are outside this pilot. The tool always returns the nearest available dense hits even for a poor question. A rank does not indicate that an archaeological claim is true.
 
+### Spot checks after Study 155
+
+I ran the pinned multilingual model on all 479 eligible passages. The following questions use `--mode dense --expand` with a site filter. Each test uses the first five returned passages, including linked evidence. These are exploratory checks after inspecting the study. The original 393-passage benchmark stays fixed.
+
+| Site | Question | What appeared |
+|---|---|---|
+| I19 | Was the barley stored at the same time as the tablet in Trench 42? | H-1986 first, the barley context second. The catalogue gives 3C for the tablet and the archaeobotanical work gives 4/5 for the bin. |
+| I19 | ¿Dónde se encontró la cebada carbonizada? | The barley context ranked third and H-1986 fourth. The first two hits were unrelated to the bin. |
+| I19 | کیا ہڑپہ کے گودام میں اناج ملا تھا؟ | The relevant granary passage was missing from all five results. An empty or irrelevant result cannot establish an absence of grain. |
+| I42 | Which seal came from First Street? | M-199 first, followed by the two comparisons from rooms in Block 7. |
+
+For the Urdu question about grain in the proposed storehouse, `python3 tools/evidence_search.py --site I19 --exact granary` recovers both the observation and its interpretation. Use the [excavators' account](https://www.harappa.com/answers/have-recent-excavations-provided-more-clues-so-called-granaries-what-was-their-purpose) to distinguish evidence about that building from barley found elsewhere. The [study's external controls](../../docs/studies/155-environment/environment.csv) without a development site can be retrieved through the [Neon query](../../docs/methods.md#study-155).
+
 ### Spot checks after Study 154
 
-On the expanded 446 passages, the following exact vector searches used a site filter and no graph expansion. These questions were written after reviewing the evidence. They are outside the original benchmark.
+On the 446 passages available at Study 154, the following exact vector searches used a site filter and no graph expansion. These questions were written after reviewing the evidence. They are outside the original benchmark.
 
 | Site | Question | Observed results |
 |---|---|---|

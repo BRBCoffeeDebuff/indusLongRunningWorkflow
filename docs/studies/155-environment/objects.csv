@@ -1,0 +1,19 @@
+field,cisi,carrier,material,area,block,room_grid,excavation,period,phase,depth,condition,complete,sequence,site_id,section
+1258.1,H-231,TAB:B,Faience,FTrench VI,--,-O11/16,11381673,-,Stratum III,-5.58 ft,Fair,Y,+520-220-240-002-820+,I19,kg:rows:152:I19:indus:10
+1258.2,H-231,TAB:B,Faience,FTrench VI,--,-O11/16,11381673,-,Stratum III,-5.58 ft,Fair,Y,+700-033+,I19,kg:rows:152:I19:indus:10
+1602.1,H-697,TAB:B,Clay,F-,--,--,10965,-,Stratum I,- -,Fair,Y,+740-904-240-002-817+,I19,kg:rows:152:I19:indus:12
+1602.2,H-697,TAB:B,Clay,F-,--,--,10965,-,Stratum I,- -,Fair,Y,+700-032+,I19,kg:rows:152:I19:indus:12
+1622.1,H-719,TAB:B,Faience,F-,--,--,94326,-,-,-5.67 ft,Fair,Y,+405-004-002-861+,I19,kg:rows:152:I19:indus:12
+1695.1,H-806,TAB:B,Clay,FTrench I,--,-M10/15,1646343,-,Stratum IV,-9.0 ft,Fair,Y,+740-482-240-002-861+,I19,kg:rows:152:I19:indus:13
+1695.2,H-806,TAB:B,Clay,FTrench I,--,-M10/15,1646343,-,Stratum IV,-9.0 ft,Fair,Y,+740-176-220-235+,I19,kg:rows:152:I19:indus:13
+1853.1,H-976,TAB:I,Steatite,F-,--,--,12102588,-,-,- -,Good,Y,+400-137+,I19,kg:rows:152:I19:indus:15
+1853.2,H-976,TAB:I,Steatite,F-,--,--,12102588,-,-,- -,Good,Y,+700-033+,I19,kg:rows:152:I19:indus:15
+601.1,H-2021,TAB:B,Clay,ETTrench 27,--,--,H95-2523Figure 20.01,3,B/C,- -,Fair,Y,+740-752-070-255-832+,I19,kg:rows:152:I19:indus:4
+601.2,H-2021,TAB:B,Clay,ETTrench 27,--,--,H95-2523Figure 20.01,3,B/C,- -,Fair,Y,+740-752-463-495-240-415+,I19,kg:rows:152:I19:indus:4
+949.1,H-1986,TAB:B,Clay,ABTrench 42,--,--,H98-3552Figure 24.02,3,C,- -,Poor,?,]716-605+,I19,kg:rows:152:I19:indus:8
+949.2,H-1986,TAB:B,Clay,ABTrench 42,--,--,H98-3552Figure 24.02,3,C,- -,Poor,Y,+033-700+,I19,kg:rows:152:I19:indus:8
+2276.1,M-1726,SEAL:S,Steatite,DKG. (S),7II,87-,DK347279,Late,II,-5.6 ft,Good,Y,+740-615-495-240-002-861+,I42,kg:rows:152:I42:indus:1
+2283.1,M-1746,SEAL:S,Steatite,DKG. (S),7II,88-,DK3693338,Intermediate,I,-10.8 ft,Good,Y,+090-740-100-415-240-002-817+,I42,kg:rows:152:I42:indus:1
+2724.1,M-199,SEAL:S,Steatite,DKG,First Street-,1-,DK8494647,Intermediate,III,-20.3 ft,Fair,Y,+090-740-100-415-240-002-861+,I42,kg:rows:152:I42:indus:4
+2987.1,M-511,TAB:C,Copper,DKG. (S),6II,7-,DK414393.5,Intermediate,I,-11.7 ft,Good,Y,+165-900-700-003+,I42,kg:rows:152:I42:indus:6
+2987.2,M-511,TAB:C,Copper,DKG. (S),6II,7-,DK414393.5,Intermediate,I,-11.7 ft,Good,Y,+740-176-220-032+,I42,kg:rows:152:I42:indus:6

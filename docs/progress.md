@@ -18,6 +18,8 @@ The diagrams simplify the shapes. Numbers identify catalogue signs. Brown marks 
 
 ## Where the evidence got stronger
 
+**Can a picture identify the product?** In [Study 155](studies/155-environment/), the selected good on 315 Sumerian transactions never repeats as an exact component of the paired personal seal legend. On Indus seals a rule using the fish variant predicts 32 of 38 stroke pairs where both models answer. The neighbouring sign, learned only from fish-free seals, predicts 34. A Harappa tablet shares a trench with charred barley but belongs to an earlier catalogue phase. We can predict a feature of the inscription. We still lack secure evidence of its referent.
+
 **Can we read a number?** [Study 154](studies/154-totals/) finds that the proposed six works for one Harappa tablet under selected values. A duplicate copper design from rooms 7 and 10 of House II at Mohenjo-daro defeats that rule. Changing a disputed Harappa reading rescues one pair of equations but leaves a third incompatible. In 33 Sumerian accounts with totals identified in writing, the same search for consistent values recovers ten and sixty even after leaving out each site. This is a test of the method. The Indus texts lack an independently verified total marker.
 
 **Can the signs name a commodity?** [Study 153](studies/153-grain/) groups the fork with four short strokes on H-2186 under either division of the last marks. The same numbers and measure apply to multiple goods in readable Ur III accounts. In the house where H-2186 was found, the Room 2 seal fragment has a different surviving text. A fish-shaped sign is a possible completion. Only one complete parallel remains outside Mohenjo-daro.

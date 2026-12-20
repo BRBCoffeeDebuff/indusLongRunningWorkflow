@@ -905,3 +905,35 @@ python3 -m unittest discover -s tools -p test_totals.py
 ```
 
 The first command recomputes ten result files from the local development inventory. Use `--write` to regenerate them. The source register and mark diagram are curated separately. The second checks the released graph records and edges. Run the Study 153 query above with `kg:hypothesis:154:six`, `kg:hypothesis:154:total`, `kg:hypothesis:154:frame` or `kg:hypothesis:154:control` to trace a result to its evidence. Neither script changes Neon.
+
+## Study 155
+
+[Report](studies/155-environment/) · [Analysis plan](studies/155-environment/plan.md) · [SQL for the two original comparisons](studies/155-environment/replicate.sql) · [Sources and locators](studies/155-environment/sources.csv)
+
+```sh
+python3 tools/environment_words.py
+python3 tools/environment_graph.py
+python3 tools/evidence_search.py --exact H-1986
+python3 -m unittest discover -s tools -p test_environment_words.py
+```
+
+The first command verifies 17 tables against the graph snapshot, development inventory and pinned Linear B file. Supply `--linear-b path/to/tablets.csv` to use the same input offline. SHA-256 must be `0a1e6acaabf73b8232fab89e95fc64024202027f4681f20cf71d2084cd2da0ea`. Use `--write` only to regenerate result files. The source list, owner-supplied Indus figures and annotated comparison records are curated separately. The second command checks the released study nodes and links. No command writes to Neon.
+
+The Sumerian table distinguishes the older aggregate replication (`reported`) and the explicit development match. `documents` counts IDs with the form, `contributing` counts IDs with any economic lines. In the Indus tables `catalog` uses historical templates and `fields` covers multiple inscribed surfaces. Each population is deduplicated separately up to reversal. `fair` requires at least one Fair, Fine or Good witness. A mark is one token even when drawn as a pair. The post hoc matched comparisons in `position.csv` and `spatial.csv` omit strata with no variation in either predictor or response. Their expected counts refer only to informative cases. The complete raw denominators appear separately. `sensitivity.csv` drops entire lines and lists each contact, so contacts can exceed designs.
+
+To inspect the evidence for each hypothesis, run this read-only query in `indus_kg`. It also retrieves the wider script comparisons without assigning them to a development case.
+
+```sql
+SELECT h.id, r.properties->>'outcome' AS outcome, n.id, n.kind,
+       n.properties->>'title' AS evidence, n.properties->>'limit' AS caveat,
+       s.properties->>'url' AS citation, s.properties->>'location' AS locator
+FROM kg.nodes h
+JOIN kg.edges v ON v.src=h.id AND v.kind='tested_by'
+JOIN kg.nodes r ON r.id=v.dst
+JOIN kg.edges e ON e.src=r.id AND e.kind='reviewed_record'
+JOIN kg.nodes n ON n.id=e.dst
+JOIN kg.edges c ON c.src=n.id AND c.kind='cites'
+JOIN kg.nodes s ON s.id=c.dst
+WHERE h.id LIKE 'kg:hypothesis:155:%'
+ORDER BY h.id,n.id,s.id;
+```

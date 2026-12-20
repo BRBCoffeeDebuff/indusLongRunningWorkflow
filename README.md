@@ -4,7 +4,7 @@
 
 [Knowledge graph](graph/) · [Research baseline](docs/baseline.md) · [Earlier work](docs/history.md) · [Findings](docs/progress.md) · [Methods and code](docs/methods.md) · [Download the repository](https://github.com/BRBCoffeeDebuff/indusLongRunningWorkflow/archive/refs/heads/main.zip)
 
-**[Search the cited evidence](graph/search/)** by object ID, keyword or multilingual question. The [pilot](graph/search/ranks.csv) follows premises and conflicting reports from a verified Neon export. The current search covers 446 cited observations and interpretations across the 232 development sites. The original comparison used 393.
+**[Search the cited evidence](graph/search/)** by object ID, keyword or multilingual question. The [pilot](graph/search/ranks.csv) follows premises and conflicting reports from a verified Neon export. The current search covers 479 cited observations and interpretations across the 232 development sites. The original comparison used 393.
 
 ## What can we read today?
 
@@ -107,6 +107,7 @@ The [baseline guide](docs/baseline.md) starts with one public transcription, 4,6
 | [152 · Artifacts, rooms and writing](docs/studies/152-inventories/) | Search the same source collections in both groups, trace artifacts to their find contexts and retrieve original text editions. |
 | [153 · Can we read the fork as grain?](docs/studies/153-grain/) | Compare all eleven inscribed objects from one house with twelve readable Sumerian accounts and test a missing sign. |
 | [154 · Does the curve mean six?](docs/studies/154-totals/) | Check counts on both fields of incised and copper tablets and try to recover two known values from 33 Ur III accounts. |
+| [155 · When does a fish mean fish?](docs/studies/155-environment/) | Test 20 variants, compare a barley bin with a tablet from the same trench and hide a pair of strokes on 51 seals. |
 
 ## Repository guide
 
@@ -116,6 +117,8 @@ The [baseline guide](docs/baseline.md) starts with one public transcription, 4,6
 - [docs/figures/](docs/figures/) contains schematic drawings. [docs/](docs/) also holds illustrated PDFs and two interactive viewers. The large source archives, historical working files and private copies of scans stay outside the repository.
 
 ## Current work on tablets, seals and pottery
+
+**[Study 155](docs/studies/155-environment/) tests which signs belong together.** A forked fish shape occurs beside the short form of a stroke pair on all 23 eligible seals. A rule learned from seals without fish predicts the pair about as well as the fish variant where both can answer. [Compare the two shapes](docs/studies/155-environment/pairs.svg) and check why two finds from Trench 42 cannot establish a reading for barley.
 
 **[Study 154](docs/studies/154-totals/) tests the proposed number six.** With short strokes worth eight and tall strokes ten, H-904 balances. Two copies of a copper design from different rooms in House II require a negative value for the same curve. [See the marks side by side](docs/studies/154-totals/marks.svg). The result limits one accounting interpretation. The curve remains unresolved.
 

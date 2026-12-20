@@ -1,0 +1,130 @@
+area,subset,medium,records,with_text,any_fish,fish240,pair
+--,other,BEAD,1,1,0,0,0
+--,other,BNGL,4,3,0,0,0
+--,other,IMPL,4,2,0,0,0
+--,other,MISC,18,11,0,0,0
+--,other,POT,161,58,5,0,2
+--,other,ROD,3,2,0,0,0
+--,other,SEAL,95,52,20,6,0
+--,other,TAB,252,167,75,48,26
+--,other,TAG,5,0,0,0,0
+-Trench 27,other,POT,1,0,0,0,0
+-Trench 27,other,POsT,1,1,0,0,0
+-Trench 9,other,POT,1,0,0,0,0
+AB-,other,MISC,1,0,0,0,0
+AB-,other,POT,4,0,0,0,0
+AB-,other,SEAL,65,47,11,1,1
+AB-,other,TAB,15,13,3,0,3
+ABB,other,MISC,1,0,0,0,0
+ABTrench 39N,other,POT,56,43,1,0,0
+ABTrench 39N,other,SEAL,2,2,0,0,0
+ABTrench 39N,other,TAB,1,0,0,0,0
+ABTrench 39N,other,TAG,4,1,1,1,0
+ABTrench 39S,other,POT,1,1,0,0,0
+ABTrench 39S,other,TAB,1,1,0,0,1
+ABTrench 42,other,TAB,1,1,0,0,1
+ABTrench E,other,SEAL,1,1,0,0,0
+Cemetery R 37-,other,POT,5,3,0,0,0
+Cemetery R 37-,other,SEAL,1,1,0,0,0
+Cemetery R 37-,other,TAB,1,1,0,0,0
+D-,other,SEAL,9,7,1,0,0
+D-,other,TAB,45,33,9,5,9
+E-,other,BNGL,2,2,0,0,0
+E-,other,MISC,1,0,0,0,0
+E-,other,POT,2,0,0,0,0
+E-,other,SEAL,2,2,0,0,0
+E-,other,TAB,20,12,1,0,1
+E-,other,TAG,1,0,0,0,0
+E-ETTrench 10E,other,POT,4,3,0,0,1
+E-ETTrench 10E,other,SEAL,3,2,0,0,0
+E-ETTrench 10E,other,TAB,7,4,0,0,0
+E-ETTrench 10W,other,TAB,1,1,0,0,0
+EA,other,TAB,1,1,0,0,1
+EB,other,TAB,2,2,1,1,0
+EC,other,SEAL,3,1,0,0,0
+EC,other,TAB,10,8,4,1,1
+ET-,other,TAB,5,5,0,0,0
+ETTrench 19,other,POT,2,1,0,0,0
+ETTrench 19,other,TAB,3,3,0,0,2
+ETTrench 22,other,TAB,1,1,0,0,0
+ETTrench 23,other,POT,1,1,0,0,0
+ETTrench 26,other,POT,1,1,0,0,0
+ETTrench 26,other,TAB,1,0,0,0,0
+ETTrench 27,other,POT,6,2,0,0,0
+ETTrench 27,other,TAB,8,6,3,2,1
+ETTrench 28,other,TAB,4,1,1,0,1
+ETTrench 9,other,POT,2,2,0,0,0
+ETTrench 9,other,ROD,1,0,0,0,0
+ETTrench 9,other,TAB,1,0,0,0,0
+ETrench 10W/11,other,POT,5,4,1,0,0
+ETrench 10W/11,other,TAB,61,40,8,4,5
+ETrench 11,other,POT,16,8,0,0,0
+ETrench 11,other,SEAL,5,4,1,0,0
+ETrench 11,other,TAB,155,96,19,8,8
+ETrench 11W,other,POT,3,3,0,0,0
+ETrench 11W,other,SEAL,3,2,0,0,0
+ETrench 11W,other,TAB,8,6,2,2,2
+ETrench 32,other,SEAL,1,0,0,0,0
+ETrench 32,other,TAB,4,2,0,0,0
+ETrench 36,other,MISC,1,1,0,0,0
+ETrench 36,other,POT,1,0,0,0,0
+ETrench 36,other,SEAL,1,1,1,1,0
+ETrench 36,other,TAB,1,0,0,0,0
+ETrench 39-N,other,POT,1,1,0,0,0
+ETrench 46,other,TAB,1,1,0,0,0
+ETrench 54,other,BNGL,1,0,0,0,0
+ETrench 54,other,POT,19,15,0,0,0
+ETrench 54,other,TAB,67,48,14,7,11
+ETrench 54,other,TAG,1,0,0,0,0
+ETrench 55,other,POT,3,2,0,0,0
+ETrench 55,other,ROD,2,2,0,0,0
+ETrench 55,other,TAB,4,2,0,0,1
+ETrench 55,other,TAG,1,0,0,0,0
+ETrench 7/8,other,POT,2,0,0,0,0
+ETrench 7/8,other,SEAL,3,2,0,0,0
+ETrench 7/8,other,TAB,11,3,0,0,0
+F-,other,MISC,1,1,0,0,0
+F-,other,POT,2,1,0,0,0
+F-,other,ROD,1,1,0,0,0
+F-,other,SEAL,50,31,16,5,0
+F-,other,TAB,100,66,26,7,15
+F-,other,TAG,1,1,1,0,0
+FGranary,area,TAB,1,1,0,0,0
+FGranery,area,POT,1,0,0,0,0
+FGranery,area,SEAL,38,21,5,1,0
+FGranery,area,TAB,48,40,14,2,5
+FGranery,area,TAG,1,0,0,0,0
+FTrench 36,trench,SEAL,1,1,0,0,0
+FTrench 37,trench,POT,2,1,0,0,0
+FTrench 37,trench,SEAL,2,0,0,0,0
+FTrench 37,trench,TAB,14,10,2,1,3
+FTrench 41,trench,POT,2,2,0,0,0
+FTrench 41,trench,SEAL,1,1,1,1,0
+FTrench 41C,trench,TAB,2,1,0,0,0
+FTrench 43,trench,BEAD,1,1,0,0,0
+FTrench 43,trench,POT,38,30,2,0,0
+FTrench 43,trench,SEAL,6,5,2,1,0
+FTrench 43,trench,TAB,12,2,1,0,1
+FTrench A,trench,SEAL,1,1,0,0,0
+FTrench Ab,trench,TAB,1,1,1,1,0
+FTrench I,trench,POT,2,2,0,0,0
+FTrench I,trench,SEAL,38,27,14,5,2
+FTrench I,trench,TAB,110,94,19,9,30
+FTrench III,trench,SEAL,20,9,2,1,0
+FTrench III,trench,TAB,18,14,3,1,4
+FTrench IV+V,trench,MISC,1,1,0,0,0
+FTrench IV+V,trench,POT,1,0,0,0,0
+FTrench IV+V,trench,SEAL,24,18,8,2,0
+FTrench IV+V,trench,TAB,41,26,8,3,9
+FTrench V,trench,SEAL,1,0,0,0,0
+FTrench VI,trench,MISC,3,1,0,0,0
+FTrench VI,trench,SEAL,33,15,3,1,0
+FTrench VI,trench,TAB,32,27,7,2,6
+FTrench VI,trench,TAG,1,0,0,0,0
+G-,other,SEAL,2,1,1,0,0
+G-,other,TAB,6,5,2,1,0
+H-,other,SEAL,11,4,1,1,0
+H-,other,TAB,4,3,1,0,1
+HP XXX-,other,POT,2,0,0,0,0
+J-,other,SEAL,6,4,3,2,0
+J-,other,TAB,2,2,0,0,1

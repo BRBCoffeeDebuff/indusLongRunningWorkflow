@@ -1,0 +1,13 @@
+medium,target,model,area,area_hits,trench,trench_hits,cells,informative,observed,expected,p,holm
+SEAL,any_fish,form,21,5,77,30,2,21,5,7.61788618,0.276129725,1
+SEAL,any_fish,form_and_lengths,21,5,77,30,7,17,3,6.15198413,0.0977560188,1
+SEAL,fish240,form,21,1,77,11,2,21,1,2.58373984,0.430650325,1
+SEAL,fish240,form_and_lengths,21,1,77,11,4,14,1,2.67222222,0.349202812,1
+SEAL,pair,form,21,0,77,2,1,2,0,0.266666667,1,1
+SEAL,pair,form_and_lengths,21,0,77,2,0,0,0,0,1,1
+TAB,any_fish,form,41,14,175,41,2,41,14,11.9860522,0.525378318,1
+TAB,any_fish,form_and_lengths,41,14,175,41,10,27,6,6.95122655,0.808860275,1
+TAB,fish240,form,41,2,175,17,2,41,2,3.45118253,0.542653098,1
+TAB,fish240,form_and_lengths,41,2,175,17,5,9,2,1.50992063,0.961171737,1
+TAB,pair,form,41,5,175,53,2,41,5,9.53729533,0.068266238,0.819194857
+TAB,pair,form_and_lengths,41,5,175,53,5,13,5,5.05656566,1,1

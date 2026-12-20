@@ -1,0 +1,3 @@
+source,designs,carrier,fish_percent,without_fish_percent,observed,length_expected,expanded,scope
+Project owner,1488,SEAL,61,56,257,316,below expectation,Exploratory aggregate only. No sequence manifest supplied
+Project owner,1488,TAB,31,45,22,31,below expectation,Same combined population as previous row

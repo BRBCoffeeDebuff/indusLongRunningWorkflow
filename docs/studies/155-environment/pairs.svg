@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 340" role="img" aria-labelledby="title desc">
+<title id="title">Which sign predicts a pair of strokes?</title>
+<desc id="desc">With a single adjoining pair, 8 of 28 seals with the plain fish have the short form. All 23 with the second fish have the short form. A second predictor uses signs beyond the strokes.</desc>
+<rect width="880" height="340" fill="#faf7f0"/>
+<defs>
+<g id="fish" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M0 0Q-16 18 -9 39L8 67M0 0Q16 18 9 39L-8 67M-9 39L-16 53M9 39L16 53"/>
+</g>
+</defs>
+<g font-family="system-ui, sans-serif" fill="#1b333c" color="#1b333c">
+<text x="32" y="40" font-size="23" font-weight="bold">Which stroke pair touches the fish?</text>
+<g font-size="15" font-weight="bold"><text x="36" y="80">Variant</text>
+<path d="M191 67v11m8-11v11" stroke="#126c69" stroke-width="4"/>
+<text x="209" y="80">002 · short</text>
+<path d="M340 58v21m8-21v21" stroke="#984525" stroke-width="4"/>
+<text x="360" y="80">032 · tall</text>
+<text x="845" y="80" text-anchor="end">Seal designs</text></g>
+<use href="#fish" x="59" y="101"/>
+<use href="#fish" x="59" y="195"/>
+<path d="M51 208l-9-11m25 11 9-11" stroke="#1b333c" stroke-width="4" stroke-linecap="round"/>
+<g font-size="20"><text x="97" y="141">220</text><text x="97" y="235">240</text>
+<path fill="#126c69" d="M181 113h160v42H181zM181 207h460v42H181z"/>
+<path fill="#984525" d="M341 113h400v42H341z"/>
+<g fill="white" text-anchor="middle" font-weight="bold"><text x="261" y="141">8</text><text x="541" y="141">20</text><text x="411" y="235">23</text></g>
+<g text-anchor="end"><text x="845" y="141">28</text><text x="845" y="235">23</text></g></g>
+<path stroke="#b9c2ba" d="M31 277h815"/>
+<g font-size="15">
+<text x="32" y="302">Each inscription has one fish sign and exactly one adjacent stroke sign, either 002 or 032.</text>
+<text x="32" y="324">These sketches show catalogue shapes. The stroke values and reading direction remain open.</text>
+</g></g></svg>
