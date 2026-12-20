@@ -20,7 +20,7 @@ second_stored,2529
 tested_by,2286
 catalogue_match,2272
 example,1934
-lists_reference,1884
+lists_reference,1929
 publication_evidence,1835
 indexed_picture,1712
 has_code,1264
@@ -38,7 +38,7 @@ catalogued_sign,594
 evaluated_position,594
 predicted_sign,594
 target,594
-publishes,566
+publishes,573
 transcribed_on,552
 example_attestation,485
 observed_exact_slot_substitution,477
@@ -76,6 +76,7 @@ carries,203
 describes_reference_sign,187
 paired_surface_control,184
 observed_in,180
+cites,176
 tested_second_class,173
 contains_sequence,172
 assessed_against,171
@@ -130,6 +131,7 @@ donor_record,76
 first_glyph,76
 second_glyph,76
 documented_in,75
+indexed_topic,75
 tested,75
 tests_sign,75
 stroke_comparison,74
@@ -187,6 +189,7 @@ screen_candidate,44
 two_stroke_fields,43
 also_found_in,42
 checks_order,42
+case_observation,41
 ends_with,39
 qualifying_row,39
 has_sign,38
@@ -211,6 +214,7 @@ calibrates,30
 contextual_analogy,30
 cross_city_example,30
 excavation_reference,29
+observation_unit,29
 possible_separate_count,29
 tested_position,29
 calibrated_by,28
@@ -218,12 +222,12 @@ contains_printed_pair,28
 fragment_test,28
 possible_series_member,28
 attributed_stamp,27
-cites,27
 observed_in_export,27
 precedes_sign,27
 reported_same_stamp,27
 tested_against,27
 structural_comparison_only,26
+tested_with,26
 digital_match,25
 inscription_comparison,25
 accompanies,24
@@ -231,7 +235,6 @@ one_person_difference,24
 reviewed_for_rings,24
 seal_form,24
 tested_under,24
-tested_with,24
 fork_frame_candidate,23
 candidate_face,22
 published_copy,22
@@ -252,6 +255,7 @@ two_fields_combined,20
 discusses_object,19
 identified_by_accession,19
 includes_sign,19
+observation_document,19
 paired_in_typology,19
 printed_stroke_group,19
 reported_context,19
@@ -263,6 +267,7 @@ same_text_except_outline,18
 shares_reverse_group,18
 wider_check,18
 analogy_only,17
+located_in,17
 reported_in,17
 reviewed_as,17
 space_in_transcription,17
@@ -289,6 +294,7 @@ family_test,14
 site_omission_prediction,14
 summary,14
 tests_or_limits,14
+case_document,13
 field_and_plate_agree,13
 hypothesizes_role_of,13
 indexed_792,13
@@ -316,6 +322,7 @@ informed_by_test,10
 photo_comparison,10
 printed_comparison,10
 published_parallel,10
+reported_find_unit,10
 reported_overlap,10
 run_test,10
 separate_surfaces,10
@@ -352,7 +359,9 @@ predicted_from,8
 shares_catalog_subsequence,8
 shares_component,8
 stroke_substitution,8
+associated_community,7
 candidate_for_lost_pair,7
+case_site,7
 catalogue_overlap,7
 catalogued_shape,7
 compared_opposing_face,7
@@ -360,12 +369,15 @@ compared_with_156,7
 concerns_field_number,7
 contact_classification,7
 contains_prefix_sign,7
+context_case,7
+dated_to,7
 exploratory_geographic_test,7
 fixed_caption_test,7
 fragment_comparison,7
 grouped_in_concordance,7
 has_two_fields,7
 image_code,7
+in_region,7
 measurements,7
 partial_correspondence,7
 shared_two_sign_run,7
@@ -423,8 +435,10 @@ reported_same_mould,5
 same_location_code,5
 same_stroke_count_only,5
 sensitivity_only,5
+tests_claim,5
 visual_or_textual_comparison,5
 analogous_sealing_question,4
+compare_accounts,4
 compares,4
 complicates_literal_reading,4
 element_of_comparison,4
@@ -501,7 +515,6 @@ structural_comparison,3
 suspension_model,3
 tested_reconstruction,3
 tests,3
-tests_claim,3
 tests_header,3
 trench_context,3
 based_on_illustration,2
@@ -523,6 +536,7 @@ dimension_comparison,2
 examines_group,2
 extra_face,2
 face_evidence,2
+field_record,2
 forecast,2
 locus_uncertain,2
 motif_prediction_disagreement,2

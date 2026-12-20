@@ -1,0 +1,40 @@
+kind,definition
+analogy,"A functional, structural or cross-system analogy. No semantic equivalence follows."
+annotation,"A description, review note or annotation linked to its subject."
+associated_community,The community involved in a case. Do not infer the identity of a particular writer.
+attestation,"A form, pattern or observation is recorded on or in an example."
+catalogue_sign,A sign on a catalogue record. This layer may select a single face or use a normalized reading.
+catalogued_as,A physical object has a catalogue entry. Multiple descriptions do not multiply the find.
+compares,"An explicit comparison of objects, forms, findings or interpretations."
+cross_reference,"Connect catalogue records, editions or identifiers. A cross-reference alone does not merge objects."
+dated_to,Chronological framing for a case. Individual observations may refer to a different period.
+documentation,"Documentary record, note, source, origin or cited reference."
+evaluation,"Analytical procedure, case, control, review or result. Direction follows the recorded assertion."
+evidence,"Material used in an argument, including negative observations. Presence is not endorsement."
+find_context,"Position, location, site, deposit, association or find context."
+identity_candidate,"Potential shared object, stamp, mould or identification. Keep the underlying records distinct."
+illustration,"An image, plate, index or illustration is linked to the item."
+indexed_topic,"A topic of an observation. Check basis, spatial scale and date before counting materials or comparing functions."
+interpretation,"A proposed interpretation, functional role or other hypothesis."
+located_in,Spatial containment of an excavation unit or the geographic scope of a case.
+material_trace,"Surface evidence, contact, closure, backing, attachment or impression."
+measurement,"Links a measurement, mark, landmark or count to its subject."
+medium,"Carrier, medium or physical classification."
+membership,"Collection, group, corpus, set, class or inventory membership."
+motif,Pictorial subject or iconographic category.
+observation_document,The document or corpus discussed by an observation.
+observation_unit,"The spatial unit covered by a specific observation, which may concern a separate installation."
+prediction,"A predicted sign, structure, context, identification or other prospective result."
+publication,A study publishes a table or indexes material.
+qualification,"A challenge, disagreement, exclusion, correction or limit on an inference."
+reference_equivalent,An encoded counterpart in a reference system. Its values stay within the reference script.
+reported_find_unit,A documented find association. Check the attached qualification and the level of aggregation.
+resemblance,"A visual or graphical match, without a claim of identity, common origin or meaning."
+sequence_part,"A sequence, group, field or other segment of text within a larger unit."
+shared_context,Spatial association or contextual overlap between records.
+shared_pattern,"Correspondence of sequences, layout, design, motifs or other patterns."
+sign_occurrence,"A sign in an inscription, catalogue or sequence. Preserve repeated positions and distinguish normalized forms."
+subject,"Research subject, record, target, sign or related question."
+tests_claim,A study examines a research claim. The link says nothing about its outcome.
+transcribed_sign,"A positioned sign on one transcribed field. Preserve field, line, order and repetition."
+variant,"Alternative reading, form, version, reconstruction or substitution."

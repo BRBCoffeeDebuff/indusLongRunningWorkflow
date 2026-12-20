@@ -1,0 +1,18 @@
+id,case,parent,kind,function,title,qualification,refs
+WH,lothal,,building,storage,Lothal warehouse area,Conventional identification. No finer assignment from the field number alone.,lo rao
+BW,lothal,,room,workshop,Bead workshop room,Separate craft installation. Exact structure left open.,gu
+SH,kanesh,,building,merchant_house,Family house of Šalim-Aššur,Excavated in 1994. No reconstructed room number.,house
+LT,kanesh,,district,residential,Lower Town at Kültepe,Settlement scale only.,meat karum
+MD,kanesh,,district,mixed,Kültepe mound,Separate from the Lower Town sample.,meat
+TT315,thebes,,building,burial,"Ipy tomb complex, TT 315",Includes a separate burial of Meseh.,letter
+516B,thebes,TT315,room,burial,"Meseh burial, MMA 516B",Passage and crypt. The catalogue does not isolate a room here.,letter
+PG,ebla,,building,palace,Royal Palace G,Broad architectural association.,kitchen archives
+L2712,ebla,PG,room,administrative_archive,"L.2712, small archive",Cereal products and olive oil. Keep the main archive distinct.,locus
+L2617,ebla,PG,room,storage,"L.2617, storeroom threshold",Cluster just beyond the threshold. Link to a particular jar unresolved.,store
+L3926,ebla,PG,room,processing,L.3926,One of the reported grinding locations.,kitchen
+L3914N,ebla,PG,room,processing,L.3914 north,Second location for in situ grinding equipment.,kitchen
+AH1,ur,,building,merchant_house,"AH, No. 1 Old Street",Home with later alterations. Check catalogue attribution per tablet.,ur merch
+NE,persepolis,,building,fortification,"Northeast fortification, Takht",Discovery account. The wall was also a place of storage.,wall
+PF2,persepolis,NE,room,administrative_archive,Two rooms of the fortification,Reported collectively. No assignment of Q texts to one room.,wall
+AF,arad,,building,fortress,Arad fortress,"The case concerns the Judahite fortress, separate from the Early Bronze Age town.",fort arad strata
+EH,arad,AF,building,named_structure,בית אלישיב · House of Eliashib,Map label only. Does not assign a particular letter to a domestic room.,fort

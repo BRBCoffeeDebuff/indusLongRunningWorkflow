@@ -6,20 +6,23 @@
 
 **The live graph is maintained in Neon.** This GitHub snapshot and viewer are dated exports. See [how to check a release against Neon](postgres.md).
 
-The snapshot contains **51,761 nodes and 167,258 links**. It preserves the historical research graph through Study 96 and adds an index of all 53 reports from Studies 93–145, 566 CSV tables and 1,884 source entries. Browse [node counts](nodes-by-kind.csv) and [link counts](edges-by-kind.csv) directly on GitHub.
+The snapshot contains **51,960 nodes and 167,708 links**. It preserves the historical research graph through Study 96 and adds an index of all 54 reports from Studies 93–146, 573 CSV tables and 1,929 source entries. Browse [node counts](nodes-by-kind.csv) and [link counts](edges-by-kind.csv) directly on GitHub.
 
-## Try six paths
+## Try seven paths
+
+The [type registry](schema/) groups the detailed labels under 28 entity types and 39 relationships. The dropdown filters these relationships. Each expandable line shows the original link label and evidence mode. Use the connection filter to find either name. The offline viewer and Neon use the same mapping.
 
 Choose a starting point or search by label, sign number, study number or node ID. Select a connected card to move to it. The arrows show the direction of the stored link. Use the dropdown to choose a relationship and expand the corresponding line below the diagram to inspect its evidence. **Back** restores the previous filters.
 
 | Start | Follow | What to check |
 |---|---|---|
-| **DK 5081** | Select the ivory rod and follow both **catalogued as** links. Follow **concerns find** back to the two claims. | [Study 145](../docs/studies/145-figures/) explains why one reading has 122 and the other has 095 and 550. The diamond at the damaged end remains a proposal. |
-| **Egyptian W021** | Follow **unicode entry** for the documented Egyptian function. Follow **visual candidate** back to Indus 798. | [Check what the wine jars mean in Egyptian](scripts/) and compare the other two Egyptian candidates. |
-| **Tamil match** | Follow Indus 311 to Old Tamil RRA, then follow **tamil counterpart** to ற. | [Inspect the 19 visual candidates and reflection control](scripts/). |
-| **Disc H-248** | Select the H-248 transcription record under **catalogue cross reference**. Look at the two fields, then follow **transcribed sign** to 798. | The disc has seven signs on one face and two codes on the other. Compare the [order test](../docs/studies/093-discs/) with the four **shape comparison** links on 798. The readings *ka* and *še* (barley) belong to the comparison scripts. [Study 100](../docs/studies/100-comparison/) tests what those resemblances predict. |
-| **Landscape** | Filter connections for `sources`, select the table and follow **lists reference**. | Open the photograph URL and read the observation. [Study 122](../docs/studies/122-landscape/) compares trees, rivers and relief with the goblet markings. A modern view alone cannot establish the ancient setting. |
-| **Stroke groups** | Filter for `editions`, select the table, then choose **mentions record** and C-54. | The [first data row](../docs/studies/144-gaps/editions.csv) records a seal from Chanhu-daro. Two occurrences of 031 occupy positions 3 and 5. Expand each link to see the difference. |
+| **Site contexts** | Choose **subject** and select a site case. Choose **annotation** for its observations. Try `kg:topic:barley` or search `bira ekmeği`. | [Study 146](../docs/studies/146-context/) distinguishes food recorded as an obligation, an allocation and a physical offering. |
+| **DK 5081** | Select the ivory rod and follow both **catalogued as** links. Follow **subject** (`concerns_find`) back to the two claims. | [Study 145](../docs/studies/145-figures/) explains why one reading has 122 and the other has 095 and 550. The diamond at the damaged end remains a proposal. |
+| **Egyptian W021** | Follow **reference equivalent** (`unicode_entry`) for the documented Egyptian function. Follow **resemblance** (`visual_candidate`) back to Indus 798. | [Check what the wine jars mean in Egyptian](scripts/) and compare the other two Egyptian candidates. |
+| **Tamil match** | Follow Indus 311 to Old Tamil RRA, then follow **reference equivalent** (`tamil_counterpart`) to ற. | [Inspect the 19 visual candidates and reflection control](scripts/). |
+| **Disc H-248** | Select the H-248 transcription record under **cross reference**. Look at the two fields, then follow **transcribed sign** to 798. | The disc has seven signs on one face and two codes on the other. Compare the [order test](../docs/studies/093-discs/) with the four **resemblance** links labelled `shape_comparison` on 798. The readings *ka* and *še* (barley) belong to the comparison scripts. [Study 100](../docs/studies/100-comparison/) tests what those resemblances predict. |
+| **Landscape** | Filter connections for `sources`, select the table and follow **documentation** (`lists_reference`). | Open the photograph URL and read the observation. [Study 122](../docs/studies/122-landscape/) compares trees, rivers and relief with the goblet markings. A modern view alone cannot establish the ancient setting. |
+| **Stroke groups** | Filter for `editions`, select the table, then choose **publication** (`mentions_record`) and C-54. | The [first data row](../docs/studies/144-gaps/editions.csv) records a seal from Chanhu-daro. Two occurrences of 031 occupy positions 3 and 5. Expand each link to see the difference. |
 
 ```mermaid
 flowchart LR

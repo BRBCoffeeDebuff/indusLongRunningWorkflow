@@ -1,0 +1,29 @@
+kind,definition
+activity,"A practice, role or activity indexed in a particular observation."
+claim,"An interpretation, disputed identification, proposal or possible reading. No implied confirmation."
+community,A historically situated social group or institution. It does not assign ancestry to a find.
+comparison,"A comparison, contrast or analogy across forms, texts, sources or sites."
+concept,"A concept, lexeme, role or structural category in an interpretive or comparative vocabulary."
+context,"Reported find context, deposit, grouping or excavation unit."
+dataset,"A corpus, inventory, catalogue list or published data table."
+descriptor,"A classification of medium, condition, physical trace or object category."
+document,"A comparative document or external documentary record, including transactions."
+group,"A grouping of objects, stamps, examples or records. Membership need not imply a common die."
+image,An image record or index entry. The file may be held externally.
+material,"A material, organism, object class or physical trace grouped for comparison."
+measurement,"A count, landmark, size, position or estimate. Consult units and uncertainty in the detail."
+motif,"An image subject, scene or pictorial category, separate from sign transcription."
+object,"A physical find, vessel, die or tool. Reconcile find numbers before counting specimens."
+observation,"An attributed observation, note, correction or review. Check its source and status."
+period,An attributed time range or phase with its dating convention.
+place,"Site, area, location or locus. A site name alone cannot establish building function."
+prediction,A forecast or predicted attribute. Score independently from the proposed answer.
+record,An entry about an object or find. Two entries can refer to one object.
+result,"An outcome, association, ranking, score or profile. Retain the tested population."
+sequence,"A group, ordered string, pair, segment, alignment or pattern of marks."
+sign,A sign or reference character in a particular inventory or edition. Numbers depend on the inventory.
+source,"A publication, edition, reference or external source pointer."
+study,A project study or report.
+test,"An analysis, control, diagnostic or evaluation procedure."
+text,"A comparative text, legend, line, example or numeral in a reference writing system."
+transcription,"An edition of a field, face or inscription. Keep direction, gaps and readings separate."

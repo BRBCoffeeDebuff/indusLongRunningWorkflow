@@ -12,6 +12,7 @@ from collections import defaultdict
 from pathlib import Path
 
 from boundaries import read
+from graph_schema import coverage, vocabulary
 
 ROOT = Path(__file__).resolve().parents[1]
 GRAPH = ROOT / 'graph'
@@ -215,6 +216,7 @@ def extend(db, data):
 
 
 def audit(db):
+    coverage(db)
     if db.execute('PRAGMA integrity_check').fetchone() != ('ok',):
         raise ValueError('SQLite integrity check failed')
     missing = db.execute('''SELECT e.src,e.dst FROM edges e
@@ -256,7 +258,8 @@ def viewer_html(db):
         for row in db.execute(f'SELECT * FROM {table} ORDER BY rowid'):
             yield [*row[:-1], json.loads(row[-1])]
 
-    data = encoded({name: list(collect(name)) for name in BASE}).replace('<', r'\u003c')
+    tables = {name: list(collect(name)) for name in BASE}
+    data = encoded(dict(tables, vocabulary=vocabulary())).replace('<', r'\u003c')
     html = (GRAPH / 'viewer.html').read_text(encoding='utf-8')
     if html.count('<!--GRAPH-->') != 1:
         raise ValueError('Viewer needs exactly one graph placeholder')

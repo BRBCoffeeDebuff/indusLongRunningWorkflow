@@ -7,14 +7,14 @@ transcription_record,3002
 adjacent_pair,2529
 test_result,2219
 source_note,1974
-published_reference,1884
+published_reference,1929
 image_index,1712
 sequence_equivalence,1647
 transliterated_number,1487
 reference_character,1204
 heldout_score,594
 readable_example,575
-published_table,566
+published_table,573
 sumerian_seal,512
 readable_legend,452
 tablet_observation,408
@@ -52,11 +52,11 @@ lothal_sealing_assessment,93
 masked_edge_test,93
 sealing_review,93
 surface_assessment,93
+site,86
 catalogue_group,85
 orientation_trial,84
 shape_prediction,83
 reading_note,81
-site,81
 terminal_association,81
 written_filiation,81
 two_code_type,80
@@ -71,7 +71,7 @@ sign_span,63
 prediction_check,61
 stroke_position,60
 forecast,54
-published_study,53
+published_study,54
 single_position_variant,53
 two_number_test,53
 attested_combination,51
@@ -84,6 +84,7 @@ comparison_set,45
 catalogue_face_observation,44
 orientation_free_sequence,42
 shared_sequence_search,42
+context_observation,41
 attested_sequence,40
 matched_contrast,38
 sign_group,38
@@ -112,6 +113,7 @@ shape_context,27
 Kushan_legend,25
 assessment,25
 exact_replacement_frames,25
+material_category,25
 motif_comparison,25
 inscription_group,24
 plate_assessment,24
@@ -141,6 +143,7 @@ pictographic_visual_family,16
 provenance_record,16
 surface_count,16
 terminal_variant_frame,16
+activity,15
 comparative_line,15
 completion_test,15
 edge_review,15
@@ -152,6 +155,7 @@ conditional_test,14
 descriptive_sample,14
 economic_concept,14
 candidate_role,13
+context_document,13
 count_variation,13
 carrier,12
 find_category,12
@@ -174,6 +178,7 @@ catalogue_only,9
 known_script_comparison,9
 research_source,9
 spatial_test,9
+building,8
 candidate_contrast,8
 candidate_restoration,8
 conceptual_source,8
@@ -187,6 +192,8 @@ pairing_distribution,8
 sumerian_line,8
 terminal_structural_test,8
 adjacency_contrast,7
+archaeological_case,7
+community,7
 conceptual_triad_test,7
 conditional_placement,7
 cross_site_prediction,7
@@ -194,12 +201,15 @@ economic_source,7
 field_entry,7
 measured_tool,7
 paired_fields,7
+period,7
 pictographic_test,7
 proposed_contact,7
 provisional_quantity_test,7
 published_design_pair,7
 published_stamp_group,7
 recurring_scene,7
+region,7
+room,7
 semantic_hypothesis,7
 sequence_with_variable_count,7
 series_comparison,7
@@ -232,6 +242,7 @@ manual_layout_estimate,5
 ordered_sign_group,5
 pictographic_hypothesis_review,5
 pictographic_source,5
+research_claim,5
 study,5
 catalogue_deletion_pair,4
 comparison_measure,4
@@ -265,7 +276,6 @@ model_implication,3
 neighbor_pattern,3
 proposal,3
 reported_repetition,3
-research_claim,3
 secondary_field,3
 silhouette,3
 sumerian_lemma,3
@@ -279,6 +289,7 @@ construction,2
 control,2
 control_example,2
 different_find_context,2
+district,2
 estimated_profile,2
 excavation_list,2
 excavation_record,2

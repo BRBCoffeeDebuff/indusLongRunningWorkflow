@@ -70,9 +70,9 @@ details[open]{border-bottom:1px solid var(--line)}
 <main>
 <div class="spread"><h1>Explore the evidence</h1><a href="https://github.com/BRBCoffeeDebuff/indusLongRunningWorkflow/tree/main/graph" target="_blank" rel="noopener noreferrer">Guide &amp; sources</a></div>
 <div class="bar">
-<div class="search"><input id="query" aria-label="Search all nodes" autocomplete="off" placeholder="Search H-248, sign 798, study 144…"><div id="results" hidden></div></div>
+<div class="search"><input id="query" aria-label="Search all nodes" autocomplete="off" placeholder="Search Lothal, إبلا, barley, sign 798…" dir="auto"><div id="results" hidden></div></div>
 <button id="jump">Search</button>
-<button data-id="artifact_record:1273">Disc H-248</button><button data-id="Indus:798">Sign 798</button>
+<button data-id="kg:study:146">Site contexts</button><button data-id="artifact_record:1273">Disc H-248</button><button data-id="Indus:798">Sign 798</button>
 <button data-id="Egyptian:W021">Egyptian W021</button><button data-id="Indus:311">Tamil match</button>
 <button data-id="kg:study:122">Landscape</button><button data-id="kg:study:144">Stroke groups</button>
 </div>
@@ -107,7 +107,7 @@ if($('data').textContent.startsWith('<')){
  a.href='https://raw.githubusercontent.com/BRBCoffeeDebuff/indusLongRunningWorkflow/main/graph/explore.zip';
  document.querySelector('main').replaceChildren(a,el('p','Extract the ZIP and open Indus graph.html. This file is the build template.'));
 }else{
-const {nodes,edges}=JSON.parse($('data').textContent);
+const {nodes,edges,vocabulary}=JSON.parse($('data').textContent);
 $('data').remove();
 $('stats').textContent=count(nodes.length)+' nodes  ·  '+count(edges.length)+' links';
 function title([id,kind,p]){
@@ -119,16 +119,19 @@ function title([id,kind,p]){
  const label=p.title||p.label||p.cisi||p.item||p.subject||p.name||p.pair;
  return typeof label==='string'&&label&&label!=='-'?label:id;
 }
+const fold=s=>s.normalize('NFC').toLowerCase().replaceAll('i\u0307','i');
+const rules=new Map(vocabulary.links.map(([detail,src,dst,kind,mode])=>[JSON.stringify([detail,src,dst]),[kind,mode]]));
 const byId=new Map(), index=[], adj=new Map(), trail=[];
 for(const node of nodes){
- const [id,kind,p]=node, name=title(node);
- byId.set(id,{kind,p,name});adj.set(id,[]);
- index.push({id,kind,name,head:(id+' '+name+' '+words(kind)).toLowerCase(),body:JSON.stringify(p).toLowerCase()});
+ const [id,detail,p]=node, name=title(node), kind=vocabulary.nodes[detail];
+ byId.set(id,{kind,detail,p,name});adj.set(id,[]);
+ index.push({id,kind,name,head:fold([id,name,words(kind),detail,words(detail)].join(' ')),body:fold(JSON.stringify(p))});
 }
 for(const edge of edges){
- const [src,dst,kind,p]=edge;
- adj.get(src).push([dst,kind,p,'→']);
- if(src!==dst)adj.get(dst).push([src,kind,p,'←']);
+ const [src,dst,detail,p]=edge;
+ const [kind,mode]=rules.get(JSON.stringify([detail,byId.get(src).kind,byId.get(dst).kind]));
+ adj.get(src).push([dst,detail,p,'→',kind,mode]);
+ if(src!==dst)adj.get(dst).push([src,detail,p,'←',kind,mode]);
 }
 let active='', links=[], page=0, timer;
 const safeLink=(s,caption)=>{
@@ -139,6 +142,7 @@ function properties(dl,p){
  for(const [key,v] of Object.entries(p)){
   if(v===''||v==null)continue;
   const dd=el('dd'), value=typeof v==='object'?JSON.stringify(v,null,2):String(v);
+  dd.dir='auto';
   if(/^https?:\/\/[^\s]+$/i.test(value))dd.append(safeLink(value));
   else if(key==='path'&&/^(docs|graph)\//.test(value))dd.append(safeLink(repository+value,value));
   else if(key==='table'&&byId.has(value)){
@@ -151,16 +155,16 @@ function properties(dl,p){
 function visit(id,remember=true){
  if(!byId.has(id))return;
  if(remember&&active&&id!==active)trail.push([active,$('kind').value,$('filter').value,page]);
- active=id;const {kind,name,p}=byId.get(id);
+ active=id;const {kind,detail,name,p}=byId.get(id);
  $('query').value='';$('results').hidden=true;$('filter').value='';
- $('back').disabled=!trail.length;$('name').textContent=name;$('type').textContent=words(kind);
+ $('back').disabled=!trail.length;$('name').textContent=name;$('type').textContent=words(kind)+(kind===detail?'':' · '+words(detail));
  const entry=adj.get(id).find(x=>x[1]==='unicode_entry'&&x[3]==='→');
  $('nodeid').textContent=id;properties($('fields'),entry?{...p,...byId.get(entry[0]).p}:p);$('fields').scrollTop=0;
- const counts=new Map();for(const [,k] of adj.get(id))counts.set(k,(counts.get(k)||0)+1);
+ const counts=new Map();for(const [,,,,k] of adj.get(id))counts.set(k,(counts.get(k)||0)+1);
  $('kind').replaceChildren(new Option('All connections ('+count(adj.get(id).length)+')',''));
  for(const [k,n] of [...counts].sort())$('kind').add(new Option(words(k)+' ('+count(n)+')',k));
  const visual=['shape_comparison','visual_candidate','tamil_shape_candidate'];
- $('context').hidden=!visual.some(k=>counts.has(k));
+ $('context').hidden=!adj.get(id).some(x=>visual.includes(x[1]));
  const candidate=adj.get(id).find(x=>x[1]==='tamil_shape_candidate')?.[2];
  $('context').textContent=candidate
   ? 'Visual candidate only. The test found '+candidate.upright_pairs+' pairs upright and '+candidate.reflected_pairs+' after reflection. No Indus reading follows.'
@@ -169,10 +173,10 @@ function visit(id,remember=true){
  if($('controls').getBoundingClientRect().top<0)$('controls').scrollIntoView()
 }
 function update(){
- const filter=$('filter').value.toLowerCase().trim(), rel=$('kind').value;
- links=adj.get(active).filter(([id,k,p])=>(!rel||rel===k)&&(!filter||
-   (id+' '+byId.get(id).name+' '+byId.get(id).kind+' '+words(k)+' '+k+' '+JSON.stringify(p)).toLowerCase().includes(filter)));
- const priorities=['tamil_shape_candidate','unicode_entry','tamil_counterpart','shape_comparison','catalogue_cross_reference','documents','site','carrier','mentions_record','observed_sign','transcribed_sign','publishes'];
+ const filter=fold($('filter').value.trim()), rel=$('kind').value;
+ links=adj.get(active).filter(([id,k,p,dir,family,mode])=>(!rel||rel===family)&&(!filter||
+   fold([id,byId.get(id).name,byId.get(id).kind,byId.get(id).detail,words(k),k,words(family),family,mode,JSON.stringify(p)].join(' ')).includes(filter)));
+ const priorities=['context_case','case_observation','case_document','observation_unit','indexed_topic','tamil_shape_candidate','unicode_entry','tamil_counterpart','shape_comparison','catalogue_cross_reference','documents','site','carrier','mentions_record','observed_sign','transcribed_sign','publishes'];
  const rank=(k,id)=>k==='visual_candidate'&&id.startsWith('Egyptian:')?3.5:priorities.includes(k)?priorities.indexOf(k):100;
  links.sort((a,b)=>rank(a[1],a[0])-rank(b[1],b[0]));page=0;draw()
 }
@@ -182,14 +186,14 @@ function draw(){
  const svg=document.createElementNS('http://www.w3.org/2000/svg','svg');
  svg.setAttribute('class','wires');svg.setAttribute('aria-hidden','true');map.append(svg);
  const current=el('div',show(byId.get(active).name,55),'center');current.append(el('small',words(byId.get(active).kind)));map.append(current);
- for(const [i,[id,k,p,dir]] of slice.entries()){
+ for(const [i,[id,k,p,dir,family,mode]] of slice.entries()){
   const {name,kind}=byId.get(id);
   const b=el('button','','neighbor');b.title=id;b.style.gridColumn=i%2?3:1;b.style.gridRow=[2,2,1,1,3,3][i];
-  b.append(el('span',dir+' '+words(k)),el('b',show(name)),el('small',show(words(kind),38)));
+  b.append(el('span',dir+' '+words(family)),el('b',show(name)),el('small',show(words(kind),38)));
   b.onclick=()=>visit(id);map.append(b);
   const more=el('details'), list=el('dl');
-  const line=el('summary',dir+' '+words(k)+' · '+show(name,64));more.append(line,list);
-  more.ontoggle=()=>{if(more.open)properties(list,{node:id,...p})};
+  const line=el('summary',dir+' '+words(k)+' · '+mode+' · '+show(name,64));more.append(line,list);
+  more.ontoggle=()=>{if(more.open)properties(list,{node:id,relationship:family,detail_kind:k,evidence_mode:mode,...p})};
   $('detail').append(more);
  }
  $('prev').disabled=page===0;$('next').disabled=start+slice.length>=links.length;
@@ -210,12 +214,12 @@ function wires(){
  }
 }
 function find(){
- const q=$('query').value.toLowerCase().trim(), list=$('results');list.replaceChildren();
+ const q=fold($('query').value.trim()), list=$('results');list.replaceChildren();
  if(!q){list.hidden=true;return}
  const exact=q.replace(/^sign (\d{3})$/,'indus:$1').replace(/^study (\d{1,3})$/,(_,x)=>'kg:study:'+x.padStart(3,'0'));
  const bins=[[],[],[],[],[]];
  for(const row of index){
-  const rank=row.id.toLowerCase()===exact?0:row.name.toLowerCase()===q?1:row.name.toLowerCase().startsWith(q)?2:row.head.includes(q)?3:row.body.includes(q)?4:-1;
+  const rank=row.id.toLowerCase()===exact?0:fold(row.name)===q?1:fold(row.name).startsWith(q)?2:row.head.includes(q)?3:row.body.includes(q)?4:-1;
   if(rank>=0)bins[rank].push(row)
  }
  const hits=bins.flat();

@@ -1,0 +1,19 @@
+observation,source,expression,english,note
+l5,gu,મણકા,beads,Products and raw materials are distinct.
+l5,gu,મણકા બનાવવાના કારખાનાની ઓરડી,room of a bead workshop,A craft location within the settlement.
+k2,karum,yerli tüccarlar,local merchants,The category is relative to the settlement.
+k3,cook,mutfak gereçleri,kitchen utensils,A category of material evidence.
+k4,bread,bira ekmeği,brewing bread,The paper gives bappirum. Avoid indexing as an ordinary loaf.
+k5,bread,arpa,barley,Listed in a debt.
+t4,merisu,مرسو,Merisu,Also search Mersu. Preserve the Arabic author’s rendering.
+t4,merisu,حقا نخت,Heqanakht,The Arabic spelling is a modern rendering.
+e1,archives,القصر الملكي,royal palace,The article distinguishes multiple archives in the building.
+e1,archives,تل مرديخ,Tell Mardikh,Also indexed under Ebla.
+u4,gulf,تجارة النحاس,copper trade,The article concerns an earlier period.
+u4,gulf,دلمون,Dilmun,Regional comparison only.
+p3,pay,آرد,flour,An allowance for travel.
+p3,pay,جیره,ration or allowance,A modern Persian gloss for an administrative function.
+p4,fa,ایلامی,Elamite,Language in administrative documentation.
+p4,fa,آرامی,Aramaic,Another language in the archive.
+a4,fort,בית אלישיב,House of Eliashib,Label on the site map.
+a4,fort,תל ערד,Tel Arad,Site name in the guide.

@@ -1,0 +1,14 @@
+id,case,title,writing,medium,unit,association,refs
+L190,lothal,"L-190, field 1870","Indus signs, language unknown",clay sealing,WH,warehouse group,rao cisi back
+L193,lothal,"L-193, field 1888","Indus signs, language unknown",clay sealing,WH,warehouse group,rao rev cisi back
+AKT6,kanesh,"Anna-anna correspondence, AKT 6",Old Assyrian cuneiform,clay tablets,SH,house archive,house karum
+KT88,kanesh,Kt 88/k 1087,Old Assyrian cuneiform,clay tablet,,site attribution only,bread karum
+KT89,kanesh,Kt 89/k 314 and 358,Old Assyrian cuneiform,clay tablets,,site attribution only,bread karum
+MET,thebes,"Heqanakht Letter I, Met 22.3.516",Egyptian hieratic,papyrus,516B,burial find,letter
+HEQ,thebes,Heqanakht correspondence,Egyptian hieratic,papyri,516B,burial group,letter merisu
+EB,ebla,Small archive of Palace G,Ebla cuneiform tradition,tablets,L2712,room assemblage,locus archives ebda
+UET,ur,"UET 5 81, CDLI P414985, BM 131236",Akkadian cuneiform,clay tablet,,"Ur attribution, house unverified",cu ur merch
+PF,persepolis,Persepolis Fortification accounts,"Elamite, multilingual archive",tablets,PF2,"archive, collective discovery account",pf wall fa
+Q,persepolis,"Hallock Q, travel ration texts",Elamite,tablets,PF2,"series within archive, collective discovery account",travel wall dates
+AR,arad,Eliashib correspondence,Judahite Hebrew,ostraca,AF,"fortress group, stratigraphy varies",arad strata fort
+AR1,arad,Arad ostracon 1,Judahite Hebrew,potsherd,AF,"fortress group, precise room unresolved",arad one strata

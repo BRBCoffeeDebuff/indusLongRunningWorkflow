@@ -17,6 +17,10 @@ SELECT current_database(), current_setting('neon.branch_id', true) AS branch_id;
 
 [Egyptian and Tamil query examples](scripts/#query-the-links-in-postgresql) trace a match through two scripts.
 
+## Explore by meaning or context
+
+Use [the normalized views and examples](schema/) for analysis. `kg.entities` and `kg.relations` retain `detail_kind` and `source_row`. `kg.context_evidence` brings together cases, spatial units, documentary witnesses, claims and citations. `kg.context_terms` indexes original expressions and English glosses. `kg.nodes` and `kg.edges` remain the authoritative detailed records.
+
 ## Explore a record
 
 In the Neon SQL Editor, select the branch and database containing the graph. Run the following query to check the active database, snapshot date and row counts. Each row of `kg.manifest` identifies a source table at import time. Treat these rows as historical provenance. Direct research edits can change live counts. The exporter calculates fresh hashes from the graph itself.
@@ -92,9 +96,12 @@ Review the staged inventories, graph changes and citations. Keep the previous co
 python3 tools/knowledge_graph.py
 python3 -m unittest discover -s tools
 python3 tools/postgres_graph.py --verify | psql -X -v ON_ERROR_STOP=1
+python3 tools/graph_schema.py | psql -X -v ON_ERROR_STOP=1
 ```
 
 The digest covers each field as text with nulls preserved. Each row is a compact UTF-8 JSON array starting with the SQLite row ID followed by the column values, then a newline. Rows are hashed in source order.
+
+The last command verifies five live vocabulary tables against the registry CSVs. Require five true results and an empty `kg.unmapped_types` queue. For a connector export, include `graph_schema.verification()` in the same read-only transaction and retain its results separately from the six-table payload stream. If registry rows changed in Neon, export their fields as UTF-8 CSV using the existing headers and key order. Check the new hashes before rebuilding the viewer. The local audit also rejects unreviewed types.
 
 ## Link photographs and papers
 
@@ -117,6 +124,8 @@ For a clean recovery database with a different name, the following command resto
 
 ```sh
 python3 tools/postgres_graph.py --restore | psql -X -v ON_ERROR_STOP=1
+python3 tools/graph_schema.py --install-recovery | psql -X -v ON_ERROR_STOP=1
+python3 tools/graph_schema.py | psql -X -v ON_ERROR_STOP=1
 ```
 
 The legacy `--append-from` option supports testing an additive upgrade in an isolated recovery database only. A local refresh or SQL restore must never be used to update the production graph.
